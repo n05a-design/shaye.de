@@ -1,0 +1,194 @@
+{
+  "f-cab75527ce9eff3e0ebc.woff2": {
+    "name": "SE Rift Variable",
+    "axes": {
+      "wght": [
+        100.0,
+        400.0,
+        900.0
+      ],
+      "mono": [
+        0.0,
+        0.0,
+        100.0
+      ],
+      "wdth": [
+        0.0,
+        0.0,
+        100.0
+      ],
+      "srif": [
+        0.0,
+        0.0,
+        100.0
+      ],
+      "slab": [
+        0.0,
+        0.0,
+        100.0
+      ],
+      "futr": [
+        0.0,
+        0.0,
+        100.0
+      ]
+    },
+    "stat": [
+      "wght",
+      "mono",
+      "wdth",
+      "srif",
+      "slab",
+      "futr",
+      "ital"
+    ],
+    "sha256": "cab75527ce9eff3e0ebc7739d3a76ce47d6dffb524cef080e812c17bddd1f5d8"
+  },
+  "f-02f111077465295f27c0.woff2": {
+    "name": "Ulmer Fraktur Bold",
+    "axes": {},
+    "stat": [],
+    "sha256": "02f111077465295f27c040ed1632ac753df3b40be214354078e5b0fcf9dd074e"
+  },
+  "f-ef362b179d03d692dfd3.woff2": {
+    "name": "Ulmer Fraktur Filled",
+    "axes": {},
+    "stat": [],
+    "sha256": "ef362b179d03d692dfd3b3c3d1fbf17ba009a1885124f4db644580fd38cb0eec"
+  },
+  "f-28cfcb7f32d13683e217.woff2": {
+    "name": "Ulmer Fraktur Regular",
+    "axes": {},
+    "stat": [],
+    "sha256": "28cfcb7f32d13683e21725a65d3a78b0ef90ad6fbaeda9d1d3a62b9b96cbc5b1"
+  },
+  "f-fd48de8b401f1e404e65.woff2": {
+    "name": "SHAI Rift Variable",
+    "axes": {
+      "wght": [
+        100.0,
+        400.0,
+        900.0
+      ],
+      "MONO": [
+        0.0,
+        0.0,
+        100.0
+      ],
+      "wdth": [
+        0.0,
+        0.0,
+        100.0
+      ],
+      "SRIF": [
+        0.0,
+        0.0,
+        100.0
+      ],
+      "SLAB": [
+        0.0,
+        0.0,
+        100.0
+      ],
+      "FUTR": [
+        0.0,
+        0.0,
+        100.0
+      ]
+    },
+    "stat": [
+      "wght",
+      "MONO",
+      "wdth",
+      "SRIF",
+      "SLAB",
+      "FUTR",
+      "ital"
+    ],
+    "sha256": "fd48de8b401f1e404e653782ec3c57dcdf99694def91484c10c762120757390b"
+  },
+  "f-be5899b0442f87f07b74.woff2": {
+    "name": "SE_FRONTEND Regular",
+    "axes": {},
+    "stat": [],
+    "sha256": "be5899b0442f87f07b7461939ccbc6339fa8069d760ebc1b5cf63329a79e8a9b"
+  },
+  "f-be8af5a507bbce62042e.woff2": {
+    "name": "SE_OPAQUE Regular",
+    "axes": {},
+    "stat": [],
+    "sha256": "be8af5a507bbce62042e54c58f63398c51d51d8a4c14c9cc29e7e080e6b5248b"
+  },
+  "f-0a37f7b438c7484c5d35.woff2": {
+    "name": "SE Rift Variable",
+    "axes": {
+      "wght": [
+        100.0,
+        400.0,
+        900.0
+      ],
+      "mono": [
+        0.0,
+        0.0,
+        100.0
+      ],
+      "wdth": [
+        0.0,
+        0.0,
+        100.0
+      ],
+      "srif": [
+        0.0,
+        0.0,
+        100.0
+      ],
+      "rift": [
+        0.0,
+        0.0,
+        100.0
+      ],
+      "futr": [
+        0.0,
+        0.0,
+        100.0
+      ]
+    },
+    "stat": [
+      "wght",
+      "mono",
+      "wdth",
+      "srif",
+      "rift",
+      "futr",
+      "ital"
+    ],
+    "sha256": "0a37f7b438c7484c5d3563b12fd978c65719fcc58d0540a41997f945f3c52ed4"
+  },
+  "f-176ff666bb8694f9871c.woff2": {
+    "name": "Ulmer Fraktur Contrast",
+    "axes": {},
+    "stat": [],
+    "sha256": "176ff666bb8694f9871c3333ca21a99452e3e9cd02d007fcec02f71c156828ef"
+  },
+  "f-7058a447308d696aee26.woff2": {
+    "name": "Ulmer Fraktur Regular",
+    "axes": {
+      "opsz": [
+        0.0,
+        0.0,
+        100.0
+      ],
+      "wght": [
+        0.0,
+        0.0,
+        100.0
+      ]
+    },
+    "stat": [
+      "opsz",
+      "wght",
+      "ital"
+    ],
+    "sha256": "7058a447308d696aee261f9d4636434781183d68211616a5410fd5d17376a105"
+  }
+}

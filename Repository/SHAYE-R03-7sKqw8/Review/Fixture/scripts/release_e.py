@@ -1,0 +1,30 @@
+"""Local static release adapter. The only runnable profile is the pinned test fixture."""
+import json
+import sys
+from pathlib import Path
+
+from synthetic10 import PIN, ROOT, build, digest, graph, need
+
+
+def release(profile):
+    if profile != "SYNTHETIC_ONLY":
+        print("BLOCKED: public export pipeline not yet authorized for real execution.", file=sys.stderr)
+        return 2
+    # Never accept a catalog, destination, origin or grant from arguments.
+    local = ROOT / ".local"
+    need(local.is_dir() and not local.is_symlink() and local.resolve() == local, "local root")
+    site = build()
+    result = graph(site)
+    pin = json.loads(PIN.read_bytes())
+    need(all(result[k] == pin[k] for k in result), "release bytes")
+    manifest = dict(profile=profile, release="HOLD", design="E",
+                    pin=digest(PIN.read_bytes()), **result)
+    # Keep test evidence outside the static tree.
+    with (site.parent / "manifest.json").open("x") as output:
+        json.dump(manifest, output, sort_keys=True, indent=2)
+    print(site)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(release(sys.argv[1] if len(sys.argv) == 2 else "HOLD"))

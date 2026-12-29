@@ -1,0 +1,26 @@
+---
+import { group } from "../catalog";
+import Card from "./Card.astro";
+
+const series = group("series");
+---
+
+<section data-filter-group="photography">
+  <h2>Serien</h2>
+  <div class="filters" hidden>
+    <button type="button" data-filter="all" aria-pressed="true">
+      Alle
+    </button>
+    {series.map((s) => (
+      <button type="button" data-filter={s.id} aria-pressed="false">
+        {s.title}
+      </button>
+    ))}
+    <output data-filter-status aria-live="polite"></output>
+  </div>
+  <div class="grid">
+    {series.map((x, i) => (
+      <Card item={x} eager={i === 0} priority={i === 0} />
+    ))}
+  </div>
+</section>

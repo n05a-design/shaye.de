@@ -1,0 +1,18 @@
+id;glide_rule;sources;decision;shaye_transfer;verification
+GT01;P1–P6;G-S03,G-S04,G-S06;ADAPT;Verständlichkeit, funktionale Hierarchie, eine primäre Aktion je Absicht, kompakte Bedienflächen, progressive Disclosure. Editoriale Freiräume ausnehmen.;"SHAYE Designrichtlinien; Sicht-/Bediennachweis"
+GT02;D115;G-S03,G-S04,G-S05;ADAPT;"Kanonische semantische Rollen und gemeinsame Textachsen; logische Maße webgerecht als rem/CSS px, Theme verändert keine Rolle.";Rollenregister/Generator/Drift-Test
+GT03;D112/D113;G-S04,G-S06;ADAPT;"Studio Header, Sidebar, Inhaltsachsen, Toolbar-Abstand; optional Slots ohne Leerflächen, responsive Reflow.";Studio-Shell Pilot, 320–1920 CSS px
+GT04;B15/B11;G-S03,G-S04;ADAPT;"Bedienelemente schützen, Titel vor Metadaten; Wrap statt Abschneiden; Fokus sichtbar.";Geometrie/Interaktionsfälle, lange Texte und 200%
+GT05;B01/B16/B03;G-S03,G-S04;ADAPT;"Direktes Feedback, asynchrone Operationen, Standard-UI ≤150ms, Reduced Motion, unterbrechbar; künstlerische Motion getrennt.";"Status-/Motion-Tests; Ausnahme bei künstlerischer Studie"
+GT06;B10/B12/B14/B17/B19;G-S03,G-S04;ADAPT;"Stabile Icon-Semantik; Oberfläche übernimmt tatsächliche Trägerfarbe; Kontrast inkl. farbiger Karten und Fokus.";Icon-/Theme-/Kontrastmatrix
+GT07;Shell-first / Ebenen;G-S04,G-S10,G-S11;ADAPT;"Web-Foundation → Komposition → Fach-Views; Shared-Komponenten kennen keine Fach-/Schreiblogik; keine Tk-Imports.";Importgrenzen, /system/ und Studio-Komponenten
+GT08;Bento P1–P6;G-S06,G-S10;ADAPT;"Bento nur gezielt für Studio-Übersicht, Status und Settings; Host-Rollen statt zweiter Token-Skala.";"Studio-Übersicht mit Zuständen; kein Portfolio-Zwangsraster"
+GT09;Skill/Datenvertrag;G-S09;ADAPT;Schema, redaktionelle Editor-Felder, Import/Export und Skill-Abdeckung gemeinsam pflegen.;Feldabdeckung und Roundtrip-Prüfung
+GT10;Preflight 10 / Abschluss 22;G-S02;ADAPT;"Anforderungs- und Auswirkungscheck, QA, Übergabe, Versionskontinuität; kein automatischer Push oder OneDrive-Zwang.";Gate-Checkliste je fachlichem Schnitt
+GT11;Dokumentenpflege;G-S07;ADAPT;"Ein Thema, eine führende Quelle; Review-Belege privat/historisch, keine blinde Löschung.";Pflegematrix, Konfliktprüfung
+GT12;Skill-Spiegel;G-S08,G-S12;ADAPT;"Agentenneutrale Einstiege .agents/skills und .claude/skills; Inhalt wortgleich; Regeln in docs.";verify_kit.py, später Projekt-Drift-Test
+GT13;Glide Tk-/Python-Komponenten und feste Maße;G-S04,G-S11;DO_NOT_COPY;"SHAYE bleibt Astro/TypeScript/CSS; keine Desktop-API, keine Runtime-Verpflichtung.";Keine neuen Glide-Abhängigkeiten
+GT14;Branding / Third party / Distribution;G-S04,G-S08,G-S02;DO_NOT_COPY;"Keine Glide-Markenfarben, Icons, Logos oder Fremdtextkopien; MPL/MIT bei separater Übernahme prüfen; kein Remote-Push ohne Freigabe.";Lizenzregister, Schutzgrenzen, HOLD
+GT15;Shell 0.24.1 / T393;G-S04,G-S11,G-S15;ADAPT;Fokussierte letzte Navigationszeile in scrollbaren Web-Containern vollständig sichtbar, auch bei kleiner Höhe und hoher Schrift.;"Browser mit echtem Layout, Tastatur, Scrollende, sticky Bereiche; kein Skip"
+GT16;T393 Pflichtgate / QA-Evidenz;G-S02,G-S14;ADAPT;"Pflichtfälle müssen ausgeführt werden; fehlender Runner, Skip oder 0 Fälle blockieren die jeweilige Abnahme. Prüfstand und Nachweis getrennt.";"Erwartete/ausgeführte/übersprungene Fälle prüfen; CI-Funktion separat"
+GT17;Aktiver Skill-/Quellenpin;G-S01,G-S02,G-S07,G-S08,G-S09,G-S10,G-S11,G-S13;ADAPT;"Lesender Upstream-Abgleich je Meilenstein, qualifizierter Pin und fachlicher Transfer; Produkt-Skill nicht als Entwicklungsregel importieren.";Quellenregister/Spiegelprüfung, optional lokale Git-Blob-Prüfung

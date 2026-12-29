@@ -1,0 +1,16 @@
+// Isolated exact store/boundary code; replace only domain dependency with its exact digest function.
+import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import { pathToFileURL } from 'node:url';
+const src=path.resolve(process.argv[2]);const sandbox=fs.mkdtempSync(path.join(os.tmpdir(),'studio-store-probe-'));let results=[];
+const report=(test,expected_met,detail)=>results.push({test,expected_met,detail});
+try {
+ for(const n of ['store.mjs','boundary.mjs'])fs.copyFileSync(path.join(src,'studio',n),path.join(sandbox,n));
+ fs.writeFileSync(path.join(sandbox,'domain.mjs'),`import {createHash} from 'node:crypto';export const digest=value=>createHash('sha256').update(JSON.stringify(value)).digest('hex');`);
+ const {store}=await import(pathToFileURL(path.join(sandbox,'store.mjs')));const {digest}=await import(pathToFileURL(path.join(sandbox,'domain.mjs')));
+ let baseData={source:'fixture'};const initial={text:'start'};const m={base:digest(baseData),initial,source:{load:()=>baseData},apply(d){if(!d||typeof d.text!=='string')throw Error('invalid');return d}};
+ const make=()=>{let dir=fs.mkdtempSync(path.join(sandbox,'revisions-'));return {dir,db:store(m,dir)}};
+ {let {dir,db}=make();const state=db.state();let called=false;const original=fs.unlinkSync;fs.unlinkSync=function(p){if(!called&&String(p).endsWith('.pending')){called=true;throw Object.assign(Error('simulated cleanup failure'),{code:'EIO'})}return original.call(fs,p)};let threw=false;try{db.change('save',{revision:state.revision,draft:{text:'saved'}})}catch{threw=true}finally{fs.unlinkSync=original}let after=db.state();report('S09 committed save acknowledgement survives cleanup failure',!threw&&after.number===1,`reportedError=${threw}, persistedRevision=${after.number}, text=${after.draft.text}`)}
+ {let {dir,db}=make();const state=db.state();let other=store(m,dir);let second=false;const original=fs.linkSync;fs.linkSync=function(a,b){original.call(fs,a,b);if(!second&&String(b).endsWith('/1.json')){second=true;const observed=other.state();other.change('save',{revision:observed.revision,draft:{text:'other'}})}};let out;try{out=db.change('save',{revision:state.revision,draft:{text:'first'}})}finally{fs.linkSync=original}report('S10 save response corresponds to own committed revision',out.number===1&&out.draft.text==='first',`returnedRevision=${out.number}, returnedText=${out.draft.text}, latestRevision=${db.state().number}`)}
+ {let {dir,db}=make();let s=db.state();let second=store(m,dir);let first=second.change('save',{revision:s.revision,draft:{text:'other'}});let rejected=false;try{db.change('save',{revision:s.revision,draft:{text:'old'}})}catch(e){rejected=e.status===409}report('S11 stale revision cannot overwrite latest',rejected&&db.state().draft.text==='other',`status409=${rejected}, latest=${first.number}`)}
+ {let {dir,db}=make();let s=db.state();let thrown=false;try{store(m,dir,()=>{throw Error('simulated pre-link failure')}).change('save',{revision:s.revision,draft:{text:'never'}})}catch{thrown=true}report('S12 failure before commit preserves previous state',thrown&&db.state().number===0,`error=${thrown}, revision=${db.state().number}`)}
+} finally {fs.rmSync(sandbox,{recursive:true,force:true})}
+console.log(JSON.stringify(results,null,2));

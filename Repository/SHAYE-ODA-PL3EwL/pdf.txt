@@ -1,0 +1,110 @@
+1 shaye.de ABNAHME PROJEKT-WEBSEITE
+Reine Text-Versionen meiner Einschätzung:
+Aspekte die mir besonders gut gefallen:
+1. Die dynamische Darstellung der Schriften und eine aktive Hover-Animation mit den variablen
+Schrifteinstellungen.
+2. Die Bildinhalten in dem Raster, das spannend aussieht.
+3. Full-Screen Inhalte und spannende Kompositionen.
+4. Gutes Zusammenspiel aus Beschreibungen und den Bildinhalten dazu.
+5. Übersichtliches Index-Menü und gute Integration der unterschiedlichen Themenbereiche.
+6. Die Animationen bei “Digitale Skulptur” und dem Projekt gefallen mir sehr gut!
+Aspekte auf die geachtet werden müssen:
+1. Die variablen Schriften werden zu sehr gleichzeitig in unterschiedliche Richtungen gezogen.
+Daher können Fehler im Schriftbild passieren, oder Anzeigefehler generell. Gerne nur immer
+jeweils eine Achse gleichzeitig verschieben beim Hovern zum Beispiel.
+2. Der Bildinhalt bei Opaque ist auf grauem Hintergrund und damit quasi durchsichtig.
+3. Inhalte innerhalb des Indexes dürfen nicht zu lang sein, bitte eine maximale Länge, ich will
+keine zweispaltigen Inhalte innerhalb des Indexes.
+4. Auch in den Journal-Einträgen sind Inhalte entweder in einer zu großen Schriftgröße oder zu
+lang, bitte da auch darauf achten, dass es einzeilig ist.
+5. Einheitliche Header-Anwendung, sind Header-Überschriften immer mit Bildern hinterlegt oder
+nicht. Stringentes Design ist Key.
+6. Innerhalb der Schrift-Vorschau der einzelnen Schriftarten lässt sich die Laufbreite nicht so
+eng laufen lassen, es soll eine Mindestlaufbreite geben, die nicht unterschritten werden soll.
+7. Meine Rift-Schriftart hat bei “Wide” nur weitläufige Großbuchstaben, Das ist bei
+Überschriften kein Problem dort wird beim Hovern einfach der erste Buchstabe Weit und die
+Kleinbuchstaben nicht, aber bei Fließtext sieht es unprofessionell aus. Gerne ausprobieren
+wie es ist wenn bei Überschriften überall nur Großbuchstaben benutzt werden, ob der Hover
+Eﬀekt dann überzeugt, oder ob man von den ganzen Großbuchstaben erschlagen wird.
+8. Wird in der ausgelieferten Version auch “Lab” angezeigt? Weil das ist ja eher ein internes
+Produktions-Beispiel mit den Vorlagen.
+9. Rift wird generell auf der Seite oft mit einer zu geringen Lauf-Breite benutzt.
+10. Derzeit werden nur die Bild-Projekte innerhalb des Hero-Sliders angezeigt, das ist jetzt
+gerade noch nicht schlimm, weil diese Woche noch neue Projekte dazukommen, aber ich will
+auch andere Projekte im Hero Slider haben.
+Aspekte die mir nicht gefallen:
+1. Keine Blitzer zwischen den Inhalten, wie hier im Beispiel:
+2. In der Startseite bei den Fotografien sind diese nicht in einer Zeile. Innerhalb der Fotografie
+Ansicht macht das Sinn, aber wenn es nur wenige Objekte gibt, kommen mehr Fragen auf als
+wenn sie einfach stringent in einer Zeile wären.
+3. Hast du im Profil mein Bild zugeschnitten? Das sieht gar nicht gut aus und verpixelt.
+4. Innerhalb der Journal-Beiträge herrscht eine zu große Unruhe, dort muss Ruhe eingebracht
+werden, Die Journalbeiträge, bzw. deren Namen der Beiträge sind zu schwer zu erkennen,
+hier sind die Namen der Journalbeiträge wichtiger als die Vorschau-Bilder.
+5. Bei Beiträgen, bei denen alle Bilder schon im oberen Bereich gezeigt werden, ist die
+erweiterte Bildergalerie in der unteren Hälfte des Projekts überflüssig und wirkt
+unprofessionell. Ich will generell vermeiden dass Inhalte doppelt gezeigt werden.
+Mit Bild-Referenzen:
+Aspekte die mir besonders gut gefallen:
+2 7. Die dynamische Darstellung der Schriften und eine aktive Hover-Animation mit den variablen
+Schrifteinstellungen.
+8. Die Bildinhalten in dem Raster, das spannend aussieht.
+9. Full-Screen Inhalte und spannende Kompositionen.
+10. Gutes Zusammenspiel aus Beschreibungen und den Bildinhalten dazu.
+11. Übersichtliches Index-Menü und gute Integration der unterschiedlichen Themenbereiche.
+12. Die Animationen bei “Digitale Skulptur” und dem Projekt gefallen mir sehr gut!
+Aspekte auf die geachtet werden müssen:
+11. Die variablen Schriften werden zu sehr gleichzeitig in unterschiedliche Richtungen gezogen.
+Daher können Fehler im Schriftbild passieren, oder Anzeigefehler generell. Gerne nur immer
+jeweils eine Achse gleichzeitig verschieben beim Hovern zum Beispiel.
+12. Der Bildinhalt bei Opaque ist auf grauem Hintergrund und damit quasi durchsichtig.
+13. Inhalte innerhalb des Indexes dürfen nicht zu lang sein, bitte eine maximale Länge, ich will
+keine zweispaltigen Inhalte innerhalb des Indexes.
+￼
+￼
+3 14. Auch in den Journal-Einträgen sind Inhalte entweder in einer zu großen Schriftgröße oder zu
+lang, bitte da auch darauf achten, dass es einzeilig ist.
+￼
+￼
+4 15. Einheitliche Header-Anwendung, sind Header-Überschriften immer mit Bildern hinterlegt oder
+nicht. Stringentes Design ist Key.
+16. Innerhalb der Schrift-Vorschau der einzelnen Schriftarten lässt sich die Laufbreite nicht so
+eng laufen lassen, es soll eine Mindestlaufbreite geben, die nicht unterschritten werden soll.
+￼
+￼
+5 17. Meine Rift-Schriftart hat bei “Wide” nur weitläufige Großbuchstaben, Das ist bei
+Überschriften kein Problem dort wird beim Hovern einfach der erste Buchstabe Weit und die
+Kleinbuchstaben nicht, aber bei Fließtext sieht es unprofessionell aus. Gerne ausprobieren
+wie es ist wenn bei Überschriften überall nur Großbuchstaben benutzt werden, ob der Hover
+Eﬀekt dann überzeugt, oder ob man von den ganzen Großbuchstaben erschlagen wird.
+Beispiel dass es im Fließtext mit “Wide” nicht funktioniert.
+￼
+￼
+6 ￼
+￼
+￼
+7 18. Wird in der ausgelieferten Version auch “Lab” angezeigt? Weil das ist ja eher ein internes
+Produktions-Beispiel mit den Vorlagen.
+19. Rift wird generell auf der Seite oft mit einer zu geringen Lauf-Breite benutzt.
+20. Derzeit werden nur die Bild-Projekte innerhalb des Hero-Sliders angezeigt, das ist jetzt
+gerade noch nicht schlimm, weil diese Woche noch neue Projekte dazukommen, aber ich will
+auch andere Projekte im Hero Slider haben.
+￼
+￼
+￼
+8 Aspekte die mir nicht gefallen:
+6. Keine Blitzer zwischen den Inhalten, wie hier im Beispiel:
+7. In der Startseite bei den Fotografien sind diese nicht in einer Zeile. Innerhalb der Fotografie
+Ansicht macht das Sinn, aber wenn es nur wenige Objekte gibt, kommen mehr Fragen auf als
+wenn sie einfach stringent in einer Zeile wären.
+￼
+￼
+9 8. Hast du im Profil mein Bild zugeschnitten? Das sieht gar nicht gut aus und verpixelt.
+9. Innerhalb der Journal-Beiträge herrscht eine zu große Unruhe, dort muss Ruhe eingebracht
+werden, Die Journalbeiträge, bzw. deren Namen der Beiträge sind zu schwer zu erkennen,
+hier sind die Namen der Journalbeiträge wichtiger als die Vorschau-Bilder.
+10. Bei Beiträgen, bei denen alle Bilder schon im oberen Bereich gezeigt werden, ist die
+erweiterte Bildergalerie in der unteren Hälfte des Projekts überflüssig und wirkt
+unprofessionell. Ich will generell vermeiden dass Inhalte doppelt gezeigt werden.
+￼
+￼

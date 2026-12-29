@@ -1,0 +1,127 @@
+---
+import { db } from "../catalog";
+
+export type MediaSlot =
+  | "hero"
+  | "split"
+  | "poster"
+  | "card-large"
+  | "card"
+  | "gallery"
+  | "gallery-wide"
+  | "journal-card"
+  | "software"
+  | "spread";
+
+const SLOT_SIZES: Record<MediaSlot, string> = {
+  hero: "100vw",
+  split: "(max-width: 768px) 100vw, 58vw",
+  poster: "(max-width: 768px) 100vw, 86vw",
+  "card-large": "(max-width: 880px) 100vw, 66vw",
+  card: "(max-width: 720px) 100vw, (max-width: 880px) 50vw, 33vw",
+  gallery: "(max-width: 720px) 100vw, 48vw",
+  "gallery-wide": "(max-width: 720px) 100vw, 90vw",
+  "journal-card": "(max-width: 768px) 30vw, 24vw",
+  software: "(max-width: 720px) 100vw, 88vw",
+  spread: "(max-width: 768px) 100vw, 48vw",
+};
+
+// Curated transparent plates, not an automatic rule for monochrome artwork.
+// An explicit placement can opt out or supply its own named canvas.
+type Canvas = "dark" | "light" | "neutral" | "project" | "transparent";
+const graphite = new Set([
+  "m-0e5ad2843a0343aec567",
+  "m-0340dbcdf68308b9e944",
+  "m-06b35d7733e9cadd76f0",
+  "m-1ae919237eea71d7519d",
+  "m-200c3ee46347faeddf38",
+  "m-2295b6cf4cb9eccb3a70",
+  "m-29ce676963b3d419f5d9",
+  "m-2ac491620844d146a4e7",
+  "m-2c281fa59f7e81f895fc",
+  "m-302a157d2dd08cca7a9a",
+  "m-346576ca0a22546a4374",
+  "m-34f4ebc2d8ee6bd9bc3d",
+  "m-37b06202d2e7313ee154",
+  "m-38dcb860d7938335bba5",
+  "m-3949b5a9a923f94cca0f",
+  "m-3a5e4cb4b6305b309362",
+  "m-3b8ae4e8c38a0bec07c4",
+  "m-4aa19b8b5544f7b8208a",
+  "m-501d32c815d5c7123708",
+  "m-50c766722e47dc9d35b2",
+  "m-5788ee9f793d89d40b23",
+  "m-5e1c17a312d1f354470e",
+  "m-5f2ed37e15cf99a55738",
+  "m-621e385f21e58ae90131",
+  "m-68694cafbb48972ab016",
+  "m-6d1101a2d9e2142f9e77",
+  "m-7894907707993c3b2c90",
+  "m-8010c454c841e40e839f",
+  "m-880873c49104302aade5",
+  "m-89f0c4cf4758a2063c8c",
+  "m-9531272d649d8e33407f",
+  "m-9826fe7d1b7f5f82055b",
+  "m-a3d78a9f80ff06dc3050",
+  "m-a6f2e369297dafa95684",
+  "m-aa5e3c6cbda901ec6fb4",
+  "m-acb3ffd0f9a76bb95462",
+  "m-af76814a42887f8ddb92",
+  "m-b15bcaf61bb09f643130",
+  "m-b428320098843221d582",
+  "m-b444a447dfd73f8cd5d6",
+  "m-b780cca06431d65d680f",
+  "m-b94865cb32873a60fc37",
+  "m-c3df34602244757f74e0",
+  "m-c55801da2a73e949b175",
+  "m-c62fd89a5c1163c4ab41",
+  "m-c9cb71279e760683d6fe",
+  "m-cb18c7bfd4c902a1734d",
+  "m-cd1fafac3f472e535be9",
+  "m-d14a20a7b2a67188c479",
+  "m-d22aec82f181fba76c79",
+  "m-d4da06302f39a64250d3",
+  "m-d589929af4a952819676",
+  "m-ea40338fa0ad97ea55a0",
+]);
+
+interface Props {
+  canvas?: Canvas;
+  asset: string;
+  alt: string;
+  slot?: MediaSlot;
+  eager?: boolean;
+  full?: boolean;
+  priority?: boolean;
+}
+
+const {
+  asset,
+  alt,
+  canvas = graphite.has(asset) ? "dark" : undefined,
+  slot,
+  eager = false,
+  full = false,
+  priority = false,
+} = Astro.props;
+const { sizes } = db.media[asset];
+const last = sizes.at(-1)!;
+const sizesAttr = slot
+  ? SLOT_SIZES[slot]
+  : full
+    ? "100vw"
+    : "(max-width: 720px) 100vw, 50vw";
+---
+
+<img
+  data-canvas={canvas}
+  src={last.url}
+  srcset={sizes.map((s) => `${s.url} ${s.width}w`).join(", ")}
+  sizes={priority || eager ? sizesAttr : `auto, ${sizesAttr}`}
+  alt={alt}
+  width={last.width}
+  height={last.height}
+  loading={eager || priority ? "eager" : "lazy"}
+  fetchpriority={priority ? "high" : undefined}
+  decoding="async"
+/>

@@ -1,0 +1,119 @@
+{
+  "roles": 25,
+  "contrast_checks": [
+    {
+      "fg": "color.ink",
+      "bg": "color.canvas",
+      "theme": "dark",
+      "ratio": 14.19,
+      "min": 4.5
+    },
+    {
+      "fg": "color.ink",
+      "bg": "color.canvas",
+      "theme": "light",
+      "ratio": 10.56,
+      "min": 4.5
+    },
+    {
+      "fg": "color.ink",
+      "bg": "color.surface",
+      "theme": "dark",
+      "ratio": 9.66,
+      "min": 4.5
+    },
+    {
+      "fg": "color.ink",
+      "bg": "color.surface",
+      "theme": "light",
+      "ratio": 13.24,
+      "min": 4.5
+    },
+    {
+      "fg": "color.muted",
+      "bg": "color.surface",
+      "theme": "dark",
+      "ratio": 7.03,
+      "min": 4.5
+    },
+    {
+      "fg": "color.muted",
+      "bg": "color.surface",
+      "theme": "light",
+      "ratio": 7.06,
+      "min": 4.5
+    },
+    {
+      "fg": "color.on-action",
+      "bg": "color.action",
+      "theme": "dark",
+      "ratio": 13.76,
+      "min": 4.5
+    },
+    {
+      "fg": "color.on-action",
+      "bg": "color.action",
+      "theme": "light",
+      "ratio": 13.24,
+      "min": 4.5
+    },
+    {
+      "fg": "color.line",
+      "bg": "color.surface",
+      "theme": "dark",
+      "ratio": 3.76,
+      "min": 3
+    },
+    {
+      "fg": "color.line",
+      "bg": "color.surface",
+      "theme": "light",
+      "ratio": 5.43,
+      "min": 3
+    },
+    {
+      "fg": "color.focus",
+      "bg": "color.canvas",
+      "theme": "dark",
+      "ratio": 13.76,
+      "min": 3
+    },
+    {
+      "fg": "color.focus",
+      "bg": "color.canvas",
+      "theme": "light",
+      "ratio": 10.56,
+      "min": 3
+    },
+    {
+      "fg": "color.focus",
+      "bg": "color.surface",
+      "theme": "dark",
+      "ratio": 9.37,
+      "min": 3
+    },
+    {
+      "fg": "color.focus",
+      "bg": "color.surface",
+      "theme": "light",
+      "ratio": 13.24,
+      "min": 3
+    },
+    {
+      "fg": "color.focus-action",
+      "bg": "color.action",
+      "theme": "dark",
+      "ratio": 13.76,
+      "min": 3
+    },
+    {
+      "fg": "color.focus-action",
+      "bg": "color.action",
+      "theme": "light",
+      "ratio": 13.24,
+      "min": 3
+    }
+  ],
+  "skill_mirrors": 4,
+  "css_reproducible": true
+}

@@ -1,0 +1,125 @@
+source,kind,status,preview,note,release
+index.html,home,Teilweise migriert,/,Neuer Einstieg mit bestehendem Inhalt,HOLD
+offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+alarmstufe-brot/index.html,work,Teilweise migriert,/alarmstufe-brot/,"Typisierte Module (3), Rolle und Freigabe offen",HOLD
+alarmstufe-brot/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+architektur/index.html,photography,Bereits vollständig migriert,/architektur/,"Archivtext und deduplizierte Serie, keine Koordinaten",HOLD
+architektur/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+blog/index.html,journal,Teilweise migriert,/blog/,Neuer Einstieg mit bestehendem Inhalt,HOLD
+blog/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+blog/balance/index.html,journal,Teilweise migriert,/blog/balance/,"Vorhandener Einstieg und Bildtafeln, keine erfundenen Langtexte",HOLD
+blog/balance/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+blog/branding/index.html,journal,Teilweise migriert,/blog/branding/,"Vorhandener Einstieg und Bildtafeln, keine erfundenen Langtexte",HOLD
+blog/branding/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+blog/design-thinking/index.html,journal,Teilweise migriert,/blog/design-thinking/,"Vorhandener Einstieg und Bildtafeln, keine erfundenen Langtexte",HOLD
+blog/design-thinking/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+blog/farbenlehre/index.html,journal,Teilweise migriert,/blog/farbenlehre/,"Vorhandener Einstieg und Bildtafeln, keine erfundenen Langtexte",HOLD
+blog/farbenlehre/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+blog/hierarchie/index.html,journal,Teilweise migriert,/blog/hierarchie/,"Vorhandener Einstieg und Bildtafeln, keine erfundenen Langtexte",HOLD
+blog/hierarchie/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+blog/marketing/index.html,journal,Teilweise migriert,/blog/marketing/,"Vorhandener Einstieg und Bildtafeln, keine erfundenen Langtexte",HOLD
+blog/marketing/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+blog/styleguide/index.html,journal,Redaktionell zu ergänzen,/blog/styleguide/,"Baustellentext, fünf Bildziele (8–12) fehlen",HOLD
+blog/styleguide/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+c01-fullpage-mit-buttons/index.html,lab,Historisches Experiment,/lab/c01-fullpage-mit-buttons/,Wiederverwendbare Komponente,HOLD
+c01-fullpage-mit-buttons/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+c01-fullpage-mit-text/index.html,lab,Historisches Experiment,/lab/c01-fullpage-mit-text/,Wiederverwendbare Komponente,HOLD
+c01-fullpage-mit-text/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+c03-fullpage/index.html,lab,Historisches Experiment,/lab/c03-fullpage/,Kreatives Experiment,HOLD
+c03-fullpage/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+c05-picture-fullscreen-test/index.html,lab,Historisches Experiment,/lab/c05-picture-fullscreen-test/,Neue Weiterentwicklung,HOLD
+c05-picture-fullscreen-test/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+datenschutz/index.html,service,Rechtlich zu prüfen,/recht/,Rechtstext getrennt prüfen; kein Produktionsredirect,HOLD
+datenschutz/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+digitale-skulptur/index.html,work,Teilweise migriert,/digitale-skulptur/,"Typisierte Module (3), Rolle und Freigabe offen",HOLD
+digitale-skulptur/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+error/200.html,service,Bewusst archiviert,,"Historische Serverantwort, kein Produktivrouting",HOLD
+error/400.html,service,Bewusst archiviert,,"Historische Serverantwort, kein Produktivrouting",HOLD
+error/401.html,service,Bewusst archiviert,,"Historische Serverantwort, kein Produktivrouting",HOLD
+error/403.html,service,Bewusst archiviert,,"Historische Serverantwort, kein Produktivrouting",HOLD
+error/404.html,service,Bewusst archiviert,,"Historische Serverantwort, kein Produktivrouting",HOLD
+error/500.html,service,Bewusst archiviert,,"Historische Serverantwort, kein Produktivrouting",HOLD
+error/index.html,service,Bewusst archiviert,,"Historische Serverantwort, kein Produktivrouting",HOLD
+error/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+frontend/index.html,type,Teilweise migriert,/frontend/,"Typografie-First-Probe und Bildtafeln, Lizenz und Shop offen",HOLD
+frontend/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+frontend-magazin/index.html,work,Teilweise migriert,/frontend-magazin/,"Typisierte Module (5), Rolle und Freigabe offen",HOLD
+frontend-magazin/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+global/index.html,legacy-review,Bewusst archiviert,,Baustelle oder technische Altansicht,HOLD
+global/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+home/index.html,legacy-review,Duplikat oder alternative Darstellung,/,Alternative Präsenz oder Store-Ansicht,HOLD
+home/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+impressum/index.html,service,Rechtlich zu prüfen,/recht/,Rechtstext getrennt prüfen; kein Produktionsredirect,HOLD
+impressum/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+instagram/index.html,legacy-review,Duplikat oder alternative Darstellung,/type/,Alternative Präsenz oder Store-Ansicht,HOLD
+instagram/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+jennifer-subke/index.html,work,Teilweise migriert,/jennifer-subke/,"Typisierte Module (5), Rolle und Freigabe offen",HOLD
+jennifer-subke/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+kinderbuch/index.html,work,Teilweise migriert,/kinderbuch/,"Typisierte Module (4), Rolle und Freigabe offen",HOLD
+kinderbuch/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+kontakt/index.html,service,Teilweise migriert,/kontakt/,Neuer Einstieg mit bestehendem Inhalt,HOLD
+kontakt/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+landschaft/index.html,photography,Bereits vollständig migriert,/landschaft/,"Archivtext und deduplizierte Serie, keine Koordinaten",HOLD
+landschaft/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+live/index.html,lab,Historisches Experiment,/lab/,Historische Referenz,HOLD
+live/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+lizenz/index.html,service,Rechtlich zu prüfen,/recht/,Rechtstext getrennt prüfen; kein Produktionsredirect,HOLD
+lizenz/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+logos/index.html,work,Teilweise migriert,/logos/,"Typisierte Module (3), Rolle und Freigabe offen",HOLD
+logos/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+moodboard/index.html,legacy-review,Rechtlich zu prüfen,,Dokument- oder Personenrechte ungeklärt,HOLD
+moodboard/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+musik/index.html,legacy-review,Bewusst archiviert,,Baustelle oder technische Altansicht,HOLD
+musik/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+n05a/index.html,type,Duplikat oder alternative Darstellung,/type/,Alternative Präsenz oder Store-Ansicht,HOLD
+n05a/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+n05a-type/index.html,type,Duplikat oder alternative Darstellung,/type/,Alternative Präsenz oder Store-Ansicht,HOLD
+n05a-type/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+oase/index.html,work,Teilweise migriert,/oase/,"Typisierte Module (6), Rolle und Freigabe offen",HOLD
+oase/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+opaque/index.html,type,Teilweise migriert,/opaque/,"Typografie-First-Probe und Bildtafeln, Lizenz und Shop offen",HOLD
+opaque/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+portfolio/index.html,PDF,Rechtlich zu prüfen,,Dokument- oder Personenrechte ungeklärt,HOLD
+portfolio/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+portrait/index.html,photography,Bereits vollständig migriert,/portrait/,"Archivtext und deduplizierte Serie, keine Koordinaten",HOLD
+portrait/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+poster-und-prints/index.html,work,Teilweise migriert,/poster-und-prints/,"Typisierte Module (3), Rolle und Freigabe offen",HOLD
+poster-und-prints/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+preset/index.html,PDF,Rechtlich zu prüfen,,Dokument- oder Personenrechte ungeklärt,HOLD
+preset/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+rift/index.html,type,Teilweise migriert,/rift/,"Typografie-First-Probe und Bildtafeln, Lizenz und Shop offen",HOLD
+rift/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+shaye/index.html,legacy-review,Teilweise migriert,/shaye/,"Typisierte Module (3), Rolle und Freigabe offen",HOLD
+shaye/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+shaye-design/index.html,work,Teilweise migriert,/shaye-design/,"Typisierte Module (6), Rolle und Freigabe offen",HOLD
+shaye-design/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+showcase/index.html,lab,Historisches Experiment,/lab/,Funktional überholt,HOLD
+showcase/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+sitemap/index.html,service,Teilweise migriert,/suche/,Neue Suche und generierte Sitemap,HOLD
+sitemap/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+state-of-the-x/index.html,work,Teilweise migriert,/state-of-the-x/,"Typisierte Module (5), Rolle und Freigabe offen",HOLD
+state-of-the-x/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+streetart/index.html,photography,Bereits vollständig migriert,/streetart/,"Archivtext und deduplizierte Serie, keine Koordinaten",HOLD
+streetart/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+switch/index.html,legacy-review,Bewusst archiviert,,Baustelle oder technische Altansicht,HOLD
+switch/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+tierfotografie/index.html,photography,Bereits vollständig migriert,/tierfotografie/,"Archivtext und deduplizierte Serie, keine Koordinaten",HOLD
+tierfotografie/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+tim/index.html,about-review,Teilweise migriert,/tim/,"Quelltext und Bildauswahl, Laufbahn unbestätigt",HOLD
+tim/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+ulmer-fraktur/index.html,type,Teilweise migriert,/ulmer-fraktur/,"Typografie-First-Probe und Bildtafeln, Lizenz und Shop offen",HOLD
+ulmer-fraktur/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+urheberrecht/index.html,service,Rechtlich zu prüfen,/recht/,Rechtstext getrennt prüfen; kein Produktionsredirect,HOLD
+urheberrecht/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+variable-font/index.html,lab,Historisches Experiment,/lab/variable-font/,Kreatives Experiment,HOLD
+variable-font/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+von-trostorff/index.html,about-review,Rechtlich zu prüfen,,Dokument- oder Personenrechte ungeklärt,HOLD
+von-trostorff/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+walk-on/index.html,work,Teilweise migriert,/walk-on/,"Typisierte Module (4), Rolle und Freigabe offen",HOLD
+walk-on/offline.html,offline,Bewusst archiviert,,Alte Offline-Kopie ohne Übernahme von Cache und Service Worker,HOLD
+Store,boundary,Externes oder geschütztes Teilprojekt,,"Nur Schutzgrenze, keine Inhaltsübernahme",HOLD
+dev,boundary,Externes oder geschütztes Teilprojekt,,"Nur Schutzgrenze, keine Inhaltsübernahme",HOLD
+mail,boundary,Externes oder geschütztes Teilprojekt,,"Nur Schutzgrenze, keine Inhaltsübernahme",HOLD
+Listing Desk,boundary,Externes oder geschütztes Teilprojekt,,"Nur Schutzgrenze, keine Inhaltsübernahme",HOLD
+Job-Profil,boundary,Externes oder geschütztes Teilprojekt,,"Nur Schutzgrenze, keine Inhaltsübernahme",HOLD
+Musik-Scanner,boundary,Externes oder geschütztes Teilprojekt,,"Nur Schutzgrenze, keine Inhaltsübernahme",HOLD

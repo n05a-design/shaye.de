@@ -1,0 +1,37 @@
+PASS 52 Ansichten und 632 eindeutige Bildpfade
+PASS 208 Kontextkombinationen abgedeckt
+PASS Startseite zeigt A/B/C/D/E
+PASS A/B/C/D/E einzeln speicherbar und bei Wiederöffnung erhalten
+PASS Startstudie und Variante getrennt
+PASS Unbestätigte Notiz bleibt beim Routenwechsel der ursprünglichen Ansicht zugeordnet
+PASS Hell/Dunkel und Desktop/Mobil getrennt
+PASS Aspekte getrennt
+PASS Export enthält Referenz, Schema, Routen und Notizen
+PASS Fremder Commit und doppelter Bewertungsschlüssel abgewiesen
+PASS Unzulässige Kombinationen abgewiesen
+PASS Leere Offen-Bewertung entfernt Eintrag
+PASS V2 Rückimport
+PASS Legacy-Import ohne erfundene Zuordnung, Dubletten unterdrückt
+PASS Importkonflikt schützt bestehende Bewertung
+PASS Fremdstand-Import abgelehnt
+PASS Skalierungshinweis und Detailpfade
+PASS Korrupter Speicher wird nicht überschrieben
+PASS Gesperrter Speicher: in-memory-Export weiterhin möglich
+PASS Konkurrierender Speicherstand wird nicht blind überschrieben
+PASS Alte lokale v1-Daten bleiben unverändert
+PASS Maximaler gültiger Bewertungsbestand bleibt unter dem neuen Importlimit
+PASS Fehlgeschlagene Löschung des letzten Eintrags warnt beim Schließen
+PASS Erfolgreiche Löschung erzeugt keine falsche Warnung
+PASS Überdimensionierter Altbestand wird atomar abgewiesen
+PASS R2-Format und Speicherkennung bleiben identisch
+PASS Tatsächlicher großer UTF-8-Import über 5 MB
+PASS Unbekannte Bewertungsfelder gelangen nicht in neuen Export
+PASS Ausgelöster Export serialisiert die tatsächliche Entscheidung
+PASS Merge einer leeren Sicherung löscht nichts
+PASS Wiederherstellung ohne Bestätigung erhält aktive Bewertung
+PASS Bestätigte leere Sicherung stellt auch Löschung wieder her
+PASS Bestätigte Wiederherstellung lädt aktive Bewertung
+PASS Altformat kann aktive Bewertungen nicht ersetzen
+PASS Wiederherstellung erhält Altbewertungen
+PASS Nicht-string Route wird abgewiesen
+ALL 36

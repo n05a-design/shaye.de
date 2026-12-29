@@ -1,0 +1,1 @@
+document.querySelectorAll('.h'); document.addEventListener('mousemove', (e) =>{ cursor.style.left = `${e.pageX - 50}px`; cursor.style.top = `${e.pageY - 50}px` }); h.forEach(item =>{ item.addEventListener('mouseover', () =>{ cursor.classList.add('c-big') }); item.addEventListener('mouseleave', () =>{ cursor.classList.remove('c-big') });});};

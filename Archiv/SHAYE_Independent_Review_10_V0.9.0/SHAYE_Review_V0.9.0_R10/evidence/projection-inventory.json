@@ -1,0 +1,55 @@
+{
+  "scope": "SYNTHETIC_FIXTURE_ONLY",
+  "records": 106,
+  "groups": 26,
+  "approvals": 0,
+  "index_routes": [
+    {
+      "route": "/",
+      "roles": [
+        "curatedCases.0",
+        "curatedFoundry",
+        "display",
+        "heroSlides.0.alt",
+        "heroSlides.0.asset.480",
+        "heroSlides.0.series",
+        "route"
+      ],
+      "result": "REJECTED",
+      "reason": "route fields"
+    },
+    {
+      "route": "/work/",
+      "roles": [
+        "display",
+        "route"
+      ],
+      "result": "REJECTED",
+      "reason": "route fields"
+    },
+    {
+      "route": "/fotografie/",
+      "roles": [
+        "display",
+        "route"
+      ],
+      "result": "REJECTED",
+      "reason": "route fields"
+    },
+    {
+      "route": "/suche/",
+      "roles": [
+        "display",
+        "route"
+      ],
+      "result": "REJECTED",
+      "reason": "route fields"
+    }
+  ],
+  "lab_roles": [
+    "display",
+    "route",
+    "summary",
+    "title"
+  ]
+}

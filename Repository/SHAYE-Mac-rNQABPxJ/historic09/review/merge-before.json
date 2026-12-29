@@ -1,0 +1,109 @@
+[
+  {
+    "name": "disjoint edits are preserved",
+    "pass": true,
+    "detail": {
+      "conflicts": [],
+      "unmapped": []
+    }
+  },
+  {
+    "name": "same field conflict remains unresolved",
+    "pass": true,
+    "detail": {
+      "conflicts": [
+        "journal.j.m1"
+      ],
+      "unmapped": []
+    }
+  },
+  {
+    "name": "explicit draft resolution",
+    "pass": true,
+    "detail": {
+      "conflicts": [],
+      "unmapped": []
+    }
+  },
+  {
+    "name": "new journal field survives",
+    "pass": true,
+    "detail": {
+      "conflicts": [],
+      "unmapped": []
+    }
+  },
+  {
+    "name": "removed edited journal field blocks",
+    "pass": true,
+    "detail": {
+      "conflicts": [],
+      "unmapped": [
+        "journal.j.m1"
+      ]
+    }
+  },
+  {
+    "name": "new module survives unchanged draft order",
+    "pass": true,
+    "detail": {
+      "conflicts": [],
+      "unmapped": []
+    }
+  },
+  {
+    "name": "module key change needs explicit mapping",
+    "pass": true,
+    "detail": {
+      "conflicts": [],
+      "unmapped": [
+        {
+          "path": "cases.p.modules",
+          "previous": [
+            "one",
+            "two"
+          ],
+          "current": [
+            "new-one",
+            "two"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "explicit mapping preserves edit",
+    "pass": true,
+    "detail": {
+      "conflicts": [],
+      "unmapped": []
+    }
+  },
+  {
+    "name": "unknown choice rejected or reported",
+    "pass": false,
+    "detail": {
+      "conflicts": [],
+      "unmapped": []
+    }
+  },
+  {
+    "name": "removed module with unchanged draft is explicit review",
+    "pass": true,
+    "detail": {
+      "conflicts": [],
+      "unmapped": [
+        {
+          "path": "cases.p.modules",
+          "previous": [
+            "one",
+            "two"
+          ],
+          "current": [
+            "one"
+          ]
+        }
+      ]
+    }
+  }
+]

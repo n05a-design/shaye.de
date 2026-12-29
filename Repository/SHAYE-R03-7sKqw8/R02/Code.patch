@@ -1,0 +1,1658 @@
+diff --git a/ARCHITECTURE.md b/ARCHITECTURE.md
+index 7f889ba..2a6b472 100644
+--- a/ARCHITECTURE.md
++++ b/ARCHITECTURE.md
+@@ -1,6 +1,6 @@
+ # Architektur und Pflege (SHAYE 0.9.0)
+ 
+-**ODA-01.** Die ausgewählte E-Komposition bleibt eine statische Nachbearbeitung des privaten Astro-Builds. Der geprüfte Generationenverbund enthält HTML und die gemeinsame Ressourcenbasis. Der öffentliche Pfad bleibt gesperrt. [Gestaltung](docs/CREATIVE_DIRECTION.md).
++**ODA R02.** Astro erzeugt eigenständige HTML-Dateien. Die isolierte Projektion ruft nach dem Build variants/build.py mit compose_distribution auf. Diese Stufe verwendet dieselbe E-Komposition wie die Vorschau. Die Prüfung verlangt data-design="E", schließt Studienmarker aus und bindet alle Ausgabehashes. Die Vorschau und der synthetische Test haben getrennte Eingaben. Die produktive Freigabe bleibt gesperrt.
+ 
+ PA2 behält Astro und die nachgelagerte Komposition bei. Eine private Generation enthält eine gemeinsame, beim Bau eingefrorene R-Ausgabe und die HTML-Ausgaben D/E. Alle drei Ursprünge verwenden nur die Medien dieser Generation. Keine Live-Kopplung an spätere dist-Builds. [Betrieb](docs/DESIGNSTUDIEN.md#pa2).
+ 
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index e7d9d4a..f68e261 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,11 @@
+ # Änderungsprotokoll
+ 
++## 0.9.0 · ODA R02 · 29.12.2026
++
++- Projektgalerien erhalten Modul-IDs und verweisen für wiederholte Tafeln auf das jeweilige Bild im oberen Modul.
++- E wird in der isolierten Testausgabe verbindlich komponiert. Der Slider unterstützt ausgewählte Zieltypen und einen Texteinstieg bei leerer Auswahl.
++- Testverträge für die geänderte Transportausgabe und das synthetische E-Profil aktualisiert. Produktionsfreigabe weiterhin HOLD.
++
+ ## 0.9.0 · ODA-01 · 29.12.2026
+ 
+ Privater E-Stand mit kontrollierten Schriftachsen, Mindestlaufweiten, Index-Kurzname, Titelpriorität im Journal, fokussierter Projektgalerie, korrigierten Bildflächen und Oase im Auftakt. Die synthetische ODA-Projektion schließt Lab und System aus. Frühere fest gebundene Testprofile benötigen eine neue Qualifikation. HOLD.
+diff --git a/PROJECT_STATE.md b/PROJECT_STATE.md
+index bed3e20..06dff05 100644
+--- a/PROJECT_STATE.md
++++ b/PROJECT_STATE.md
+@@ -1,4 +1,6 @@
+-# SHAYE 0.9.0 · Delta R10 · HOLD
++# SHAYE 0.9.0 · ODA R02 · HOLD
++
++**ODA R02 · 29.12.2026.** E führt die lokale Entwicklung und die synthetische statische Ausgabe. Getesteter Quellstand 57cf575. Private Vorschau auf Port 4330. Die öffentliche Freigabe bleibt gesperrt. [Gestaltung](docs/CREATIVE_DIRECTION.md) · [Entscheidungen](docs/ENTSCHEIDUNGEN.md) · [Freigabe](docs/RELEASE-0.9.0.md)
+ 
+ **ODA-01 · 29.12.2026 · HOLD.** Variante E führt ab PA2. Private Vorschau 4330, Satz- und Headervergleich unter /system/#vergleich. [Creative Direction](docs/CREATIVE_DIRECTION.md). Die Browsernachweise und offenen Punkte stehen im privaten Abnahmebericht. PA2 und PA1 folgen als historische Stände.
+ 
+diff --git a/ROADMAP.md b/ROADMAP.md
+index 9f65f6c..af37281 100644
+--- a/ROADMAP.md
++++ b/ROADMAP.md
+@@ -1,5 +1,7 @@
+ # Roadmap · KI-gestütztes Living Portfolio
+ 
++**ODA R02.** Die synthetische E-Projektion ist lokal geprüft. Nächste Schritte sind die [persönlichen Entscheidungen](docs/ENTSCHEIDUNGEN.md), Einzelrechte, die Geräteprüfung und ein gesonderter Hostingtest. Die vorangehenden Planungsstände folgen als Verlauf.
++
+ **ODA-01.** E ist ausgewählt. [Gestaltung und nächste Entscheidungen](docs/CREATIVE_DIRECTION.md). Satz, Header, Kurzname, Kuration und Profilquelle persönlich beurteilen. Für die spätere Veröffentlichung die neue Projektion getrennt qualifizieren. Die früheren Vergleichsaufträge dokumentieren den Verlauf.
+ 
+ **PA2** ist der technische Vergleichsstand. Zuerst [aktuelle Bilder](docs/DESIGNSTUDIEN.md#pa2) und echte Geräte beurteilen. PA1-R4 bleibt historische Referenz. Danach Präferenzen pro Seite festhalten. Keine Auswahl, native Zusammenführung oder Releasefreigabe beschlossen. LP-Erweiterungen bleiben optional.
+diff --git a/docs/CREATIVE_DIRECTION.md b/docs/CREATIVE_DIRECTION.md
+index 9e004e6..770b7fe 100644
+--- a/docs/CREATIVE_DIRECTION.md
++++ b/docs/CREATIVE_DIRECTION.md
+@@ -1,8 +1,8 @@
+-# SHAYE · ODA-01 · 29.12.2026
++# SHAYE · ODA R02 · 29.12.2026
+ 
+ **Expressivität in der Inszenierung. Stringenz im System.**
+ 
+-Die Eigentümerentscheidung für E (Experimental / Immersive) führt die private Entwicklung ab PA2. Version 0.9.0, HOLD. Die Referenz bleibt als eigene Generation erhalten. Die bestehenden Werkfarben, der Index, die Bildbühne, die wechselnden Bildrhythmen und die sieben stummen Videos der Digitalen Skulptur tragen den Auftritt. Die Seite bleibt eine Folge statisch verlinkter Dokumente.
++Die Eigentümerentscheidung für E (Experimental / Immersive) führt die Entwicklung ab PA2 und die spätere statische Auslieferung. Version 0.9.0, HOLD. Die Referenz bleibt als eigene Generation erhalten. Die bestehenden Werkfarben, der Index, die Bildbühne, die wechselnden Bildrhythmen und die sieben stummen Videos der Digitalen Skulptur tragen den Auftritt. Die Seite bleibt eine Folge statisch verlinkter Dokumente.
+ 
+ ## Schrift und Bewegung
+ 
+@@ -10,18 +10,18 @@ Rift trägt die großen Titel und den Kontakt. Die Primärdatei SE Rift Variable
+ 
+ Im Display wechselt jeweils eine Achse. Bei Frontend Magazin und im Vergleich wechselt wdth von 34 auf 62, bei Kontakt von 24 auf 56. Die Bühne nutzt 18 bis 34, Karten 24 bis 50, das Manifest 70 bis 34. Das übrige Profil bleibt pro Übergang stabil. 150 ms für kompakte Interaktionen, 420–450 ms für die Inszenierung. Reduced Motion deaktiviert die dekorativen Übergänge. Das bewusst steuerbare Lab und der Schrifttester sind eigenständige Proben.
+ 
+-Die Tester-Untergrenze ist zugleich der Resetwert. Rift 0em, Frontend .01em, Opaque und Ulmer Fraktur .02em. Obergrenze .2em, Schritt .01em. Die Breitenachse nutzt die tatsächlichen Grenzen der jeweiligen Datei. Bei Ulmer Fraktur bleiben 2 und 5 die Demo-Ziffern. Für neue Schnitte vor der Aufnahme eine eigene Probe durchführen.
++Die Tester-Untergrenze ist zugleich der Resetwert. Rift 0em, Frontend .01em, Opaque und Ulmer Fraktur .02em. Obergrenze .2em, Schritt .01em. Die Breitenachse nutzt die tatsächlichen Grenzen der jeweiligen Datei. Bei Ulmer Fraktur bleiben 2 und 5 die Demo-Ziffern. Die Werte gelten als lokale Testvorgaben. Rasterproben zeigen bei extremen Rift-Einstellungen Überschneidungen bis .2em. Für neue Schnitte und auffällige Kombinationen sind eigene Satzproben nötig.
+ 
+ ## Navigation und Bildfolge
+ 
+ Der Index behält die neun Ziele und den dreispaltigen Aufbau auf großen Flächen. N05A ist der vorgeschlagene Kurzname, der zugängliche Name bleibt N05A Type Foundry. Die Breite des längsten Labels im tatsächlichen Satz entscheidet über die Spalten. Kleine Flächen erhalten zwei oder eine Spalte. Bei langen Überschriften stehen Wortgrenzen vor Einzeiligkeit. Der Journal-Titel führt vor Metadaten und kleinem Bild. Der Artikel beginnt mit Titel, Einführung und Kapitelzugängen.
+ 
+-Die Startseite zeigt den manuellen Wechsel von Streetart, Architektur, Landschaft und Oase. Die Bildfolge wird über site.heroSlides in content/site.json gepflegt. Bestehende series-Einträge bleiben zulässig. Neue Einträge benötigen kind, target, asset, alt und scope private. Die Typen case, post, family, software und series binden das Bild an das tatsächliche Ziel. Die drei Fotografie-Teaser folgen ausschließlich Serien und teilen eine 2:1-Bildfläche. Der freie Rhythmus bleibt in Galerien und Projekten erhalten.
++Die Startseite zeigt den manuellen Wechsel von Streetart, Architektur, Landschaft und Oase. Die Bildfolge wird über site.heroSlides in content/site.json gepflegt. Bestehende series-Einträge bleiben zulässig. Neue Einträge benötigen kind, target, asset, alt und scope. Private Einträge und ältere series-Einträge bleiben in der Vorschau. distribution markiert Kandidaten für die Projektion. Jede Nutzung braucht eine eigene Freigabe und ein ausgewähltes Ziel. Ohne Kandidaten bleibt ein Texteinstieg ohne Slidersteuerung. Die Typen case, post, family, software und series binden das Bild an das tatsächliche Ziel. Die drei Fotografie-Teaser folgen ausschließlich Serien und teilen eine 2:1-Bildfläche. Der freie Rhythmus bleibt in Galerien und Projekten erhalten.
+ 
+-Ein einziges gelbes Manifest führt zur Schriftprobe. Der Bildausschnitt des Profils bleibt vollständig. Opaque erhält für die helle Schrift auf transparenter Fläche den dunklen Träger auch im Dialog. Die untere Projektgalerie enthält zusätzliche Bilder. Bei voller Überdeckung führt der Sprung zur Bildstrecke direkt zum ersten Bildmodul. Das Video mit seinem Poster ist eine eigene semantische Rolle.
++Ein einziges gelbes Manifest führt zur Schriftprobe. Der Bildausschnitt des Profils bleibt vollständig. Opaque erhält für die helle Schrift auf transparenter Fläche den dunklen Träger auch im Dialog. Die untere Projektgalerie enthält zusätzliche Bilder. Bei voller Überdeckung führt der Sprung zur Bildstrecke direkt zum ersten Bildmodul. Jede entfallene Tafel behält ihr Sprungziel am entsprechenden Bild. Vorhandene Modul-IDs bleiben erhalten. Das Video mit seinem Poster ist eine eigene semantische Rolle.
+ 
+ ## Offene Entscheidungen
+ 
+ Unter /system/#vergleich zeigen die beiden Satzproben denselben Titel mit identischen Achsengrenzen. Die Versalien sind eine lokale CSS-Probe. Für die Header-Entscheidung stehen Fotografie und Architektur jeweils mit Text vor dem Bild und als Bildbühne bereit. Empfehlung für die Sichtung ist ein textbasierter Einstieg auf Übersichten, eine Bildbühne bei geeigneten Details und ein textbasierter Fallback. Die Entscheidung über beide Systeme bleibt beim Eigentümer.
+ 
+-Lab und System bleiben lokal. Die synthetische ODA-Projektion schließt beide aus. Das echte Release bleibt gesperrt. Die historische Testquittung gilt nur für die damaligen Quellen. Neue Rechte, Auslieferung und Endgeräteabnahme benötigen eigene Nachweise.
++Lab und System bleiben lokal. Die synthetische E-Projektion schließt beide aus und verwendet dieselbe Komposition wie die Vorschau. Das echte Release bleibt gesperrt. Die historische Testquittung gilt nur für die damaligen Quellen. Neue Rechte, Auslieferung und Endgeräteabnahme benötigen eigene Nachweise.
+diff --git a/docs/ENTSCHEIDUNGEN.md b/docs/ENTSCHEIDUNGEN.md
+index dcfa30a..60bc6ef 100644
+--- a/docs/ENTSCHEIDUNGEN.md
++++ b/docs/ENTSCHEIDUNGEN.md
+@@ -1,5 +1,15 @@
+ # Offene Eigentümerentscheidungen
+ 
++## ODA R02 · Persönliche Sichtung
++
++- Satz im privaten System unter /system/#vergleich. Gemischter Satz bleibt aktiv. Versalien stehen für kurze Displaytitel zur Wahl.
++- Header mit Fotografie und Architektur jeweils als Textauftakt und Bildbühne. Vorschlag für die Foundry ist die Schrift als Motiv. Text dient als Rückfall.
++- Kurzname N05A im Index, vollständige Bezeichnung auf dem Ziel und für assistive Technik.
++- Oase als vierter privater Einstieg. Weitere Motive und die öffentliche Auswahl separat bestätigen.
++- Profil mit vollständigem Originalausschnitt. Größere Darstellung auf hochauflösenden Geräten benötigt eine bessere Vorlage.
++
++Alle fünf Punkte stehen zur Bestätigung aus. Lab und System bleiben intern.
++
+ ## ODA-01 · 29.12.2026
+ 
+ E ist die verbindliche gestalterische Referenz. Die Wahl der Versalien und der Header-Regel steht aus. Die [Creative Direction](CREATIVE_DIRECTION.md) enthält Vorschläge für die Sichtung. Keine Rechte- oder Releasefreigabe.
+diff --git a/docs/RELEASE-0.9.0.md b/docs/RELEASE-0.9.0.md
+index 516fc0c..77cc84f 100644
+--- a/docs/RELEASE-0.9.0.md
++++ b/docs/RELEASE-0.9.0.md
+@@ -1,6 +1,10 @@
+ # Freigabe und Rücknahme · 0.9.0
+ 
+-**ODA-01.** Die isolierte Ausschlussprüfung tests/owner_distribution.py prüft das aktuelle synthetische Modell. Das frühere R10-Profil mit 20 Routen einschließlich Lab ist historisch. Dessen feste Eingangs- und Ausgabehashes gelten für die damaligen Quellen. Keine öffentliche Freigabe.
++**ODA R02 · HOLD.** Der Vertrag tests/projection-oda02.json bindet genau 18 synthetische Routen, Einzelverwendungen, Eingaben, Ausgabe und Verweise. Die feste Testfreigabe gilt ausschließlich für die Fixture. scripts/synthetic10.py komponiert E nach dem Astro-Build und prüft die statischen Dateien. scripts/snapshot.py verlangt ebenfalls synthetische Berechtigung und zwei identische Builds.
++
++Die frühere R10-Quittung mit 20 Routen bleibt historisch. Lab und System entfallen im aktuellen Testprofil. Für den älteren Transporttest wurden geänderte Quellen und sieben Ausgabedateien nach deterministischem Neubau neu gebunden. tests/negative09.py erzeugt ohne Argument eine eigene frische Testumgebung.
++
++Lokale Prüfung mit python -B tests/owner_distribution.py, python -B tests/negative09.py und python -B tests/synthetic10.py. Der letzte Befehl erzeugt einen neuen Nachweisordner für python -B tests/receipt10.py mit dem ausgegebenen Pfad. npm run release muss bei fehlenden Freigaben sperren. Ein späterer FTP- oder SFTP-Transfer darf ausschließlich die explizit freigegebene statische Ausgabe umfassen.
+ 
+ | Stufe | Umfang | Stand |
+ |---|---|---|
+diff --git a/scripts/evidence10.py b/scripts/evidence10.py
+index 6514c87..7b88df2 100644
+--- a/scripts/evidence10.py
++++ b/scripts/evidence10.py
+@@ -6,7 +6,7 @@ import uuid
+ import argparse, copy, hashlib, itertools, json, re
+ from pathlib import Path
+ 
+-ROUTES = {'/'} | {'/'+x+'/' for x in ('work blog type fotografie projects lab about kontakt suche downloads recht oase architektur rift opaque blog/farbenlehre tim lab/variable-font projects/glide-to-do').split()}
++ROUTES = {'/'} | {'/'+x+'/' for x in ('work blog type fotografie projects about kontakt suche downloads recht oase architektur rift opaque blog/farbenlehre tim projects/glide-to-do').split()}
+ CONFIGS = ((360,2,True),(1440,1,True),(768,1,False))
+ ENGINES = ('chromium','firefox','webkit')
+ EXPECTED = set(itertools.product(ENGINES, CONFIGS, ROUTES))
+@@ -28,15 +28,15 @@ def check(pin, report, pinhash):
+     need(report['pin']==pinhash,'pin digest')
+     need(pin['authority']['profile']=='SYNTHETIC_ONLY' and pin['authority']['revoked'] is False,'fixture authority')
+     need(pin['authority']['inputs']==sha(pin['inputs']) and pin['authority']['inventory']==pin['inventory'],'input/inventory binding')
+-    need(len(pin['outputs'])==29 and all(re.fullmatch('[a-f0-9]{64}',v) for v in pin['outputs'].values()),'output manifest')
++    need(len(pin['outputs'])==27 and all(re.fullmatch('[a-f0-9]{64}',v) for v in pin['outputs'].values()),'output manifest')
+     need(set(k for k in pin['outputs'] if k.endswith('.html'))=={r[1:]+'index.html' for r in ROUTES},'HTML coverage')
+     outputs={'/'+k.removesuffix('index.html') for k in pin['outputs']}
+     for r,targets in pin['edges'].items():
+         need(urls(targets)<=outputs,'unknown graph target '+r)
+-    need(report['files']==len(outputs) and report['edges']==sum(map(len,pin['edges'].values()))==345,'graph counts')
++    need(report['files']==len(outputs) and report['edges']==sum(map(len,pin['edges'].values()))==296,'graph counts')
+     # The current live script mutates each input, seven authority fields,
+-    # each usage (393 including home identity and case signature), one foreign input and each output. Count is not proof of execution.
+-    need(report['negatives']==len(pin['inputs'])+7+393+1+len(pin['outputs'])==479,'negative count')
++    # each usage (366 including the two fixture slides), one foreign input and each output. Count is not proof of execution.
++    need(report['negatives']==len(pin['inputs'])+7+366+1+len(pin['outputs'])==453,'negative count')
+     seen=set(); observed=set(); unconfirmed=[]
+     for c in report['cases']:
+         need(set(c)==CASE_KEYS and type(c['js']) is bool and type(c['width']) is int and type(c['dpr']) is int,'case schema')
+@@ -61,6 +61,11 @@ def check(pin, report, pinhash):
+ def verify_inputs(root,pin):
+     files={'src/'+p.relative_to(root/'src').as_posix():p.read_bytes() for p in (root/'src').rglob('*') if p.is_file() and p.relative_to(root/'src').as_posix()!='render.ts'}
+     files.update({p.relative_to(root/'fixture').as_posix():p.read_bytes() for p in (root/'fixture').rglob('*') if p.is_file()})
++    site=json.loads(files['content/site.json'])
++    site['heroSlides']=json.loads((root/'tests/oda02-slides.json').read_bytes())
++    files['content/site.json']=json.dumps(site,ensure_ascii=False).encode()
++    for name in ('build.py','base.css','E.css'):
++        files['variants/'+name]=(root/'variants'/name).read_bytes()
+     files['astro.config.mjs']=(root/'scripts/profile08/config.mjs').read_bytes()
+     profile=dict(distribution=True,origin='https://portfolio.invalid',legal=dict(imprint='Synthetisches Testimpressum',privacy='Synthetischer Datenschutzhinweis'))
+     files['src/render.ts']=('export const projection = '+json.dumps(profile)+';').encode()
+@@ -75,13 +80,15 @@ def negative_ids(pin,uses):
+ def qualify(root,report,receipt,uses):
+     need(set(report)=={"run","http","resources","denied","profile","release","negatives","cases","pin","files","edges"},"report schema")
+     need(set(receipt)=={"run","report","runner"},"receipt schema")
+-    raw=(root/'tests/projection10.json').read_bytes()
++    raw=(root/'tests/projection-oda02.json').read_bytes()
+     pin=json.loads(raw)
+     result=check(pin,report,digest(raw))
+     verify_inputs(root,pin)
+     need(uuid.UUID(receipt['run']).version==4 and receipt['run']==report['run'],'run')
+     need(receipt['report']==sha(report) and receipt['runner']==digest((root/'tests/synthetic10.py').read_bytes()),'receipt')
+     need(sha(uses)==pin['inventory'],'usage binding')
++    need(set(pin['authority']['approvedUses'])==set(uses)
++         and len(pin['authority']['approvedUses'])==len(uses),'use grant scope')
+     ids=negative_ids(pin,uses)
+     need(len(ids)==report['negatives'] and set(report['denied'])==ids and len(report['denied'])==len(ids),'negative identities')
+     need(report['http']==pin['outputs'],'HTTP bodies')
+@@ -100,7 +107,7 @@ def case_id(c):
+ 
+ def main():
+     ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('review_root',type=Path);ap.add_argument('--selftest',action='store_true');a=ap.parse_args()
+-    raw=(a.review_root/'tests/projection10.json').read_bytes();pin=json.loads(raw);report=json.loads((a.review_root/'review/synthetic10.json').read_bytes());h=digest(raw)
++    raw=(a.review_root/'tests/projection-oda02.json').read_bytes();pin=json.loads(raw);report=json.loads((a.review_root/'review/synthetic10.json').read_bytes());h=digest(raw)
+     out=check(pin,report,h);out['verified_input_hashes']=verify_inputs(a.review_root,pin)
+     if a.selftest:
+         def dup(d): d['cases']=[copy.deepcopy(d['cases'][0]) for _ in range(180)]
+diff --git a/scripts/inventory.mjs b/scripts/inventory.mjs
+index bca1351..57a46c6 100644
+--- a/scripts/inventory.mjs
++++ b/scripts/inventory.mjs
+@@ -4,7 +4,7 @@ import {validateCatalog} from "../src/lib/schema.ts";
+ import {portfolioSections, PRIMARY_NAV_SLUGS, FOOTER_NAV_SLUGS} from "../src/lib/routes.ts";
+ const {db, content} = JSON.parse(readFileSync(0, "utf8"));
+ const sections = portfolioSections(content.profile.name);
+-const {routes,discover} = validateCatalog({...content, catalog:db, softwareFeatures:content.software, sections});
++const {routes,discover,heroSlides} = validateCatalog({...content, catalog:db, softwareFeatures:content.software, sections});
+ const nav = slugs => slugs.flatMap(slug=>sections.filter(s=>s.slug===slug));
+ const site=content.site;
+ const fonts = Object.fromEntries(routes.map(({slug})=>[slug,fontsForRoute({
+@@ -12,4 +12,4 @@ const fonts = Object.fromEntries(routes.map(({slug})=>[slug,fontsForRoute({
+   defaultDisplayFontId:site.defaultDisplayFont.id, labMotionFontId:site.labMotionFont.id,
+   familyConfig:site.familyConfig
+ }).map(f=>f.id)]));
+-process.stdout.write(JSON.stringify({fonts,sections,routes,discover,header:nav(PRIMARY_NAV_SLUGS),footer:nav(FOOTER_NAV_SLUGS)}));
++process.stdout.write(JSON.stringify({fonts,sections,routes,discover,heroSlides,header:nav(PRIMARY_NAV_SLUGS),footer:nav(FOOTER_NAV_SLUGS)}));
+diff --git a/scripts/projection09.py b/scripts/projection09.py
+index 933bece..6d417bc 100644
+--- a/scripts/projection09.py
++++ b/scripts/projection09.py
+@@ -179,6 +179,10 @@ def inventory(db, content):
+     walk("/kontakt/","kontakt","contact",content["profile"]["contact"])
+     for role in ("impressum","datenschutz"):
+         add("/recht/","recht",role,None,rights="HOLD")
++    for slide in model["heroSlides"]:
++        subject = slide["kind"] + "/" + slide["id"]
++        walk("/", subject, "hero", slide)
++        need(url(slide["slug"]) in {url(r["slug"]) for r in model["routes"]}, "slide target")
+     for k in ["curatedCases", "curatedFoundry"]:
+         walk("/", "home", k, site[k])
+     walk("/about/", "about", "profile", content["profile"])
+diff --git a/scripts/public08.py b/scripts/public08.py
+index 34ed6af..822f6a5 100644
+--- a/scripts/public08.py
++++ b/scripts/public08.py
+@@ -113,20 +113,20 @@ def render(work):
+     return work / "dist"
+ 
+ 
+-JS = "_astro/BaseLayout.astro_astro_type_script_index_0_lang.edFdoLuW.js"
+-CSS = "_astro/_..DJBNl_si.css"
++JS = "_astro/BaseLayout.astro_astro_type_script_index_0_lang.BtoLEB-W.js"
++CSS = "_astro/_..Beozs7Xs.css"
+ # Reviewed pins for this toolchain, never refreshed by the build.
+ PIN = {
+     **ASSETS,
+-    JS: "10b2a491e70f96500dd3710d690d879c845059bb777650ae5a321f73a88de79d",
+-    CSS: "08180b46e11047f3bca31336e67bf6e3a0cef30dfb24adaae5a5a54378514264",
++    JS: "442436e9538c9d1d44139b9e09f1d736a0f2d0768a3d8a3746c6209b52730f21",
++    CSS: "b3b95909e903e707026bc80683c38fe799e58f30b5d8257300e0945fa4841457",
+     "robots.txt": "848a24191dd0f06106afe348131413ff182dfe64052acfcc53db97b7028d5646",
+     "sitemap.xml": "fc44dd8985488cbc919d1d4989ea6b6e1e0f12839d82149cd13bab937d246946",
+-    "index.html": "a4fa04de2741288f060d03ce2b260249ed5044d64d8503c755fa0bec732d4dde",
+-    "galerie/index.html": "5eb65527a74682962339a149841e8015ea7ffcc8719830d65a3480bca6fb80f2",
+-    "journal/index.html": "e42fdadf48fee3680d0984cf8960c9f29727260a8dc0ef1b81e3bef6606557bb",
+-    "schrift/index.html": "00ba3ac70f3a61d743f64748fadc696c4c21aeb43759d8bcec5d6de0fd239590",
+-    "studie/index.html": "80d6a94bdb17b9a2b8bfe371fb80219f6a2552aea1faa14f6895fe744706c951",
++    "index.html": "77483b845ad82df77cf204085370f7899fc75642d824140c28c55b06d31ba9f7",
++    "galerie/index.html": "27101b7a3fac330c115a99dd1230380eb27f745583d9557e81421a07acc36f5a",
++    "journal/index.html": "a4e153a5427f42a617944005e989913f1083598cdb55d9562779d966eb9364a8",
++    "schrift/index.html": "b74aca00c63258b7e258e2fe9a9adb45089d66143380626ff2e485f6dd56289c",
++    "studie/index.html": "416cedcf6effe7da09f218406ba67b7fc46ae23b8b74f86550dc986512f1ea3d",
+ }
+ 
+ 
+diff --git a/scripts/snapshot.mjs b/scripts/snapshot.mjs
+index e00fdac..8e3d07c 100644
+--- a/scripts/snapshot.mjs
++++ b/scripts/snapshot.mjs
+@@ -42,7 +42,9 @@ site.curatedCases=site.curatedCases.filter(id=>ids.includes(id));
+ site.seriesCovers=pick(site.seriesCovers,ids);
+ site.postCovers=pick(site.postCovers,ids);
+ site.familyConfig=pick(site.familyConfig,ids);
+-site.heroSlides=[];
++data.heroSlides = selected("") ? data.heroSlides : [];
++if(data.heroSlides.some(slide=>!selected(slide.slug))) throw Error("Missing slide destination");
++site.heroSlides = [];
+ delete site.systemDemo;
+ if(selected("")&&(!site.curatedCases.length||!ids.includes(site.curatedFoundry)))
+   throw Error("Home requires selected work and foundry highlight");
+@@ -54,7 +56,7 @@ function walk(value){
+  if(typeof value==="string")refs.add(value);
+  else if(value&&typeof value==="object")Object.values(value).forEach(walk);
+ }
+-walk([db.pages,db.shots,data.layouts,data.studies,site.seriesCovers,site.postCovers]);
++walk([db.pages,db.shots,data.layouts,data.studies,site.seriesCovers,site.postCovers,data.heroSlides]);
+ db.videos=db.videos.filter(v=>refs.has(v.id));
+ for(const video of db.videos)refs.add(video.poster);
+ db.media=pick(db.media,[...refs]);
+diff --git a/scripts/snapshot.py b/scripts/snapshot.py
+index 4b291cc..1655bcf 100644
+--- a/scripts/snapshot.py
++++ b/scripts/snapshot.py
+@@ -10,13 +10,15 @@ def plan(catalog, content, paths, assets, downloads=()):
+     need("/" in routes and len(set(routes)) == len(routes), "route set")
+     for route in routes:
+         need(re.fullmatch(r"/(?:[a-z0-9-]+/)*", route) and
+-             route.split("/")[1] not in {"api","admin","studio","store","system","media","_astro"}, "route")
++             route.split("/")[1] not in {"api","admin","studio","store","system","lab","variants","media","_astro"}, "route")
+     request = dict(catalog=catalog, content=content, paths=routes)
+     result = subprocess.run(["node", str(ROOT/"scripts/snapshot.mjs")], capture_output=True,
+                             input=json.dumps(request).encode())
+     need(result.returncode == 0, "selection: "+result.stderr.decode()[:500])
+     data = json.loads(result.stdout)
+     files = {"src/"+k:v for k,v in read_tree(ROOT/"src").items() if k != "render.ts"}
++    for name in ("build.py", "E.css", "base.css"):
++        files["variants/"+name] = (ROOT/"variants"/name).read_bytes()
+     files["astro.config.mjs"] = (ROOT/"scripts/profile08/config.mjs").read_bytes()
+     files["package.json"] = b'{"type":"module","version":"0.9.0","private":true}'
+     db = data["db"]
+diff --git a/scripts/synthetic10.py b/scripts/synthetic10.py
+index cb0533e..351a26c 100644
+--- a/scripts/synthetic10.py
++++ b/scripts/synthetic10.py
+@@ -7,13 +7,13 @@ from projection09 import inventory, need, sha, project
+ 
+ ROOT = Path(__file__).resolve().parents[1]
+ ROUTES = {"/"} | {"/"+p+"/" for p in (
+-    "work blog type fotografie projects lab about kontakt suche downloads recht "
+-    "oase architektur rift opaque blog/farbenlehre tim lab/variable-font projects/glide-to-do"
++    "work blog type fotografie projects about kontakt suche downloads recht "
++    "oase architektur rift opaque blog/farbenlehre tim projects/glide-to-do"
+ ).split()}
+ ORIGIN = "https://portfolio.invalid"
+ PROFILE = dict(distribution=True, origin=ORIGIN, legal=dict(
+     imprint="Synthetisches Testimpressum", privacy="Synthetischer Datenschutzhinweis"))
+-PIN = ROOT / "tests/projection10.json"
++PIN = ROOT / "tests/projection-oda02.json"
+ 
+ 
+ def digest(b):
+@@ -34,6 +34,12 @@ def read_tree(base):
+ def inputs():
+     files = {"src/"+k:v for k,v in read_tree(ROOT/"src").items() if k != "render.ts"}
+     files.update(read_tree(ROOT/"fixture"))
++    # This fixture is independent of the private portfolio and its curation.
++    site = json.loads(files["content/site.json"])
++    site["heroSlides"] = json.loads((ROOT/"tests/oda02-slides.json").read_bytes())
++    files["content/site.json"] = json.dumps(site, ensure_ascii=False).encode()
++    for name in ("build.py", "E.css", "base.css"):
++        files["variants/"+name] = (ROOT/"variants"/name).read_bytes()
+     files["astro.config.mjs"] = (ROOT/"scripts/profile08/config.mjs").read_bytes()
+     files["src/render.ts"] = ("export const projection = "+json.dumps(PROFILE)+";").encode()
+     files["package.json"] = b'{"type":"module","version":"0.9.0","private":true}'
+@@ -63,6 +69,8 @@ def authorize(files, uses, evidence):
+          "untrusted, revoked or expired evidence")
+     need({k:digest(v) for k,v in files.items()}==pin["inputs"],"unapproved input")
+     need(sha(uses)==pin["inventory"],"inventory mismatch")
++    need(set(evidence["approvedUses"]) == set(uses) and
++         len(evidence["approvedUses"]) == len(uses), "missing synthetic use grant")
+     decisions=[]
+     for uid,u in uses.items():
+         decisions.append(dict({k:u[k] for k in ("route","subjectId","role","assetId","sourceHash","contentHash")},
+@@ -89,7 +97,15 @@ def render(files, dest):
+     env={k:os.environ[k] for k in ("PATH","SYSTEMROOT","TEMP","TMP") if k in os.environ}
+     env.update(HOME=str(dest),ASTRO_TELEMETRY_DISABLED="1")
+     subprocess.run(["node",str(ROOT/"node_modules/astro/bin/astro.mjs"),"build"],cwd=dest,env=env,check=True)
+-    return dest/"dist"
++    # The pinned renderer must be the same code used by the private E generation.
++    import sys
++    sys.path.insert(0, str(ROOT/"variants"))
++    from build import compose_distribution
++    for name in ("build.py", "E.css", "base.css"):
++        need(files["variants/"+name] == (ROOT/"variants"/name).read_bytes(), "E renderer drift")
++    site = dest/"dist"
++    compose_distribution(site)
++    return site
+ 
+ 
+ def graph(site, routes=ROUTES):
+@@ -100,9 +116,12 @@ def graph(site, routes=ROUTES):
+     for route,key in sorted(html.items()):
+         text=raw[key].decode()
+         soup=BeautifulSoup(text,"html.parser")
++        need(soup.html.get("data-design") == "E" and not soup.html.has_attr("data-study")
++             and soup.select_one("style.composition") and soup.select_one("#menu").text == "Index"
++             and soup.select_one(".signoff") and soup.select_one("main h1"), "E composition "+route)
+         need(soup.title and soup.title.get_text(strip=True) and soup.select_one('link[rel=canonical]')["href"]==ORIGIN+route
+              and soup.select_one('meta[property="og:url"]')["content"]==ORIGIN+route, "metadata "+route)
+-        need(not any(s in text for s in ("preview.invalid","Private Vorschau","/system/","/studio/","Home-Studien","Tim von Trostorff")),route)
++        need(not any(s in text for s in ("preview.invalid","Private Vorschau","/system/","/studio/","Home-Studien","Tim von Trostorff","/lab/","/variants/","/audit/","/review/")),route)
+         targets=set()
+         for tag in soup.find_all(True):
+             for attr in ("src","href","poster","srcset"):
+@@ -119,8 +138,15 @@ def graph(site, routes=ROUTES):
+             need(url.startswith("/") and not url.startswith("//") and
+                  (url in routes or url[1:] in raw),route+" -> "+url)
+         edges[route]=sorted(targets)
++    need(not any(part in {"lab", "system", "variants", "studio", "audit", "review"}
++                 for file in raw for part in Path(file).parts), "internal output")
+     need(set(re.findall(r"<loc>(.*?)</loc>",raw["sitemap.xml"].decode()))=={ORIGIN+r for r in routes},"sitemap")
+     need(b"Disallow: /" in raw["robots.txt"],"robots")
++    for key, body in raw.items():
++        if key.endswith((".html", ".js", ".css", ".xml")):
++            need(not re.search(rb"/(?:lab|system|variants|studio|audit|review)/", body), "internal link "+key)
++        if key.startswith("media/"):
++            need(any("/"+key in targets for targets in edges.values()), "unreferenced resource "+key)
+     chunks=json.loads((site.parent/"chunks.json").read_bytes())
+     need(chunks and all(not c["imports"] and not c["dynamicImports"] and not c.get("referencedFiles")
+                         and c["fileName"] in raw for c in chunks),"chunk closure")
+diff --git a/src/components/HomeView.astro b/src/components/HomeView.astro
+index 0d6487d..7491e96 100644
+--- a/src/components/HomeView.astro
++++ b/src/components/HomeView.astro
+@@ -49,7 +49,7 @@ const spotlightFont = variantById(site.familyConfig[spotlightFamily.id].primaryV
+       </a>
+     })}
+   </section>
+-  {!distribution && <><section id="home-b" tabindex="-1" class="manifest">
++  <section id="home-b" tabindex="-1" class="manifest">
+     <h2>Identität.<br /><em>Schrift.</em><br />Digitales.</h2>
+     <div><a class="action" href="/work/">Selected Work →</a>
+     <a href={link(spotlightFamily.slug)}>Schriftprobe · {spotlightFamily.title} →</a></div>
+@@ -68,9 +68,9 @@ const spotlightFont = variantById(site.familyConfig[spotlightFamily.id].primaryV
+   <div class="headline">
+     <h2>SHAYE</h2>
+     <p>
+-      Tim von Trostorff
++      {profile.name}
+       <br />
+-      Visuelle Identität, Schrift &amp; digitale Produkte
++      {distribution ? profile.positioning : "Visuelle Identität, Schrift & digitale Produkte"}
+     </p>
+     <a class="action" href="/work/">Selected Work →</a>
+   </div>
+@@ -83,7 +83,7 @@ const spotlightFont = variantById(site.familyConfig[spotlightFamily.id].primaryV
+       →
+     </button>
+   </div>
+-</section></>}
++</section>
+ 
+ </div>
+ <section class:list={["home-selected", { "single-pick": curated.length === 1 }]}>
+@@ -127,7 +127,7 @@ const spotlightFont = variantById(site.familyConfig[spotlightFamily.id].primaryV
+   </div>
+ </section>
+ 
+-{!distribution && photos.length > 0 && (
++{photos.length > 0 && (
+   <section class="photo-strip">
+     <div class="section-head">
+       <h2>Fotografie</h2>
+diff --git a/src/lib/schema.ts b/src/lib/schema.ts
+index f1caec1..eb198fc 100644
+--- a/src/lib/schema.ts
++++ b/src/lib/schema.ts
+@@ -251,7 +251,7 @@ export const siteSchema = z.object({
+           kind: z.enum(["case", "series", "family", "post", "software"]),
+           asset: mediaIdSchema,
+           alt: requiredText,
+-          scope: z.literal("private"),
++          scope: z.enum(["private", "distribution"]),
+         }),
+       ]),
+     )
+@@ -457,12 +457,13 @@ export function validateCatalog(raw: RawBundle) {
+   const heroSlides = site.heroSlides.map((slide) => {
+     const id = "series" in slide ? slide.series : slide.target;
+     const kind = "series" in slide ? "series" : slide.kind;
++    const scope = "series" in slide ? "private" : slide.scope;
+     const { asset, alt } = slide;
+     if (!db.media[asset]) throw new Error(`Unknown hero asset ${asset}`);
+     if (kind === "software") {
+       const project = software.find((p) => p.id === id);
+       if (!project || db.shots[id] !== asset) throw new Error(`Invalid software slide ${id}`);
+-      return { id, kind, asset, alt, title: project.title, slug: "projects/" + id };
++      return { id, kind, asset, alt, scope, title: project.title, slug: "projects/" + id };
+     }
+     const page = pageById.get(id);
+     if (!page || page.kind !== kind || !page.images.includes(asset) ||
+@@ -470,9 +471,16 @@ export function validateCatalog(raw: RawBundle) {
+           page.professional.editorial === "withdrawn"))) {
+       throw new Error(`Invalid hero slide ${kind}/${id}`);
+     }
+-    return { id, kind, asset, alt, title: page.title, slug: page.slug };
++    return { id, kind, asset, alt, scope, title: page.title, slug: page.slug };
+   });
+   assertUnique("hero slides", heroSlides.map((s) => s.asset));
++  const distributionSlides = heroSlides.filter((slide) => slide.scope === "distribution");
++  for (const slide of distributionSlides) {
++    if (db.media[slide.asset].rights === "restricted" ||
++        pageById.get(slide.id)?.rights === "restricted") {
++      throw new Error(`Restricted distribution slide ${slide.id}`);
++    }
++  }
+   for (const cid of site.curatedCases) {
+     const p = pageById.get(cid);
+     if (!p || p.kind !== "case") {
+@@ -721,7 +729,7 @@ export function validateCatalog(raw: RawBundle) {
+     captions,
+     softwareFeatures,
+     site,
+-    heroSlides,
++    heroSlides: includeLab ? heroSlides : distributionSlides,
+     sections,
+     routes,
+     discover,
+diff --git a/tests/inputs08.sha256 b/tests/inputs08.sha256
+index 461d099..6375d76 100644
+--- a/tests/inputs08.sha256
++++ b/tests/inputs08.sha256
+@@ -6,10 +6,10 @@ c816fe400a5344a962d6f3f9732bfd1626bcdc69a1beebaf62cf4b879f65899e  src/components
+ 897f42da42a550d36f301aa2a4647d82e59ea81697b6a1ed3dbe30eca39d4cbb  src/components/Footer.astro
+ 0776d35d7a64329cc1ed2e383f0c4ea4122e27a66892555ec3ef0fe3a39e22de  src/components/Case.astro
+ dc10972c2323e70c91cd2610709ffe6b98f18b503839c52372c5322d9cd16e75  src/components/JournalPostView.astro
+-7d4d9a30089a13d36de5ddd798f502ab58e2c8ec69a3c967d431a388e674e33e  src/components/Media.astro
+-b2a527d3b4a97b86654056d451af0157f5b5b16497ef988b24fc99054018d487  src/components/Tester.astro
++33d5a4cc4efd8f5c2ffcd89fafbf502da6d3fecf476e928ec72337d23315e912  src/components/Media.astro
++cc0f37f6ccf9131ff6525d919dce48719cee7413d9eca2134a14f328aabc1486  src/components/Tester.astro
+ e80bfe8d855008593f48f75a8460f25a016b32a0cc086b174d25c244357012bd  src/components/Gallery.astro
+-6f21d5137cc4a26a598f0b938b192ed2c8630d942d24e6bfc59fbb77f8774688  src/client.ts
+-8e29e8859daff820e61b5b7a3d5c656668b2e9afd8e7dfb2824b1ef44a03898b  src/styles/direction.css
++9fa659176fbc76003268cf2222aa312635b2434e44d7fe1e307b8f41439538d0  src/client.ts
++3a859ff6821da4a0ef213b5f9a2302253fbe29b3aa408790373f80c621768c2b  src/styles/direction.css
+ 3e3d190c45a3968f2ec8595655a207e0085803daf6ede9dd68ed5bc98cc084eb  src/styles/identity.css
+-a8eb4f607aa220de33757364bc52ebf22ce1c7ce4741e6877668ca3d522a1acd  src/styles/system.css
++bf09ccf9250154efe02624702dcddfab331ab887c756de8b4c9035881fa4c3c1  src/styles/system.css
+diff --git a/tests/living.py b/tests/living.py
+index 480a37c..3587f26 100644
+--- a/tests/living.py
++++ b/tests/living.py
+@@ -30,7 +30,7 @@ def trial(routes,downloads=()):
+ small=ROUTES-{"/projects/glide-to-do/","/blog/","/blog/farbenlehre/","/lab/","/lab/variable-font/"}
+ reject("protected",lambda:plan(db,content,small|{"/studio/"},assets))
+ reject("missing pairing",lambda:plan(db,content,small-{"/opaque/"},assets))
+-reject("draft",lambda:plan(db,content,ROUTES,assets))
++reject("draft",lambda:plan(db,content,ROUTES|{"/lab/"},assets))
+ a=trial(small)
+ p=content["projects"][0]
+ asset=db["pages"][0]["images"][0]
+diff --git a/tests/negative09.py b/tests/negative09.py
+index 57553b4..0551f08 100644
+--- a/tests/negative09.py
++++ b/tests/negative09.py
+@@ -1,10 +1,18 @@
+ """Reproduce the nine independent probes against the current release contract."""
+ 
+ from pathlib import Path
+-import copy, csv, json, sys
++import copy, csv, json, sys, shutil, tempfile, subprocess
+ from release09 import verify, verify_transport, need
+ 
+-folder = Path(sys.argv[1] if len(sys.argv) > 1 else ".local")
++if len(sys.argv) > 1 and not sys.argv[1].startswith("--"):
++    folder = Path(sys.argv[1])
++else:
++    # Preserve historical receipts. Fresh runs use a separate evidence folder.
++    folder = Path(tempfile.mkdtemp(prefix="negative09-", dir=".local")) / ".local"
++    folder.mkdir()
++    shutil.copyfile(".local/url_matrix.csv", folder / "url_matrix.csv")
++    subprocess.run([sys.executable, "-B", "tests/distribution08.py", str(folder)],
++                   stdout=sys.stderr, check=True)
+ d = json.loads((folder / "distribution08.json").read_text())
+ rows = list(csv.DictReader((folder / "url_matrix.csv").open(encoding="utf-8-sig")))
+ 
+diff --git a/tests/oda02-slides.json b/tests/oda02-slides.json
+new file mode 100644
+index 0000000..4b1c966
+--- /dev/null
++++ b/tests/oda02-slides.json
+@@ -0,0 +1,4 @@
++[
++  {"kind":"series","target":"architektur","asset":"m-ce6ef7291b36c5701a84","alt":"Fixture Hero","scope":"distribution"},
++  {"kind":"case","target":"oase","asset":"m-1ccb3169dca95c55502a","alt":"Fixture Case","scope":"distribution"}
++]
+diff --git a/tests/owner_distribution.py b/tests/owner_distribution.py
+index 782a4db..cdcfb02 100644
+--- a/tests/owner_distribution.py
++++ b/tests/owner_distribution.py
+@@ -14,7 +14,7 @@ def test():
+     files = inputs()
+     studies = json.loads(files["content/studies.json"])
+     need(studies, "Missing negative control")
+-    routes = {route for route in ROUTES if not route.startswith("/lab/")}
++    routes = ROUTES
+     content = {Path(key).stem: json.loads(value) for key, value in files.items() if key.startswith("content/")}
+     uses = inventory(json.loads(files["catalog.json"]), content)
+     need({use["route"] for use in uses.values()} == routes, "inventory route scope")
+@@ -22,6 +22,24 @@ def test():
+     with TemporaryDirectory(dir=Path(__file__).resolve().parents[1] / ".local") as work:
+         site = render(files, Path(work) / "fixture")
+         result = graph(site, routes)
++        home = BeautifulSoup((site / "index.html").read_bytes(), "html.parser")
++        need([a["href"] for a in home.select(".slide a")] == ["/architektur/", "/oase/"], "slide sequence")
++        need(len(home.select(".frames a")) == 1, "photography strip")
++        need(len([u for u in uses.values() if u["role"].startswith("hero.asset.")]) == 2, "slide usage")
++        for key in ["index.html","oase/index.html"]:
++            page = site / key
++            original = page.read_bytes()
++            for broken in (original.replace(b'data-design="E"', b'data-design="R"'),
++                           original.replace(b'</main>', b'<a href="/lab/">Lab</a></main>')):
++                page.write_bytes(broken)
++                try:
++                    graph(site, routes)
++                except ValueError:
++                    pass
++                else:
++                    raise RuntimeError("accepted wrong design or internal link")
++                finally:
++                    page.write_bytes(original)
+         for file in result["outputs"]:
+             need(not any(part in {"lab", "system", "variants", "studio"} for part in Path(file).parts), file)
+             if file.endswith((".html", ".js", ".xml")):
+diff --git a/tests/projection-oda02.json b/tests/projection-oda02.json
+new file mode 100644
+index 0000000..3467174
+--- /dev/null
++++ b/tests/projection-oda02.json
+@@ -0,0 +1,803 @@
++{
++  "authority": {
++    "approvedUses": [
++      "use-00141d492305e20fc99d5f0c",
++      "use-003d28a9928107fae4e90244",
++      "use-0046278dc39e0b1cc23551ac",
++      "use-010077a8178de5d6a58dd8ea",
++      "use-01df9b0120a1adf1ce3a9f53",
++      "use-02a9064c79dc914193c158e1",
++      "use-031a911eb2c23a83a0a0e1d5",
++      "use-036c53b4306ef7d818566391",
++      "use-03cc952f32d4089a6cf3cb30",
++      "use-05934783ee0f7e4d401b3396",
++      "use-065f59557f27f83cb8359fb2",
++      "use-0664bd4dde9cb1d27b1cdf61",
++      "use-066b413a324baa46dabd6b00",
++      "use-06f0bd3766e7ec049ccc1292",
++      "use-075bac9d1989a362377006e8",
++      "use-077ae3e5175f81e7d51a14ef",
++      "use-0781cdfec8a23e202fe70248",
++      "use-0783838906c13cfa9355bf45",
++      "use-081ab56fcc007960b14aa28c",
++      "use-08b67c2dfb22073b7a2a514f",
++      "use-09beb4a5f04428c691553114",
++      "use-0a4acd0e541299a5275e3f83",
++      "use-0a7b073bb1b2bfc23bc52a10",
++      "use-0b7afa1548807d40ddff44ab",
++      "use-0c4e9498e363fecaee893a85",
++      "use-0c64c328d5c6f6a8ddb95b9b",
++      "use-0c7055df515b58a08e025621",
++      "use-0caa8008e65a1782dbe285b6",
++      "use-0d4ee2ad8f77314b943556b9",
++      "use-0e601b7e028ba5cd613a62c9",
++      "use-0f40d6e75a855f8a1150ca55",
++      "use-0f887513f4dead92b8c11832",
++      "use-0ff565ddc4ed483a7013a30d",
++      "use-10f3b8ea741fc43c627da1ad",
++      "use-11a01abe6c63520a26f568aa",
++      "use-11bc0264a47dd5aaf58aa7ea",
++      "use-12bf24ecccac6ce32fc80e27",
++      "use-12e5d9e7b4473c8ccea428fa",
++      "use-13ba963711b96d74e7cd10d2",
++      "use-144749cdb06fde35dc3c4fd8",
++      "use-146f5d100d4e946695287cda",
++      "use-14ab91228dbc847c51d516d4",
++      "use-14d3fadfbeccee864bda2700",
++      "use-14e1d63680df9dbb3819d62c",
++      "use-1545cf409b37a908f1c1ad5e",
++      "use-16338b79e94b3c809b3b77a8",
++      "use-16b64d5b2fce88f79e3fb067",
++      "use-170391302abe4099aca8236e",
++      "use-1a529dfea91e0ecf87367553",
++      "use-1ac66408e51361230a44a680",
++      "use-1d4d7f06455d652e04ff6141",
++      "use-1de7061b829edfc2e0add5da",
++      "use-1e3620e732f05754c0d0ba1d",
++      "use-1e6e4e7154bfbe8411df36c2",
++      "use-1e983393edc62229a04fd799",
++      "use-200b2541bb603584d25d2fb5",
++      "use-20643d3403d3c1bdc92b4286",
++      "use-20b2695fb8b60f5154ee8a1a",
++      "use-21c19a564fff6942d0793677",
++      "use-22925566b7b7f87145f0eba0",
++      "use-22b6f7b5f741e092cbf4fd82",
++      "use-2356813775bb509b85b8569b",
++      "use-2539c61baaa4fb774e91877f",
++      "use-275bed530a6b7afc7d66bf8f",
++      "use-29f4432889045526dda2899b",
++      "use-2c07bee45ca3285f470de1da",
++      "use-2c68ea71f53573a03ff10427",
++      "use-2d33135fabe537ec7d3b58d8",
++      "use-30aaaee954a2f418500fc4f4",
++      "use-319460fb58c2e7e780cd2bf6",
++      "use-31f94f16e74456b3ef006b2a",
++      "use-31fff863773e5ccf1bdfb8af",
++      "use-329f9bec4f959ac9cfdaf5f1",
++      "use-33a52539932afb4787f5b976",
++      "use-358e62b7502fab78ff3bc819",
++      "use-3634518b386ac91c2a632966",
++      "use-379843fd4a2e4d9f443710a0",
++      "use-381a85da82f09eea44a305d8",
++      "use-382adcc9e34409aa5f48dd2a",
++      "use-3903358c1f01d58b7295248a",
++      "use-3c4574a1f3aeebed420be307",
++      "use-3c588989d18efa7df2c205b9",
++      "use-3d97121f6bbc6f8eeb1ab0a6",
++      "use-3e96670b93e919f358ec76eb",
++      "use-404593ce92a8359a31cf038f",
++      "use-4079b3c8477ef4e89d329a12",
++      "use-42cb85849e7b18c25dc12ba4",
++      "use-4493d3c31d5ecdac5754a96a",
++      "use-45f3d47c17168694f8e97ca4",
++      "use-4617870c95498da6ae263312",
++      "use-4774b548a3de8e5d0c95c9e6",
++      "use-47e7a9101b0d158bf752180e",
++      "use-48e60faee1576a2dbd3a6cab",
++      "use-492fd5c33f4f94567df24399",
++      "use-4a791ecdd0eeb1c675536062",
++      "use-4a988474f18b5072d9fd08f8",
++      "use-4b42954e3ea019eb813df28e",
++      "use-4beb062c142d3fb2bcc2876b",
++      "use-4d3dcc8d0e5cef03bf250211",
++      "use-4d92ea9c2f279319f3d9468a",
++      "use-4dcff963f688475f99c282ed",
++      "use-4e89cf8fbcffe9c287be3a8d",
++      "use-4ee0d2df8c7bb3d6a9a94e03",
++      "use-4ef0a2f4659ab74d4c8c356b",
++      "use-4f7e9683d7784ca2b5cf4005",
++      "use-5013a8c041b6674aca956a99",
++      "use-50d5e72a79d012faf995a513",
++      "use-50f201e2d50fda0dbef449d8",
++      "use-50f223bb18ac940077b97a5f",
++      "use-514525b76efed4641440fe2c",
++      "use-52b8d1c339a414e8d82fcd8d",
++      "use-52e789f2f118fb114fbd8c5a",
++      "use-53ca5f3a34064a9c372be1a2",
++      "use-53d76c606b33f6567a477830",
++      "use-5521697b243bc0eae1c7baf3",
++      "use-553ef1afe9b5f379ebd33b71",
++      "use-55c1fe42acdcd9959f3e2c6e",
++      "use-5645040b43bb36db232c6cd5",
++      "use-57078812bbeb3a7c27baa8a4",
++      "use-57ea8fc09109ec6067986fb0",
++      "use-58ea98e6f3a8ce9cf5279350",
++      "use-5977035d87a9a60ebaedfcb7",
++      "use-5b0da99388187b47bfe020fe",
++      "use-5bafa45dddf02ec05feddf71",
++      "use-5c4a3f3d8aa402501e27f623",
++      "use-5d5170a4a528118e625ea282",
++      "use-5e3c1b52486072e3f71d5e4b",
++      "use-5e90c10076d17a242e4dfaae",
++      "use-5f8ca48f1a400462689f8b11",
++      "use-5ffad4dbf014cad7cf0f0897",
++      "use-628407eea6632b91a3cea586",
++      "use-6286abd98f5e4fd029c3471f",
++      "use-62cd08d36f2b9e9cf23cb008",
++      "use-62e20522f0c1cda51228b8cd",
++      "use-62eb5f66aaf9dd46d307e24d",
++      "use-633b579323bdc0dd60d10ad2",
++      "use-639583746f012c5174254819",
++      "use-63fd219ea006ec033a917808",
++      "use-6478aa78f43bf2ef9f984dbc",
++      "use-65b09416156392e44eca4969",
++      "use-65ea735ab9fc65186d92a2d7",
++      "use-664568de35c05ad12516b159",
++      "use-668539dc616963851114acc6",
++      "use-685ce873a990ae2ba86ed5e6",
++      "use-68ad754dd04020b4e83be208",
++      "use-696c2ad51f4e9d24f49f5fba",
++      "use-6caee83ffc3b4c9fd363a096",
++      "use-6d5c2908a430434084314d48",
++      "use-6da6869d2b2587ca6f690b36",
++      "use-6dbb273b0e86df4985335f1c",
++      "use-6df337c48fa407fb6ee496c1",
++      "use-6e3ce92b3fe93859ed6ff9c9",
++      "use-6f8a9046b9613e980d3a637d",
++      "use-70c59349d453ad8bc5fb7f09",
++      "use-728ec843eee002e8f7a9d08c",
++      "use-73476e31c7488721c72067dd",
++      "use-73c1e8b8c6e90c513744f774",
++      "use-7545187ad429db912edac06c",
++      "use-757b041a9eb06eef6c6a6ca9",
++      "use-762e5eef96c5e1cb014308f4",
++      "use-76f88cb167b3b1d23cef95ea",
++      "use-77613a6102e40d12d9373bde",
++      "use-776f4f3654fa473bf6fdec4a",
++      "use-7800a5c8e195145a8a56ae81",
++      "use-785158ac025c60fa5cea3519",
++      "use-794ec869ef0337b554d4524d",
++      "use-795d26a145570dc0e9bfd9b0",
++      "use-7a0c47f793f30a98212a5fa0",
++      "use-7a247aa7171fc64f2e3a59a9",
++      "use-7d68d553559da4729f46ce90",
++      "use-7e41728b2f982b616323eaaa",
++      "use-7ea706e45d27f74e7f52edfd",
++      "use-7f94f055f7ea5ce46d3666a0",
++      "use-7fbeb5fa13900a57335cfdb6",
++      "use-80cb860ae7e42f2f09b948cc",
++      "use-80eee91801f86fc319ada4a3",
++      "use-8304a1fdc1d67273f9c3129c",
++      "use-847bf94ae8d996d1e0ee4521",
++      "use-848a34e8669c19143fe02666",
++      "use-8516b1a8c0ade0765495462a",
++      "use-855ab6c7611239f655a24084",
++      "use-85fad07c51ba282d027cf455",
++      "use-8600947708f6e292031a2470",
++      "use-87872235f9bfb8dcf1a832e7",
++      "use-88bb6197c418fe04ed79ff28",
++      "use-8911d8667b762ffe204b6c6f",
++      "use-89f260385981130724d25912",
++      "use-8b612752955c3304848a6f5f",
++      "use-8be721bfade0b04a20a182d6",
++      "use-8cb904ba3af9b24fd34cfba3",
++      "use-8d0c9eb5411e78e4708a6a33",
++      "use-8d0ed744fa7863feeb5df18e",
++      "use-8d15f55c05950a9ec3341f83",
++      "use-8d783274ac7031f8253556cc",
++      "use-8dc9f2b02df81180782d642b",
++      "use-92403568d2ee1fdb175248bd",
++      "use-93580f455f6d73bdded30bb3",
++      "use-943c14757b0e639021e4609a",
++      "use-94a661e120989053a50f7cbd",
++      "use-94d924a1b201e80d787c554e",
++      "use-95d36cf90e05a8926374df51",
++      "use-96d015f6d9a064fca878992e",
++      "use-96f9acff0d796469c546bc15",
++      "use-98310576bae591bf43bd2ee0",
++      "use-986874625224553c1d952562",
++      "use-98e2d756fcb1d812abbf7d8c",
++      "use-994b65161d45769ff8be128f",
++      "use-995d089f5cca36d4975fed8d",
++      "use-9afd5f2fdc1c57cf83daea4d",
++      "use-9b0018c469d289d4d92bb4a9",
++      "use-9bc882b0b59ebac696ae3d66",
++      "use-9c2d99363666288c45716744",
++      "use-9cb1ece6359de539ab8ea9c9",
++      "use-9d71557a8545603583e7af21",
++      "use-9dbe67878a0be9f4b9084429",
++      "use-9df22d5cccbca872c3b15b3b",
++      "use-9e104dac3cfeffba9689d734",
++      "use-9ff70f48b6c2ab6014aebcb8",
++      "use-a0dacaef265338afb9af7131",
++      "use-a21bac6cfae90adfda18d83a",
++      "use-a25deb5dd95da65ac01052ab",
++      "use-a3320c55f76ede74b2785f53",
++      "use-a3f2f9f00092f6219d2a9c49",
++      "use-a5cafd568bd896e8cb8db0ff",
++      "use-a5fd3e9567141c7b513aa8fb",
++      "use-a630f98aab08c98e23461df8",
++      "use-a7214f697082a77f4904f059",
++      "use-a75690748ffd48ec690aa256",
++      "use-a815718be3539a19c4ec5fc0",
++      "use-a8539ec5638bc0177f2f48d4",
++      "use-a88d98025315ad5a6816f4ef",
++      "use-a89307336909fd8942acd71f",
++      "use-a8a9f86224ce7327a9942f72",
++      "use-a93ac83c5ed3788e575ba962",
++      "use-a9d83587039b71403aecfa5e",
++      "use-a9f709e898dac5d208499469",
++      "use-aa58e2a0adab41a00ea9dc7b",
++      "use-abf7c6765d2a2713acde2f5f",
++      "use-ae102d3cb1920f43caaf17d8",
++      "use-ae771d78235e1186bfbcc527",
++      "use-aea2373fb8c4792fdeb2c0b7",
++      "use-af464b38e55f8d5006f64a1d",
++      "use-b037909fa75dff316465580f",
++      "use-b1257eeb6469ce58e92ea7fb",
++      "use-b180e897535d3f61d4be741d",
++      "use-b34e26008fd658654ceac69b",
++      "use-b3e49c55991a235097da98f9",
++      "use-b4284a561bbe395a5469246f",
++      "use-b49208a889c3ffd69df0c041",
++      "use-b4ae1110ff0926dafe3e4c4f",
++      "use-b5e017aee7e1bd8c6399dce5",
++      "use-b5e8bf8de91db638744af9d2",
++      "use-b6087c0871486e19c0fcfc16",
++      "use-b9358e486b0dda202f9a40ac",
++      "use-b93d6148ce5e4ff750f328a5",
++      "use-bc91048e2221e835ab571910",
++      "use-bcd3d94507172a6f8e41bd51",
++      "use-bd1166fcbe60ad9cfc42db06",
++      "use-bdfb0c3fc0475aa7be201db2",
++      "use-be2dcc7f48606a3a7ab075f7",
++      "use-be4ce04308b1322164a1e6bf",
++      "use-be5c68bd8f588778c6808513",
++      "use-bf8bd1d02d70370b4a5fc02b",
++      "use-bfc48fba9e7ae97715c5d8fc",
++      "use-bfe21f2aef4c52c4faba8356",
++      "use-c0a59c29449a0bf805ed74c0",
++      "use-c0f04021d72b4871f8a69ad3",
++      "use-c12dc3421ebfd24650b12a3d",
++      "use-c25fec2d4a64ba60380d726d",
++      "use-c41ee20ff1e34b1dc382d123",
++      "use-c510e245e9cb3005e2958481",
++      "use-c5582ba45dadd9cc15a2b99b",
++      "use-c56123052bfee1f2d61a3e31",
++      "use-c60d86f6eb394e52f19bf3b3",
++      "use-c67bd5b2fc4fabadcd445dfa",
++      "use-c69eb8cd4362c95f31fe7e67",
++      "use-c6fd244248dcc428019ae195",
++      "use-c7152762085e8b130980fbe6",
++      "use-c8217b26df4d6f658dc35601",
++      "use-c83d82ba4e56c1d1dd856bf4",
++      "use-c8402bf2915be12a23de16e0",
++      "use-c858e4cc76f5833a5c424c66",
++      "use-c9c058b07c04ee4f9d152def",
++      "use-ca125b2478974c3e90db2e15",
++      "use-caa2a3e89e8549eb5b50e016",
++      "use-cba26624ff022aeb8fc9344e",
++      "use-cbf0bd27809f4cb3d5b1ace1",
++      "use-cc5047c0169580e449db6941",
++      "use-ccde7b953cccf693703e68d2",
++      "use-cd354ffa5aed994fecc33a0c",
++      "use-cd5cf9a38dd7beabc28b9767",
++      "use-ce6ed6dd93f75bc5a424b8ab",
++      "use-cec6f2d53abea3747170894c",
++      "use-cedbe298a702012f9ca235ce",
++      "use-cf9d0bffe3613c0d92105f41",
++      "use-d035dcf1ea16791226ee379a",
++      "use-d2024d68719c3be0836cae5b",
++      "use-d384a457b4be85a101f531da",
++      "use-d4c40a6b56f43d46e68dfbf1",
++      "use-d5111cd6dcfcf2af64681842",
++      "use-d6f443d3f87c415559b324a1",
++      "use-d8095717e1f7a2b40cd0101b",
++      "use-d823d9b4b3899d1d93b291b4",
++      "use-d8687a3df099165e920c2a22",
++      "use-d89891224b92f7ddb5737ca0",
++      "use-d8d44eedf686d48f5da05eb6",
++      "use-d8fd330af9b332d52370eb2e",
++      "use-d9712949ea59c6f4d7a81868",
++      "use-d98811199ef0ed0fef93a9e3",
++      "use-da604c86b23a6fbf77020a70",
++      "use-da6e84ecfb95a451a0e0d5e4",
++      "use-dabe7953fe923a35ea59d2da",
++      "use-dbabd39a814c8d5ece8e6a37",
++      "use-dbcb39634cf4e0e8bbc00b39",
++      "use-dbd5eeb6e7b261a9c33fe9b2",
++      "use-dce74926b6e640e71409e0fc",
++      "use-de72f1361bf65519530c6a56",
++      "use-dee99cdd26cc2c364df26bac",
++      "use-e016d4e277f92a67dcca6892",
++      "use-e0b97acdb8537905a0f57494",
++      "use-e15d6a6b6c87ff792e306fd1",
++      "use-e35aeb693af172fbe005a8d4",
++      "use-e3cf37ddc90afa2be3edc298",
++      "use-e6264406e05b28acbcc225f7",
++      "use-e710b98b75d93a941ff46fc7",
++      "use-e773f60ed20c0c5635c2bb7f",
++      "use-e83b620384f5ecc9ad203ea5",
++      "use-e8893286a9f5df7ed7b6cd28",
++      "use-e8cd453a7996e715f7fdfe29",
++      "use-eb162b201bd217fe1715ea0e",
++      "use-eb7136fcdb1b1d6fbb169d56",
++      "use-ebdbfdfe8dcde074ad369ea1",
++      "use-ec0c606fde2521eca47e47d5",
++      "use-ec98e5404e93eb110269b31f",
++      "use-ece4e8c9f7dae184873739cd",
++      "use-eceb4bbb69fc50dbdddee8c4",
++      "use-ecf91683e91769b51e9e99b0",
++      "use-eda2076244f52638f35a5b0e",
++      "use-ee2ac11ed92941ed42578765",
++      "use-ee36b2e3bdaa93414ac01fc5",
++      "use-ef3bcf7192f032b20c9edf6a",
++      "use-f152c8ff52d0c50e79b3bfc6",
++      "use-f26ac346f6483ad49e622331",
++      "use-f2fa5d396d5578581a6e3bb6",
++      "use-f3179031cddb577164b38145",
++      "use-f3bca71478fb0eb0c9ee03ed",
++      "use-f5242202b59c85446fa97730",
++      "use-f563975281e637c3a8ab32ae",
++      "use-f5d533f7cde3496295f3f8f9",
++      "use-f6aca534814b1fce2bd3fceb",
++      "use-f74538006a5def8bcc3b5f15",
++      "use-f78eb001d894866ed1e28334",
++      "use-f801cf9b94ddd2f00c144ced",
++      "use-f816836775568802d042e183",
++      "use-f88709eba2d80ca7b51ea1ed",
++      "use-f9ef2ba5353d680fb6fb953b",
++      "use-fa1ee91ea33cb9225acb0e91",
++      "use-fa21aceee0495df7da3603bb",
++      "use-fa7292c7beab28483faa5848",
++      "use-fa94cf40264c492fcc8c9593",
++      "use-fabe72079278fc79fdd9012f",
++      "use-fb3ef7828db353386eea91cc",
++      "use-fcad301c8e4a92101beb32a9",
++      "use-fd4f596b88c5fc8b11fc7014",
++      "use-fe133404cd0226f7a74f7c68",
++      "use-ff96690933f7a7b294f2fa9c"
++    ],
++    "expires": "2030-01-01",
++    "holder": "fixture",
++    "inputs": "73725d35ee6a5b952da1f82321d6a7c57497dd715ff11fe078d4c47e8630d958",
++    "inventory": "1d8a56e35e24423e4ba68c20e20ca181a863a1b1b494de52ff59626f41be7a6f",
++    "profile": "SYNTHETIC_ONLY",
++    "revoked": false
++  },
++  "chunks": [
++    {
++      "dynamicImports": [],
++      "fileName": "_astro/BaseLayout.astro_astro_type_script_index_0_lang.BtoLEB-W.js",
++      "imports": []
++    }
++  ],
++  "edges": {
++    "/": [
++      "/",
++      "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BtoLEB-W.js",
++      "/_astro/_..Beozs7Xs.css",
++      "/about/",
++      "/architektur/",
++      "/blog/",
++      "/downloads/",
++      "/fotografie/",
++      "/kontakt/",
++      "/media/f-3ea0992915af6235549b.woff2",
++      "/media/f-c29f1f4a158f93a5be72.woff2",
++      "/media/m-1ccb3169dca95c55502a-480.webp",
++      "/media/m-ce6ef7291b36c5701a84-480.webp",
++      "/oase/",
++      "/opaque/",
++      "/projects/",
++      "/recht/",
++      "/rift/",
++      "/suche/",
++      "/type/",
++      "/work/"
++    ],
++    "/about/": [
++      "/",
++      "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BtoLEB-W.js",
++      "/_astro/_..Beozs7Xs.css",
++      "/about/",
++      "/blog/",
++      "/downloads/",
++      "/fotografie/",
++      "/kontakt/",
++      "/media/f-c29f1f4a158f93a5be72.woff2",
++      "/projects/",
++      "/recht/",
++      "/suche/",
++      "/tim/",
++      "/type/",
++      "/work/"
++    ],
++    "/architektur/": [
++      "/",
++      "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BtoLEB-W.js",
++      "/_astro/_..Beozs7Xs.css",
++      "/about/",
++      "/architektur/",
++      "/blog/",
++      "/downloads/",
++      "/fotografie/",
++      "/kontakt/",
++      "/media/f-c29f1f4a158f93a5be72.woff2",
++      "/media/m-1ccb3169dca95c55502a-480.webp",
++      "/media/m-ce6ef7291b36c5701a84-480.webp",
++      "/projects/",
++      "/recht/",
++      "/suche/",
++      "/type/",
++      "/work/"
++    ],
++    "/blog/": [
++      "/",
++      "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BtoLEB-W.js",
++      "/_astro/_..Beozs7Xs.css",
++      "/about/",
++      "/blog/",
++      "/blog/farbenlehre/",
++      "/downloads/",
++      "/fotografie/",
++      "/kontakt/",
++      "/media/f-c29f1f4a158f93a5be72.woff2",
++      "/media/m-ce6ef7291b36c5701a84-480.webp",
++      "/projects/",
++      "/recht/",
++      "/suche/",
++      "/type/",
++      "/work/"
++    ],
++    "/blog/farbenlehre/": [
++      "/",
++      "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BtoLEB-W.js",
++      "/_astro/_..Beozs7Xs.css",
++      "/about/",
++      "/blog/",
++      "/blog/farbenlehre/",
++      "/downloads/",
++      "/fotografie/",
++      "/kontakt/",
++      "/media/f-c29f1f4a158f93a5be72.woff2",
++      "/media/m-ce6ef7291b36c5701a84-480.webp",
++      "/projects/",
++      "/recht/",
++      "/suche/",
++      "/type/",
++      "/work/"
++    ],
++    "/downloads/": [
++      "/",
++      "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BtoLEB-W.js",
++      "/_astro/_..Beozs7Xs.css",
++      "/about/",
++      "/blog/",
++      "/downloads/",
++      "/fotografie/",
++      "/kontakt/",
++      "/media/f-c29f1f4a158f93a5be72.woff2",
++      "/projects/",
++      "/recht/",
++      "/suche/",
++      "/type/",
++      "/work/"
++    ],
++    "/fotografie/": [
++      "/",
++      "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BtoLEB-W.js",
++      "/_astro/_..Beozs7Xs.css",
++      "/about/",
++      "/architektur/",
++      "/blog/",
++      "/downloads/",
++      "/fotografie/",
++      "/kontakt/",
++      "/media/f-c29f1f4a158f93a5be72.woff2",
++      "/media/m-ce6ef7291b36c5701a84-480.webp",
++      "/projects/",
++      "/recht/",
++      "/suche/",
++      "/type/",
++      "/work/"
++    ],
++    "/kontakt/": [
++      "/",
++      "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BtoLEB-W.js",
++      "/_astro/_..Beozs7Xs.css",
++      "/about/",
++      "/blog/",
++      "/downloads/",
++      "/fotografie/",
++      "/kontakt/",
++      "/media/f-c29f1f4a158f93a5be72.woff2",
++      "/projects/",
++      "/recht/",
++      "/suche/",
++      "/type/",
++      "/work/"
++    ],
++    "/oase/": [
++      "/",
++      "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BtoLEB-W.js",
++      "/_astro/_..Beozs7Xs.css",
++      "/about/",
++      "/blog/",
++      "/downloads/",
++      "/fotografie/",
++      "/kontakt/",
++      "/media/f-c29f1f4a158f93a5be72.woff2",
++      "/media/m-1ccb3169dca95c55502a-480.webp",
++      "/media/m-ce6ef7291b36c5701a84-480.webp",
++      "/media/v-5421191754e8634f613d.webm",
++      "/oase/",
++      "/projects/",
++      "/recht/",
++      "/suche/",
++      "/type/",
++      "/work/"
++    ],
++    "/opaque/": [
++      "/",
++      "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BtoLEB-W.js",
++      "/_astro/_..Beozs7Xs.css",
++      "/about/",
++      "/blog/",
++      "/downloads/",
++      "/fotografie/",
++      "/kontakt/",
++      "/media/f-3ea0992915af6235549b.woff2",
++      "/media/f-c29f1f4a158f93a5be72.woff2",
++      "/media/m-1ccb3169dca95c55502a-480.webp",
++      "/opaque/",
++      "/projects/",
++      "/recht/",
++      "/rift/",
++      "/suche/",
++      "/type/",
++      "/work/"
++    ],
++    "/projects/": [
++      "/",
++      "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BtoLEB-W.js",
++      "/_astro/_..Beozs7Xs.css",
++      "/about/",
++      "/blog/",
++      "/downloads/",
++      "/fotografie/",
++      "/kontakt/",
++      "/media/f-c29f1f4a158f93a5be72.woff2",
++      "/projects/",
++      "/projects/glide-to-do/",
++      "/recht/",
++      "/suche/",
++      "/type/",
++      "/work/"
++    ],
++    "/projects/glide-to-do/": [
++      "/",
++      "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BtoLEB-W.js",
++      "/_astro/_..Beozs7Xs.css",
++      "/about/",
++      "/blog/",
++      "/downloads/",
++      "/fotografie/",
++      "/kontakt/",
++      "/media/f-c29f1f4a158f93a5be72.woff2",
++      "/projects/",
++      "/projects/glide-to-do/",
++      "/recht/",
++      "/suche/",
++      "/type/",
++      "/work/"
++    ],
++    "/recht/": [
++      "/",
++      "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BtoLEB-W.js",
++      "/_astro/_..Beozs7Xs.css",
++      "/about/",
++      "/blog/",
++      "/downloads/",
++      "/fotografie/",
++      "/kontakt/",
++      "/media/f-c29f1f4a158f93a5be72.woff2",
++      "/projects/",
++      "/recht/",
++      "/suche/",
++      "/type/",
++      "/work/"
++    ],
++    "/rift/": [
++      "/",
++      "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BtoLEB-W.js",
++      "/_astro/_..Beozs7Xs.css",
++      "/about/",
++      "/blog/",
++      "/downloads/",
++      "/fotografie/",
++      "/kontakt/",
++      "/media/f-3ea0992915af6235549b.woff2",
++      "/media/f-c29f1f4a158f93a5be72.woff2",
++      "/media/m-ce6ef7291b36c5701a84-480.webp",
++      "/opaque/",
++      "/projects/",
++      "/recht/",
++      "/rift/",
++      "/suche/",
++      "/type/",
++      "/work/"
++    ],
++    "/suche/": [
++      "/",
++      "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BtoLEB-W.js",
++      "/_astro/_..Beozs7Xs.css",
++      "/about/",
++      "/architektur/",
++      "/blog/",
++      "/blog/farbenlehre/",
++      "/downloads/",
++      "/fotografie/",
++      "/kontakt/",
++      "/media/f-c29f1f4a158f93a5be72.woff2",
++      "/oase/",
++      "/opaque/",
++      "/projects/",
++      "/projects/glide-to-do/",
++      "/recht/",
++      "/rift/",
++      "/suche/",
++      "/type/",
++      "/work/"
++    ],
++    "/tim/": [
++      "/",
++      "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BtoLEB-W.js",
++      "/_astro/_..Beozs7Xs.css",
++      "/about/",
++      "/blog/",
++      "/downloads/",
++      "/fotografie/",
++      "/kontakt/",
++      "/media/f-c29f1f4a158f93a5be72.woff2",
++      "/media/m-1ccb3169dca95c55502a-480.webp",
++      "/projects/",
++      "/recht/",
++      "/suche/",
++      "/tim/",
++      "/type/",
++      "/work/"
++    ],
++    "/type/": [
++      "/",
++      "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BtoLEB-W.js",
++      "/_astro/_..Beozs7Xs.css",
++      "/about/",
++      "/blog/",
++      "/downloads/",
++      "/fotografie/",
++      "/kontakt/",
++      "/media/f-3ea0992915af6235549b.woff2",
++      "/media/f-c29f1f4a158f93a5be72.woff2",
++      "/opaque/",
++      "/projects/",
++      "/recht/",
++      "/rift/",
++      "/suche/",
++      "/type/",
++      "/work/"
++    ],
++    "/work/": [
++      "/",
++      "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BtoLEB-W.js",
++      "/_astro/_..Beozs7Xs.css",
++      "/about/",
++      "/blog/",
++      "/downloads/",
++      "/fotografie/",
++      "/kontakt/",
++      "/media/f-c29f1f4a158f93a5be72.woff2",
++      "/media/m-ce6ef7291b36c5701a84-480.webp",
++      "/oase/",
++      "/projects/",
++      "/recht/",
++      "/suche/",
++      "/type/",
++      "/work/"
++    ]
++  },
++  "inputs": {
++    "astro.config.mjs": "cc62dac178a2bcc3b556218020d49a88763ad8bcd88723f82db269ce2746d0db",
++    "catalog.json": "b1a7207b8efecd5cde05b99ea85d864f240b7cff18471b11007ba89e7cbb5e94",
++    "content/captions.json": "632a433c4445fa929c3f57fc30b4939e46b892dc9c1555a15fa4983c6fb82a05",
++    "content/editorial.json": "259c4950f0cf288b5112ad8c227edd7321001b35c85fd689a38985f9b3ad7b3d",
++    "content/journal.json": "30731e3f08de2884f073bf66d564c8c2e7be8af651119fc8e7294bbda0a78b3e",
++    "content/layouts.json": "ea98a348b09776d706df495e22459b3fdb58b34418700f283e498e3cbde59ed5",
++    "content/plates.json": "68f577b8c8e628d6f6acd7298c68898d7002ba8b18d9884e75078fc4a0ae6553",
++    "content/profile.json": "24544ea7895f488a6f7d76f1dfc8422b1a25c8331089f474ad63e2156ed8c4f2",
++    "content/projects.json": "4ac94a064abf57ffc1b05b7620fbe8ac46b0fa948fd5b33717cee5510cead033",
++    "content/publication.json": "56fd6c1c9c8555ea344fe527aa50d4cf7517874e1e1790cbbdbff1e1692bd53e",
++    "content/site.json": "4d56bb94814597e8a4d83dcddc060193807c1cc729e41881f435b4d852c1b976",
++    "content/software.json": "f5fc01dd5acd82e2a160ed14701484d621858e8612cc0d669e2893e43079a6ef",
++    "content/studies.json": "f37c89d4c14f97026dbccb151f7257d8bbc8828e7459c6f25575f8c0a4c52c88",
++    "package.json": "5c776a7a01cc0f049e3d05ad0b9403a1b7c427388a97e12572b94134e981b711",
++    "public/media/f-3ea0992915af6235549b.woff2": "3ea0992915af6235549b4404b17ff59c194e1b7c9354e71f6b780784b40ecf63",
++    "public/media/f-c29f1f4a158f93a5be72.woff2": "c29f1f4a158f93a5be72b741f0f3b663b0cda60ac7352d33b6a3162018421f76",
++    "public/media/m-1ccb3169dca95c55502a-480.webp": "1ccb3169dca95c55502a9fee9ceec76787cffab5b22a3f78da49b0b51dfabe0e",
++    "public/media/m-ce6ef7291b36c5701a84-480.webp": "ce6ef7291b36c5701a840af909103ff169a576081b912f4cc9c25fb697717d73",
++    "public/media/v-5421191754e8634f613d.webm": "5421191754e8634f613d229b7c00a5cc61f29f3210e34209a980f693e41be7eb",
++    "src/catalog.ts": "880f594547788a8460d7b41e1a2a07d3130291ba8f1076c5616d4d7dce664554",
++    "src/client.ts": "9fa659176fbc76003268cf2222aa312635b2434e44d7fe1e307b8f41439538d0",
++    "src/components/Card.astro": "5da71338f2047094d8d3d41fb7ebf18af3159a2cc1b62c195575b378f962f2a5",
++    "src/components/Case.astro": "0776d35d7a64329cc1ed2e383f0c4ea4122e27a66892555ec3ef0fe3a39e22de",
++    "src/components/Discovery.astro": "2742d9d20ffb90e865371cdfb60752f751ecbe969a7e1dd1accf8d9d6bc0db4b",
++    "src/components/Footer.astro": "897f42da42a550d36f301aa2a4647d82e59ea81697b6a1ed3dbe30eca39d4cbb",
++    "src/components/Foundry.astro": "44951b3ce7af8a25d553ea0ac633c0ccf6594b303b7bf18ee0cb4939ed6fa82b",
++    "src/components/Gallery.astro": "e80bfe8d855008593f48f75a8460f25a016b32a0cc086b174d25c244357012bd",
++    "src/components/Header.astro": "c816fe400a5344a962d6f3f9732bfd1626bcdc69a1beebaf62cf4b879f65899e",
++    "src/components/HomeView.astro": "eb913f8ec73d7c1a9fe95625726629916f9ff553441e9ad158ba096a6e496e84",
++    "src/components/JournalPostView.astro": "dc10972c2323e70c91cd2610709ffe6b98f18b503839c52372c5322d9cd16e75",
++    "src/components/Lab.astro": "f926564648cf91af734c83dd911adc8449f17b0707da4d5252d02dca270d17cd",
++    "src/components/Media.astro": "33d5a4cc4efd8f5c2ffcd89fafbf502da6d3fecf476e928ec72337d23315e912",
++    "src/components/PhotographyIndexView.astro": "83b16f56f00619447f5b6fdafe14b3741dd28cd62f0d6a4c190c70fc62c2ed6b",
++    "src/components/Software.astro": "a2a411c7c788b681ab32d7a6990b29af353f86bea166e1991b8c7152e0153d17",
++    "src/components/SystemLibraryView.astro": "7aedb93b576d1fdbecadb8daf031f7d7bf2c64b46a4aff476202beb7c1102c4f",
++    "src/components/Tester.astro": "cc0f37f6ccf9131ff6525d919dce48719cee7413d9eca2134a14f328aabc1486",
++    "src/components/WorkIndexView.astro": "e04ff9de788336045d50de4d3ec8deb226d32185ce220b797d3b665feff539fd",
++    "src/layouts/BaseLayout.astro": "aa9fe09d58079067ad6ad256eb1f49303a15a96f1aea9b7f143eb3eecaa8b301",
++    "src/lib/discovery.ts": "04390a7224d07a914a273cc8a64e2905d3e1701424f95e00f9b1699110b01571",
++    "src/lib/media.ts": "6ee9d797c86c7935cc5e64f48af6e1404ac7037ef2fd68eec4f0047a34aba451",
++    "src/lib/routes.ts": "0b160674a7b88321751ba6d48617ffd2ac99ee0ef71a58a70a2d8a8757f713db",
++    "src/lib/schema.ts": "ecdfe355bf8847e9cd4db1f516f7056b0077a975aeb69461017d2420324c6642",
++    "src/pages/[...slug].astro": "21a56515aa5781c29c1b56c1c4b15a588d36538aca1c498676d130d7bac564a6",
++    "src/pages/robots.txt.ts": "2d67c9f0f6034d0865beff0ddcacf094ceff52726cf72ca1ecace1c6dae7fc1c",
++    "src/pages/sitemap.xml.ts": "38f265211c0c941b1c1d1f3df2c6d89c7db5ef2e7833b8c7f835738f98862cec",
++    "src/render.ts": "210d5d4578ffa2c6ca6a9f39e08558df8d53ae8f66b7ec99be23cc35a5ac8ed0",
++    "src/styles/direction.css": "3a859ff6821da4a0ef213b5f9a2302253fbe29b3aa408790373f80c621768c2b",
++    "src/styles/identity.css": "3e3d190c45a3968f2ec8595655a207e0085803daf6ede9dd68ed5bc98cc084eb",
++    "src/styles/system.css": "bf09ccf9250154efe02624702dcddfab331ab887c756de8b4c9035881fa4c3c1",
++    "variants/E.css": "a925765471ca144464d3ab2268dd0159484db1b132f0b5b65cc73457a57caf9f",
++    "variants/base.css": "1bf13af331617a09946a76457e0d774902b509b2045310a85390bc6e418ec3f9",
++    "variants/build.py": "ae4de8beab653c75a156b3d5f463d93b5e2aca47df48e2d820d2c1e76e622746"
++  },
++  "inventory": "1d8a56e35e24423e4ba68c20e20ca181a863a1b1b494de52ff59626f41be7a6f",
++  "outputs": {
++    "_astro/BaseLayout.astro_astro_type_script_index_0_lang.BtoLEB-W.js": "442436e9538c9d1d44139b9e09f1d736a0f2d0768a3d8a3746c6209b52730f21",
++    "_astro/_..Beozs7Xs.css": "b3b95909e903e707026bc80683c38fe799e58f30b5d8257300e0945fa4841457",
++    "about/index.html": "184a6217f0540938ceb9a07c758884c3fa9896357d7dd08faf537780be63e279",
++    "architektur/index.html": "109715553ee7d1234737b77d528c832a4f367dbf666493995d1a3dafdf4659c9",
++    "blog/farbenlehre/index.html": "deb5826785c2239a3363ec36b1c291530268cfb3283c67c220c789515372de39",
++    "blog/index.html": "e33281f5e2d2b25fc68aa3fe0ae94aa0b5706eda12a76f2a022526cec9e42168",
++    "downloads/index.html": "4c057bc12bf06dddcce3fdb302375fa8e820d00fb33554ba26c31a9fd44e6dd0",
++    "fotografie/index.html": "73e3c931b054804a5b8206fbe3ffafe40525d66a3e262a9bec8456b03ed01562",
++    "index.html": "9f605ccd20a2bb433952f7a61737b83a7ed594d9e64f6dcd273cb316843a37f6",
++    "kontakt/index.html": "aa150c7e227209bc9083a4108a926a07a522138c1c8050fc738cf30c6f4d2e16",
++    "media/f-3ea0992915af6235549b.woff2": "3ea0992915af6235549b4404b17ff59c194e1b7c9354e71f6b780784b40ecf63",
++    "media/f-c29f1f4a158f93a5be72.woff2": "c29f1f4a158f93a5be72b741f0f3b663b0cda60ac7352d33b6a3162018421f76",
++    "media/m-1ccb3169dca95c55502a-480.webp": "1ccb3169dca95c55502a9fee9ceec76787cffab5b22a3f78da49b0b51dfabe0e",
++    "media/m-ce6ef7291b36c5701a84-480.webp": "ce6ef7291b36c5701a840af909103ff169a576081b912f4cc9c25fb697717d73",
++    "media/v-5421191754e8634f613d.webm": "5421191754e8634f613d229b7c00a5cc61f29f3210e34209a980f693e41be7eb",
++    "oase/index.html": "f9fc0953db2d3d9e5847db1eaa555d41111c04494e3112e9d087e2c27137a7fd",
++    "opaque/index.html": "c45ea7ca4ce6c2c2de200fa9064c0ea7bfea014499f4c83cbca6c0ad1ada826e",
++    "projects/glide-to-do/index.html": "7b891569dae3d638ee8caa2bb8afe6c46083f24ccd81e79e37135c3190121eb0",
++    "projects/index.html": "3bc6c93bf015e4c9d192b176a5b96bb4e050483ba8a2877087dce6e101952e25",
++    "recht/index.html": "06dde5ce51262bcb56453e0654e37d6f45064f5c3d1f252f5ada0cc53c449f4f",
++    "rift/index.html": "5856ef61550cf05d9b55cc5fd10e7210f42c4d380768594a17d37adb5f6bb713",
++    "robots.txt": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1",
++    "sitemap.xml": "4323b01b2d109458ebfa8049feec2977dd8201ab6f477777da43d1ef5917f395",
++    "suche/index.html": "99fa33a1a13587848adfb582c5a42db5088aff4ac90dac9ddc756dee676b2543",
++    "tim/index.html": "984edd088c31811f3a078343a716ac89b66ddfe4768a8769b9a50a8f680fb72e",
++    "type/index.html": "f84329290933f365efb1fa22449b44aac1abb4887f037af6f8ae70108c9b6ac1",
++    "work/index.html": "38c3a52d947688bcd3ada92d9841dd7c8704035c33bfc3168fef8e7e792a0ec3"
++  }
++}
+diff --git a/tests/synthetic10.py b/tests/synthetic10.py
+index 34501d3..3a1fc60 100644
+--- a/tests/synthetic10.py
++++ b/tests/synthetic10.py
+@@ -163,6 +163,9 @@ out=dict(run=run,http=http,resources=resources,denied=denied,profile="SYNTHETIC_
+          pin=digest(PIN.read_bytes()),files=len(pin["outputs"]),edges=sum(map(len,pin["edges"].values())))
+ receipt=dict(run=run,report=sha(out),runner=digest(Path(__file__).read_bytes()))
+ qualify(ROOT,out,receipt,uses)
+-for name,value in [("matrix",out),("receipt",receipt)]:
+-    (ROOT/(".local/delta-"+name+".json")).write_text(json.dumps(value,indent=2))
++evidence_dir = ROOT / ".local" / ("oda02-" + run)
++evidence_dir.mkdir()
++for name,value in [("synthetic10",out),("receipt10",receipt)]:
++    (evidence_dir/(name+".json")).write_text(json.dumps(value,indent=2))
++print(evidence_dir)
+ print("PASS",len(cases),len(denied))
+diff --git a/variants/E.css b/variants/E.css
+index 78aee2b..d6e3c80 100644
+--- a/variants/E.css
++++ b/variants/E.css
+@@ -1,7 +1,7 @@
+ /* E — stage, kinetic lettering and individual project fields. */
+-html[data-study=E] {--tracking-display:.005em;--tracking-title:.012em;--tracking-ui:.02em;--paper:#0e0e10;--surface:#222225;--ink:#f6f5ee;--accent:var(--signal);--edge:clamp(1.15rem,4vw,6rem)}
+-html[data-study=E][data-theme=light] {--paper:#f3f2ed;--surface:#e4e3de;--ink:#101013;--accent:#101013}
+-@media(prefers-color-scheme:light){html[data-study=E]:not([data-theme]) {--paper:#f3f2ed;--surface:#e4e3de;--ink:#101013;--accent:#101013}}
++html[data-design=E] {--tracking-display:.005em;--tracking-title:.012em;--tracking-ui:.02em;--paper:#0e0e10;--surface:#222225;--ink:#f6f5ee;--accent:var(--signal);--edge:clamp(1.15rem,4vw,6rem)}
++html[data-design=E][data-theme=light] {--paper:#f3f2ed;--surface:#e4e3de;--ink:#101013;--accent:#101013}
++@media(prefers-color-scheme:light){html[data-design=E]:not([data-theme]) {--paper:#f3f2ed;--surface:#e4e3de;--ink:#101013;--accent:#101013}}
+ body header {gap:1.75rem;align-items:center;padding-block:.85rem;justify-content:flex-start}
+ body header .brand {align-self:center;font-size:2.35rem;padding:0;letter-spacing:var(--tracking-title)}
+ body .channel {margin-right:auto;display:inline-flex;align-items:center;gap:.65em;text-transform:uppercase}
+@@ -73,6 +73,7 @@ body .project-story .essay>div:first-child p {font-size:clamp(1.8rem,4vw,5rem);m
+ body .project-story .essay>div+div {margin-left:30%;margin-top:var(--edge)}
+ body .project-story .module {display:block;padding:var(--edge) 0}
+ body .project-story .module h2 {font-size:clamp(1.7rem,4.5vw,7rem);overflow-wrap:normal;hyphens:manual;letter-spacing:var(--tracking-title);margin:0 var(--edge) 2rem}
++body .plate-anchor {display:block;height:0;scroll-margin-block-start:1rem}
+ body .project-story .module figure {width:100%;max-width:none;margin:0}
+ body .project-story .module figure img {width:100%;max-height:90svh;object-fit:contain}
+ body .project-story .module figcaption {margin:1rem var(--edge)}
+diff --git a/variants/base.css b/variants/base.css
+index ca6a139..2973573 100644
+--- a/variants/base.css
++++ b/variants/base.css
+@@ -1,5 +1,5 @@
+ /* Private compositions retain Astro's controls, typography and theme state. */
+-html[data-study] {--edge:clamp(1.1rem,3.8vw,5rem);--gap:clamp(1.1rem,2vw,2.4rem);--measure:120rem;--rule:1px solid var(--hair)}
++html:is([data-study],[data-design=E]) {--edge:clamp(1.1rem,3.8vw,5rem);--gap:clamp(1.1rem,2vw,2.4rem);--measure:120rem;--rule:1px solid var(--hair)}
+ body :is(a,button,input,textarea,select,summary,[tabindex]) {scroll-margin-block:1.75rem}
+ body :focus-visible {outline:3px solid #1972ed!important;outline-offset:3px;box-shadow:0 0 0 7px white,0 0 0 9px black;position:relative;z-index:5}
+ body :is(header,footer) a {color:inherit}
+diff --git a/variants/build.py b/variants/build.py
+index b0a0c68..2495949 100644
+--- a/variants/build.py
++++ b/variants/build.py
+@@ -61,7 +61,12 @@ def home(d, editorial):
+         teaser.decompose()
+         word = element(d, "div", "word", "SHAYE", **{"aria-hidden": "true"})
+         hero.append(word)
+-        hero.select_one(".slide img").attrs.update(fetchpriority="high", loading="eager", sizes="100vw")
++        first_image = hero.select_one(".slide img")
++        if first_image:
++            first_image.attrs.update(fetchpriority="high", loading="eager", sizes="100vw")
++        else:
++            # Empty public curation has a text-only stage with no dead controls.
++            hero.select_one(".switch").decompose()
+         cover.extend([hero, name, intro])
+         card = d.select_one(".home-selected .card")
+         if first and card:
+@@ -74,29 +79,54 @@ def home(d, editorial):
+     d.select_one(".home-foundry").insert_before(manifest)
+ 
+ 
+-def trim_gallery(main):
++def asset_id(image):
+     """The catalog binds each m-ID to one source hash across all renditions."""
++    return Path(image["src"]).stem.rsplit("-", 1)[0]
++
++
++def trim_gallery(main):
+     section = main.select_one("#strecke")
+     if not section:
+         return
+-    shown = {Path(img["src"]).stem.rsplit("-", 1)[0]
+-             for img in main.select(".project-story img[src]")}
++    shown = {}
++    for image in main.select(".project-story img[src]"):
++        shown.setdefault(asset_id(image), image)
+     for figure in section.select("figure[data-asset]"):
+-        if figure["data-asset"] in shown:
++        image = shown.get(figure["data-asset"])
++        if image is not None:
++            # Preserve inbound fragments at the retained image, even across pages.
++            if figure.get("id"):
++                image.insert_before(main.new_tag("span", attrs={
++                    "id": figure["id"], "class": "plate-anchor", "tabindex": "-1"
++                }))
+             figure.decompose()
+     remaining = section.select("figure[data-asset]")
+     if remaining:
+-        section.select_one("[data-single-status]").string = f"1 / {len(remaining)}"
++        status = section.select_one("[data-single-status]")
++        if status:
++            status.string = f"1 / {len(remaining)}"
+         return
+-    section.decompose()
+-    # Existing project links still point to the first editorial image group.
+     target = main.select_one(".project-story .module") or main.select_one(".lead")
+-    target["id"] = "strecke"
++    if target is not None and not target.get("id"):
++        target["id"] = "strecke"
++        section.decompose()
++    else:
++        anchor = main.new_tag("span", attrs={"id": "strecke", "class": "plate-anchor", "tabindex": "-1"})
++        if target is not None:
++            target.insert_before(anchor)
++            section.decompose()
++        else:
++            section.replace_with(anchor)
+ 
+ 
+-def compose(d, variant):
++def compose(d, variant, *, distribution=False):
++    if distribution and variant != "E":
++        raise ValueError("Only E is eligible for distribution")
+     editorial = variant == "D"
+-    d.html["data-study"] = variant
++    if not distribution:
++        d.html["data-study"] = variant
++    if not editorial:
++        d.html["data-design"] = "E"
+     body, main = d.body, d.main
+     kind = body["data-page"]
+     primary = d.select_one("#primary")
+@@ -119,9 +149,10 @@ def compose(d, variant):
+             }))
+         d.header.select_one("#menu").string = "Index"
+         foundry = primary.select_one('a[href="/type/"]')
+-        foundry["aria-label"] = foundry.get_text(strip=True)
+-        foundry.string = "N05A"
+-        if active == foundry:
++        if foundry:
++            foundry["aria-label"] = foundry.get_text(strip=True)
++            foundry.string = "N05A"
++        if foundry and active == foundry:
+             title = "N05A"
+         d.header.select_one("#menu").insert_before(element(d, "a", "channel", title, href=active["href"] if active else "/"))
+         # Shortcuts remain usable even when the full index is closed.
+@@ -193,7 +224,23 @@ def compose(d, variant):
+         for href, text in [("/", "Einstieg"), ("/oase/", "Projekt"), ("/architektur/", "Bildstrecke"), ("/rift/", "Schrift")]:
+             example.append(element(d, "a", "line", text + " →", href=href))
+         main.select_one(".intro").insert_after(example)
+-    d.head.append(element(d, "style", "composition", (BASE/"base.css").read_text() + (BASE/f"{variant}.css").read_text()))
++    css = (BASE/"base.css").read_text() + (BASE/f"{variant}.css").read_text()
++    d.head.append(element(d, "style", "composition", css))
++
++
++def compose_distribution(site):
++    """Apply the same E renderer to an isolated, selected static tree."""
++    paths = sorted(site.rglob("index.html"))
++    if not paths or not (site / "index.html").is_file():
++        raise ValueError("Missing distribution entry")
++    for path in paths:
++        doc = BeautifulSoup(path.read_bytes(), "html.parser")
++        if (doc.html.has_attr("data-study") or doc.html.has_attr("data-design")
++                or doc.body["data-page"].split("/")[0] in {"system", "lab", "variants"}
++                or doc.select_one('meta[name=robots],.edition nav,.owner-comparison')):
++            raise ValueError(f"Invalid distribution input: {path.name}")
++        compose(doc, "E", distribution=True)
++        path.write_text(str(doc), encoding="utf-8")
+ 
+ 
+ def compare_headers(out):
+diff --git a/variants/check.py b/variants/check.py
+index 4a21dd8..582b2e7 100644
+--- a/variants/check.py
++++ b/variants/check.py
+@@ -4,7 +4,7 @@ from pathlib import Path
+ import sys
+ from bs4 import BeautifulSoup
+ from playwright.sync_api import sync_playwright
+-from build import OUT
++from build import OUT, asset_id
+ from capture import sites, cases
+ 
+ 
+@@ -25,7 +25,9 @@ def parity():
+                 expected = inventory(source)
+                 if key == "E" and source.body["data-page"] == "case" and attr == "href":
+                     # Only links to already displayed plates may disappear.
+-                    expected -= {i["src"] for i in source.select(".project-story img[src]")}
++                    shown = {asset_id(i) for i in source.select(".project-story img[src]")}
++                    expected -= {f.a["href"] for f in source.select("#strecke figure[data-asset]")
++                                 if f["data-asset"] in shown}
+                 if url == "/system/" and attr == "href":
+                     expected = (expected - {"/#home-a", "/#home-b", "/#home-c"}) | {
+                         "/#auftakt", "/#schrift", "/#fotobuehne"}
+@@ -43,9 +45,13 @@ def parity():
+                 "Fotografischer Einstieg →": "Fotobühne →",
+             } if url == "/system/" else {}
+             if key == "E" and source.body["data-page"] == "case":
+-                shown = {i["src"] for i in source.select(".project-story img[src]")}
+-                for figure in source.select("#strecke figure"):
+-                    if figure.img["src"] in shown:
++                shown = {asset_id(i) for i in source.select(".project-story img[src]")}
++                for node in source.select(".project-story [id], #strecke figure[id]"):
++                    require(page.find(id=node["id"]), url, "lost fragment", node["id"])
++                for figure in source.select("#strecke figure[data-asset]"):
++                    if figure["data-asset"] in shown:
++                        alias = page.find(id=figure["id"])
++                        require(asset_id(alias.find_next("img")) == figure["data-asset"], url, "wrong target")
+                         figure.decompose()
+                 remaining = [f["data-asset"] for f in source.select("#strecke figure")]
+                 require(remaining == [f["data-asset"] for f in page.select("#strecke figure[data-asset]")], url, "gallery")
+diff --git a/variants/test_owner.py b/variants/test_owner.py
+index f72eae3..4911a38 100644
+--- a/variants/test_owner.py
++++ b/variants/test_owner.py
+@@ -10,6 +10,7 @@ def check_gallery(upper, lower, expected):
+         <span data-single-status></span><dialog></dialog>
+         </div></section></main>
+     """, "html.parser")
++    main.section["id"] = "strategie"
+     for asset in upper:
+         main.section.append(main.new_tag("img", src=f"/media/{asset}-480.webp"))
+     widget = main.select_one(".gallery-widget")
+@@ -23,6 +24,9 @@ def check_gallery(upper, lower, expected):
+         raise ValueError((upper, lower, actual))
+     if expected and main.select_one("[data-single-status]").text != f"1 / {len(expected)}":
+         raise ValueError("Gallery count")
++    for name in ["strategie", "strecke", *(f"tafel-{i+1}" for i in range(len(lower)))]:
++        if len(main.select("#" + name)) != 1:
++            raise ValueError(f"Missing or duplicate fragment: {name}")
+     if len(main.select("#strecke")) != 1:
+         raise ValueError("Broken project anchor")
+ 
+@@ -32,4 +36,8 @@ if __name__ == "__main__":
+     check_gallery(["m-one"], ["m-one", "m-two"], ["m-two"])
+     check_gallery(["m-one"], ["m-two"], ["m-two"])
+     check_gallery(["m-one"], [], [])
+-    print("PASS: four gallery cases, including different renditions")
++    empty = BeautifulSoup('<main><section id="strecke"></section></main>', "html.parser")
++    trim_gallery(empty)
++    if not empty.select_one("#strecke") or empty.section:
++        raise ValueError("Empty gallery without target")
++    print("PASS: five gallery cases, preserved IDs and different renditions")

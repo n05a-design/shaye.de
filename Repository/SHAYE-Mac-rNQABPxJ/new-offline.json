@@ -1,0 +1,66 @@
+{
+  "cases": 180,
+  "output_manifest_entries": 29,
+  "edges": 345,
+  "negative_count_reported": 476,
+  "observed_output_urls": 26,
+  "not_observed_in_browser_matrix": [
+    "/media/v-5421191754e8634f613d.webm",
+    "/robots.txt",
+    "/sitemap.xml"
+  ],
+  "unconfirmed_font_completions": [],
+  "status": "CONSISTENT_RECORDED_EVIDENCE_ONLY",
+  "release": "HOLD",
+  "verified_input_hashes": 49,
+  "selftests": [
+    {
+      "case": "duplicate matrix",
+      "original_export_report_check_accepts": true,
+      "candidate_rejects": true,
+      "reason": "unexpected or duplicate case"
+    },
+    {
+      "case": "missing font",
+      "original_export_report_check_accepts": true,
+      "candidate_rejects": true,
+      "reason": "missing required completed resource /"
+    },
+    {
+      "case": "missing CSS completion",
+      "original_export_report_check_accepts": true,
+      "candidate_rejects": true,
+      "reason": "missing required completed resource /"
+    },
+    {
+      "case": "unapproved request",
+      "original_export_report_check_accepts": true,
+      "candidate_rejects": true,
+      "reason": "request/completion scope"
+    },
+    {
+      "case": "wrong blob",
+      "original_export_report_check_accepts": true,
+      "candidate_rejects": true,
+      "reason": "unexpected blob"
+    },
+    {
+      "case": "wrong pin",
+      "original_export_report_check_accepts": false,
+      "candidate_rejects": true,
+      "reason": "pin digest"
+    },
+    {
+      "case": "wrong negative count",
+      "original_export_report_check_accepts": true,
+      "candidate_rejects": true,
+      "reason": "negative count"
+    },
+    {
+      "case": "wrong release",
+      "original_export_report_check_accepts": false,
+      "candidate_rejects": true,
+      "reason": "release scope"
+    }
+  ]
+}

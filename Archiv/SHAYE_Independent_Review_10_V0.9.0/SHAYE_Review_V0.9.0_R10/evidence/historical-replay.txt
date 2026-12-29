@@ -1,0 +1,38 @@
+{
+  "profile": "HISTORICAL_ONLY",
+  "gzip_records": 81,
+  "native_hash_mismatches": 81,
+  "historical_hash_matches": 81,
+  "inferred_os_byte": 19
+}
+{
+  "files": 13,
+  "edges": 86,
+  "browser_records": 15,
+  "transfers": 66,
+  "route_rows": 263
+}
+{
+  "control": {
+    "files": 13,
+    "edges": 86,
+    "browser_records": 15,
+    "transfers": 66,
+    "route_rows": 263
+  },
+  "denied": {
+    "empty_home_http": "missing required HTTP resource /",
+    "missing_font_http": "missing required HTTP resource /schrift/",
+    "graph_edge_removed": "receipt graph differs from actual bytegraph",
+    "invented_negative_ids": "distribution negative case identity",
+    "wrong_binary_response_hash": "binary response mismatch",
+    "unmanifested_plan_path": "rollout scope",
+    "wrong_text_hash": "transformed response mismatch",
+    "wrong_dpr": "DPR identity",
+    "protected_store_410_swap": "protected boundary",
+    "unrelated_301_target": "target differs from reviewed preview",
+    "rights_without_review": "HOLD or rights mismatch"
+  }
+}
+PASS receipt F6F8A37B-5069-4AE9-89EE-F8D79A2F2674
+PASS historical exact-byte replay; NOT a new build or release authorization

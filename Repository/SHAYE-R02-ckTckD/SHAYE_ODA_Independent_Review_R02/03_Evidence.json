@@ -1,0 +1,87 @@
+{
+  "zip_sha256": "9a621e407291af430616d1fb64f0f2fe28fd7b754342c2c266038a1056874702",
+  "archive_files": 282,
+  "manifest_valid": 281,
+  "requirements": 21,
+  "original_task_and_acceptance_fields_identical": 21,
+  "codex_status": {
+    "PASS": 13,
+    "PARTIAL": 8
+  },
+  "review_status": {
+    "PARTIAL": 15,
+    "PASS": 6
+  },
+  "browser_receipts": {
+    "chromium": {
+      "rows": 639,
+      "unique_scenarios": 639,
+      "variants": {
+        "R": 213,
+        "D": 213,
+        "E": 213
+      },
+      "reported_errors": 0,
+      "non200": 0,
+      "cancellations": 102,
+      "commit": "915eedf5a5dbf510efc63e8745d68c766b0dcd638b5c7b7603d14a04ea50e013",
+      "generation_before": "adc947c7dc9bb7214ae2b1d4da830be04dcb90d4c817d5adeb9c4a252eaaa587",
+      "generation_after": "adc947c7dc9bb7214ae2b1d4da830be04dcb90d4c817d5adeb9c4a252eaaa587"
+    },
+    "firefox": {
+      "rows": 639,
+      "unique_scenarios": 639,
+      "variants": {
+        "R": 213,
+        "D": 213,
+        "E": 213
+      },
+      "reported_errors": 0,
+      "non200": 0,
+      "cancellations": 2,
+      "commit": "915eedf5a5dbf510efc63e8745d68c766b0dcd638b5c7b7603d14a04ea50e013",
+      "generation_before": "adc947c7dc9bb7214ae2b1d4da830be04dcb90d4c817d5adeb9c4a252eaaa587",
+      "generation_after": "adc947c7dc9bb7214ae2b1d4da830be04dcb90d4c817d5adeb9c4a252eaaa587"
+    },
+    "webkit": {
+      "rows": 639,
+      "unique_scenarios": 639,
+      "variants": {
+        "R": 213,
+        "D": 213,
+        "E": 213
+      },
+      "reported_errors": 0,
+      "non200": 0,
+      "cancellations": 0,
+      "commit": "915eedf5a5dbf510efc63e8745d68c766b0dcd638b5c7b7603d14a04ea50e013",
+      "generation_before": "adc947c7dc9bb7214ae2b1d4da830be04dcb90d4c817d5adeb9c4a252eaaa587",
+      "generation_after": "adc947c7dc9bb7214ae2b1d4da830be04dcb90d4c817d5adeb9c4a252eaaa587"
+    }
+  },
+  "gallery": {
+    "overlap": 60,
+    "remaining": 49,
+    "empty": [
+      "frontend-magazin",
+      "kinderbuch",
+      "oase"
+    ]
+  },
+  "film": {
+    "frames": 97,
+    "unique_jpeg_bytes": 51,
+    "max_gap_seconds": 1.4667069911956787
+  },
+  "synthetic_repro": {
+    "existing_anchor": [
+      "#strategie",
+      "#tafel-1"
+    ],
+    "partial_anchor": [
+      "#tafel-1"
+    ],
+    "empty_without_target": "TypeError"
+  },
+  "limits": "No rerun of private build or browser tests; receipts inspected, gallery function reproduced in isolation."
+}

@@ -1,0 +1,7 @@
+id,priority,work,existing_findings,acceptance
+R10-A,P1,Release-Evidenz Portabilität,J69 I62,Expliziter Gzip-Vertrag; frische Tests; ursprüngliche Quittungen unverändert; 11 R09 und 17 Evidenz-Negativfälle
+R10-B,P1,Vollständige Public Projection,R09 D32 E36 I63 J72,"Titel/Summary aus SECTIONS; alle vorgesehenen öffentlichen Seitentypen mit synthetischen Freigaben, Transitivität, tatsächliche Astro Views; kein privates Fallback"
+R10-C,P1,Owner-Workflow / echte Rechte,R12 R13 R14 R18 D33 E43 G50 J75,"O01 beibehalten; O02–O07 persönlich; Gruppen verlustfrei, per-use Nachweise, DRAFT/HOLD; keine pauschale Freigabe"
+R10-D,P1,Realer lokaler RC1,J72,Nur nach echten Freigaben und ausdrücklicher RC1-Autorisierung; reproduzierbarer vollständiger öffentlicher Ausgabegraph
+R10-E,P1,"Hosting, native Prüfungen, Git und Qualität",R10 D34 R16 J73 I68 J74,"Echte Infrastruktur und Geräte nur autorisiert; Cache/Chunk/Rollback; 263 URLs, kein Aktivieren; Feldmessung nach Launch"
+R10-F,P1,"Staging, Go/No-Go, Betriebsübergabe",J74 J75,"Separat autorisiert; exakter Artefakthash, Ziel und Rückweg; V1.0.0 produktiv erst nach Go"

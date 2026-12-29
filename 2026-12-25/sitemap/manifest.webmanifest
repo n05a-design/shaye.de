@@ -1,0 +1,161 @@
+{
+"background_color": "#1e1e1e",
+"categories": [ "Digital", "Konzeption", "Design", "freelance", "Webdesign", "Typografie", "Fotografie", "Gestaltung", "kreativ", "Schriftgestaltung", "Typedesign", "Branding", "Webstore", "Webshop", "Font", "Typeface", "Typography", "Animation", "visual communication", "material design", "simply cool design" ],
+"description": "Shaye - Dynamische digitale Designlösungen. Anhand Methoden wie Design Thinking umfangreiche Probleme mit kreativen Herangehensweisen bewältigen.",
+"dir": "ltr",
+"display": "minimal-ui",
+"icons": [
+ {
+"sizes": "192x192",
+"src": "/webp/shaye_192.webp",
+"type": "image/webp"
+},
+ {
+"purpose": "maskable",
+"sizes": "512x512",
+"src": "/webp/shaye_512.webp",
+"type": "image/webp"
+},
+ {
+"purpose": "maskable",
+"sizes": "512x512",
+"src": "/webp/shaye_512.png",
+"type": "image/png"
+},
+ {
+"sizes": "48x48",
+"src": "favicon.ico",
+"type": "image/ico"
+}
+],
+"lang": "de-DE",
+"name": "Shaye - Design, Schriften und Prototypen",
+"orientation": "portrait-primary",
+"permissions": [ "tabs", "http://*/*", "https://*/*" ],
+"scope": "/",
+"screenshots": [
+ {
+"src": "/webp/mobile1.webp",
+"type": "image/webp",
+"sizes": "1500x1500"
+},
+ {
+"src": "/webp/mobile2.webp",
+"type": "image/webp",
+"sizes": "1500x1500"
+},
+ {
+"src": "/webp/mobile3.webp",
+"type": "image/webp",
+"sizes": "1500x1500"
+},
+ {
+"src": "/webp/desktop1.webp",
+"type": "image/webp",
+"sizes": "1500x1500"
+},
+ {
+"src": "/webp/desktop2.webp",
+"type": "image/webp",
+"sizes": "1500x1500"
+},
+ {
+"src": "/webp/desktop3.webp",
+"type": "image/webp",
+"sizes": "1500x1500"
+},
+ {
+"src": "/webp/branding-shaye1.webp",
+"type": "image/webp",
+"sizes": "1080x1080"
+},
+ {
+"src": "/webp/branding-shaye2.webp",
+"type": "image/webp",
+"sizes": "1080x1080"
+},
+ {
+"src": "/webp/branding-shaye3.webp",
+"type": "image/webp",
+"sizes": "1080x1080"
+}
+],
+"short_name": "Shaye Design",
+"shortcuts": [
+ {
+"short_name": "Shaye Webshop",
+"name": "Shaye Manufaktur Webshop",
+"description": "Onlineshop mit Eigenkreationen und digitalen Produkten",
+"url": "/store/index.html",
+"icons": [
+ {
+"src": "/webp/shaye_192.webp",
+"sizes": "192x192"
+}
+]
+},
+ {
+"short_name": "n05a-type",
+"name": "n05a-type_foundry",
+"description": "Die Schrift-Fabrik mit variablen Schriften",
+"url": "/n05a-type/index.html",
+"icons": [
+ {
+"src": "/webp/shaye_192.webp",
+"sizes": "192x192"
+}
+]
+},
+ {
+"short_name": "Blog",
+"name": "Geschichten über Gestalten",
+"description": "Blog über Branding, Marketing und vor allem das grafische Gestalten und Design",
+"url": "/blog/index.html",
+"icons": [
+ {
+"src": "/webp/shaye_192.webp",
+"sizes": "192x192"
+}
+]
+},
+ {
+"short_name": "Was bedeutet Shaye?",
+"name": "Was bedeutet Shaye? - Die Erklärung",
+"description": "Ein Blick hinter die Kulissen",
+"url": "/shaye/index.html",
+"icons": [
+ {
+"src": "/webp/shaye_192.webp",
+"sizes": "192x192"
+}
+]
+},
+ {
+"short_name": "Sitemap",
+"name": "Einen Überblick über Shaye Design und seine Unterseiten",
+"description": "Einen Überblick schaffen und genau dein Thema finden",
+"url": "/sitemap/index.html",
+"icons": [
+ {
+"src": "/webp/shaye_192.webp",
+"sizes": "192x192"
+}
+]
+},
+ {
+"short_name": "Shaye Datenschutz",
+"name": "Datenschutzerklärung für Shaye.de",
+"description": "Immer im Auge behalten, inwiefern Daten gebraucht werden dürfen.",
+"url": "/datenschutz/index.html",
+"icons": [
+ {
+"src": "/webp/shaye_192.webp",
+"sizes": "192x192"
+}
+]
+}
+],
+"start_url": "https://shaye.de/index.html",
+"theme_color": "#fedb43",
+"version": "1.39"
+}

@@ -1,0 +1,602 @@
+[
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 11,
+    "overflow": 0,
+    "study": "D",
+    "theme": "light",
+    "mode": "narrow",
+    "target": "#primary a"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 11,
+    "overflow": 0,
+    "study": "D",
+    "theme": "light",
+    "mode": "narrow",
+    "target": ".finder .row :is(input,select,button)"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 11,
+    "overflow": 0,
+    "study": "D",
+    "theme": "light",
+    "mode": "narrow",
+    "target": ".tester :is(input,select,button)"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 11,
+    "overflow": 0,
+    "study": "D",
+    "theme": "light",
+    "mode": "narrow",
+    "target": ".modes button"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 11,
+    "overflow": 0,
+    "study": "D",
+    "theme": "light",
+    "mode": "narrow",
+    "target": "footer nav a"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 11,
+    "overflow": 0,
+    "study": "D",
+    "theme": "dark",
+    "mode": "narrow",
+    "target": "#primary a"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 11,
+    "overflow": 0,
+    "study": "D",
+    "theme": "dark",
+    "mode": "narrow",
+    "target": ".finder .row :is(input,select,button)"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 11,
+    "overflow": 0,
+    "study": "D",
+    "theme": "dark",
+    "mode": "narrow",
+    "target": ".tester :is(input,select,button)"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 11,
+    "overflow": 0,
+    "study": "D",
+    "theme": "dark",
+    "mode": "narrow",
+    "target": ".modes button"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 11,
+    "overflow": 0,
+    "study": "D",
+    "theme": "dark",
+    "mode": "narrow",
+    "target": "footer nav a"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 12,
+    "overflow": 0,
+    "study": "E",
+    "theme": "light",
+    "mode": "narrow",
+    "target": "#primary a"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 12,
+    "overflow": 0,
+    "study": "E",
+    "theme": "light",
+    "mode": "narrow",
+    "target": ".finder .row :is(input,select,button)"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 29,
+    "overflow": 0,
+    "study": "E",
+    "theme": "light",
+    "mode": "narrow",
+    "target": ".tester :is(input,select,button)"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 12,
+    "overflow": 0,
+    "study": "E",
+    "theme": "light",
+    "mode": "narrow",
+    "target": ".modes button"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 12,
+    "overflow": 0,
+    "study": "E",
+    "theme": "light",
+    "mode": "narrow",
+    "target": "footer nav a"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 12,
+    "overflow": 0,
+    "study": "E",
+    "theme": "dark",
+    "mode": "narrow",
+    "target": "#primary a"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 12,
+    "overflow": 0,
+    "study": "E",
+    "theme": "dark",
+    "mode": "narrow",
+    "target": ".finder .row :is(input,select,button)"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 29,
+    "overflow": 0,
+    "study": "E",
+    "theme": "dark",
+    "mode": "narrow",
+    "target": ".tester :is(input,select,button)"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 12,
+    "overflow": 0,
+    "study": "E",
+    "theme": "dark",
+    "mode": "narrow",
+    "target": ".modes button"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 12,
+    "overflow": 0,
+    "study": "E",
+    "theme": "dark",
+    "mode": "narrow",
+    "target": "footer nav a"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 29,
+    "overflow": 0,
+    "study": "D",
+    "theme": "light",
+    "mode": "text200",
+    "target": "#primary a"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 29,
+    "overflow": 0,
+    "study": "D",
+    "theme": "light",
+    "mode": "text200",
+    "target": ".finder .row :is(input,select,button)"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 29,
+    "overflow": 0,
+    "study": "D",
+    "theme": "light",
+    "mode": "text200",
+    "target": ".tester :is(input,select,button)"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 29,
+    "overflow": 0,
+    "study": "D",
+    "theme": "light",
+    "mode": "text200",
+    "target": ".modes button"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 70,
+    "overflow": 0,
+    "study": "D",
+    "theme": "light",
+    "mode": "text200",
+    "target": "footer nav a"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 29,
+    "overflow": 0,
+    "study": "D",
+    "theme": "dark",
+    "mode": "text200",
+    "target": "#primary a"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 29,
+    "overflow": 0,
+    "study": "D",
+    "theme": "dark",
+    "mode": "text200",
+    "target": ".finder .row :is(input,select,button)"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 29,
+    "overflow": 0,
+    "study": "D",
+    "theme": "dark",
+    "mode": "text200",
+    "target": ".tester :is(input,select,button)"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 29,
+    "overflow": 0,
+    "study": "D",
+    "theme": "dark",
+    "mode": "text200",
+    "target": ".modes button"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 70,
+    "overflow": 0,
+    "study": "D",
+    "theme": "dark",
+    "mode": "text200",
+    "target": "footer nav a"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 30,
+    "overflow": 0,
+    "study": "E",
+    "theme": "light",
+    "mode": "text200",
+    "target": "#primary a"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 30,
+    "overflow": 0,
+    "study": "E",
+    "theme": "light",
+    "mode": "text200",
+    "target": ".finder .row :is(input,select,button)"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 65,
+    "overflow": 0,
+    "study": "E",
+    "theme": "light",
+    "mode": "text200",
+    "target": ".tester :is(input,select,button)"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 30,
+    "overflow": 0,
+    "study": "E",
+    "theme": "light",
+    "mode": "text200",
+    "target": ".modes button"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 30,
+    "overflow": 0,
+    "study": "E",
+    "theme": "light",
+    "mode": "text200",
+    "target": "footer nav a"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 30,
+    "overflow": 0,
+    "study": "E",
+    "theme": "dark",
+    "mode": "text200",
+    "target": "#primary a"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 30,
+    "overflow": 0,
+    "study": "E",
+    "theme": "dark",
+    "mode": "text200",
+    "target": ".finder .row :is(input,select,button)"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 65,
+    "overflow": 0,
+    "study": "E",
+    "theme": "dark",
+    "mode": "text200",
+    "target": ".tester :is(input,select,button)"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 30,
+    "overflow": 0,
+    "study": "E",
+    "theme": "dark",
+    "mode": "text200",
+    "target": ".modes button"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 30,
+    "overflow": 0,
+    "study": "E",
+    "theme": "dark",
+    "mode": "text200",
+    "target": "footer nav a"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 18,
+    "overflow": 0,
+    "study": "D",
+    "theme": "light",
+    "mode": "zoom200",
+    "target": "#primary a"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 18,
+    "overflow": 0,
+    "study": "D",
+    "theme": "light",
+    "mode": "zoom200",
+    "target": ".finder .row :is(input,select,button)"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 18,
+    "overflow": 0,
+    "study": "D",
+    "theme": "light",
+    "mode": "zoom200",
+    "target": ".tester :is(input,select,button)"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 18,
+    "overflow": 0,
+    "study": "D",
+    "theme": "light",
+    "mode": "zoom200",
+    "target": ".modes button"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 17,
+    "overflow": 0,
+    "study": "D",
+    "theme": "light",
+    "mode": "zoom200",
+    "target": "footer nav a"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 18,
+    "overflow": 0,
+    "study": "D",
+    "theme": "dark",
+    "mode": "zoom200",
+    "target": "#primary a"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 18,
+    "overflow": 0,
+    "study": "D",
+    "theme": "dark",
+    "mode": "zoom200",
+    "target": ".finder .row :is(input,select,button)"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 18,
+    "overflow": 0,
+    "study": "D",
+    "theme": "dark",
+    "mode": "zoom200",
+    "target": ".tester :is(input,select,button)"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 18,
+    "overflow": 0,
+    "study": "D",
+    "theme": "dark",
+    "mode": "zoom200",
+    "target": ".modes button"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 17,
+    "overflow": 0,
+    "study": "D",
+    "theme": "dark",
+    "mode": "zoom200",
+    "target": "footer nav a"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 19,
+    "overflow": 0,
+    "study": "E",
+    "theme": "light",
+    "mode": "zoom200",
+    "target": "#primary a"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 19,
+    "overflow": 0,
+    "study": "E",
+    "theme": "light",
+    "mode": "zoom200",
+    "target": ".finder .row :is(input,select,button)"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 37,
+    "overflow": 0,
+    "study": "E",
+    "theme": "light",
+    "mode": "zoom200",
+    "target": ".tester :is(input,select,button)"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 19,
+    "overflow": 0,
+    "study": "E",
+    "theme": "light",
+    "mode": "zoom200",
+    "target": ".modes button"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 19,
+    "overflow": 0,
+    "study": "E",
+    "theme": "light",
+    "mode": "zoom200",
+    "target": "footer nav a"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 19,
+    "overflow": 0,
+    "study": "E",
+    "theme": "dark",
+    "mode": "zoom200",
+    "target": "#primary a"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 19,
+    "overflow": 0,
+    "study": "E",
+    "theme": "dark",
+    "mode": "zoom200",
+    "target": ".finder .row :is(input,select,button)"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 37,
+    "overflow": 0,
+    "study": "E",
+    "theme": "dark",
+    "mode": "zoom200",
+    "target": ".tester :is(input,select,button)"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 19,
+    "overflow": 0,
+    "study": "E",
+    "theme": "dark",
+    "mode": "zoom200",
+    "target": ".modes button"
+  },
+  {
+    "visible": true,
+    "clear": true,
+    "gap": 19,
+    "overflow": 0,
+    "study": "E",
+    "theme": "dark",
+    "mode": "zoom200",
+    "target": "footer nav a"
+  }
+]

@@ -1,0 +1,20 @@
+ID;Anforderung;Status;Nachweis/Grenze
+A01;Ursprünglichen Auftrag rekonstruieren;PASS;Revisionsbericht Abschnitt 1
+A02;Sechs relevante Archive erneut verifizieren;PASS;1241 interne Hashes CRC Manifestabdeckung geprüft
+A03;Bisherige Pakete mit Einzeldateien vergleichen;PASS;4 Verzeichnisse bytegleich zu ZIP
+A04;29 R3-Logiktests erneut ausführen;PASS;Node VM real ausgeführt 29/29
+A05;Neue Fehler aktiv suchen und reproduzieren;PASS;R3-Import leer und Array-Route isoliert reproduziert
+A06;Importsemantik korrigieren;PASS;R4 VM bestätigt Standard-Merge und bestätigte Wiederherstellung inkl Löschung
+A07;Schema und Rückwärtskompatibilität;PASS;Route Typprüfung META Routen Bilder unverändert und VM Regression
+A08;Installation und Originalschutz;PASS;7 isolierte Installerprüfungen inkl Transferabbruch und falscher HTML-Hilfe
+A09;Fokuskorrektur;PARTIAL;Code implementiert Browsernachweis ausstehend
+A10;Browser- und Layoutabnahme;BLOCKED;Chromium und WebKit fehlen in aktueller Umgebung
+A11;Native Safari und reale Endgeräte;BLOCKED;Mac und persönliche Geräte nicht zugänglich
+A12;Vollständige Website Reproduktion;BLOCKED;Selektive PA1-Quellarchive kein aktuelles vollständiges Repo
+A13;Externe Referenzhashes;UNVERIFIED;Separate Mac SHA256-PA1.txt nicht geliefert
+A14;Gestalterische Prüfung aller Abschnitte;PARTIAL;Frühere Stichproben und alle Routeneinstiege keine vollständige manuelle Sichtung
+A15;Unveränderte Routen und Bildregister;PASS;ROUTES PICTURES META byteinhaltlich gleich R3 und R4
+A16;Echte Nutzerbewertungen übertragen;N/A;Keine bereitgestellt und keine Nutzerfreigabe zur Änderung
+A17;Kanonisches Repo Skills Glide aktualisieren;N/A;Nicht Teil privater Hilfekorrektur kein lokaler Repo-Zugriff
+A18;Dokumentation und lokale Abnahme vorbereiten;PASS;Anleitung Prüfskript Revisionsbericht Manifest
+A19;Persönliche Designabnahme und Veröffentlichung;N/A;Nutzerentscheidung und HOLD bewusst unverändert

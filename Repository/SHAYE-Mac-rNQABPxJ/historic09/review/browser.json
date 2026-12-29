@@ -1,0 +1,4028 @@
+[
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/",
+    "at": "2026-12-27T14:04:33.029313+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/work/",
+    "at": "2026-12-27T14:04:33.595698+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/oase/",
+    "at": "2026-12-27T14:04:34.057111+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/frontend-magazin/",
+    "at": "2026-12-27T14:04:34.489535+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/state-of-the-x/",
+    "at": "2026-12-27T14:04:34.864584+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/shaye-design/",
+    "at": "2026-12-27T14:04:35.378411+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/digitale-skulptur/",
+    "at": "2026-12-27T14:04:35.734800+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/fotografie/",
+    "at": "2026-12-27T14:04:36.152110+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/architektur/",
+    "at": "2026-12-27T14:04:36.525539+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/type/",
+    "at": "2026-12-27T14:04:36.960247+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/rift/",
+    "at": "2026-12-27T14:04:37.398448+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/ulmer-fraktur/",
+    "at": "2026-12-27T14:04:37.922936+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/blog/",
+    "at": "2026-12-27T14:04:38.661723+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/blog/farbenlehre/",
+    "at": "2026-12-27T14:04:39.112807+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/blog/styleguide/",
+    "at": "2026-12-27T14:04:39.673232+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/projects/",
+    "at": "2026-12-27T14:04:40.081878+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/projects/glide-to-do/",
+    "at": "2026-12-27T14:04:40.658431+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/lab/",
+    "at": "2026-12-27T14:04:42.724773+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/lab/variable-font/",
+    "at": "2026-12-27T14:04:43.426448+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/suche/",
+    "at": "2026-12-27T14:04:43.760133+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/system/",
+    "at": "2026-12-27T14:04:44.162916+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/about/",
+    "at": "2026-12-27T14:04:44.693158+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/downloads/",
+    "at": "2026-12-27T14:04:45.085908+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/recht/",
+    "at": "2026-12-27T14:04:45.457641+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/",
+    "at": "2026-12-27T14:04:45.816561+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/work/",
+    "at": "2026-12-27T14:04:46.158700+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/oase/",
+    "at": "2026-12-27T14:04:46.443233+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/frontend-magazin/",
+    "at": "2026-12-27T14:04:46.709169+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/state-of-the-x/",
+    "at": "2026-12-27T14:04:46.986738+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/shaye-design/",
+    "at": "2026-12-27T14:04:47.336143+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/digitale-skulptur/",
+    "at": "2026-12-27T14:04:47.652279+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/fotografie/",
+    "at": "2026-12-27T14:04:48.122626+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/architektur/",
+    "at": "2026-12-27T14:04:48.426933+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/type/",
+    "at": "2026-12-27T14:04:48.859385+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/rift/",
+    "at": "2026-12-27T14:04:49.129733+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/ulmer-fraktur/",
+    "at": "2026-12-27T14:04:49.418257+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/blog/",
+    "at": "2026-12-27T14:04:49.738737+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/blog/farbenlehre/",
+    "at": "2026-12-27T14:04:49.981398+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/blog/styleguide/",
+    "at": "2026-12-27T14:04:50.258782+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/projects/",
+    "at": "2026-12-27T14:04:50.538606+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/projects/glide-to-do/",
+    "at": "2026-12-27T14:04:50.734352+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/lab/",
+    "at": "2026-12-27T14:04:50.945648+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/lab/variable-font/",
+    "at": "2026-12-27T14:04:51.391725+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/suche/",
+    "at": "2026-12-27T14:04:51.741456+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/system/",
+    "at": "2026-12-27T14:04:52.053093+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/about/",
+    "at": "2026-12-27T14:04:52.411938+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/downloads/",
+    "at": "2026-12-27T14:04:52.676200+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/recht/",
+    "at": "2026-12-27T14:04:52.939661+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/",
+    "at": "2026-12-27T14:04:53.347571+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/work/",
+    "at": "2026-12-27T14:04:53.846393+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/oase/",
+    "at": "2026-12-27T14:04:54.212853+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/frontend-magazin/",
+    "at": "2026-12-27T14:04:55.261885+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/state-of-the-x/",
+    "at": "2026-12-27T14:04:56.694328+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/shaye-design/",
+    "at": "2026-12-27T14:04:59.684572+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/digitale-skulptur/",
+    "at": "2026-12-27T14:05:00.669241+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/fotografie/",
+    "at": "2026-12-27T14:05:01.548961+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/architektur/",
+    "at": "2026-12-27T14:05:02.058601+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/type/",
+    "at": "2026-12-27T14:05:02.572190+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/rift/",
+    "at": "2026-12-27T14:05:02.979786+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/ulmer-fraktur/",
+    "at": "2026-12-27T14:05:05.076978+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/blog/",
+    "at": "2026-12-27T14:05:05.891033+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/blog/farbenlehre/",
+    "at": "2026-12-27T14:05:06.367665+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/blog/styleguide/",
+    "at": "2026-12-27T14:05:06.883572+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/projects/",
+    "at": "2026-12-27T14:05:07.353201+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/projects/glide-to-do/",
+    "at": "2026-12-27T14:05:07.716991+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/lab/",
+    "at": "2026-12-27T14:05:08.108450+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/lab/variable-font/",
+    "at": "2026-12-27T14:05:08.464400+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/suche/",
+    "at": "2026-12-27T14:05:08.858975+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/system/",
+    "at": "2026-12-27T14:05:09.260792+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/about/",
+    "at": "2026-12-27T14:05:14.643361+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/downloads/",
+    "at": "2026-12-27T14:05:15.087214+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/recht/",
+    "at": "2026-12-27T14:05:15.409727+00:00",
+    "overflow": 0,
+    "axe": [],
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "light",
+    "motion": "reduce",
+    "route": "/",
+    "at": "2026-12-27T14:05:15.726168+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "light",
+    "motion": "reduce",
+    "route": "/oase/",
+    "at": "2026-12-27T14:05:15.969212+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "light",
+    "motion": "reduce",
+    "route": "/rift/",
+    "at": "2026-12-27T14:05:16.182879+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "light",
+    "motion": "reduce",
+    "route": "/architektur/",
+    "at": "2026-12-27T14:05:16.423043+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "light",
+    "motion": "reduce",
+    "route": "/suche/",
+    "at": "2026-12-27T14:05:16.593368+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "light",
+    "motion": "reduce",
+    "route": "/system/",
+    "at": "2026-12-27T14:05:16.775359+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/",
+    "at": "2026-12-27T14:05:19.402130+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/work/",
+    "at": "2026-12-27T14:05:20.617831+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/oase/",
+    "at": "2026-12-27T14:05:21.077406+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/frontend-magazin/",
+    "at": "2026-12-27T14:05:21.456486+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/state-of-the-x/",
+    "at": "2026-12-27T14:05:21.962455+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/shaye-design/",
+    "at": "2026-12-27T14:05:22.524313+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/digitale-skulptur/",
+    "at": "2026-12-27T14:05:23.226967+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/fotografie/",
+    "at": "2026-12-27T14:05:23.857855+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/architektur/",
+    "at": "2026-12-27T14:05:24.355042+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/type/",
+    "at": "2026-12-27T14:05:24.808081+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/rift/",
+    "at": "2026-12-27T14:05:25.624009+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/ulmer-fraktur/",
+    "at": "2026-12-27T14:05:26.348663+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/blog/",
+    "at": "2026-12-27T14:05:29.533518+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/blog/farbenlehre/",
+    "at": "2026-12-27T14:05:31.458853+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/blog/styleguide/",
+    "at": "2026-12-27T14:05:31.976866+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/projects/",
+    "at": "2026-12-27T14:05:32.343002+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/projects/glide-to-do/",
+    "at": "2026-12-27T14:05:32.620850+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/lab/",
+    "at": "2026-12-27T14:05:32.887890+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/lab/variable-font/",
+    "at": "2026-12-27T14:05:33.154640+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/suche/",
+    "at": "2026-12-27T14:05:33.451388+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/system/",
+    "at": "2026-12-27T14:05:33.808980+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/about/",
+    "at": "2026-12-27T14:05:34.115291+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/downloads/",
+    "at": "2026-12-27T14:05:34.378152+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/recht/",
+    "at": "2026-12-27T14:05:34.646265+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/",
+    "at": "2026-12-27T14:05:34.943463+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/work/",
+    "at": "2026-12-27T14:05:35.246517+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/oase/",
+    "at": "2026-12-27T14:05:35.530572+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/frontend-magazin/",
+    "at": "2026-12-27T14:05:35.791072+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/state-of-the-x/",
+    "at": "2026-12-27T14:05:36.052572+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/shaye-design/",
+    "at": "2026-12-27T14:05:36.338560+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/digitale-skulptur/",
+    "at": "2026-12-27T14:05:36.718724+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/fotografie/",
+    "at": "2026-12-27T14:05:37.203474+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/architektur/",
+    "at": "2026-12-27T14:05:37.526040+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/type/",
+    "at": "2026-12-27T14:05:37.903203+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/rift/",
+    "at": "2026-12-27T14:05:38.208508+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/ulmer-fraktur/",
+    "at": "2026-12-27T14:05:38.525964+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/blog/",
+    "at": "2026-12-27T14:05:38.945289+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/blog/farbenlehre/",
+    "at": "2026-12-27T14:05:39.394027+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/blog/styleguide/",
+    "at": "2026-12-27T14:05:39.671120+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/projects/",
+    "at": "2026-12-27T14:05:39.948296+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/projects/glide-to-do/",
+    "at": "2026-12-27T14:05:40.210350+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/lab/",
+    "at": "2026-12-27T14:05:40.493009+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/lab/variable-font/",
+    "at": "2026-12-27T14:05:40.756776+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/suche/",
+    "at": "2026-12-27T14:05:41.129957+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/system/",
+    "at": "2026-12-27T14:05:41.436810+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/about/",
+    "at": "2026-12-27T14:05:41.810474+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/downloads/",
+    "at": "2026-12-27T14:05:42.147842+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/recht/",
+    "at": "2026-12-27T14:05:42.484413+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/",
+    "at": "2026-12-27T14:05:42.817242+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/work/",
+    "at": "2026-12-27T14:05:43.114858+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/oase/",
+    "at": "2026-12-27T14:05:43.425259+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/frontend-magazin/",
+    "at": "2026-12-27T14:05:43.737513+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/state-of-the-x/",
+    "at": "2026-12-27T14:05:44.011274+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/shaye-design/",
+    "at": "2026-12-27T14:05:44.285109+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/digitale-skulptur/",
+    "at": "2026-12-27T14:05:44.549772+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/fotografie/",
+    "at": "2026-12-27T14:05:44.886341+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/architektur/",
+    "at": "2026-12-27T14:05:45.134728+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/type/",
+    "at": "2026-12-27T14:05:45.382509+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/rift/",
+    "at": "2026-12-27T14:05:45.635496+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/ulmer-fraktur/",
+    "at": "2026-12-27T14:05:45.919711+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/blog/",
+    "at": "2026-12-27T14:05:46.240212+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/blog/farbenlehre/",
+    "at": "2026-12-27T14:05:46.605986+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/blog/styleguide/",
+    "at": "2026-12-27T14:05:46.888929+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/projects/",
+    "at": "2026-12-27T14:05:47.166167+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/projects/glide-to-do/",
+    "at": "2026-12-27T14:05:47.476373+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/lab/",
+    "at": "2026-12-27T14:05:47.759738+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/lab/variable-font/",
+    "at": "2026-12-27T14:05:48.099285+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/suche/",
+    "at": "2026-12-27T14:05:48.454932+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/system/",
+    "at": "2026-12-27T14:05:48.778906+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/about/",
+    "at": "2026-12-27T14:05:49.591550+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/downloads/",
+    "at": "2026-12-27T14:05:50.099955+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/recht/",
+    "at": "2026-12-27T14:05:50.542003+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "light",
+    "motion": "reduce",
+    "route": "/",
+    "at": "2026-12-27T14:05:50.826345+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "light",
+    "motion": "reduce",
+    "route": "/oase/",
+    "at": "2026-12-27T14:05:51.115088+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "light",
+    "motion": "reduce",
+    "route": "/rift/",
+    "at": "2026-12-27T14:05:51.376620+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "light",
+    "motion": "reduce",
+    "route": "/architektur/",
+    "at": "2026-12-27T14:05:51.699981+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "light",
+    "motion": "reduce",
+    "route": "/suche/",
+    "at": "2026-12-27T14:05:52.027500+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0.1",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "light",
+    "motion": "reduce",
+    "route": "/system/",
+    "at": "2026-12-27T14:05:52.288999+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/",
+    "at": "2026-12-27T14:05:54.899462+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/work/",
+    "at": "2026-12-27T14:05:55.571903+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/oase/",
+    "at": "2026-12-27T14:05:55.927929+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/frontend-magazin/",
+    "at": "2026-12-27T14:05:56.300095+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/state-of-the-x/",
+    "at": "2026-12-27T14:05:56.626380+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/shaye-design/",
+    "at": "2026-12-27T14:05:56.937139+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/digitale-skulptur/",
+    "at": "2026-12-27T14:05:57.242608+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/fotografie/",
+    "at": "2026-12-27T14:06:01.123535+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/architektur/",
+    "at": "2026-12-27T14:06:01.529625+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/type/",
+    "at": "2026-12-27T14:06:01.875499+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/rift/",
+    "at": "2026-12-27T14:06:02.207885+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/ulmer-fraktur/",
+    "at": "2026-12-27T14:06:02.599949+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/blog/",
+    "at": "2026-12-27T14:06:02.961321+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/blog/farbenlehre/",
+    "at": "2026-12-27T14:06:03.283649+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/blog/styleguide/",
+    "at": "2026-12-27T14:06:03.605213+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/projects/",
+    "at": "2026-12-27T14:06:03.913003+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/projects/glide-to-do/",
+    "at": "2026-12-27T14:06:04.225699+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/lab/",
+    "at": "2026-12-27T14:06:04.584535+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/lab/variable-font/",
+    "at": "2026-12-27T14:06:04.903952+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/suche/",
+    "at": "2026-12-27T14:06:05.219824+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/system/",
+    "at": "2026-12-27T14:06:05.539425+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/about/",
+    "at": "2026-12-27T14:06:05.914333+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/downloads/",
+    "at": "2026-12-27T14:06:06.218410+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      320,
+      640
+    ],
+    "theme": "dark",
+    "motion": "reduce",
+    "route": "/recht/",
+    "at": "2026-12-27T14:06:06.550351+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/",
+    "at": "2026-12-27T14:06:07.025513+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/work/",
+    "at": "2026-12-27T14:06:07.434479+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/oase/",
+    "at": "2026-12-27T14:06:07.775927+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/frontend-magazin/",
+    "at": "2026-12-27T14:06:08.125459+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/state-of-the-x/",
+    "at": "2026-12-27T14:06:08.576275+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/shaye-design/",
+    "at": "2026-12-27T14:06:08.979765+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/digitale-skulptur/",
+    "at": "2026-12-27T14:06:09.338519+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/fotografie/",
+    "at": "2026-12-27T14:06:13.515315+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/architektur/",
+    "at": "2026-12-27T14:06:13.857615+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/type/",
+    "at": "2026-12-27T14:06:14.175190+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/rift/",
+    "at": "2026-12-27T14:06:14.494417+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/ulmer-fraktur/",
+    "at": "2026-12-27T14:06:14.868990+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/blog/",
+    "at": "2026-12-27T14:06:15.224313+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/blog/farbenlehre/",
+    "at": "2026-12-27T14:06:15.541614+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/blog/styleguide/",
+    "at": "2026-12-27T14:06:15.857112+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/projects/",
+    "at": "2026-12-27T14:06:16.163517+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/projects/glide-to-do/",
+    "at": "2026-12-27T14:06:16.476712+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/lab/",
+    "at": "2026-12-27T14:06:16.801017+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/lab/variable-font/",
+    "at": "2026-12-27T14:06:17.110888+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/suche/",
+    "at": "2026-12-27T14:06:17.413486+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/system/",
+    "at": "2026-12-27T14:06:17.733918+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/about/",
+    "at": "2026-12-27T14:06:18.114995+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/downloads/",
+    "at": "2026-12-27T14:06:18.425328+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "motion": "no-preference",
+    "route": "/recht/",
+    "at": "2026-12-27T14:06:18.767137+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/",
+    "at": "2026-12-27T14:06:19.090179+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/work/",
+    "at": "2026-12-27T14:06:19.651889+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/oase/",
+    "at": "2026-12-27T14:06:20.029041+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/frontend-magazin/",
+    "at": "2026-12-27T14:06:20.354290+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/state-of-the-x/",
+    "at": "2026-12-27T14:06:20.679514+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/shaye-design/",
+    "at": "2026-12-27T14:06:21.002936+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/digitale-skulptur/",
+    "at": "2026-12-27T14:06:21.309714+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/fotografie/",
+    "at": "2026-12-27T14:06:25.049318+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/architektur/",
+    "at": "2026-12-27T14:06:25.420480+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/type/",
+    "at": "2026-12-27T14:06:25.735223+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/rift/",
+    "at": "2026-12-27T14:06:26.039066+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/ulmer-fraktur/",
+    "at": "2026-12-27T14:06:26.405114+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/blog/",
+    "at": "2026-12-27T14:06:26.775528+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/blog/farbenlehre/",
+    "at": "2026-12-27T14:06:27.091500+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/blog/styleguide/",
+    "at": "2026-12-27T14:06:27.402510+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/projects/",
+    "at": "2026-12-27T14:06:27.711309+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/projects/glide-to-do/",
+    "at": "2026-12-27T14:06:28.001752+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/lab/",
+    "at": "2026-12-27T14:06:28.308411+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/lab/variable-font/",
+    "at": "2026-12-27T14:06:28.606197+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/suche/",
+    "at": "2026-12-27T14:06:28.937455+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/system/",
+    "at": "2026-12-27T14:06:29.251099+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/about/",
+    "at": "2026-12-27T14:06:29.653879+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/downloads/",
+    "at": "2026-12-27T14:06:30.003354+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "dark",
+    "motion": "no-preference",
+    "route": "/recht/",
+    "at": "2026-12-27T14:06:30.303174+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "light",
+    "motion": "reduce",
+    "route": "/",
+    "at": "2026-12-27T14:06:30.650618+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "light",
+    "motion": "reduce",
+    "route": "/oase/",
+    "at": "2026-12-27T14:06:30.997520+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "light",
+    "motion": "reduce",
+    "route": "/rift/",
+    "at": "2026-12-27T14:06:31.320885+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "light",
+    "motion": "reduce",
+    "route": "/architektur/",
+    "at": "2026-12-27T14:06:31.676556+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "light",
+    "motion": "reduce",
+    "route": "/suche/",
+    "at": "2026-12-27T14:06:31.991257+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "viewport": [
+      1440,
+      900
+    ],
+    "theme": "light",
+    "motion": "reduce",
+    "route": "/system/",
+    "at": "2026-12-27T14:06:32.317553+00:00",
+    "overflow": 0,
+    "result": "PASS",
+    "errors": [],
+    "consoleErrors": [],
+    "requestFailed": []
+  }
+]

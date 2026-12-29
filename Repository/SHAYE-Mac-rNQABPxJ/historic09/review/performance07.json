@@ -1,0 +1,542 @@
+[
+  {
+    "profile": "mobile",
+    "route": "/architektur/",
+    "cache": "cold",
+    "before": {
+      "transferSize": 386029,
+      "encodedBodySize": 382429,
+      "lcp": 268,
+      "cls": 0.0009577103199354496,
+      "themeFrameMs": 29.69999998807907
+    },
+    "after": {
+      "transferSize": 386029,
+      "encodedBodySize": 382429,
+      "lcp": 436,
+      "cls": 0.001043595810663248,
+      "themeFrameMs": 38.5
+    },
+    "limits": {
+      "transferSize": 420000,
+      "lcp": 1500,
+      "cls": 0.1,
+      "themeFrameMs": 120
+    },
+    "missing": [],
+    "exceeded": []
+  },
+  {
+    "profile": "mobile",
+    "route": "/architektur/",
+    "cache": "warm",
+    "before": {
+      "transferSize": 0,
+      "encodedBodySize": 382429,
+      "lcp": 36,
+      "cls": 0,
+      "themeFrameMs": 29.80000001192093
+    },
+    "after": {
+      "transferSize": 0,
+      "encodedBodySize": 382429,
+      "lcp": 84,
+      "cls": 0,
+      "themeFrameMs": 28.30000001192093
+    },
+    "limits": {
+      "transferSize": 10000,
+      "lcp": 1500,
+      "cls": 0.1,
+      "themeFrameMs": 120
+    },
+    "missing": [],
+    "exceeded": []
+  },
+  {
+    "profile": "mobile",
+    "route": "/rift/",
+    "cache": "cold",
+    "before": {
+      "transferSize": 182575,
+      "encodedBodySize": 181075,
+      "lcp": 272,
+      "cls": 0.0027847273456087273,
+      "themeFrameMs": 59.19999998807907
+    },
+    "after": {
+      "transferSize": 182575,
+      "encodedBodySize": 181075,
+      "lcp": 284,
+      "cls": 0.0027847273456087273,
+      "themeFrameMs": 63.69999998807907
+    },
+    "limits": {
+      "transferSize": 420000,
+      "lcp": 1500,
+      "cls": 0.1,
+      "themeFrameMs": 120
+    },
+    "missing": [],
+    "exceeded": []
+  },
+  {
+    "profile": "mobile",
+    "route": "/rift/",
+    "cache": "warm",
+    "before": {
+      "transferSize": 0,
+      "encodedBodySize": 181075,
+      "lcp": 52,
+      "cls": 0,
+      "themeFrameMs": 29.5
+    },
+    "after": {
+      "transferSize": 0,
+      "encodedBodySize": 181075,
+      "lcp": 56,
+      "cls": 0,
+      "themeFrameMs": 28.69999998807907
+    },
+    "limits": {
+      "transferSize": 10000,
+      "lcp": 1500,
+      "cls": 0.1,
+      "themeFrameMs": 120
+    },
+    "missing": [],
+    "exceeded": []
+  },
+  {
+    "profile": "mobile",
+    "route": "/digitale-skulptur/",
+    "cache": "cold",
+    "before": {
+      "transferSize": 286695,
+      "encodedBodySize": 283395,
+      "lcp": 356,
+      "cls": 0.0009577103199354496,
+      "themeFrameMs": 38.30000001192093
+    },
+    "after": {
+      "transferSize": 286695,
+      "encodedBodySize": 283395,
+      "lcp": 344,
+      "cls": 0.001043595810663248,
+      "themeFrameMs": 26.700000047683716
+    },
+    "limits": {
+      "transferSize": 420000,
+      "lcp": 1500,
+      "cls": 0.1,
+      "themeFrameMs": 120
+    },
+    "missing": [],
+    "exceeded": []
+  },
+  {
+    "profile": "mobile",
+    "route": "/digitale-skulptur/",
+    "cache": "warm",
+    "before": {
+      "transferSize": 0,
+      "encodedBodySize": 283395,
+      "lcp": 60,
+      "cls": 0,
+      "themeFrameMs": 31
+    },
+    "after": {
+      "transferSize": 0,
+      "encodedBodySize": 283395,
+      "lcp": 56,
+      "cls": 0,
+      "themeFrameMs": 32.19999998807907
+    },
+    "limits": {
+      "transferSize": 10000,
+      "lcp": 1500,
+      "cls": 0.1,
+      "themeFrameMs": 120
+    },
+    "missing": [],
+    "exceeded": []
+  },
+  {
+    "profile": "mobile",
+    "route": "/state-of-the-x/",
+    "cache": "cold",
+    "before": {
+      "transferSize": 179332,
+      "encodedBodySize": 177232,
+      "lcp": 236,
+      "cls": 0.0009577103199354496,
+      "themeFrameMs": 55.19999998807907
+    },
+    "after": {
+      "transferSize": 179332,
+      "encodedBodySize": 177232,
+      "lcp": 268,
+      "cls": 0.0009577103199354496,
+      "themeFrameMs": 63.80000001192093
+    },
+    "limits": {
+      "transferSize": 420000,
+      "lcp": 1500,
+      "cls": 0.1,
+      "themeFrameMs": 120
+    },
+    "missing": [],
+    "exceeded": []
+  },
+  {
+    "profile": "mobile",
+    "route": "/state-of-the-x/",
+    "cache": "warm",
+    "before": {
+      "transferSize": 0,
+      "encodedBodySize": 177232,
+      "lcp": 36,
+      "cls": 0,
+      "themeFrameMs": 30.19999998807907
+    },
+    "after": {
+      "transferSize": 0,
+      "encodedBodySize": 177232,
+      "lcp": 40,
+      "cls": 0,
+      "themeFrameMs": 29.69999998807907
+    },
+    "limits": {
+      "transferSize": 10000,
+      "lcp": 1500,
+      "cls": 0.1,
+      "themeFrameMs": 120
+    },
+    "missing": [],
+    "exceeded": []
+  },
+  {
+    "profile": "mobile",
+    "route": "/work/",
+    "cache": "cold",
+    "before": {
+      "transferSize": 251958,
+      "encodedBodySize": 248658,
+      "lcp": 240,
+      "cls": 0.0009577103199354496,
+      "themeFrameMs": 30.30000001192093
+    },
+    "after": {
+      "transferSize": 251958,
+      "encodedBodySize": 248658,
+      "lcp": 264,
+      "cls": 0.0009577103199354496,
+      "themeFrameMs": 28.30000001192093
+    },
+    "limits": {
+      "transferSize": 420000,
+      "lcp": 1500,
+      "cls": 0.1,
+      "themeFrameMs": 120
+    },
+    "missing": [],
+    "exceeded": []
+  },
+  {
+    "profile": "mobile",
+    "route": "/work/",
+    "cache": "warm",
+    "before": {
+      "transferSize": 0,
+      "encodedBodySize": 248658,
+      "lcp": 36,
+      "cls": 0,
+      "themeFrameMs": 30.200000047683716
+    },
+    "after": {
+      "transferSize": 0,
+      "encodedBodySize": 248658,
+      "lcp": 56,
+      "cls": 0,
+      "themeFrameMs": 28.69999998807907
+    },
+    "limits": {
+      "transferSize": 10000,
+      "lcp": 1500,
+      "cls": 0.1,
+      "themeFrameMs": 120
+    },
+    "missing": [],
+    "exceeded": []
+  },
+  {
+    "profile": "desktop",
+    "route": "/architektur/",
+    "cache": "cold",
+    "before": {
+      "transferSize": 602097,
+      "encodedBodySize": 599097,
+      "lcp": 116,
+      "cls": 0.005740879790380659,
+      "themeFrameMs": 30.80000001192093
+    },
+    "after": {
+      "transferSize": 602097,
+      "encodedBodySize": 599097,
+      "lcp": 132,
+      "cls": 0.005740879790380659,
+      "themeFrameMs": 27.400000035762787
+    },
+    "limits": {
+      "transferSize": 650000,
+      "lcp": 1500,
+      "cls": 0.1,
+      "themeFrameMs": 120
+    },
+    "missing": [],
+    "exceeded": []
+  },
+  {
+    "profile": "desktop",
+    "route": "/architektur/",
+    "cache": "warm",
+    "before": {
+      "transferSize": 0,
+      "encodedBodySize": 599097,
+      "lcp": 20,
+      "cls": 0,
+      "themeFrameMs": 30.69999998807907
+    },
+    "after": {
+      "transferSize": 0,
+      "encodedBodySize": 599097,
+      "lcp": 28,
+      "cls": 0,
+      "themeFrameMs": 30.100000023841858
+    },
+    "limits": {
+      "transferSize": 10000,
+      "lcp": 1500,
+      "cls": 0.1,
+      "themeFrameMs": 120
+    },
+    "missing": [],
+    "exceeded": []
+  },
+  {
+    "profile": "desktop",
+    "route": "/rift/",
+    "cache": "cold",
+    "before": {
+      "transferSize": 182575,
+      "encodedBodySize": 181075,
+      "lcp": 132,
+      "cls": 0.054753857823752576,
+      "themeFrameMs": 40.89999997615814
+    },
+    "after": {
+      "transferSize": 182575,
+      "encodedBodySize": 181075,
+      "lcp": 188,
+      "cls": 0.008878947743859313,
+      "themeFrameMs": 87.30000001192093
+    },
+    "limits": {
+      "transferSize": 650000,
+      "lcp": 1500,
+      "cls": 0.1,
+      "themeFrameMs": 120
+    },
+    "missing": [],
+    "exceeded": []
+  },
+  {
+    "profile": "desktop",
+    "route": "/rift/",
+    "cache": "warm",
+    "before": {
+      "transferSize": 0,
+      "encodedBodySize": 181075,
+      "lcp": 32,
+      "cls": 0,
+      "themeFrameMs": 31.69999998807907
+    },
+    "after": {
+      "transferSize": 0,
+      "encodedBodySize": 181075,
+      "lcp": 44,
+      "cls": 0,
+      "themeFrameMs": 30.80000001192093
+    },
+    "limits": {
+      "transferSize": 10000,
+      "lcp": 1500,
+      "cls": 0.1,
+      "themeFrameMs": 120
+    },
+    "missing": [],
+    "exceeded": []
+  },
+  {
+    "profile": "desktop",
+    "route": "/digitale-skulptur/",
+    "cache": "cold",
+    "before": {
+      "transferSize": 390585,
+      "encodedBodySize": 386985,
+      "lcp": 180,
+      "cls": 0.007867715734578618,
+      "themeFrameMs": 30
+    },
+    "after": {
+      "transferSize": 390585,
+      "encodedBodySize": 386985,
+      "lcp": 244,
+      "cls": 0.007867715734578618,
+      "themeFrameMs": 29.19999998807907
+    },
+    "limits": {
+      "transferSize": 650000,
+      "lcp": 1500,
+      "cls": 0.1,
+      "themeFrameMs": 120
+    },
+    "missing": [],
+    "exceeded": []
+  },
+  {
+    "profile": "desktop",
+    "route": "/digitale-skulptur/",
+    "cache": "warm",
+    "before": {
+      "transferSize": 0,
+      "encodedBodySize": 386985,
+      "lcp": 32,
+      "cls": 0,
+      "themeFrameMs": 30.899999976158142
+    },
+    "after": {
+      "transferSize": 0,
+      "encodedBodySize": 386985,
+      "lcp": 56,
+      "cls": 0,
+      "themeFrameMs": 29.80000001192093
+    },
+    "limits": {
+      "transferSize": 10000,
+      "lcp": 1500,
+      "cls": 0.1,
+      "themeFrameMs": 120
+    },
+    "missing": [],
+    "exceeded": []
+  },
+  {
+    "profile": "desktop",
+    "route": "/state-of-the-x/",
+    "cache": "cold",
+    "before": {
+      "transferSize": 214256,
+      "encodedBodySize": 212456,
+      "lcp": 124,
+      "cls": 0.0076642681608474796,
+      "themeFrameMs": 40.89999997615814
+    },
+    "after": {
+      "transferSize": 214256,
+      "encodedBodySize": 212456,
+      "lcp": 156,
+      "cls": 0.0076642681608474796,
+      "themeFrameMs": 65.90000003576279
+    },
+    "limits": {
+      "transferSize": 650000,
+      "lcp": 1500,
+      "cls": 0.1,
+      "themeFrameMs": 120
+    },
+    "missing": [],
+    "exceeded": []
+  },
+  {
+    "profile": "desktop",
+    "route": "/state-of-the-x/",
+    "cache": "warm",
+    "before": {
+      "transferSize": 0,
+      "encodedBodySize": 212456,
+      "lcp": 28,
+      "cls": 0,
+      "themeFrameMs": 31.30000001192093
+    },
+    "after": {
+      "transferSize": 0,
+      "encodedBodySize": 212456,
+      "lcp": 36,
+      "cls": 0,
+      "themeFrameMs": 29.200000047683716
+    },
+    "limits": {
+      "transferSize": 10000,
+      "lcp": 1500,
+      "cls": 0.1,
+      "themeFrameMs": 120
+    },
+    "missing": [],
+    "exceeded": []
+  },
+  {
+    "profile": "desktop",
+    "route": "/work/",
+    "cache": "cold",
+    "before": {
+      "transferSize": 374008,
+      "encodedBodySize": 370708,
+      "lcp": 120,
+      "cls": 0.005740879790380659,
+      "themeFrameMs": 31.5
+    },
+    "after": {
+      "transferSize": 374008,
+      "encodedBodySize": 370708,
+      "lcp": 116,
+      "cls": 0.005740879790380659,
+      "themeFrameMs": 31.19999998807907
+    },
+    "limits": {
+      "transferSize": 650000,
+      "lcp": 1500,
+      "cls": 0.1,
+      "themeFrameMs": 120
+    },
+    "missing": [],
+    "exceeded": []
+  },
+  {
+    "profile": "desktop",
+    "route": "/work/",
+    "cache": "warm",
+    "before": {
+      "transferSize": 0,
+      "encodedBodySize": 370708,
+      "lcp": 24,
+      "cls": 0,
+      "themeFrameMs": 31.19999998807907
+    },
+    "after": {
+      "transferSize": 0,
+      "encodedBodySize": 370708,
+      "lcp": 24,
+      "cls": 0,
+      "themeFrameMs": 31.099999964237213
+    },
+    "limits": {
+      "transferSize": 10000,
+      "lcp": 1500,
+      "cls": 0.1,
+      "themeFrameMs": 120
+    },
+    "missing": [],
+    "exceeded": []
+  }
+]

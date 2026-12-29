@@ -1,0 +1,25 @@
+{
+  "version": "v2",
+  "entries": {
+    "media/m-b15cf008f0b32e37bb22-480.webp": {
+      "kind": "image",
+      "source_sha256": "b15cf008f0b32e37bb22515874ee1d1c47fa3b9bc9e3ec3afa6e4018b15f8f13",
+      "pipeline_hash": "72fbcb4f94fa51af792ddd1f5bee6ea3d74381049db70640c0325c72846982eb",
+      "output_sha256": "0df43700370385d0d45f5c105cb85ecacbc649f9d89b6219fd332cddb33e31f6",
+      "bytes": 322,
+      "width": 480,
+      "height": 288,
+      "format": "WEBP"
+    },
+    "media/m-b15cf008f0b32e37bb22-800.webp": {
+      "kind": "image",
+      "source_sha256": "b15cf008f0b32e37bb22515874ee1d1c47fa3b9bc9e3ec3afa6e4018b15f8f13",
+      "pipeline_hash": "72fbcb4f94fa51af792ddd1f5bee6ea3d74381049db70640c0325c72846982eb",
+      "output_sha256": "da7688c178570a4ff437f9931236e215043d67e10d50212bec047959ea7f9495",
+      "bytes": 760,
+      "width": 800,
+      "height": 480,
+      "format": "WEBP"
+    }
+  }
+}

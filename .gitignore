@@ -1,0 +1,66 @@
+# Operating systems
+.DS_Store
+.AppleDouble
+._*
+Thumbs.db
+desktop.ini
+
+# Dependencies
+node_modules/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# Local development
+.idea/
+.history/
+
+# SHAYE – Security and Infrastructure
+
+# SSL and ACME
+**/ssl/keys/
+*.p12
+*.pfx
+*.jks
+
+# WordPress configuration and backups
+**/wp-config.php
+**/aiowps_backups/
+**/updraft/
+**/htaccess-editor-backups/
+
+# Hosting infrastructure
+**/.cagefs/
+**/.cl.selector/
+**/.ssh/
+
+# Database files
+*.sql
+*.sql.gz
+*.sqlite
+*.sqlite3
+*.dump
+
+# Local credentials
+credentials.json
+secrets.json
+auth.json
+
+# Security reports
+gitleaks-report*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+/Repository/SHAYE-Mac-rNQABPxJ/private-rest.tar.gz
+/Repository/SHAYE-Mac-rNQABPxJ/private-critical.tar.gz

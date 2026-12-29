@@ -1,0 +1,435 @@
+{
+  "version": "1.0.0",
+  "scope": "SHAYE Studio · Web Foundation",
+  "provenance": "Glide D115 / B rules at e98f2404de8d1a897a87148ecc349a6300e17935; independent web adaptation, not imported runtime",
+  "roles": [
+    {
+      "name": "space.inline",
+      "css": "--studio-space-inline",
+      "kind": "rem",
+      "value": 0.25,
+      "meaning": "Icon/Text oder dicht verbundene Elemente",
+      "scope": "studio",
+      "scaling": "logical-rem",
+      "owner": "SHAYE design foundation",
+      "examples": [
+        "Icon/Text oder dicht verbundene Elemente"
+      ],
+      "exceptions": ""
+    },
+    {
+      "name": "space.tight",
+      "css": "--studio-space-tight",
+      "kind": "rem",
+      "value": 0.375,
+      "meaning": "Label/Feld und interne kleine Gruppen",
+      "scope": "studio",
+      "scaling": "logical-rem",
+      "owner": "SHAYE design foundation",
+      "examples": [
+        "Label/Feld und interne kleine Gruppen"
+      ],
+      "exceptions": ""
+    },
+    {
+      "name": "space.control",
+      "css": "--studio-space-control",
+      "kind": "rem",
+      "value": 0.5,
+      "meaning": "Benachbarte Aktionen",
+      "scope": "studio",
+      "scaling": "logical-rem",
+      "owner": "SHAYE design foundation",
+      "examples": [
+        "Benachbarte Aktionen"
+      ],
+      "exceptions": ""
+    },
+    {
+      "name": "space.toolbar",
+      "css": "--studio-space-toolbar",
+      "kind": "rem",
+      "value": 0.625,
+      "meaning": "Header/Toolbar zu Inhalt",
+      "scope": "studio",
+      "scaling": "logical-rem",
+      "owner": "SHAYE design foundation",
+      "examples": [
+        "Header/Toolbar zu Inhalt"
+      ],
+      "exceptions": ""
+    },
+    {
+      "name": "space.group",
+      "css": "--studio-space-group",
+      "kind": "rem",
+      "value": 0.75,
+      "meaning": "Funktionsgruppen",
+      "scope": "studio",
+      "scaling": "logical-rem",
+      "owner": "SHAYE design foundation",
+      "examples": [
+        "Funktionsgruppen"
+      ],
+      "exceptions": ""
+    },
+    {
+      "name": "space.section",
+      "css": "--studio-space-section",
+      "kind": "rem",
+      "value": 1,
+      "meaning": "Sektionen und Raster",
+      "scope": "studio",
+      "scaling": "logical-rem",
+      "owner": "SHAYE design foundation",
+      "examples": [
+        "Sektionen und Raster"
+      ],
+      "exceptions": ""
+    },
+    {
+      "name": "space.card-x",
+      "css": "--studio-space-card-x",
+      "kind": "rem",
+      "value": 1.125,
+      "meaning": "Reguläre Karte horizontal",
+      "scope": "studio",
+      "scaling": "logical-rem",
+      "owner": "SHAYE design foundation",
+      "examples": [
+        "Reguläre Karte horizontal"
+      ],
+      "exceptions": ""
+    },
+    {
+      "name": "space.card-y",
+      "css": "--studio-space-card-y",
+      "kind": "rem",
+      "value": 0.9375,
+      "meaning": "Reguläre Karte vertikal",
+      "scope": "studio",
+      "scaling": "logical-rem",
+      "owner": "SHAYE design foundation",
+      "examples": [
+        "Reguläre Karte vertikal"
+      ],
+      "exceptions": ""
+    },
+    {
+      "name": "space.compact-x",
+      "css": "--studio-space-compact-x",
+      "kind": "rem",
+      "value": 0.75,
+      "meaning": "Kompakte Karte horizontal",
+      "scope": "studio",
+      "scaling": "logical-rem",
+      "owner": "SHAYE design foundation",
+      "examples": [
+        "Kompakte Karte horizontal"
+      ],
+      "exceptions": ""
+    },
+    {
+      "name": "space.compact-y",
+      "css": "--studio-space-compact-y",
+      "kind": "rem",
+      "value": 0.625,
+      "meaning": "Kompakte Karte vertikal",
+      "scope": "studio",
+      "scaling": "logical-rem",
+      "owner": "SHAYE design foundation",
+      "examples": [
+        "Kompakte Karte vertikal"
+      ],
+      "exceptions": ""
+    },
+    {
+      "name": "color.canvas",
+      "css": "--studio-color-canvas",
+      "kind": "color",
+      "value": {
+        "dark": "#121212",
+        "light": "#e0e0e0"
+      },
+      "meaning": "Grundfläche",
+      "scope": "studio",
+      "scaling": "theme",
+      "owner": "SHAYE design foundation",
+      "examples": [
+        "Grundfläche"
+      ],
+      "exceptions": ""
+    },
+    {
+      "name": "color.surface",
+      "css": "--studio-color-surface",
+      "kind": "color",
+      "value": {
+        "dark": "#323237",
+        "light": "#f9f9f9"
+      },
+      "meaning": "Trägerfläche",
+      "scope": "studio",
+      "scaling": "theme",
+      "owner": "SHAYE design foundation",
+      "examples": [
+        "Trägerfläche"
+      ],
+      "exceptions": ""
+    },
+    {
+      "name": "color.ink",
+      "css": "--studio-color-ink",
+      "kind": "color",
+      "value": {
+        "dark": "#e0e0e0",
+        "light": "#2c2c2e"
+      },
+      "meaning": "Haupttext",
+      "scope": "studio",
+      "scaling": "theme",
+      "owner": "SHAYE design foundation",
+      "examples": [
+        "Haupttext"
+      ],
+      "exceptions": ""
+    },
+    {
+      "name": "color.muted",
+      "css": "--studio-color-muted",
+      "kind": "color",
+      "value": {
+        "dark": "#c0c0c4",
+        "light": "#555558"
+      },
+      "meaning": "Sekundärtext",
+      "scope": "studio",
+      "scaling": "theme",
+      "owner": "SHAYE design foundation",
+      "examples": [
+        "Sekundärtext"
+      ],
+      "exceptions": ""
+    },
+    {
+      "name": "color.line",
+      "css": "--studio-color-line",
+      "kind": "color",
+      "value": {
+        "dark": "#8b8b8f",
+        "light": "#66666a"
+      },
+      "meaning": "Relevante Kontur",
+      "scope": "studio",
+      "scaling": "theme",
+      "owner": "SHAYE design foundation",
+      "examples": [
+        "Relevante Kontur"
+      ],
+      "exceptions": ""
+    },
+    {
+      "name": "color.action",
+      "css": "--studio-color-action",
+      "kind": "color",
+      "value": {
+        "dark": "#fedb43",
+        "light": "#2c2c2e"
+      },
+      "meaning": "Primäraktion",
+      "scope": "studio",
+      "scaling": "theme",
+      "owner": "SHAYE design foundation",
+      "examples": [
+        "Primäraktion"
+      ],
+      "exceptions": ""
+    },
+    {
+      "name": "color.on-action",
+      "css": "--studio-color-on-action",
+      "kind": "color",
+      "value": {
+        "dark": "#121212",
+        "light": "#f9f9f9"
+      },
+      "meaning": "Text auf Primäraktion",
+      "scope": "studio",
+      "scaling": "theme",
+      "owner": "SHAYE design foundation",
+      "examples": [
+        "Text auf Primäraktion"
+      ],
+      "exceptions": ""
+    },
+    {
+      "name": "color.focus",
+      "css": "--studio-color-focus",
+      "kind": "color",
+      "value": {
+        "dark": "#fedb43",
+        "light": "#2c2c2e"
+      },
+      "meaning": "Fokus auf Grund-/Trägerfläche",
+      "scope": "studio",
+      "scaling": "theme",
+      "owner": "SHAYE design foundation",
+      "examples": [
+        "Fokus auf Grund-/Trägerfläche"
+      ],
+      "exceptions": ""
+    },
+    {
+      "name": "color.focus-action",
+      "css": "--studio-color-focus-action",
+      "kind": "color",
+      "value": {
+        "dark": "#121212",
+        "light": "#f9f9f9"
+      },
+      "meaning": "Fokus auf gefüllter Aktion",
+      "scope": "studio",
+      "scaling": "theme",
+      "owner": "SHAYE design foundation",
+      "examples": [
+        "Fokus auf gefüllter Aktion"
+      ],
+      "exceptions": ""
+    },
+    {
+      "name": "control.touch",
+      "css": "--studio-control-touch",
+      "kind": "rem",
+      "value": 2.75,
+      "meaning": "Häufige Touch-Aktion",
+      "scope": "studio",
+      "scaling": "logical-rem",
+      "owner": "SHAYE design foundation",
+      "examples": [
+        "Häufige Touch-Aktion"
+      ],
+      "exceptions": "Inline-Links und fachlich begründete kleine Controls separat testen."
+    },
+    {
+      "name": "type.body",
+      "css": "--studio-type-body",
+      "kind": "rem",
+      "value": 1,
+      "meaning": "Regulärer lesbarer Form-/Arbeitsinhalt",
+      "scope": "studio",
+      "scaling": "logical-rem",
+      "owner": "SHAYE design foundation",
+      "examples": [
+        "Regulärer lesbarer Form-/Arbeitsinhalt"
+      ],
+      "exceptions": ""
+    },
+    {
+      "name": "type.caption",
+      "css": "--studio-type-caption",
+      "kind": "rem",
+      "value": 0.8125,
+      "meaning": "Sekundäre Metadaten",
+      "scope": "studio",
+      "scaling": "logical-rem",
+      "owner": "SHAYE design foundation",
+      "examples": [
+        "Sekundäre Metadaten"
+      ],
+      "exceptions": ""
+    },
+    {
+      "name": "radius.card",
+      "css": "--studio-radius-card",
+      "kind": "rem",
+      "value": 0.75,
+      "meaning": "Ruhige Studio-Karten; Designvorschlag",
+      "scope": "studio",
+      "scaling": "logical-rem",
+      "owner": "SHAYE design foundation",
+      "examples": [
+        "Ruhige Studio-Karten; Designvorschlag"
+      ],
+      "exceptions": ""
+    },
+    {
+      "name": "motion.ui",
+      "css": "--studio-motion-ui",
+      "kind": "ms",
+      "value": 150,
+      "meaning": "Kurzer Standard-UI-Übergang",
+      "scope": "studio",
+      "scaling": "reduced-motion",
+      "owner": "SHAYE design foundation",
+      "examples": [
+        "Kurzer Standard-UI-Übergang"
+      ],
+      "exceptions": "Künstlerische Portfolio-Motion eigener Vertrag, nicht dieser Wert."
+    },
+    {
+      "name": "border.focus",
+      "css": "--studio-border-focus",
+      "kind": "rem",
+      "value": 0.125,
+      "meaning": "Sichtbarer Fokusrahmen",
+      "scope": "studio",
+      "scaling": "logical-rem",
+      "owner": "SHAYE design foundation",
+      "examples": [
+        "Sichtbarer Fokusrahmen"
+      ],
+      "exceptions": ""
+    }
+  ],
+  "contrast_pairs": [
+    {
+      "fg": "color.ink",
+      "bg": "color.canvas",
+      "min": 4.5
+    },
+    {
+      "fg": "color.ink",
+      "bg": "color.surface",
+      "min": 4.5
+    },
+    {
+      "fg": "color.muted",
+      "bg": "color.surface",
+      "min": 4.5
+    },
+    {
+      "fg": "color.on-action",
+      "bg": "color.action",
+      "min": 4.5
+    },
+    {
+      "fg": "color.line",
+      "bg": "color.surface",
+      "min": 3
+    },
+    {
+      "fg": "color.focus",
+      "bg": "color.canvas",
+      "min": 3
+    },
+    {
+      "fg": "color.focus",
+      "bg": "color.surface",
+      "min": 3
+    },
+    {
+      "fg": "color.focus-action",
+      "bg": "color.action",
+      "min": 3
+    }
+  ],
+  "excluded": [
+    "editorial display/layout",
+    "photography geometry",
+    "chart/board coordinates",
+    "native browser geometry",
+    "computed widths",
+    "legacy site aliases --paper/--surface/--ink/--accent/--edge/--gap/--measure"
+  ],
+  "notes": "Suggested studio values; preserve existing website tokens and assess actual component states. Contrast pair test is not a full WCAG certification."
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Fixture Person",
+  "positioning": "Synthetisches Testprofil",
+  "contact": {
+    "email": "contact@example.invalid",
+    "note": "Fixture Adresse"
+  },
+  "career": [],
+  "education": [],
+  "skills": [],
+  "responsibilities": [],
+  "cv": null,
+  "portfolio": null
+}

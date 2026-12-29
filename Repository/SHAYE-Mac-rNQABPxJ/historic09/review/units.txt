@@ -1,0 +1,162 @@
+Result (27 files): 
+- 0 errors
+- 0 warnings
+- 0 hints
+Ran 13 tests in 0.035s
+OK
+PASS 9 governance mutations
+PASS dist excludes studio assets and API markers
+PASS private output inventory (51 routes), media hashes, protected paths, and negative release test
+PASS 51 routes, HTML+CSS refs, cross-page fragments, media SHA-256, silent videos (7), expectations (0.9.0), release policy
+PASS 51 routes JS off and 5 private path exclusions
+PASS real catalog validates cleanly
+PASS E40 focal point outside viewport
+PASS E40 unknown image fit
+PASS R01 invalid case module asset ID rejected
+PASS R01 missing video ID in case module rejected
+PASS R01 non-hero first module rejected
+PASS R01 duplicate assets in same module rejected
+PASS R01 missing required axis on default display font rejected
+PASS D29 font ID not bound to SHA-256 rejected
+PASS D29 media ID not bound to SHA-256 rejected
+PASS D29 duplicate download ID rejected
+PASS D29 duplicate route slug rejected
+PASS D29 unsorted media sizes rejected
+PASS D29 video URL mismatch rejected
+PASS D29 aggregate rights weaker than usage rights rejected
+PASS D30 javascript: URL in software rejected
+PASS D30 disallowed external host in software rejected
+PASS D30 published page without cleared rights rejected
+PASS D30 closing module without outcome text rejected
+PASS valid inventory
+PASS valid hashes
+PASS duplicate URL
+PASS malformed URL
+PASS extra root file
+PASS wrong root placement
+PASS extra media
+PASS hash mismatch rejected
+PASS non-HOLD private asset rejected
+PASS missing file
+PASS directory posing as asset
+PASS file symlink
+PASS media directory symlink
+PASS public root symlink
+PASS real catalog inventory
+PASS real catalog hashes
+PASS real publication.json is empty and scripts/release.mjs exits 2
+PASS synthetic fully-cleared single route passes dry-run
+PASS legacy approvedFiles without approvedRoutes fails closed
+PASS missing asset approval in policy fails closed
+PASS restricted per-use right for route fails closed
+PASS uncleared font dependency fails closed
+PASS forbidden .rar download in approvedFiles fails closed
+PASS link to unapproved route fails closed
+PASS asset SHA-256 mismatch fails closed
+PASS D19 every physical alias verified before dedup
+PASS D20 strictest rights win and per-use entries preserved
+PASS D19 tampered alias rejected
+PASS D19 register SHA mismatch rejected
+PASS D19 truncated 20-hex collision rejected
+PASS D20 unknown overrides cleared
+PASS D21 extreme aspect ratios produce dimension >= 1
+PASS D21 disallowed format rejected
+PASS R02 valid wrong cached image detected and rebuilt
+PASS R02 clean reimport produces identical output SHA-256
+PASS D31 external screenshot cache namespaced by repo+commit+path+blobSha
+PASS D31 tampered external cache rejected
+PASS D31 cache miss fails closed without refresh flag
+PASS 13/13 import integrity tests
+PASS GET / 200
+PASS GET /route?x=1 308
+PASS GET /route/ 200
+PASS GET /media/fixture.webm 206
+PASS GET /media/fixture.webm 206
+PASS GET /media/fixture.webm 206
+PASS GET /media/fixture.webm 416
+PASS GET /media/fixture.webm 416
+PASS HEAD /media/fixture.webm 200
+PASS POST / 405
+PASS GET /package.json 404
+PASS GET / 404
+PASS GET /leak.html 404
+PASS real dist Range 206 /media/v-2d5e5018939622c7bee3.webm
+PASS 14 preview server tests
+PASS cross-page good
+PASS cross-page missing
+PASS same-page good
+PASS same-page missing
+PASS named anchor
+PASS video poster missing
+PASS poster exists
+PASS srcset missing
+PASS external ignored
+PASS query preserved for resolution
+PASS object data missing
+PASS encoded fragment
+PASS disallowed javascript scheme
+PASS css url valid
+PASS css url missing rejected
+PASS D24 python -O does not bypass verify.py
+PASS 16/16 reference and -O gate tests
+PASS D25 scrub_text masks POSIX, /home, ~/Developer, Windows paths and emails
+PASS D25 source scanner flags private path and personal email
+PASS D25 source scanner allows placeholder email
+PASS R11 CSV editorial note preserves '?' and '#'
+PASS CSV formula rejected ('=SUM(A1)')
+PASS CSV formula rejected ('  =1+1')
+PASS CSV formula rejected ('\t+cmd')
+PASS CSV formula rejected (' -2+3')
+PASS CSV formula rejected ('\r\n@evil')
+PASS Duplicate CSV identity key rejected
+PASS D25 legacy URL /home/ preserved without false positive
+PASS D25 scripts/review.py regex literal intact
+PASS 12/12 review privacy & CSV tests
+PASS protected segments, noncanonical slugs and unmodelled dependencies
+BLOCKED: no routes or files approved. Private dist must stay local.
+3:04PM INF no leaks found
+found 0 vulnerabilities
+PASS Host, Origin, CSRF, Fetch Metadata, traversal
+PASS fixture roundtrip, rejection, conflict, interrupted commit, restore, symlink
+PASS private copy roundtrip, rejection, conflict, interrupted commit, restore, symlink
+PASS typed errors, IDs and media paths
+PASS two processes, one commit
+PASS disk faults, rebase choices, stable IDs, mapping, generation, export and restore
+PASS 60 snapshots, bytes 18162
+PASS damaged history blocked
+PASS collision, busy shutdown, timeout, PID exit, previous preview, rapid replacement, folder and port cleanup
+PASS 4 interruption points, receipt, retry, no replacement, 6 stale or malformed choices
+PASS lost HTTP reply, two tabs, explicit comparison and adoption, reload, explicit theme
+PASS journal, 422, focus, axe, UTF-8 limit, preview, restore
+PASS studio 39 records, readonly
+PASS 54 theme, focus, study visibility
+PASS Chromium 51-route smoke (51/51)
+PASS extended widths (390, 1024, 1920)
+PASS 200% zoom check
+PASS lab performance baseline (12 routes)
+PASS video seek chromium: {'ok': True, 'duration': 4.671, 'currentTime': 1.5, 'target': 1.5} (206 responses=10)
+PASS video seek firefox: {'ok': True, 'duration': 4.671, 'currentTime': 1.5, 'target': 1.5} (206 responses=1)
+PASS video seek webkit: {'ok': True, 'duration': 4.671, 'currentTime': 1.5, 'target': 1.5} (206 responses=0)
+BROWSER MATRIX: 234/234 PASS · FEATURE CHECKS: 65/65 PASS
+PASS 36 keyboard checks
+PASS 36 keyboard checks
+PASS 30 edge checks including gallery return
+Ran 13 tests in 0.009s
+OK
+PASS 9 governance mutations
+Byte-identical 661
+1008 / 1008
+63 []
+PASS 15 26 86
+PASS 20 lab profiles, 120 measurements
+PASS 9 additional evidence mutations under -O
+Kontrollprofil graph07 frisch auf 0.9.0
+PASS multi-route closure
+PASS 18 blocked mutations ['extra', 'missing', 'hash', 'usage', 'font', 'video', 'empty', 'contradiction', 'link', 'index.html', 'main.css', 'main.js', 'sitemap.xml', 'mark.svg', 'routes.json', 'robots.txt', 'base.js', 'studie/index.html']
+PASS two isolated pages, dynamic import, font and route data
+PASS owner draft, filter, HOLD chromium
+PASS owner draft, filter, HOLD firefox
+PASS owner draft, filter, HOLD webkit
+PASS pre-render selection + 13 rejection cases
+PASS archive 7
+PASS 8 rejected archive mutations

@@ -1,0 +1,127 @@
+{
+  "scope": "11 uploaded files; not whole website",
+  "method": "BeautifulSoup html.parser element counts; regex on raw CSS text; XML parser; JSON parser; node --check",
+  "files": 11,
+  "total_bytes": 330069,
+  "html_elements": {
+    "a": 295,
+    "div": 353,
+    "h1": 1,
+    "h2": 59,
+    "img": 57,
+    "script": 13,
+    "section": 6
+  },
+  "distinct_img_src": 32,
+  "missing_native_anchor_targets": [
+    "#aboutme",
+    "#design",
+    "#fotografie",
+    "#kontakt",
+    "#n05a-type",
+    "#projekte"
+  ],
+  "css_characters": 88695,
+  "media_queries": [
+    "@media only screen and (min-width: 1921px)",
+    "@media only screen and (max-width: 1800px)",
+    "@media only screen and (max-width: 1499px)",
+    "@media only screen and (max-width: 1459px)",
+    "@media only screen and (min-width: 1250px)",
+    "@media only screen and (max-width: 1250px)",
+    "@media only screen and (min-width: 1200px)",
+    "@media only screen and (max-width: 1200px)",
+    "@media only screen and (max-width: 1024px)",
+    "@media only screen and (max-width: 824px)",
+    "@media only screen and (max-width: 767px)",
+    "@media only screen and (max-width: 525px)",
+    "@media only screen and (max-width: 400px)"
+  ],
+  "absolute_position_occurrences": 103,
+  "important_occurrences": 31,
+  "vh_occurrences": 636,
+  "vw_occurrences": 252,
+  "sitemap_urls": 33,
+  "manifest_screenshots": 9,
+  "manifest_shortcuts": 6,
+  "script_tags": [
+    {
+      "src": "sw.js",
+      "async": false,
+      "defer": false,
+      "inline_chars": 0
+    },
+    {
+      "src": null,
+      "async": false,
+      "defer": false,
+      "inline_chars": 125
+    },
+    {
+      "src": null,
+      "async": false,
+      "defer": false,
+      "inline_chars": 118
+    },
+    {
+      "src": "js/jquery-3.6.0.js",
+      "async": false,
+      "defer": false,
+      "inline_chars": 0
+    },
+    {
+      "src": "js/fullpage.js",
+      "async": true,
+      "defer": false,
+      "inline_chars": 0
+    },
+    {
+      "src": "js/f-ly.js",
+      "async": true,
+      "defer": false,
+      "inline_chars": 0
+    },
+    {
+      "src": null,
+      "async": false,
+      "defer": false,
+      "inline_chars": 418
+    },
+    {
+      "src": null,
+      "async": false,
+      "defer": false,
+      "inline_chars": 259
+    },
+    {
+      "src": null,
+      "async": false,
+      "defer": false,
+      "inline_chars": 632
+    },
+    {
+      "src": null,
+      "async": false,
+      "defer": false,
+      "inline_chars": 944
+    },
+    {
+      "src": null,
+      "async": false,
+      "defer": false,
+      "inline_chars": 1483
+    },
+    {
+      "src": null,
+      "async": false,
+      "defer": false,
+      "inline_chars": 554
+    },
+    {
+      "src": null,
+      "async": false,
+      "defer": false,
+      "inline_chars": 1344
+    }
+  ]
+}

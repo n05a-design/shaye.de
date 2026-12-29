@@ -1,0 +1,1 @@
+export const projection = {"distribution": true, "origin": "https://portfolio.invalid", "legal": {"imprint": "Synthetisches Testimpressum", "privacy": "Synthetischer Datenschutzhinweis"}, "files": []};

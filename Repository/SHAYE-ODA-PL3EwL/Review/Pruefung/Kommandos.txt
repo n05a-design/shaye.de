@@ -1,0 +1,77 @@
+npm run check 0
+npm run build 0
+npm test 0
+npm run check 0
+npm run build 0
+npm test 0
+npm run check 0
+npm run build 0
+npm test 0
+npm run check 0
+npm run build 0
+npm test 0
+node tests/test_schema.mjs 1
+node tests/probe_public_policy.mjs 1
+node tests/test_release_policy.mjs 1
+W4 node tests/test_schema.mjs 0
+W4 node tests/probe_public_policy.mjs 0
+W4 node tests/test_release_policy.mjs 0
+W4 npm run release 2
+W4 npm run nojs 0
+W4 python -B tests/website_wx.py 0
+W4 python -B variants/check.py E 0
+W4 python -B tests/focus07.py 0
+W4 python $ODA/shots.py after 0
+W4 python -B variants/check.py 1
+W4 python -B variants/plates.py 0
+W4 python -B variants/focus.py 0
+W4 python -B tests/quality08.py 0
+W4 python $ODA/header.py 0
+W4 python -B variants/conformity.py 1
+W4 python -B tests/website_focus.py 0
+W4 python $ODA/film.py film 0
+W4 python $ODA/owner_browser.py interactions 0
+W4 python $ODA/probe.py W4-browser chromium firefox webkit 0
+W4 python -B variants/check.py 0
+W4 npm run browser 1
+final npm run check 0
+final npm run build:fixture 0
+final python -B tests/owner_distribution.py 0
+final node tests/test_schema.mjs 0
+final node tests/test_release_policy.mjs 0
+final node tests/probe_public_policy.mjs 0
+final python -B tests/negative09.py 1
+final python -B tests/synthetic10.py 1
+W4 python -B variants/conformity.py 1
+final python -B scripts/repeat_build.py 0
+final npm test 0
+final python -B variants/build.py 0
+final python -B variants/build.py --verify 0
+final python -B variants/test_owner.py 0
+final npm run design 0
+W4 python -B variants/qualify.py 1
+final python -B tests/owner_distribution.py 0
+W4 npm run visual 0
+final npm run probes 0
+W4 python -B tests/studies.py 0
+oda python $ODA/film.py film-final 0
+oda python -B variants/conformity.py 0
+oda python -B variants/focus.py 0
+oda python -B variants/qualify.py 1
+oda python $ODA/shots.py final-shots 0
+oda python $ODA/header.py 0
+oda python -B variants/check.py E 0
+oda npm run design 0
+oda python -B variants/check.py 0
+oda python -B $ODA/verify_http.py 0
+oda npm run check 0
+oda npm test 0
+oda python -B tests/owner_distribution.py 0
+oda python -B variants/build.py --verify 0
+oda python $ODA/owner_browser.py final-interaction 1
+oda npm run browser 0
+oda npm run nojs 0
+oda python -B tests/website_wx.py 0
+oda python -B variants/qualify.py 0
+oda owner_browser retry 1
+oda owner_browser confirmed 0

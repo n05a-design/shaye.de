@@ -1,0 +1,182 @@
+[
+  {
+    "route": "/",
+    "scope": "local_lab_cold_cache",
+    "requests": 11,
+    "totalBytes": 284276,
+    "mediaBytes": 242666,
+    "fontCount": 4,
+    "fontBytes": 148956,
+    "largestResource": {
+      "name": "/media/f-0a37f7b438c7484c5d35.woff2",
+      "bytes": 97608
+    },
+    "labLcpMs": 100,
+    "labCls": 0.0005
+  },
+  {
+    "route": "/work/",
+    "scope": "local_lab_cold_cache",
+    "requests": 14,
+    "totalBytes": 481048,
+    "mediaBytes": 439842,
+    "fontCount": 1,
+    "fontBytes": 97608,
+    "largestResource": {
+      "name": "/media/m-a1f1f6c94889769d9bd5-1000.webp",
+      "bytes": 103890
+    },
+    "labLcpMs": 76,
+    "labCls": 0.0314
+  },
+  {
+    "route": "/oase/",
+    "scope": "local_lab_cold_cache",
+    "requests": 8,
+    "totalBytes": 284815,
+    "mediaBytes": 240394,
+    "fontCount": 1,
+    "fontBytes": 97608,
+    "largestResource": {
+      "name": "/media/f-0a37f7b438c7484c5d35.woff2",
+      "bytes": 97608
+    },
+    "labLcpMs": 100,
+    "labCls": 0.0159
+  },
+  {
+    "route": "/frontend-magazin/",
+    "scope": "local_lab_cold_cache",
+    "requests": 8,
+    "totalBytes": 285108,
+    "mediaBytes": 241522,
+    "fontCount": 1,
+    "fontBytes": 97608,
+    "largestResource": {
+      "name": "/media/f-0a37f7b438c7484c5d35.woff2",
+      "bytes": 97608
+    },
+    "labLcpMs": 64,
+    "labCls": 0.0021
+  },
+  {
+    "route": "/state-of-the-x/",
+    "scope": "local_lab_cold_cache",
+    "requests": 10,
+    "totalBytes": 314078,
+    "mediaBytes": 267740,
+    "fontCount": 1,
+    "fontBytes": 97608,
+    "largestResource": {
+      "name": "/media/f-0a37f7b438c7484c5d35.woff2",
+      "bytes": 97608
+    },
+    "labLcpMs": 64,
+    "labCls": 0.0265
+  },
+  {
+    "route": "/shaye-design/",
+    "scope": "local_lab_cold_cache",
+    "requests": 10,
+    "totalBytes": 196101,
+    "mediaBytes": 148452,
+    "fontCount": 1,
+    "fontBytes": 97608,
+    "largestResource": {
+      "name": "/media/f-0a37f7b438c7484c5d35.woff2",
+      "bytes": 97608
+    },
+    "labLcpMs": 44,
+    "labCls": 0.021
+  },
+  {
+    "route": "/architektur/",
+    "scope": "local_lab_cold_cache",
+    "requests": 15,
+    "totalBytes": 957629,
+    "mediaBytes": 913856,
+    "fontCount": 1,
+    "fontBytes": 97608,
+    "largestResource": {
+      "name": "/media/m-1467e158e0812d4d0629-800.webp",
+      "bytes": 120418
+    },
+    "labLcpMs": 48,
+    "labCls": 0.0057
+  },
+  {
+    "route": "/rift/",
+    "scope": "local_lab_cold_cache",
+    "requests": 8,
+    "totalBytes": 603971,
+    "mediaBytes": 546692,
+    "fontCount": 2,
+    "fontBytes": 125296,
+    "largestResource": {
+      "name": "/media/m-f5f7d35b68b39866ce12-1000.webp",
+      "bytes": 213618
+    },
+    "labLcpMs": 92,
+    "labCls": 0.0565
+  },
+  {
+    "route": "/suche/",
+    "scope": "local_lab_cold_cache",
+    "requests": 4,
+    "totalBytes": 151057,
+    "mediaBytes": 97608,
+    "fontCount": 1,
+    "fontBytes": 97608,
+    "largestResource": {
+      "name": "/media/f-0a37f7b438c7484c5d35.woff2",
+      "bytes": 97608
+    },
+    "labLcpMs": 52,
+    "labCls": 0.0766
+  },
+  {
+    "route": "/blog/farbenlehre/",
+    "scope": "local_lab_cold_cache",
+    "requests": 12,
+    "totalBytes": 313274,
+    "mediaBytes": 268586,
+    "fontCount": 1,
+    "fontBytes": 97608,
+    "largestResource": {
+      "name": "/media/f-0a37f7b438c7484c5d35.woff2",
+      "bytes": 97608
+    },
+    "labLcpMs": 84,
+    "labCls": 0.0225
+  },
+  {
+    "route": "/projects/glide-to-do/",
+    "scope": "local_lab_cold_cache",
+    "requests": 5,
+    "totalBytes": 212720,
+    "mediaBytes": 176048,
+    "fontCount": 1,
+    "fontBytes": 97608,
+    "largestResource": {
+      "name": "/media/f-0a37f7b438c7484c5d35.woff2",
+      "bytes": 97608
+    },
+    "labLcpMs": 56,
+    "labCls": 0.0225
+  },
+  {
+    "route": "/digitale-skulptur/",
+    "scope": "local_lab_cold_cache",
+    "requests": 12,
+    "totalBytes": 390585,
+    "mediaBytes": 347350,
+    "fontCount": 1,
+    "fontBytes": 97608,
+    "largestResource": {
+      "name": "/media/m-a1f1f6c94889769d9bd5-1000.webp",
+      "bytes": 103890
+    },
+    "labLcpMs": 124,
+    "labCls": 0.0079
+  }
+]

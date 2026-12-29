@@ -1,0 +1,20 @@
+{
+  "policy": "Do not traverse or modify protected applications; resolve actual paths before any work. Protect other independent applications until classified.",
+  "directory_names": [
+    "listing-tool",
+    "listing-desk",
+    "job-profil",
+    "musik-scanner",
+    "music-deals-scanner",
+    "wordpress",
+    "dev",
+    "mail",
+    "ssl"
+  ],
+  "confirmed_excluded_tools": [
+    "Listing Desk",
+    "Job-Profil",
+    "Musik-Scanner"
+  ],
+  "other_names_are_provisional": true
+}

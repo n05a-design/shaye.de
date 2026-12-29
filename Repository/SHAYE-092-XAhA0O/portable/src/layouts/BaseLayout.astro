@@ -1,0 +1,63 @@
+---
+import { buildRouteFontCSS, distributionOrigin, db, site, type Entry } from "../catalog";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import "../styles/system.css";
+import "../styles/identity.css";
+import "../styles/direction.css";
+
+interface Props {
+  distribution?: boolean;
+  slug: string;
+  title: string;
+  summary: string;
+  item?: Entry;
+}
+
+const { slug, title, summary, item } = Astro.props;
+const distribution = Astro.props.distribution === true;
+const canonical = (distribution ? distributionOrigin : "https://preview.invalid") + (slug ? `/${slug}/` : "/");
+const fontCSS = buildRouteFontCSS({
+  slug,
+  item,
+  variants: db.variants,
+  defaultDisplayFontId: site.defaultDisplayFont.id,
+  labMotionFontId: site.labMotionFont.id,
+  familyConfig: site.familyConfig,
+});
+---
+
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{slug || distribution ? `${title} — SHAYE` : "SHAYE — Tim von Trostorff"}</title>
+    <meta name="description" content={summary || title} />
+    {!distribution && <meta name="robots" content="noindex,nofollow" />}
+    <meta property="og:title" content={title || "SHAYE"} />
+    <meta property="og:type" content="website" />
+    <meta property="og:description" content={summary || title} />
+    <meta property="og:url" content={canonical} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="data:," />
+    <style is:inline set:html={fontCSS}></style>
+    <script is:inline>
+      try {
+        const t = localStorage.getItem("shaye-theme");
+        if (t === "light" || t === "dark") {
+          document.documentElement.dataset.theme = t;
+        }
+      } catch {}
+    </script>
+  </head>
+  <body data-page={item?.kind || slug || "home"}>
+    <a class="skip" href="#main">Zum Inhalt</a>
+    <Header slug={slug} kind={item?.kind} />
+    <main id="main">
+      <slot />
+    </main>
+    <Footer distribution={distribution} />
+    <script src="../client.ts"></script>
+  </body>
+</html>

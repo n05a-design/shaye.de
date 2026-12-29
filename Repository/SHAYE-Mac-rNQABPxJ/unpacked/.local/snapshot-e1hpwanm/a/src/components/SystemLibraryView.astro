@@ -1,0 +1,114 @@
+---
+import { entry, group, link, site, software } from "../catalog";
+import Card from "./Card.astro";
+import Case from "./Case.astro";
+import Foundry from "./Foundry.astro";
+import Gallery from "./Gallery.astro";
+
+const demoCase = entry(site.systemDemo.caseId);
+const demoSeries = entry(site.systemDemo.seriesId);
+const demoFamily = entry(site.systemDemo.familyId);
+const curated = site.curatedCases.map(entry);
+const tokens = [
+  ["paper", "Hintergrund (Dark #121212 / Light #e0e0e0)"],
+  ["surface", "Fläche (Dark #323237 / Light #f9f9f9)"],
+  ["ink", "Text (Dark #e0e0e0 / Light #2c2c2e)"],
+  ["accent", "Akzent (Dark #fedb43 / Light #2c2c2e)"],
+  ["steel", "Sekundär (Dark #4e7b96 / Light #407db3)"],
+  ["green", "Markierung (#8ac070)"],
+] as const;
+---
+
+<section>
+  <h2>Home · drei Einstiege</h2>
+  <nav aria-label="Startseiten vergleichen">
+    <a href="/#home-a">A · Selected Work First</a>
+    <a href="/#home-b">B · Typographic Manifesto</a>
+    <a href="/#home-c">C · Photographic Signature</a>
+  </nav>
+</section>
+<section>
+  <h2>Gemeinsame Rollen · D115</h2>
+  <p>Fläche, Text und Fokus folgen dem aktiven Theme. Der Schrifteinschub nutzt den historischen Signalton.</p>
+  <a class="action" href="/work/">Arbeiten →</a>
+  <p><a href="/#home-b">Typografische Studie →</a> · <a href="/#home-c">Fotografischer Einstieg →</a></p>
+</section>
+<section>
+  <h2>Hero-Studien (Entscheidungsvorlage)</h2>
+  <p>
+    Fläche (cover), Doppelseite (split) und Plakat (poster) mit identischem Ausgangsmaterial ({demoCase.title}).
+  </p>
+</section>
+{(["cover", "split", "poster"] as const).map((demo) => (
+  <Case item={demoCase} demo={demo} />
+))}
+
+<section>
+  <h2>Farb-Tokens</h2>
+  <div class="token-grid">
+    {tokens.map(([name, desc]) => (
+      <div class="token-card">
+        <i style={`background:var(--${name})`}></i>
+        <strong>{name}</strong>
+        <small>{desc}</small>
+      </div>
+    ))}
+  </div>
+</section>
+
+<section>
+  <h2>Bedienelemente &amp; Zustände</h2>
+  <div class="row">
+    <button type="button">Standard</button>
+    <button type="button" aria-pressed="true">Aktiv</button>
+    <button type="button" disabled>Gesperrt</button>
+    <a href="/fotografie/">Filter testen →</a>
+    <a href="/suche/">Suchfilter →</a>
+  </div>
+</section>
+
+<section>
+  <h2>Projektkarten</h2>
+  <div class="grid">
+    {curated.slice(0, 3).map((x, i) => (
+      <Card item={x} large={i === 0} />
+    ))}
+  </div>
+</section>
+
+<section>
+  <h2>Schriftfamilien</h2>
+  {group("family").map((x) => (
+    <a class="line" href={link(x.slug)}>
+      <span style={`font-family:${site.familyConfig[x.id].primaryVariant}`}>{x.title}</span>
+      <b aria-hidden="true">→</b>
+    </a>
+  ))}
+</section>
+
+<Foundry item={demoFamily} embedded />
+
+<section>
+  <h2>Medienraster und Dialog</h2>
+  <Gallery item={demoSeries} />
+</section>
+
+<section>
+  <h2>Layouts und Interaktionen</h2>
+  <div class="row">
+    {[
+      ...group("case"),
+      ...group("family"),
+      ...group("series"),
+      ...group("post").slice(0, 1),
+    ].map((x) => (
+      <a href={link(x.slug)}>{x.title}</a>
+    ))}
+    {software[0] && <a href={link("projects/" + software[0].id)}>Software</a>}
+    <a href="/suche/">Suche</a>
+    {group("experiment").some((x) => x.id === "variable-font") && (
+      <a href="/lab/variable-font/">Schriftbewegung</a>
+    )}
+    <a href="/lab/">Lab</a>
+  </div>
+</section>

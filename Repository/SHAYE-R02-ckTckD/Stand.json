@@ -1,0 +1,17 @@
+{
+  "base": "915eedf5a5dbf510efc63e8745d68c766b0dcd638b5c7b7603d14a04ea50e013",
+  "tested": "57cf5754a09518ceb7b3dc206140ff64e26669a8b9f837793471c4ca1ecac549",
+  "head": "d9430314edfb2a78be445d232856a805d5705a7d211a762cc95fa56662a582a6",
+  "branch": "development",
+  "generation_sha256": "bda099c546857ba5e7fa2e4ea2f9a4d5cfe82dbd7eaba5eddd33ad2f1f9364ad",
+  "fixture_pin_sha256": "8b21db2be4247bebc565b347bbfc6eac98346d8488bbddc8b05857e2eff10e7b",
+  "private_base_sha256": "b1d83af521100a749c7d997bf5436d39ef35e8fc1cf838581885d8d36d334ab3",
+  "review_input_sha256": "88a8e211e33f5d1b36d6bcc691337252a83a8b19407866ba5de88fcfa15b9f5c",
+  "previous_sha256": "9a621e407291af430616d1fb64f0f2fe28fd7b754342c2c266038a1056874702",
+  "commits": [
+    "d9430314edfb2a78be445d232856a805d5705a7d211a762cc95fa56662a582a6 docs(gestaltung): Dokumentiere E-Projektion und offene Abnahmegrenzen",
+    "57cf5754a09518ceb7b3dc206140ff64e26669a8b9f837793471c4ca1ecac549 feat(distribution): Binde statische E-Komposition und Slider an den Testvertrag",
+    "c9e6058d437f5a13e1848f4fa700a056181ddd5c0e3cdaf82fb5f7bc1740051e fix(qa): Binde den historischen Transporttest an die aktuelle Fixture-Ausgabe",
+    "e483ce09f2f899ff1908ce44ad50e44f18d34c294b83141a8f38405b3c1c9ca4 fix(galerie): Erhalte Modul- und Tafelsprünge bei überlappenden Bildern"
+  ]
+}

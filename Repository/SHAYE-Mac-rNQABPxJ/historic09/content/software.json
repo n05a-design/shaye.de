@@ -1,0 +1,24 @@
+{
+  "glide-to-do": [
+    "Desktop-Planer",
+    "Aufgaben mit Seiten und Pinnwänden verbinden",
+    "Arbeit im Tagesraster planen",
+    "Lokale Inhalte sichern und wiederherstellen"
+  ],
+  "steps": [
+    "Musiktheorie-Kern und Desktop-Prototyp",
+    "Akkordfolgen und Rhythmus entwerfen",
+    "Akkorde im harmonischen Kontext untersuchen",
+    "MIDI exportieren"
+  ],
+  "chess-and-chains": [
+    "Desktop-Prototyp",
+    "Zu zweit mit optionaler Uhr spielen",
+    "Partien in SQLite verwalten",
+    "Stellungen studieren und Aufgaben lösen"
+  ],
+  "keyless": [
+    "Projektbeschreibung vorhanden",
+    "Persönliches Nachschlagewerk für Tastaturkürzel. Weitere Funktionen sind in der Projektbeschreibung noch nicht belegt."
+  ]
+}

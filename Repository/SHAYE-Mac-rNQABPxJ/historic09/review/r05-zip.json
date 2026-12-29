@@ -1,0 +1,72 @@
+[
+  {
+    "test": "S01 system theme label updates",
+    "expected_met": false,
+    "detail": "background=rgb(224, 224, 224), label=Hell"
+  },
+  {
+    "test": "S02 first click after system theme changes appearance",
+    "expected_met": false,
+    "detail": "rgb(224, 224, 224)"
+  },
+  {
+    "test": "S03 transient preview busy does not lock save",
+    "expected_met": false,
+    "detail": "Versionskonflikt"
+  },
+  {
+    "test": "S04 transient preview busy remains retryable",
+    "expected_met": false,
+    "detail": "Versionskonflikt"
+  },
+  {
+    "test": "S05 discard permits editing and saving after busy",
+    "expected_met": false,
+    "detail": "Versionskonflikt"
+  },
+  {
+    "test": "S06 validation identifies invalid input semantically",
+    "expected_met": false,
+    "detail": "aria-invalid=None, aria-describedby=None"
+  },
+  {
+    "test": "S07 undo restores field",
+    "expected_met": true,
+    "detail": "Fixture Kontext."
+  },
+  {
+    "test": "S08 redo restores field",
+    "expected_met": true,
+    "detail": "Undo-Test"
+  },
+  {
+    "test": "S09 committed save acknowledgement survives cleanup failure",
+    "expected_met": false,
+    "detail": "reportedError=true, persistedRevision=1, text=saved"
+  },
+  {
+    "test": "S10 save response corresponds to own committed revision",
+    "expected_met": false,
+    "detail": "returnedRevision=2, returnedText=other, latestRevision=2"
+  },
+  {
+    "test": "S11 stale revision cannot overwrite latest",
+    "expected_met": true,
+    "detail": "status409=true, latest=1"
+  },
+  {
+    "test": "S12 failure before commit preserves previous state",
+    "expected_met": true,
+    "detail": "error=true, revision=0"
+  },
+  {
+    "test": "S13 parallel preview build rejected",
+    "expected_met": true,
+    "detail": "409=true"
+  },
+  {
+    "test": "S14 stop during build cancels pending preview",
+    "expected_met": false,
+    "detail": "buildCompletedAfterStop=true, previewFolders=1"
+  }
+]

@@ -1,0 +1,76 @@
+id,priority,codex_status_v090,audit_scope_r10,evidence_r10,remaining_limit
+R01,P1,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Keine
+R02,P1,PASS,SCOPED_RETEST,"Import 13/13, kein Originalreimport",Reimport-Vergleich aus 0.4.0
+R03,P1,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Keine
+R04,P1,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Keine
+R05,P1,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Keine
+R06,P1,PASS,SCOPED_RETEST,Preview 13/13,WebKit lädt lokales 3-MB-WebM mit HTTP 200 und seekt sauber auf 1.5 s (0 Range-206 in WebKit)
+R07,P1,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Keine Geräte- oder Screenreaderabnahme
+R08,P1,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Keine
+R09,P1,PARTIAL,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Synthetischer Vertrag bestanden. Öffentliche Astro-Ausgabe und echte Rechte offen
+R10,P2,PARTIAL,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Produktive 301/410-Entscheidungen warten auf Eigentümerfreigabe
+R11,P2,PASS,SCOPED_RETEST,Privacy 12/12," redaktionelle CSV-Notizen bleiben vollständig erhalten, Kollisions- und Formel-Schutz"
+R12,P2,PARTIAL,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Finale persönliche Design-/Hero-Auswahl steht aus
+R13,P2,DEFERRED,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,"Bestätigte Projektrollen, Teamanteile und Ergebnisse fehlen (Eigentümer)"
+R14,P2,DEFERRED,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Originale Tafeln 8–12 und Infografik-Transkriptionen offen (Eigentümer)
+R15,P2,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Keine
+R16,P2,PARTIAL,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,"Lokale Lab-Messung, keine echten Field-Daten (INP/CWV)"
+R17,P2,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Stichproben visuell beurteilt
+R18,P2,DEFERRED,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression, cv/portfolio null
+D19,P1,PASS,SCOPED_RETEST,Import 13/13 synthetisch, 20-Hex-Kollisionsprüfung
+D20,P1,PASS,SCOPED_RETEST,Import 13/13 synthetisch; reale Rechte offen, Rangfolge restricted > unknown > cleared
+D21,P2,PASS,SCOPED_RETEST,Import 13/13 synthetisch,Keine
+D22,P1,PASS,SCOPED_RETEST,Asset-Guard 14/14,Keine
+D23,P1,PASS,SCOPED_RETEST,Referenzen 16/16,Dynamisch per JS berechnete URLs außerhalb statischer Analyse
+D24,P1,PASS,SCOPED_RETEST,Python -O in mehreren Suiten,Kein separater -O-Lauf aller Suites
+D25,P1,PASS,SCOPED_RETEST,Privacy 12/12, gezielte Pfad-/E-Mail-/CSV-Maskierung
+D26,P1,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression, validierte Präferenz
+D27,P2,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression, pushState/replaceState + popstate
+D28,P1,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Keine
+D29,P1,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Keine
+D30,P1,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Keine
+D31,P2,PASS,SCOPED_RETEST,Import 13/13 synthetisch, Integritätsprüfung bei Hit
+D32,P1,PARTIAL,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Synthetischer Vertrag bestanden. Öffentliche Astro-Ausgabe und echte Rechte offen
+D33,P2,PARTIAL,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Persönliche Designfreigabe und Field-Performance offen
+D34,P2,PARTIAL,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Produktive Weiterleitungsfreigabe durch Eigentümer offen
+E35,P1,PASS,SCOPED_RETEST,Asset-Guard/Release-Policy synthetisch,Nur simuliert
+E36,P1,PARTIAL,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Synthetischer Vertrag bestanden. Öffentliche Astro-Ausgabe und echte Rechte offen
+E37,P1,PASS,SCOPED_RETEST,Release-Policy 9/9 synthetisch,Keine Rechtsfreigabe
+E38,P1,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,WebKit macOS mit Option + Tab
+E39,P2,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Zoom simuliert
+E40,P2,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Fokuspunkt gestalterisch offen
+E41,P2,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Keine flächendeckende menschliche Abnahme
+E42,P2,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Offline-Cache nicht vorausgesetzt
+E43,P2,PARTIAL,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Persönliche Auswahl offen
+G44,P1_RELEASE,PASS,SCOPED_RETEST,Release-Policy 9/9 synthetisch,Nur Simulation. Produktionsgraph fehlt
+G45,P2,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,"Textvergrößerung simuliert, keine Geräteabnahme"
+G46,P2,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Studienleiste bleibt privat
+G47,P2,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Historische Nachweise erhalten
+G48,FEATURE,PASS,SCOPED_RETEST,"Design 13/13, Governance 9/9, Quellen und Spiegel",Pilot ohne Glide-Laufzeit
+G49,FEATURE,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,"Vier Editoren, weitere Inhalte lesend"
+G50,P2_OWNER,DEFERRED,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Persönliche Auswahl offen
+S51,P1,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Keine Stromausfallgarantie
+S52,P1,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Konfliktübernahme bleibt ungespeichert
+S53,P1,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Harter Elternabbruch außerhalb des Vertrags
+S54,P2,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Explizite Wahl gilt im Dokument
+S55,P2,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Keine echte Screenreader-Abnahme
+S56,P1,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,CLI und passende Altbasis erforderlich
+S57,P2,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Keine automatische Löschung oder Langzeitmessung
+S58,P2,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,"Textvergrößerung simuliert, keine Geräteabnahme"
+H59,P2,PASS,SCOPED_RETEST,Merge 10/10,Nur fachlich passende Schlüssel
+H60,P2,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,"Lokales Dateisystem, keine Stromausfallgarantie"
+H61,P2,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Keine Felddaten oder INP-Abnahme
+I62,P1,PASS,SCOPED_RETEST,Evidenz 8+9 Negativfälle; Replay Portabilität separat,Keine signierte Ausführungsbestätigung
+I63,P1,PARTIAL,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Nur synthetisch
+I64,P1,PASS,SCOPED_RETEST,Rollout09 erneute lokale Simulation,Reales Hosting UNKNOWN
+I65,P2,PASS,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,Feld offen
+I66,P2,PASS,DOCUMENT_REVIEW_ONLY,Versionsquelle dokumentiert; nicht live geprüft,Version aus package.json
+I67,P2,PASS,SCOPED_RETEST,URL 11/11 und historische R09 Proben,Keine Aktivierung
+I68,P2,PARTIAL,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,"Safari BLOCKED, Windows und Remote NOT_RUN"
+J69,P1,PASS,PORTABILITY_GAP_HISTORICAL_REPLAY_PASS,Original-Releaseprüfung plattformabhängig FAIL; historisches Replay und 11 Negativfälle PASS; R10-A,REPRODUCED
+J70,P1,PASS,SCOPED_RETEST,URL 11/11 und R09 Negativfälle im historischen Replay; keine Aktivierung,REPRODUCED
+J71,P1,PASS,SCOPED_RETEST,"Lokaler A/B/A Rollout, 8 Fehlerfälle, 100 parallele Einzelantworten",QUALIFICATION_GAP
+J72,P1,BLOCKED,BLOCKED_CONFIRMED_SYNTHETIC_PROBE,BLOCKED bestätigt; Auswahl 13 Negativfälle; 4 Indexrouten fehlen Titel; keine echte Renderintegration,EXISTING_BLOCKER
+J73,P2,PARTIAL,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,QUALITY
+J74,P1,PARTIAL,DOCUMENT_REVIEW_ONLY,Übernommene Befund-/Protokollsicht; keine vollständige Einzelregression,EXTERNAL_DEPENDENCY
+J75,P1,PARTIAL,SCOPED_RETEST,"106 Fixture-Einträge: Filter/Blob DRAFT/HOLD; 60-Treffer-Limit, keine Einzelentscheidungen; privates Register nicht enthalten",OWNER_GATE

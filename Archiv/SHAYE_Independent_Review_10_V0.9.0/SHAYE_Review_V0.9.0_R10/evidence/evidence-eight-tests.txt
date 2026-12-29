@@ -1,0 +1,58 @@
+[
+  {
+    "case": "visual_duplicate",
+    "original_exit": 1,
+    "candidate_rejected": true,
+    "canonical_exit": 1,
+    "detail": "visual: missing, duplicate or unknown cases"
+  },
+  {
+    "case": "browser_contradiction",
+    "original_exit": 1,
+    "candidate_rejected": true,
+    "canonical_exit": 1,
+    "detail": "browser: overflow"
+  },
+  {
+    "case": "budget_exceeded",
+    "original_exit": 1,
+    "candidate_rejected": true,
+    "canonical_exit": 1,
+    "detail": "median mismatch: ('mobile', '/architektur/', 'cold')"
+  },
+  {
+    "case": "studio_invalid",
+    "original_exit": 1,
+    "candidate_rejected": true,
+    "canonical_exit": 1,
+    "detail": "studio geometry"
+  },
+  {
+    "case": "graph_duplicate",
+    "original_exit": 1,
+    "candidate_rejected": true,
+    "canonical_exit": 1,
+    "detail": "graph contract or cases"
+  },
+  {
+    "case": "focus_hidden",
+    "original_exit": 1,
+    "candidate_rejected": true,
+    "canonical_exit": 1,
+    "detail": "focus07: focus geometry"
+  },
+  {
+    "case": "smoke_http500",
+    "original_exit": 1,
+    "candidate_rejected": true,
+    "canonical_exit": 1,
+    "detail": "smoke: HTTP status"
+  },
+  {
+    "case": "private_http200",
+    "original_exit": 1,
+    "candidate_rejected": true,
+    "canonical_exit": 1,
+    "detail": "private exclusions"
+  }
+]

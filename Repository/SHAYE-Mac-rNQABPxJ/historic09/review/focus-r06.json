@@ -1,0 +1,872 @@
+{
+  "scope": "fixture",
+  "expected": 36,
+  "executed": 36,
+  "chromium": "161.0.8219.4",
+  "rows": [
+    {
+      "mode": "compact",
+      "theme": "light",
+      "target": "Website",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 6,
+        "clear": true,
+        "gaps": [
+          1002,
+          197,
+          10,
+          294
+        ],
+        "viewport": [
+          1280,
+          360
+        ],
+        "dpr": 1,
+        "root": "16px",
+        "theme": "rgb(224, 224, 224)"
+      }
+    },
+    {
+      "mode": "compact",
+      "theme": "light",
+      "target": "Sidebar",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 5,
+        "clear": true,
+        "gaps": [
+          46,
+          1031,
+          201,
+          38
+        ],
+        "viewport": [
+          1280,
+          360
+        ],
+        "dpr": 1,
+        "root": "16px",
+        "theme": "rgb(224, 224, 224)"
+      }
+    },
+    {
+      "mode": "compact",
+      "theme": "light",
+      "target": "Modulindex",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 5,
+        "clear": true,
+        "gaps": [
+          758,
+          396,
+          254,
+          51
+        ],
+        "viewport": [
+          1280,
+          360
+        ],
+        "dpr": 1,
+        "root": "16px",
+        "theme": "rgb(224, 224, 224)"
+      }
+    },
+    {
+      "mode": "compact",
+      "theme": "light",
+      "target": "Module",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 5,
+        "clear": true,
+        "gaps": [
+          307,
+          856,
+          216,
+          89
+        ],
+        "viewport": [
+          1280,
+          360
+        ],
+        "dpr": 1,
+        "root": "16px",
+        "theme": "rgb(224, 224, 224)"
+      }
+    },
+    {
+      "mode": "compact",
+      "theme": "light",
+      "target": "Journal",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 5,
+        "clear": true,
+        "gaps": [
+          540,
+          64,
+          153,
+          152
+        ],
+        "viewport": [
+          1280,
+          360
+        ],
+        "dpr": 1,
+        "root": "16px",
+        "theme": "rgb(224, 224, 224)"
+      }
+    },
+    {
+      "mode": "compact",
+      "theme": "light",
+      "target": "Dialog",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 5,
+        "clear": true,
+        "gaps": [
+          129,
+          203,
+          98,
+          10
+        ],
+        "viewport": [
+          1280,
+          360
+        ],
+        "dpr": 1,
+        "root": "16px",
+        "theme": "rgb(224, 224, 224)"
+      }
+    },
+    {
+      "mode": "compact",
+      "theme": "dark",
+      "target": "Website",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 6,
+        "clear": true,
+        "gaps": [
+          1002,
+          197,
+          10,
+          294
+        ],
+        "viewport": [
+          1280,
+          360
+        ],
+        "dpr": 1,
+        "root": "16px",
+        "theme": "rgb(18, 18, 18)"
+      }
+    },
+    {
+      "mode": "compact",
+      "theme": "dark",
+      "target": "Sidebar",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 5,
+        "clear": true,
+        "gaps": [
+          46,
+          1031,
+          201,
+          38
+        ],
+        "viewport": [
+          1280,
+          360
+        ],
+        "dpr": 1,
+        "root": "16px",
+        "theme": "rgb(18, 18, 18)"
+      }
+    },
+    {
+      "mode": "compact",
+      "theme": "dark",
+      "target": "Modulindex",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 5,
+        "clear": true,
+        "gaps": [
+          758,
+          396,
+          254,
+          51
+        ],
+        "viewport": [
+          1280,
+          360
+        ],
+        "dpr": 1,
+        "root": "16px",
+        "theme": "rgb(18, 18, 18)"
+      }
+    },
+    {
+      "mode": "compact",
+      "theme": "dark",
+      "target": "Module",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 5,
+        "clear": true,
+        "gaps": [
+          307,
+          856,
+          216,
+          89
+        ],
+        "viewport": [
+          1280,
+          360
+        ],
+        "dpr": 1,
+        "root": "16px",
+        "theme": "rgb(18, 18, 18)"
+      }
+    },
+    {
+      "mode": "compact",
+      "theme": "dark",
+      "target": "Journal",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 5,
+        "clear": true,
+        "gaps": [
+          540,
+          64,
+          153,
+          152
+        ],
+        "viewport": [
+          1280,
+          360
+        ],
+        "dpr": 1,
+        "root": "16px",
+        "theme": "rgb(18, 18, 18)"
+      }
+    },
+    {
+      "mode": "compact",
+      "theme": "dark",
+      "target": "Dialog",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 5,
+        "clear": true,
+        "gaps": [
+          129,
+          203,
+          98,
+          10
+        ],
+        "viewport": [
+          1280,
+          360
+        ],
+        "dpr": 1,
+        "root": "16px",
+        "theme": "rgb(18, 18, 18)"
+      }
+    },
+    {
+      "mode": "text200",
+      "theme": "light",
+      "target": "Website",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 6,
+        "clear": true,
+        "gaps": [
+          32,
+          383,
+          290,
+          13
+        ],
+        "viewport": [
+          768,
+          360
+        ],
+        "dpr": 1,
+        "root": "32px",
+        "theme": "rgb(224, 224, 224)"
+      }
+    },
+    {
+      "mode": "text200",
+      "theme": "light",
+      "target": "Sidebar",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 7,
+        "clear": true,
+        "gaps": [
+          25,
+          25,
+          217,
+          2
+        ],
+        "viewport": [
+          768,
+          360
+        ],
+        "dpr": 1,
+        "root": "32px",
+        "theme": "rgb(224, 224, 224)"
+      }
+    },
+    {
+      "mode": "text200",
+      "theme": "light",
+      "target": "Modulindex",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 7,
+        "clear": true,
+        "gaps": [
+          219,
+          317,
+          255,
+          2
+        ],
+        "viewport": [
+          768,
+          360
+        ],
+        "dpr": 1,
+        "root": "32px",
+        "theme": "rgb(224, 224, 224)"
+      }
+    },
+    {
+      "mode": "text200",
+      "theme": "light",
+      "target": "Module",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 7,
+        "clear": true,
+        "gaps": [
+          61,
+          488,
+          129,
+          128
+        ],
+        "viewport": [
+          768,
+          360
+        ],
+        "dpr": 1,
+        "root": "32px",
+        "theme": "rgb(224, 224, 224)"
+      }
+    },
+    {
+      "mode": "text200",
+      "theme": "light",
+      "target": "Journal",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 7,
+        "clear": true,
+        "gaps": [
+          341,
+          61,
+          49,
+          152
+        ],
+        "viewport": [
+          768,
+          360
+        ],
+        "dpr": 1,
+        "root": "32px",
+        "theme": "rgb(224, 224, 224)"
+      }
+    },
+    {
+      "mode": "text200",
+      "theme": "light",
+      "target": "Dialog",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 7,
+        "clear": true,
+        "gaps": [
+          253,
+          225,
+          182,
+          3
+        ],
+        "viewport": [
+          768,
+          360
+        ],
+        "dpr": 1,
+        "root": "32px",
+        "theme": "rgb(224, 224, 224)"
+      }
+    },
+    {
+      "mode": "text200",
+      "theme": "dark",
+      "target": "Website",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 6,
+        "clear": true,
+        "gaps": [
+          32,
+          383,
+          290,
+          13
+        ],
+        "viewport": [
+          768,
+          360
+        ],
+        "dpr": 1,
+        "root": "32px",
+        "theme": "rgb(18, 18, 18)"
+      }
+    },
+    {
+      "mode": "text200",
+      "theme": "dark",
+      "target": "Sidebar",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 7,
+        "clear": true,
+        "gaps": [
+          25,
+          25,
+          217,
+          2
+        ],
+        "viewport": [
+          768,
+          360
+        ],
+        "dpr": 1,
+        "root": "32px",
+        "theme": "rgb(18, 18, 18)"
+      }
+    },
+    {
+      "mode": "text200",
+      "theme": "dark",
+      "target": "Modulindex",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 7,
+        "clear": true,
+        "gaps": [
+          219,
+          317,
+          255,
+          2
+        ],
+        "viewport": [
+          768,
+          360
+        ],
+        "dpr": 1,
+        "root": "32px",
+        "theme": "rgb(18, 18, 18)"
+      }
+    },
+    {
+      "mode": "text200",
+      "theme": "dark",
+      "target": "Module",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 7,
+        "clear": true,
+        "gaps": [
+          61,
+          488,
+          129,
+          128
+        ],
+        "viewport": [
+          768,
+          360
+        ],
+        "dpr": 1,
+        "root": "32px",
+        "theme": "rgb(18, 18, 18)"
+      }
+    },
+    {
+      "mode": "text200",
+      "theme": "dark",
+      "target": "Journal",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 7,
+        "clear": true,
+        "gaps": [
+          341,
+          61,
+          49,
+          152
+        ],
+        "viewport": [
+          768,
+          360
+        ],
+        "dpr": 1,
+        "root": "32px",
+        "theme": "rgb(18, 18, 18)"
+      }
+    },
+    {
+      "mode": "text200",
+      "theme": "dark",
+      "target": "Dialog",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 7,
+        "clear": true,
+        "gaps": [
+          253,
+          225,
+          182,
+          3
+        ],
+        "viewport": [
+          768,
+          360
+        ],
+        "dpr": 1,
+        "root": "32px",
+        "theme": "rgb(18, 18, 18)"
+      }
+    },
+    {
+      "mode": "zoom200",
+      "theme": "light",
+      "target": "Website",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 6,
+        "clear": true,
+        "gaps": [
+          26,
+          318,
+          236,
+          23
+        ],
+        "viewport": [
+          640,
+          316
+        ],
+        "dpr": 2,
+        "root": "16px",
+        "theme": "rgb(224, 224, 224)"
+      }
+    },
+    {
+      "mode": "zoom200",
+      "theme": "light",
+      "target": "Sidebar",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 5,
+        "clear": true,
+        "gaps": [
+          317,
+          168,
+          170,
+          1
+        ],
+        "viewport": [
+          640,
+          316
+        ],
+        "dpr": 2,
+        "root": "16px",
+        "theme": "rgb(224, 224, 224)"
+      }
+    },
+    {
+      "mode": "zoom200",
+      "theme": "light",
+      "target": "Modulindex",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 5,
+        "clear": true,
+        "gaps": [
+          490,
+          24,
+          172,
+          89
+        ],
+        "viewport": [
+          640,
+          316
+        ],
+        "dpr": 2,
+        "root": "16px",
+        "theme": "rgb(224, 224, 224)"
+      }
+    },
+    {
+      "mode": "zoom200",
+      "theme": "light",
+      "target": "Module",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 5,
+        "clear": true,
+        "gaps": [
+          32,
+          490,
+          260,
+          1
+        ],
+        "viewport": [
+          640,
+          316
+        ],
+        "dpr": 2,
+        "root": "16px",
+        "theme": "rgb(224, 224, 224)"
+      }
+    },
+    {
+      "mode": "zoom200",
+      "theme": "light",
+      "target": "Journal",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 5,
+        "clear": true,
+        "gaps": [
+          32,
+          32,
+          125,
+          112
+        ],
+        "viewport": [
+          640,
+          316
+        ],
+        "dpr": 2,
+        "root": "16px",
+        "theme": "rgb(224, 224, 224)"
+      }
+    },
+    {
+      "mode": "zoom200",
+      "theme": "light",
+      "target": "Dialog",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 5,
+        "clear": true,
+        "gaps": [
+          129,
+          203,
+          89,
+          11
+        ],
+        "viewport": [
+          640,
+          316
+        ],
+        "dpr": 2,
+        "root": "16px",
+        "theme": "rgb(224, 224, 224)"
+      }
+    },
+    {
+      "mode": "zoom200",
+      "theme": "dark",
+      "target": "Website",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 6,
+        "clear": true,
+        "gaps": [
+          26,
+          318,
+          236,
+          23
+        ],
+        "viewport": [
+          640,
+          316
+        ],
+        "dpr": 2,
+        "root": "16px",
+        "theme": "rgb(18, 18, 18)"
+      }
+    },
+    {
+      "mode": "zoom200",
+      "theme": "dark",
+      "target": "Sidebar",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 5,
+        "clear": true,
+        "gaps": [
+          317,
+          168,
+          170,
+          1
+        ],
+        "viewport": [
+          640,
+          316
+        ],
+        "dpr": 2,
+        "root": "16px",
+        "theme": "rgb(18, 18, 18)"
+      }
+    },
+    {
+      "mode": "zoom200",
+      "theme": "dark",
+      "target": "Modulindex",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 5,
+        "clear": true,
+        "gaps": [
+          490,
+          24,
+          172,
+          89
+        ],
+        "viewport": [
+          640,
+          316
+        ],
+        "dpr": 2,
+        "root": "16px",
+        "theme": "rgb(18, 18, 18)"
+      }
+    },
+    {
+      "mode": "zoom200",
+      "theme": "dark",
+      "target": "Module",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 5,
+        "clear": true,
+        "gaps": [
+          32,
+          490,
+          260,
+          1
+        ],
+        "viewport": [
+          640,
+          316
+        ],
+        "dpr": 2,
+        "root": "16px",
+        "theme": "rgb(18, 18, 18)"
+      }
+    },
+    {
+      "mode": "zoom200",
+      "theme": "dark",
+      "target": "Journal",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 5,
+        "clear": true,
+        "gaps": [
+          32,
+          32,
+          125,
+          112
+        ],
+        "viewport": [
+          640,
+          316
+        ],
+        "dpr": 2,
+        "root": "16px",
+        "theme": "rgb(18, 18, 18)"
+      }
+    },
+    {
+      "mode": "zoom200",
+      "theme": "dark",
+      "target": "Dialog",
+      "ok": true,
+      "geometry": {
+        "focus": true,
+        "ring": 5,
+        "clear": true,
+        "gaps": [
+          129,
+          203,
+          89,
+          11
+        ],
+        "viewport": [
+          640,
+          316
+        ],
+        "dpr": 2,
+        "root": "16px",
+        "theme": "rgb(18, 18, 18)"
+      }
+    }
+  ]
+}

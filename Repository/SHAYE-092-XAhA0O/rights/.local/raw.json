@@ -1,0 +1,575 @@
+{
+  "jennifer-subke": {
+    "source": "jennifer-subke/index.html",
+    "sha256": "133f5a0973d68cf87201c9241905cbe981db86e93c7c95627cbcb7e358ae50bb",
+    "blocks": [
+      "Webdesign",
+      "Responsive Webdesign mit vielen Facetten, Ansprüchen und Herausforderungen. Stringentes Design mit nahtlosem Übergang innerhalb der Viewports, organischem Muster und ein ruhiges Feeling in einem inklusiven Design.",
+      "Buch Landingpage",
+      "Organisches Design",
+      "Showcase Footer",
+      "Körperzentrierte Hypnose",
+      "Innere Ruhe und Kraft",
+      "Showcase Landingpage",
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "walk-on": {
+    "source": "walk-on/index.html",
+    "sha256": "cda5427fc133da124da563227cabf038835f58e68d565069264f7a3f85969b20",
+    "blocks": [
+      "Walk_on",
+      "Mit dieser App macht das Spazieren wieder Spaß. Man wählt einfach sein Ziel aus und die Länge des Umwegs, den man gehen möchte – schon kann man loslaufen. Jetzt hier ausprobieren.",
+      "Logo und Feeling",
+      "Farbpalette",
+      "Branding Prototyp",
+      "Konzeption",
+      "Informationsgrafiken",
+      "Atomic Design",
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "digitale-skulptur": {
+    "source": "digitale-skulptur/index.html",
+    "sha256": "f5627205cfba5257aa4b34bb5f4c30700d366b630442fe7bcd56f3ca1f3c1e47",
+    "blocks": [
+      "Digitale_Skulptur",
+      "Entwürfe für das Marketing eines öffentlichen Kreativ-Wettbewerbs , der sich auf digitale Kunstwerke spezialisiert. Zukunftsweisend mit Animationen, welche auf Printmedien mit dem Handy animiert werden können. (Artivive)",
+      "Digitale Skulptur",
+      "Kollaboration",
+      "Digitales glitch design",
+      "Follow the unknown",
+      "Digitale Ausstellung",
+      "Museum Ulm",
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "alarmstufe-brot": {
+    "source": "alarmstufe-brot/index.html",
+    "sha256": "15df6eb6ff716d55f37461528c9ee147268eb651df6c7b7d30aad9b41e5d0bee",
+    "blocks": [
+      "Alarmstufe_Brot",
+      "Eine Auseinandersetzung mit der Veränderung in der traditionellen Brotkultur – genauer gesagt die Substitution in der Herstellung von Backwaren, durch die Bäcker von Maschinen ersetzt werden.",
+      "Backwaren Maschinen",
+      "Distribution",
+      "Menschliche Komponente",
+      "Brot /= Produkt",
+      "Mensch - Backware",
+      "Mehr Informationen",
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "frontend-magazin": {
+    "source": "frontend-magazin/index.html",
+    "sha256": "de83b509d8b9c7d5b69b333fa0b234474373a1b0391bf1889884050d79e5e436",
+    "blocks": [
+      "Frontend_Magazin",
+      "Editorial Design eines Magazins, das sich auf Frontend und Webdesign spezialisiert. Ein zeitloses Medium zur Dokumentation der schnelllebigen digitalen Welt.",
+      "Farbpalette",
+      "Cover und Magazinrücken",
+      "Cover",
+      "Showcase",
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "kinderbuch": {
+    "source": "kinderbuch/index.html",
+    "sha256": "72cd8612afa5730fee91438f57034c2d2b13d40b723265f703b61500c37caefc",
+    "blocks": [
+      "Shai_Kinderbuch",
+      "Der Leser begleitet zwei Glyphen dabei, wie sie wieder Farbe in ihre Welt bringen. Dabei stoßen sie auf Hindernisse, die sie überwinden müssen.",
+      "Einblick in das Buch",
+      "Cover und Rückseite",
+      "Cover und Buchrücken",
+      "Einleitung und Aufbau",
+      "Showcase",
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "poster-und-prints": {
+    "source": "poster-und-prints/index.html",
+    "sha256": "61051fca6c011bbb53d37829ac72af16025cc7ed0f4b17a5ad0a9df4e205fab4",
+    "blocks": [
+      "Analog - Poster und Prints",
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "logos": {
+    "source": "logos/index.html",
+    "sha256": "66450ad66896487b6b9c93e9ec589aaef6968da4746033d8035b098e1dacb3f9",
+    "blocks": [
+      "Logo_Prototypen",
+      "Diverse Prototypen oder Designstudien , die durch unterschiedliche Kreativ-Übungen entstanden sind. Sie funktionieren als Sammlung und Schaubild meiner kreativen Problemlösungskompetenz.",
+      "Korner Bar",
+      "Aperture Photography",
+      "Dimensions Photography",
+      "Edges Architectual Office",
+      "Konzepte",
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "shaye": {
+    "source": "shaye/index.html",
+    "sha256": "51f038a2930a7c6367272d9ce9de07a552ba96f9e4ea957ee5a987416a7b75ac",
+    "blocks": [
+      "Bedeutung von Shai",
+      "Shai – „ von der Sonne bestrahlt werden “. Das Licht als Mittler für die Sichtbarkeit der Dinge. Visuelle Kommunikation ist das Übertragen und Wahrnehmen von Informationen. Als Gegenteil dazu bedeutet Hei „dunkel, schwarz und Schatten“.",
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "shaye-design": {
+    "source": "shaye-design/index.html",
+    "sha256": "ba60ccdcae5c754cdc5cb147073407276196d2ff7cc2d881683f4081cf3565e3",
+    "blocks": [
+      "Shaye Design",
+      "Mein Name ist Tim von Trostorff, ein durch Innovation bewegter [web] Designer. Spezialisiert in Schriƒentwicklung und darin, eine moderne Präsenz zu gestalten.",
+      "Konzeption",
+      "Umsetzung",
+      "Prototyp",
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "oase": {
+    "source": "oase/index.html",
+    "sha256": "9345b69d2ea046f3aa99c797b80ce0cb54e5da2ba14828848ed2d1176824deaa",
+    "blocks": [
+      "Oase_Raumfahrt",
+      "„Oase“ ist ein App-Prototyp, der sich mit dem Onboarding zu einem neuen Raumfahrtprogramm beschäftigt. Hier geht es um die Rekrutierung und Vorbereitung neuer Astronauten sowie das Erledigen von Aufgaben und Erlernen von Skills. Hier ausprobieren.",
+      "Logo und Feeling",
+      "Farbpalette",
+      "Informationsgrafik",
+      "Gestaltungselemente",
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "state-of-the-x": {
+    "source": "state-of-the-x/index.html",
+    "sha256": "4aae20fbdec4dfeb5bb86f835917042d5af0fa3e68a6099b19653693d6cabaa3",
+    "blocks": [
+      "State_of_the_Unknown",
+      "Streetwear und High Fashion kollidieren zunehmend in der heutigen Modeindustrie. „State of the Unknown“ ist ein Prototyp einer Streetwear-Marke , welcher sich gegen Fast Fashion und für nachhaltige Textilien einsetzt.",
+      "Konzeption",
+      "Umsetzung",
+      "Prototyp",
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "architektur": {
+    "source": "architektur/index.html",
+    "sha256": "e9ffba9b24545dce4d0dca5504eec2a770950fb0a1f74d66988d1d90995e7ee5",
+    "blocks": [
+      "Architekturfotografie",
+      "Bei meiner Architekturfotografie achte ich auf klare Kanten und die Perspektive. Die Farbe spielt dabei eine sekundäre Rolle.",
+      "N52°30'24.7\" E13°21'58.9\"",
+      "N52°31'21.3\" E13°22'22.3\"",
+      "N52°31'09.6\" E13°22'38.6\"",
+      "Konzeption",
+      "N50°06'36.8\" E8°42'00.6\"",
+      "N47°33'49.4\" E7°36'00.3\"",
+      "N50°06'36.3\" E8°40'09.8\"",
+      "N52°30'33.0\" E13°22'03.1\"",
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "landschaft": {
+    "source": "landschaft/index.html",
+    "sha256": "5b89570b21715f09d194f0616a4e26e33f5aba406fe2ea63a80ebae6b728d1ac",
+    "blocks": [
+      "Landschaftsfotografie",
+      "Die Abbildung und der Kontrast zwischen der belebten und unbelebten Umwelt. Besonders interessant ist die Kraft und Schönheit der Natur , aber auch der Einfluss der Menschen.",
+      "N53°33'38.6\" E9°59'02.4\"",
+      "N47°25'19.2\" E10°20'10.4\"",
+      "N47°23'35.9\" E10°13'51.8\"",
+      "N47°25'18.1\" E10°20'33.4\"",
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "portrait": {
+    "source": "portrait/index.html",
+    "sha256": "296b2c08168efa05a4bbcd24aa72754e7f7cf344a74134627e1c785156c34217",
+    "blocks": [
+      "Portraitfotografie",
+      "Abbildungen von menschlichen Emotionen, oder die Darstellung von Personen in aussagekräftigen Situationen bzw. Szenarien. Abgrenzung in Natürlich, Street oder Indoor Portraits.",
+      "N48°14'3\" E9°53'44.826\"",
+      "N48°23'34.123\" E9°59'13.729\"",
+      "N48°23'18.7\" E9°59'06.1\"",
+      "N48°24'7.924\" E9°59'44.639\"",
+      "N52°29'50.000\" E13°14'25\"",
+      "N48°36'18.169\" E10°10'33.01\"",
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "streetart": {
+    "source": "streetart/index.html",
+    "sha256": "853a92fc01b61e2cd35cdda9d47ec8ecb2ff8a70b76139f07e4f5be6a4c6a808",
+    "blocks": [
+      "Straßenfotografie",
+      "Momentaufnahmen der Kontaktpunkte der Kunst im Allta g und Fotografien im urbanen öffentlichen Raum. Einzelne Situationen, Menschen oder urbane Kunst werden in Szene gesetzt.",
+      "N52°29'50.000\" E13°14'25\"",
+      "N52°31'09.6\" E13°22'38.6\"",
+      "Konzeption",
+      "N50°5'14.003\" E14°25'21.904\"",
+      "N52°31'14.1\" E13°23'17.1\"",
+      "N52°29'58.8\" E13°25'58.7\"",
+      "N52°31'19.384\" E13°24'36.749\"",
+      "N52°29'54.4\" E13°24'22.6\"",
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "tierfotografie": {
+    "source": "tierfotografie/index.html",
+    "sha256": "9932ff355c163aacefc57efce9d52268d43993c41186bac2c34f3d2abb3d0b8a",
+    "blocks": [
+      "Tierfotografie",
+      "Es gehört Schnelligkeit und Geschick dazu, um Emotionen und Anmutung von Tieren einzufangen. Wenig ist so erfüllend, wie den perfekten Moment zu erwischen.",
+      "N54°08'17.3\" E8°50'01.7\"",
+      "N54°09'35.9\" E8°50'05.2\"",
+      "N52°30'28.9\" E13°20'15.8\"",
+      "Konzeption",
+      "N48°14'13.6\" E9°53'50.4\"",
+      "N48°23'50.1\" E9°59'56.5\"",
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "rift": {
+    "source": "rift/index.html",
+    "sha256": "065e791ff3f569007db7bc737bfa6e188241b997a93f962ed19d76c44e669f5e",
+    "blocks": [
+      "Rift_variable_Font",
+      "Eine zukunftsweisende, variable Schriftart. Zielgruppen- und anwendungsspezifische Anpassungen anhand von Parametern. Untersuchung des Potenzials einer variablen Schrift.",
+      "VARIABLE FONT",
+      "BOLD",
+      "LIGHT",
+      "WIDE",
+      "MONO",
+      "SERIF",
+      "FUTUR",
+      "Visuelle Darstellung",
+      "Kombination der Schnitte",
+      "100_Futur + 100_Bold",
+      "Showcase der Risse",
+      "100_Futur + 100_Serifen",
+      "Variables Gewicht",
+      "50_Weite im Showcase",
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "opaque": {
+    "source": "opaque/index.html",
+    "sha256": "3b2ece24d706bade8ddfd189fe6f7bcc610cf6cdaa52e5f43f6367ad93d53f95",
+    "blocks": [
+      "Opaque_Display_Font",
+      "Eine Displayschrift, die mit ihrer bold, markanten Charakteristik überzeugt. Aussagekräftig, mit abgerundeten Ecken für eine dynamische und moderne Anmutung.",
+      "OPAQUE DISPLAY FONT - BUY NOW!",
+      "HEADLINE",
+      "MARKETING",
+      "UP-TO-DATE",
+      "ON SALE!",
+      "ROUNDED",
+      "THE FUTURE",
+      "Showcase",
+      "Gewicht der Displayschrift",
+      "Charakteristik",
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "frontend": {
+    "source": "frontend/index.html",
+    "sha256": "2fa4784d86540162cdb5afd5b6579b99f9f6f6ececaa200b26f543620a571921",
+    "blocks": [
+      "Frontend_Display_Font",
+      "Eine neue Grotesk, die mit ihrer markanten Charakteristik überzeugt. Aussagekräftig, mit unkonventionellen Ecken für eine technische Anmutun g. Perfekt für technische Headlines und aussagekräftige Short-Term-Paragrafen.",
+      "Frontend Display Font",
+      "BOLD",
+      "HEADLINE",
+      "FUNCTION",
+      "ANGULAR",
+      "FUTURE",
+      "IMPACT",
+      "Showcase",
+      "Futur",
+      "Weite",
+      "Konzeption",
+      "Inspiration",
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "ulmer-fraktur": {
+    "source": "ulmer-fraktur/index.html",
+    "sha256": "3aba427097ec944e56518728464a7ef1d8989634bf9904919fd91a9d3647ba5d",
+    "blocks": [
+      "Ulmer Fraktur",
+      "Neuinterpretation einer Blackletter Typeface mit einer facettenreichen Persönlichkeit. Inspiriert von der Plakativität alter Berliner Straßenschilder. Das Ziel war es, die Inspiration in das digitale, variable Zeitalter zu holen.",
+      "Kreuzberg",
+      "Hannover",
+      "Bitte",
+      "Moabit",
+      "Chemnitz",
+      "Danke",
+      "Showcase",
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "blog/branding": {
+    "source": "blog/branding/index.html",
+    "sha256": "670aa0532f3a8f0e6a14ce1d16d3b23e556310be6a86b4a9ad8f054726e2ffd2",
+    "blocks": [
+      "Branding",
+      "Branding beschreibt die strategische Entwicklung einer Markenpersönlichkeit , welche Geschichte, Mission, Vision und Werte vereint. Dabei werden die Zielgruppe und Konkurrenten berücksichtigt, sowie eine umfassende Strategie entwickelt.",
+      "\"Stand out\"",
+      "Position",
+      "Fokussiert",
+      "Sprache",
+      "Bestandteile von Branding",
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "blog/balance": {
+    "source": "blog/balance/index.html",
+    "sha256": "85c23709a514874a6cd5eaea3f53696911dd738e8e45eb1076a349dee773f529",
+    "blocks": [
+      "Balance",
+      "Visuelles Gleichgewicht in Design, Balance kann mit mehreren Methoden gezielt eingesetzt werden. Z.B. Symmetrie / Asymmetrie, mit Texturen, Farben, Kontrast, Größe, Position, oder mit Formen/Muster. Allerdings kann man mit einem Off-Balance auch gezielt den Fokus auf etwas lenken.",
+      "Farbpalette",
+      "Cover und Magazinrücken",
+      "Cover",
+      "Showcase",
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "blog/design-thinking": {
+    "source": "blog/design-thinking/index.html",
+    "sha256": "60b48e4d67052b6a66e46897a93fd56a73eb5871cd69f8ff88a972212937db42",
+    "blocks": [
+      "Design Thinking",
+      "Kreativer Problemlösungs- und Innovationsprozess bei dem Menschen und Anpassungsfähigkeit im Mittelpunkt stehen. Am Wichtigsten beim Design Thinking ist, dass es nicht einen geraden Weg zur Lösung geben kann. Manche Schritte müssen angepasst, optimiert und wiederholt werden, um weiter zu kommen.",
+      "Farbpalette",
+      "Cover und Magazinrücken",
+      "Cover",
+      "Showcase",
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "blog/farbenlehre": {
+    "source": "blog/farbenlehre/index.html",
+    "sha256": "64640835e9738e06fa93a18969e5fa4cf398d2f8a873465f52cc09f69b5e8a58",
+    "blocks": [
+      "Farbenlehre",
+      "Farbenlehre nach Itten beschreibt die Zusammensetzung von Farbkombinationen und Kontrasten welche systematisch in Gegensätzen begründet und festgelegt sind. Die Farbenlehre beschäftigt sich außerdem mit der Ordnung, der Wahrnehmung und dem Mischen von Farben.",
+      "Farbe-an-sich-Kontrast",
+      "Komplementärkontrast",
+      "Hell-Dunkel-Kontrast",
+      "Kalt-Warm-Kontrast",
+      "Qualitätskontrast",
+      "Quantitätskontrast",
+      "Simultankontrast",
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "blog/hierarchie": {
+    "source": "blog/hierarchie/index.html",
+    "sha256": "07aa52a993a97d8b6337a050c7a88fb656eef92f25de03da31c07667ba73e1a4",
+    "blocks": [
+      "Hierarchie",
+      "Grafische Anordnung visueller Inhalte nach Wichtigkeit und Vorgaben der Raster. Visuelle Hierarchie baut auf Faktoren, wie Balance, Weißraum, Größe, Relation, Kontrast, Ausrichtung, Anordnung und Priorität. Am Wichtigsten bei einer erfolgreichen Hierarchie ist, dass die Intention direkt ersichtlich ist.",
+      "Farbpalette",
+      "Cover und Magazinrücken",
+      "Cover",
+      "Showcase",
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "blog/marketing": {
+    "source": "blog/marketing/index.html",
+    "sha256": "a67c0ba521b62bd93c22fab85608c61b9d347a04f3edffa7c119336eca62bddc",
+    "blocks": [
+      "Marketing",
+      "Kunden- und marktorientiertes Konzept in der Unternehmensführung. Das Ziel ist, die Bedürfnisse der Kunden zu befriedigen. Die Kunden sollen dabei zur Kaufentscheidung bewegt werden. Wesentlich dafür sind Mehrwert, Nutzen für den Kunden und Vertrauen in das Unternehmen.",
+      "Farbpalette",
+      "Cover und Magazinrücken",
+      "Cover",
+      "Showcase",
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "blog/styleguide": {
+    "source": "blog/styleguide/index.html",
+    "sha256": "bd0abbae1b8d69a3e8b2f4fe2298e92a84c6958f9de4e7956a62156bfb6cad28",
+    "blocks": [
+      "Styleguide",
+      "Hier entsteht ein Blogbeitrag zum Thema Styleguide.",
+      "Farbpalette",
+      "Cover und Magazinrücken",
+      "Cover",
+      "Showcase",
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "tim": {
+    "source": "tim/index.html",
+    "sha256": "9cc2ded2225e6edf06dea1a6584283205758856df11436caba33923528138bcc",
+    "blocks": [
+      "Tim von Trostorff",
+      "Aufgewachsen in einem kleinen Dorf in der Nähe von Ulm. Viel Zeit in der Werkstatt oder am Computer verbracht. Mit der Kamera groß geworden, längere Zeit in Berlin verbracht, immer am Versuchen, den Nerv der Zeit zu treffen.",
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "c01-fullpage-mit-buttons": {
+    "source": "c01-fullpage-mit-buttons/index.html",
+    "sha256": "4d43154b425c9805d58468addbe95458179f003602305c78080d4588f42544df",
+    "blocks": [
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "c01-fullpage-mit-text": {
+    "source": "c01-fullpage-mit-text/index.html",
+    "sha256": "f00131f38ba6677c19957449fe7a539820b6bbecebbc6f33a67cb79552c0d215",
+    "blocks": [
+      "Konzeption und Formgebung",
+      "Stabiles Fundament für einen zukunftssicheren Markenauftritt. Dynamische digitale Designlösungen – bestehend aus einem wegweisenden Konzept und einer stringenten Formgebung. Forschung > Strategie > Konzeption > Entwicklung",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "c03-fullpage": {
+    "source": "c03-fullpage/index.html",
+    "sha256": "26f4973b3f7ea69c48c1446ba7395395214b5738cb3e58288f43298dcf7cbfce",
+    "blocks": [
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "c05-picture-fullscreen-test": {
+    "source": "c05-picture-fullscreen-test/index.html",
+    "sha256": "67583bf09fdbc7f3dcbe51b68a7b9f6c963d73a19a9fa14b1e77069a9b57b3a3",
+    "blocks": [
+      "Überschrift",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "variable-font": {
+    "source": "variable-font/index.html",
+    "sha256": "568c14558eb137fba47687ce752454882464b6b2fc92e46c84b13d8bdf12ef18",
+    "blocks": [
+      "N0A5_TYPE WEB_STORE",
+      "Alle_Schriften",
+      "Frontend",
+      "Rift_Monospace",
+      "Ulmer_Fraktur",
+      "Opaque",
+      "Rift",
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "showcase": {
+    "source": "showcase/index.html",
+    "sha256": "f69845dba93c7f7166b1465c34549fcb22713df32bb202f34cd7978eedad0368",
+    "blocks": [
+      "Vielen Dank",
+      "Für deine Aufmerksamkeit",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  },
+  "live": {
+    "source": "live/index.html",
+    "sha256": "188425e93ee43f855fcb2a3ce6e1eaf49e1d462b9c622e89da3d344b6af90474",
+    "blocks": [
+      "Diese Portfolio-Seite benutzt notwendige Cookies für die Pdf Ansicht.",
+      "In Kontakt kommen",
+      "Gemeinsam Probleme lösen"
+    ]
+  }
+}

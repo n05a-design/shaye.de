@@ -1,0 +1,39 @@
+---
+import { entry, group, site } from "../catalog";
+import Card from "./Card.astro";
+
+import { portfolioOrder } from "../lib/schema";
+const professional = portfolioOrder(group("case").filter(p=>p.professional && p.professional.audience!=="private" && p.professional.editorial!=="withdrawn"));
+const curatedIds = new Set(site.curatedCases);
+const curated = portfolioOrder(site.curatedCases.map(entry));
+const archive = portfolioOrder(group("case").filter((x) => !curatedIds.has(x.id) && !x.professional));
+---
+
+{professional.length>0 && <section id="professional" aria-labelledby="career-heading">
+  <h2 id="career-heading">Berufliche Arbeiten</h2>
+  <div class="grid">{professional.map(p=><article>
+    <Card item={p} />
+    <p>{p.professional!.period} · {p.professional!.employer}</p>
+    <h3>{p.professional!.role}</h3>
+    <p>{p.professional!.context}</p><p>{p.professional!.contribution}</p>
+    {p.professional!.team && <p>{p.professional!.team}</p>}
+    {p.professional!.result && <p>{p.professional!.result}</p>}
+  </article>)}</div>
+</section>}
+<section>
+  <h2>Kuratierte Auswahl</h2>
+  <div class="grid sequence">
+    {curated.map((x, i) => (
+      <Card item={x} large={i === 0} eager={i === 0} priority={i === 0} />
+    ))}
+  </div>
+</section>
+
+<section>
+  <h2>Weitere Arbeiten im Archiv</h2>
+  <div class="grid">
+    {archive.map((x) => (
+      <Card item={x} />
+    ))}
+  </div>
+</section>

@@ -1,0 +1,19 @@
+PASS Vollinstallation: 965 Originalhashes, 632 Bildpfade, 8 Detailbilder
+PASS Bestehendes Ziel bleibt geschützt
+PASS Falsches Archiv abgewiesen
+PASS Geänderte HTML-Hilfe abgewiesen
+PASS Git-Ziel abgewiesen
+PASS Transferfehler markiert, keine scheinbar vollständige Hilfe, kein Überschreiben
+PASS Originalarchiv unverändert
+{
+  "status": "PASS",
+  "tests": [
+    "Vollinstallation: 965 Originalhashes, 632 Bildpfade, 8 Detailbilder",
+    "Bestehendes Ziel bleibt geschützt",
+    "Falsches Archiv abgewiesen",
+    "Geänderte HTML-Hilfe abgewiesen",
+    "Git-Ziel abgewiesen",
+    "Transferfehler markiert, keine scheinbar vollständige Hilfe, kein Überschreiben",
+    "Originalarchiv unverändert"
+  ]
+}

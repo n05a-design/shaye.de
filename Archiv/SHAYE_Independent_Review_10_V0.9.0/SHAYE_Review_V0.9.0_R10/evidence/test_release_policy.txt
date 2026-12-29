@@ -1,0 +1,10 @@
+PASS real publication.json is empty and scripts/release.mjs exits 2
+PASS synthetic fully-cleared single route passes dry-run
+PASS legacy approvedFiles without approvedRoutes fails closed
+PASS missing asset approval in policy fails closed
+PASS restricted per-use right for route fails closed
+PASS uncleared font dependency fails closed
+PASS forbidden .rar download in approvedFiles fails closed
+PASS link to unapproved route fails closed
+PASS asset SHA-256 mismatch fails closed
+9/9 public release policy tests passed

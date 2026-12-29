@@ -1,0 +1,3561 @@
+{
+  "profiles": {
+    "mobile": [
+      390,
+      844,
+      4,
+      10,
+      60
+    ],
+    "desktop": [
+      1440,
+      900,
+      2,
+      30,
+      20
+    ]
+  },
+  "rows": [
+    {
+      "profile": "mobile",
+      "route": "/architektur/",
+      "repeat": 0,
+      "cache": "cold",
+      "themeFrameMs": 38.5,
+      "lcp": 576,
+      "cls": 0.001043595810663248,
+      "transferSize": 386029,
+      "encodedBodySize": 382429,
+      "count": 12,
+      "resources": [
+        [
+          "/architektur/",
+          11617,
+          11317
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          23418,
+          23118
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          8738,
+          8438
+        ],
+        [
+          "/media/m-d47b9febb644395cad2b-480.webp",
+          27952,
+          27652
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          97608,
+          97308
+        ],
+        [
+          "/media/m-87e80a1a43503250d010-480.webp",
+          25218,
+          24918
+        ],
+        [
+          "/media/m-aeca1db2dfa114ff990c-480.webp",
+          36802,
+          36502
+        ],
+        [
+          "/media/m-8e042cfc1e6117a92aa7-480.webp",
+          28444,
+          28144
+        ],
+        [
+          "/media/m-7b2f0d4dc0692cbc6a25-480.webp",
+          30324,
+          30024
+        ],
+        [
+          "/media/m-d1170dc9ab574f1b84a7-480.webp",
+          45016,
+          44716
+        ],
+        [
+          "/media/m-8c9302e0c8ff0617b4b7-480.webp",
+          12482,
+          12182
+        ],
+        [
+          "/media/m-1467e158e0812d4d0629-480.webp",
+          38410,
+          38110
+        ]
+      ]
+    },
+    {
+      "profile": "mobile",
+      "route": "/architektur/",
+      "repeat": 0,
+      "cache": "warm",
+      "themeFrameMs": 31.400000035762787,
+      "lcp": 84,
+      "cls": 0,
+      "transferSize": 0,
+      "encodedBodySize": 382429,
+      "count": 12,
+      "resources": [
+        [
+          "/architektur/",
+          0,
+          11317
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          0,
+          23118
+        ],
+        [
+          "/media/m-d47b9febb644395cad2b-480.webp",
+          0,
+          27652
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          0,
+          8438
+        ],
+        [
+          "/media/m-aeca1db2dfa114ff990c-480.webp",
+          0,
+          36502
+        ],
+        [
+          "/media/m-87e80a1a43503250d010-480.webp",
+          0,
+          24918
+        ],
+        [
+          "/media/m-d1170dc9ab574f1b84a7-480.webp",
+          0,
+          44716
+        ],
+        [
+          "/media/m-8e042cfc1e6117a92aa7-480.webp",
+          0,
+          28144
+        ],
+        [
+          "/media/m-7b2f0d4dc0692cbc6a25-480.webp",
+          0,
+          30024
+        ],
+        [
+          "/media/m-8c9302e0c8ff0617b4b7-480.webp",
+          0,
+          12182
+        ],
+        [
+          "/media/m-1467e158e0812d4d0629-480.webp",
+          0,
+          38110
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          0,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "mobile",
+      "route": "/architektur/",
+      "repeat": 1,
+      "cache": "cold",
+      "themeFrameMs": 52.19999998807907,
+      "lcp": 400,
+      "cls": 0.001043595810663248,
+      "transferSize": 386029,
+      "encodedBodySize": 382429,
+      "count": 12,
+      "resources": [
+        [
+          "/architektur/",
+          11617,
+          11317
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          23418,
+          23118
+        ],
+        [
+          "/media/m-d47b9febb644395cad2b-480.webp",
+          27952,
+          27652
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          8738,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          97608,
+          97308
+        ],
+        [
+          "/media/m-aeca1db2dfa114ff990c-480.webp",
+          36802,
+          36502
+        ],
+        [
+          "/media/m-87e80a1a43503250d010-480.webp",
+          25218,
+          24918
+        ],
+        [
+          "/media/m-8e042cfc1e6117a92aa7-480.webp",
+          28444,
+          28144
+        ],
+        [
+          "/media/m-7b2f0d4dc0692cbc6a25-480.webp",
+          30324,
+          30024
+        ],
+        [
+          "/media/m-8c9302e0c8ff0617b4b7-480.webp",
+          12482,
+          12182
+        ],
+        [
+          "/media/m-d1170dc9ab574f1b84a7-480.webp",
+          45016,
+          44716
+        ],
+        [
+          "/media/m-1467e158e0812d4d0629-480.webp",
+          38410,
+          38110
+        ]
+      ]
+    },
+    {
+      "profile": "mobile",
+      "route": "/architektur/",
+      "repeat": 1,
+      "cache": "warm",
+      "themeFrameMs": 27.900000035762787,
+      "lcp": 112,
+      "cls": 0,
+      "transferSize": 0,
+      "encodedBodySize": 382429,
+      "count": 12,
+      "resources": [
+        [
+          "/architektur/",
+          0,
+          11317
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          0,
+          23118
+        ],
+        [
+          "/media/m-d47b9febb644395cad2b-480.webp",
+          0,
+          27652
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          0,
+          8438
+        ],
+        [
+          "/media/m-aeca1db2dfa114ff990c-480.webp",
+          0,
+          36502
+        ],
+        [
+          "/media/m-87e80a1a43503250d010-480.webp",
+          0,
+          24918
+        ],
+        [
+          "/media/m-d1170dc9ab574f1b84a7-480.webp",
+          0,
+          44716
+        ],
+        [
+          "/media/m-8e042cfc1e6117a92aa7-480.webp",
+          0,
+          28144
+        ],
+        [
+          "/media/m-7b2f0d4dc0692cbc6a25-480.webp",
+          0,
+          30024
+        ],
+        [
+          "/media/m-8c9302e0c8ff0617b4b7-480.webp",
+          0,
+          12182
+        ],
+        [
+          "/media/m-1467e158e0812d4d0629-480.webp",
+          0,
+          38110
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          0,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "mobile",
+      "route": "/architektur/",
+      "repeat": 2,
+      "cache": "cold",
+      "themeFrameMs": 29.799999952316284,
+      "lcp": 436,
+      "cls": 8.588549072779829e-05,
+      "transferSize": 386029,
+      "encodedBodySize": 382429,
+      "count": 12,
+      "resources": [
+        [
+          "/architektur/",
+          11617,
+          11317
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          23418,
+          23118
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          8738,
+          8438
+        ],
+        [
+          "/media/m-d47b9febb644395cad2b-480.webp",
+          27952,
+          27652
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          97608,
+          97308
+        ],
+        [
+          "/media/m-aeca1db2dfa114ff990c-480.webp",
+          36802,
+          36502
+        ],
+        [
+          "/media/m-87e80a1a43503250d010-480.webp",
+          25218,
+          24918
+        ],
+        [
+          "/media/m-d1170dc9ab574f1b84a7-480.webp",
+          45016,
+          44716
+        ],
+        [
+          "/media/m-8c9302e0c8ff0617b4b7-480.webp",
+          12482,
+          12182
+        ],
+        [
+          "/media/m-8e042cfc1e6117a92aa7-480.webp",
+          28444,
+          28144
+        ],
+        [
+          "/media/m-7b2f0d4dc0692cbc6a25-480.webp",
+          30324,
+          30024
+        ],
+        [
+          "/media/m-1467e158e0812d4d0629-480.webp",
+          38410,
+          38110
+        ]
+      ]
+    },
+    {
+      "profile": "mobile",
+      "route": "/architektur/",
+      "repeat": 2,
+      "cache": "warm",
+      "themeFrameMs": 28.30000001192093,
+      "lcp": 40,
+      "cls": 0,
+      "transferSize": 0,
+      "encodedBodySize": 382429,
+      "count": 12,
+      "resources": [
+        [
+          "/architektur/",
+          0,
+          11317
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          0,
+          23118
+        ],
+        [
+          "/media/m-d47b9febb644395cad2b-480.webp",
+          0,
+          27652
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          0,
+          8438
+        ],
+        [
+          "/media/m-aeca1db2dfa114ff990c-480.webp",
+          0,
+          36502
+        ],
+        [
+          "/media/m-87e80a1a43503250d010-480.webp",
+          0,
+          24918
+        ],
+        [
+          "/media/m-d1170dc9ab574f1b84a7-480.webp",
+          0,
+          44716
+        ],
+        [
+          "/media/m-8e042cfc1e6117a92aa7-480.webp",
+          0,
+          28144
+        ],
+        [
+          "/media/m-7b2f0d4dc0692cbc6a25-480.webp",
+          0,
+          30024
+        ],
+        [
+          "/media/m-8c9302e0c8ff0617b4b7-480.webp",
+          0,
+          12182
+        ],
+        [
+          "/media/m-1467e158e0812d4d0629-480.webp",
+          0,
+          38110
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          0,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "mobile",
+      "route": "/rift/",
+      "repeat": 0,
+      "cache": "cold",
+      "themeFrameMs": 79.19999998807907,
+      "lcp": 316,
+      "cls": 0.0064970160338120465,
+      "transferSize": 182575,
+      "encodedBodySize": 181075,
+      "count": 5,
+      "resources": [
+        [
+          "/rift/",
+          25123,
+          24823
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          23418,
+          23118
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          8738,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          97608,
+          97308
+        ],
+        [
+          "/media/f-be8af5a507bbce62042e.woff2",
+          27688,
+          27388
+        ]
+      ]
+    },
+    {
+      "profile": "mobile",
+      "route": "/rift/",
+      "repeat": 0,
+      "cache": "warm",
+      "themeFrameMs": 28.69999998807907,
+      "lcp": 56,
+      "cls": 0,
+      "transferSize": 0,
+      "encodedBodySize": 181075,
+      "count": 5,
+      "resources": [
+        [
+          "/rift/",
+          0,
+          24823
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          0,
+          23118
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          0,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          0,
+          97308
+        ],
+        [
+          "/media/f-be8af5a507bbce62042e.woff2",
+          0,
+          27388
+        ]
+      ]
+    },
+    {
+      "profile": "mobile",
+      "route": "/rift/",
+      "repeat": 1,
+      "cache": "cold",
+      "themeFrameMs": 59.90000003576279,
+      "lcp": 284,
+      "cls": 0.0027847273456087273,
+      "transferSize": 182575,
+      "encodedBodySize": 181075,
+      "count": 5,
+      "resources": [
+        [
+          "/rift/",
+          25123,
+          24823
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          23418,
+          23118
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          8738,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          97608,
+          97308
+        ],
+        [
+          "/media/f-be8af5a507bbce62042e.woff2",
+          27688,
+          27388
+        ]
+      ]
+    },
+    {
+      "profile": "mobile",
+      "route": "/rift/",
+      "repeat": 1,
+      "cache": "warm",
+      "themeFrameMs": 30.19999998807907,
+      "lcp": 56,
+      "cls": 0,
+      "transferSize": 0,
+      "encodedBodySize": 181075,
+      "count": 5,
+      "resources": [
+        [
+          "/rift/",
+          0,
+          24823
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          0,
+          23118
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          0,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          0,
+          97308
+        ],
+        [
+          "/media/f-be8af5a507bbce62042e.woff2",
+          0,
+          27388
+        ]
+      ]
+    },
+    {
+      "profile": "mobile",
+      "route": "/rift/",
+      "repeat": 2,
+      "cache": "cold",
+      "themeFrameMs": 63.69999998807907,
+      "lcp": 276,
+      "cls": 0.0027847273456087273,
+      "transferSize": 182575,
+      "encodedBodySize": 181075,
+      "count": 5,
+      "resources": [
+        [
+          "/rift/",
+          25123,
+          24823
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          23418,
+          23118
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          8738,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          97608,
+          97308
+        ],
+        [
+          "/media/f-be8af5a507bbce62042e.woff2",
+          27688,
+          27388
+        ]
+      ]
+    },
+    {
+      "profile": "mobile",
+      "route": "/rift/",
+      "repeat": 2,
+      "cache": "warm",
+      "themeFrameMs": 28.600000023841858,
+      "lcp": 52,
+      "cls": 0,
+      "transferSize": 0,
+      "encodedBodySize": 181075,
+      "count": 5,
+      "resources": [
+        [
+          "/rift/",
+          0,
+          24823
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          0,
+          23118
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          0,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          0,
+          97308
+        ],
+        [
+          "/media/f-be8af5a507bbce62042e.woff2",
+          0,
+          27388
+        ]
+      ]
+    },
+    {
+      "profile": "mobile",
+      "route": "/digitale-skulptur/",
+      "repeat": 0,
+      "cache": "cold",
+      "themeFrameMs": 25.600000023841858,
+      "lcp": 360,
+      "cls": 0.001043595810663248,
+      "transferSize": 286695,
+      "encodedBodySize": 283395,
+      "count": 11,
+      "resources": [
+        [
+          "/digitale-skulptur/",
+          11079,
+          10779
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          23418,
+          23118
+        ],
+        [
+          "/media/m-a1f1f6c94889769d9bd5-480.webp",
+          37776,
+          37476
+        ],
+        [
+          "/media/m-e896daabc7a1f83ffc7f-480.webp",
+          13416,
+          13116
+        ],
+        [
+          "/media/m-d3eba32d0f1583517825-480.webp",
+          16612,
+          16312
+        ],
+        [
+          "/media/m-1eb23dd70826af43b79d-480.webp",
+          19234,
+          18934
+        ],
+        [
+          "/media/m-27249fd06557695339a5-480.webp",
+          22676,
+          22376
+        ],
+        [
+          "/media/m-d22981f726a60f9d6786-480.webp",
+          15136,
+          14836
+        ],
+        [
+          "/media/m-954820e81bd614935668-480.webp",
+          21002,
+          20702
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          8738,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          97608,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "mobile",
+      "route": "/digitale-skulptur/",
+      "repeat": 0,
+      "cache": "warm",
+      "themeFrameMs": 32.19999998807907,
+      "lcp": 56,
+      "cls": 0,
+      "transferSize": 0,
+      "encodedBodySize": 283395,
+      "count": 11,
+      "resources": [
+        [
+          "/digitale-skulptur/",
+          0,
+          10779
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          0,
+          23118
+        ],
+        [
+          "/media/m-a1f1f6c94889769d9bd5-480.webp",
+          0,
+          37476
+        ],
+        [
+          "/media/m-27249fd06557695339a5-480.webp",
+          0,
+          22376
+        ],
+        [
+          "/media/m-1eb23dd70826af43b79d-480.webp",
+          0,
+          18934
+        ],
+        [
+          "/media/m-d3eba32d0f1583517825-480.webp",
+          0,
+          16312
+        ],
+        [
+          "/media/m-e896daabc7a1f83ffc7f-480.webp",
+          0,
+          13116
+        ],
+        [
+          "/media/m-d22981f726a60f9d6786-480.webp",
+          0,
+          14836
+        ],
+        [
+          "/media/m-954820e81bd614935668-480.webp",
+          0,
+          20702
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          0,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          0,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "mobile",
+      "route": "/digitale-skulptur/",
+      "repeat": 1,
+      "cache": "cold",
+      "themeFrameMs": 26.700000047683716,
+      "lcp": 336,
+      "cls": 0.0009577103199354496,
+      "transferSize": 286695,
+      "encodedBodySize": 283395,
+      "count": 11,
+      "resources": [
+        [
+          "/digitale-skulptur/",
+          11079,
+          10779
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          23418,
+          23118
+        ],
+        [
+          "/media/m-27249fd06557695339a5-480.webp",
+          22676,
+          22376
+        ],
+        [
+          "/media/m-a1f1f6c94889769d9bd5-480.webp",
+          37776,
+          37476
+        ],
+        [
+          "/media/m-1eb23dd70826af43b79d-480.webp",
+          19234,
+          18934
+        ],
+        [
+          "/media/m-d3eba32d0f1583517825-480.webp",
+          16612,
+          16312
+        ],
+        [
+          "/media/m-e896daabc7a1f83ffc7f-480.webp",
+          13416,
+          13116
+        ],
+        [
+          "/media/m-d22981f726a60f9d6786-480.webp",
+          15136,
+          14836
+        ],
+        [
+          "/media/m-954820e81bd614935668-480.webp",
+          21002,
+          20702
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          8738,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          97608,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "mobile",
+      "route": "/digitale-skulptur/",
+      "repeat": 1,
+      "cache": "warm",
+      "themeFrameMs": 40.40000003576279,
+      "lcp": 56,
+      "cls": 0,
+      "transferSize": 0,
+      "encodedBodySize": 283395,
+      "count": 11,
+      "resources": [
+        [
+          "/digitale-skulptur/",
+          0,
+          10779
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          0,
+          23118
+        ],
+        [
+          "/media/m-a1f1f6c94889769d9bd5-480.webp",
+          0,
+          37476
+        ],
+        [
+          "/media/m-27249fd06557695339a5-480.webp",
+          0,
+          22376
+        ],
+        [
+          "/media/m-1eb23dd70826af43b79d-480.webp",
+          0,
+          18934
+        ],
+        [
+          "/media/m-d3eba32d0f1583517825-480.webp",
+          0,
+          16312
+        ],
+        [
+          "/media/m-e896daabc7a1f83ffc7f-480.webp",
+          0,
+          13116
+        ],
+        [
+          "/media/m-d22981f726a60f9d6786-480.webp",
+          0,
+          14836
+        ],
+        [
+          "/media/m-954820e81bd614935668-480.webp",
+          0,
+          20702
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          0,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          0,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "mobile",
+      "route": "/digitale-skulptur/",
+      "repeat": 2,
+      "cache": "cold",
+      "themeFrameMs": 39.60000002384186,
+      "lcp": 344,
+      "cls": 0.001043595810663248,
+      "transferSize": 286695,
+      "encodedBodySize": 283395,
+      "count": 11,
+      "resources": [
+        [
+          "/digitale-skulptur/",
+          11079,
+          10779
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          23418,
+          23118
+        ],
+        [
+          "/media/m-a1f1f6c94889769d9bd5-480.webp",
+          37776,
+          37476
+        ],
+        [
+          "/media/m-1eb23dd70826af43b79d-480.webp",
+          19234,
+          18934
+        ],
+        [
+          "/media/m-27249fd06557695339a5-480.webp",
+          22676,
+          22376
+        ],
+        [
+          "/media/m-d3eba32d0f1583517825-480.webp",
+          16612,
+          16312
+        ],
+        [
+          "/media/m-e896daabc7a1f83ffc7f-480.webp",
+          13416,
+          13116
+        ],
+        [
+          "/media/m-d22981f726a60f9d6786-480.webp",
+          15136,
+          14836
+        ],
+        [
+          "/media/m-954820e81bd614935668-480.webp",
+          21002,
+          20702
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          8738,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          97608,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "mobile",
+      "route": "/digitale-skulptur/",
+      "repeat": 2,
+      "cache": "warm",
+      "themeFrameMs": 24.69999998807907,
+      "lcp": 120,
+      "cls": 0.0009577103199354496,
+      "transferSize": 0,
+      "encodedBodySize": 283395,
+      "count": 11,
+      "resources": [
+        [
+          "/digitale-skulptur/",
+          0,
+          10779
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          0,
+          23118
+        ],
+        [
+          "/media/m-a1f1f6c94889769d9bd5-480.webp",
+          0,
+          37476
+        ],
+        [
+          "/media/m-27249fd06557695339a5-480.webp",
+          0,
+          22376
+        ],
+        [
+          "/media/m-1eb23dd70826af43b79d-480.webp",
+          0,
+          18934
+        ],
+        [
+          "/media/m-d3eba32d0f1583517825-480.webp",
+          0,
+          16312
+        ],
+        [
+          "/media/m-e896daabc7a1f83ffc7f-480.webp",
+          0,
+          13116
+        ],
+        [
+          "/media/m-d22981f726a60f9d6786-480.webp",
+          0,
+          14836
+        ],
+        [
+          "/media/m-954820e81bd614935668-480.webp",
+          0,
+          20702
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          0,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          0,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "mobile",
+      "route": "/state-of-the-x/",
+      "repeat": 0,
+      "cache": "cold",
+      "themeFrameMs": 92.10000002384186,
+      "lcp": 396,
+      "cls": 8.588549072779829e-05,
+      "transferSize": 179332,
+      "encodedBodySize": 177232,
+      "count": 7,
+      "resources": [
+        [
+          "/state-of-the-x/",
+          14182,
+          13882
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          23418,
+          23118
+        ],
+        [
+          "/media/m-2609cbe18ec3e867cbc3-480.webp",
+          9006,
+          8706
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          8738,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          97608,
+          97308
+        ],
+        [
+          "/media/m-077f18111eb1d0e30351-480.webp",
+          12556,
+          12256
+        ],
+        [
+          "/media/m-9a22d05509d3935f33c5-480.webp",
+          13824,
+          13524
+        ]
+      ]
+    },
+    {
+      "profile": "mobile",
+      "route": "/state-of-the-x/",
+      "repeat": 0,
+      "cache": "warm",
+      "themeFrameMs": 28.399999976158142,
+      "lcp": 72,
+      "cls": 0,
+      "transferSize": 0,
+      "encodedBodySize": 177232,
+      "count": 7,
+      "resources": [
+        [
+          "/state-of-the-x/",
+          0,
+          13882
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          0,
+          23118
+        ],
+        [
+          "/media/m-2609cbe18ec3e867cbc3-480.webp",
+          0,
+          8706
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          0,
+          8438
+        ],
+        [
+          "/media/m-077f18111eb1d0e30351-480.webp",
+          0,
+          12256
+        ],
+        [
+          "/media/m-9a22d05509d3935f33c5-480.webp",
+          0,
+          13524
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          0,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "mobile",
+      "route": "/state-of-the-x/",
+      "repeat": 1,
+      "cache": "cold",
+      "themeFrameMs": 63.80000001192093,
+      "lcp": 268,
+      "cls": 0.0009577103199354496,
+      "transferSize": 179332,
+      "encodedBodySize": 177232,
+      "count": 7,
+      "resources": [
+        [
+          "/state-of-the-x/",
+          14182,
+          13882
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          23418,
+          23118
+        ],
+        [
+          "/media/m-2609cbe18ec3e867cbc3-480.webp",
+          9006,
+          8706
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          8738,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          97608,
+          97308
+        ],
+        [
+          "/media/m-077f18111eb1d0e30351-480.webp",
+          12556,
+          12256
+        ],
+        [
+          "/media/m-9a22d05509d3935f33c5-480.webp",
+          13824,
+          13524
+        ]
+      ]
+    },
+    {
+      "profile": "mobile",
+      "route": "/state-of-the-x/",
+      "repeat": 1,
+      "cache": "warm",
+      "themeFrameMs": 30,
+      "lcp": 40,
+      "cls": 0,
+      "transferSize": 0,
+      "encodedBodySize": 177232,
+      "count": 7,
+      "resources": [
+        [
+          "/state-of-the-x/",
+          0,
+          13882
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          0,
+          23118
+        ],
+        [
+          "/media/m-2609cbe18ec3e867cbc3-480.webp",
+          0,
+          8706
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          0,
+          8438
+        ],
+        [
+          "/media/m-077f18111eb1d0e30351-480.webp",
+          0,
+          12256
+        ],
+        [
+          "/media/m-9a22d05509d3935f33c5-480.webp",
+          0,
+          13524
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          0,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "mobile",
+      "route": "/state-of-the-x/",
+      "repeat": 2,
+      "cache": "cold",
+      "themeFrameMs": 56.10000002384186,
+      "lcp": 264,
+      "cls": 0.0009577103199354496,
+      "transferSize": 179332,
+      "encodedBodySize": 177232,
+      "count": 7,
+      "resources": [
+        [
+          "/state-of-the-x/",
+          14182,
+          13882
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          23418,
+          23118
+        ],
+        [
+          "/media/m-2609cbe18ec3e867cbc3-480.webp",
+          9006,
+          8706
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          8738,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          97608,
+          97308
+        ],
+        [
+          "/media/m-077f18111eb1d0e30351-480.webp",
+          12556,
+          12256
+        ],
+        [
+          "/media/m-9a22d05509d3935f33c5-480.webp",
+          13824,
+          13524
+        ]
+      ]
+    },
+    {
+      "profile": "mobile",
+      "route": "/state-of-the-x/",
+      "repeat": 2,
+      "cache": "warm",
+      "themeFrameMs": 29.69999998807907,
+      "lcp": 40,
+      "cls": 0,
+      "transferSize": 0,
+      "encodedBodySize": 177232,
+      "count": 7,
+      "resources": [
+        [
+          "/state-of-the-x/",
+          0,
+          13882
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          0,
+          23118
+        ],
+        [
+          "/media/m-2609cbe18ec3e867cbc3-480.webp",
+          0,
+          8706
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          0,
+          8438
+        ],
+        [
+          "/media/m-077f18111eb1d0e30351-480.webp",
+          0,
+          12256
+        ],
+        [
+          "/media/m-9a22d05509d3935f33c5-480.webp",
+          0,
+          13524
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          0,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "mobile",
+      "route": "/work/",
+      "repeat": 0,
+      "cache": "cold",
+      "themeFrameMs": 27.399999976158142,
+      "lcp": 244,
+      "cls": 0.0009577103199354496,
+      "transferSize": 251958,
+      "encodedBodySize": 248658,
+      "count": 11,
+      "resources": [
+        [
+          "/work/",
+          9050,
+          8750
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          23418,
+          23118
+        ],
+        [
+          "/media/m-86ad9cbcd24bc36f62a7-480.webp",
+          14450,
+          14150
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          8738,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          97608,
+          97308
+        ],
+        [
+          "/media/m-2609cbe18ec3e867cbc3-480.webp",
+          9006,
+          8706
+        ],
+        [
+          "/media/m-29535f7accb1d6c9d021-480.webp",
+          9820,
+          9520
+        ],
+        [
+          "/media/m-eb4bc1644f6eb42e1bf9-480.webp",
+          12412,
+          12112
+        ],
+        [
+          "/media/m-4566a0eabb7f0998ce40-480.webp",
+          14378,
+          14078
+        ],
+        [
+          "/media/m-4c8cf4f9e527d8d726df-480.webp",
+          15302,
+          15002
+        ],
+        [
+          "/media/m-a1f1f6c94889769d9bd5-480.webp",
+          37776,
+          37476
+        ]
+      ]
+    },
+    {
+      "profile": "mobile",
+      "route": "/work/",
+      "repeat": 0,
+      "cache": "warm",
+      "themeFrameMs": 27.30000001192093,
+      "lcp": 40,
+      "cls": 0,
+      "transferSize": 0,
+      "encodedBodySize": 248658,
+      "count": 11,
+      "resources": [
+        [
+          "/work/",
+          0,
+          8750
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          0,
+          23118
+        ],
+        [
+          "/media/m-86ad9cbcd24bc36f62a7-480.webp",
+          0,
+          14150
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          0,
+          8438
+        ],
+        [
+          "/media/m-2609cbe18ec3e867cbc3-480.webp",
+          0,
+          8706
+        ],
+        [
+          "/media/m-29535f7accb1d6c9d021-480.webp",
+          0,
+          9520
+        ],
+        [
+          "/media/m-4566a0eabb7f0998ce40-480.webp",
+          0,
+          14078
+        ],
+        [
+          "/media/m-eb4bc1644f6eb42e1bf9-480.webp",
+          0,
+          12112
+        ],
+        [
+          "/media/m-4c8cf4f9e527d8d726df-480.webp",
+          0,
+          15002
+        ],
+        [
+          "/media/m-a1f1f6c94889769d9bd5-480.webp",
+          0,
+          37476
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          0,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "mobile",
+      "route": "/work/",
+      "repeat": 1,
+      "cache": "cold",
+      "themeFrameMs": 40.59999996423721,
+      "lcp": 264,
+      "cls": 0.0009577103199354496,
+      "transferSize": 251958,
+      "encodedBodySize": 248658,
+      "count": 11,
+      "resources": [
+        [
+          "/work/",
+          9050,
+          8750
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          23418,
+          23118
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          8738,
+          8438
+        ],
+        [
+          "/media/m-86ad9cbcd24bc36f62a7-480.webp",
+          14450,
+          14150
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          97608,
+          97308
+        ],
+        [
+          "/media/m-2609cbe18ec3e867cbc3-480.webp",
+          9006,
+          8706
+        ],
+        [
+          "/media/m-29535f7accb1d6c9d021-480.webp",
+          9820,
+          9520
+        ],
+        [
+          "/media/m-4566a0eabb7f0998ce40-480.webp",
+          14378,
+          14078
+        ],
+        [
+          "/media/m-eb4bc1644f6eb42e1bf9-480.webp",
+          12412,
+          12112
+        ],
+        [
+          "/media/m-4c8cf4f9e527d8d726df-480.webp",
+          15302,
+          15002
+        ],
+        [
+          "/media/m-a1f1f6c94889769d9bd5-480.webp",
+          37776,
+          37476
+        ]
+      ]
+    },
+    {
+      "profile": "mobile",
+      "route": "/work/",
+      "repeat": 1,
+      "cache": "warm",
+      "themeFrameMs": 29.19999998807907,
+      "lcp": 56,
+      "cls": 0,
+      "transferSize": 0,
+      "encodedBodySize": 248658,
+      "count": 11,
+      "resources": [
+        [
+          "/work/",
+          0,
+          8750
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          0,
+          23118
+        ],
+        [
+          "/media/m-86ad9cbcd24bc36f62a7-480.webp",
+          0,
+          14150
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          0,
+          8438
+        ],
+        [
+          "/media/m-2609cbe18ec3e867cbc3-480.webp",
+          0,
+          8706
+        ],
+        [
+          "/media/m-29535f7accb1d6c9d021-480.webp",
+          0,
+          9520
+        ],
+        [
+          "/media/m-4566a0eabb7f0998ce40-480.webp",
+          0,
+          14078
+        ],
+        [
+          "/media/m-eb4bc1644f6eb42e1bf9-480.webp",
+          0,
+          12112
+        ],
+        [
+          "/media/m-4c8cf4f9e527d8d726df-480.webp",
+          0,
+          15002
+        ],
+        [
+          "/media/m-a1f1f6c94889769d9bd5-480.webp",
+          0,
+          37476
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          0,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "mobile",
+      "route": "/work/",
+      "repeat": 2,
+      "cache": "cold",
+      "themeFrameMs": 28.30000001192093,
+      "lcp": 436,
+      "cls": 0.0009577103199354496,
+      "transferSize": 251958,
+      "encodedBodySize": 248658,
+      "count": 11,
+      "resources": [
+        [
+          "/work/",
+          9050,
+          8750
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          23418,
+          23118
+        ],
+        [
+          "/media/m-86ad9cbcd24bc36f62a7-480.webp",
+          14450,
+          14150
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          8738,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          97608,
+          97308
+        ],
+        [
+          "/media/m-2609cbe18ec3e867cbc3-480.webp",
+          9006,
+          8706
+        ],
+        [
+          "/media/m-29535f7accb1d6c9d021-480.webp",
+          9820,
+          9520
+        ],
+        [
+          "/media/m-eb4bc1644f6eb42e1bf9-480.webp",
+          12412,
+          12112
+        ],
+        [
+          "/media/m-4566a0eabb7f0998ce40-480.webp",
+          14378,
+          14078
+        ],
+        [
+          "/media/m-4c8cf4f9e527d8d726df-480.webp",
+          15302,
+          15002
+        ],
+        [
+          "/media/m-a1f1f6c94889769d9bd5-480.webp",
+          37776,
+          37476
+        ]
+      ]
+    },
+    {
+      "profile": "mobile",
+      "route": "/work/",
+      "repeat": 2,
+      "cache": "warm",
+      "themeFrameMs": 28.69999998807907,
+      "lcp": 144,
+      "cls": 0,
+      "transferSize": 0,
+      "encodedBodySize": 248658,
+      "count": 11,
+      "resources": [
+        [
+          "/work/",
+          0,
+          8750
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          0,
+          23118
+        ],
+        [
+          "/media/m-86ad9cbcd24bc36f62a7-480.webp",
+          0,
+          14150
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          0,
+          8438
+        ],
+        [
+          "/media/m-2609cbe18ec3e867cbc3-480.webp",
+          0,
+          8706
+        ],
+        [
+          "/media/m-29535f7accb1d6c9d021-480.webp",
+          0,
+          9520
+        ],
+        [
+          "/media/m-4566a0eabb7f0998ce40-480.webp",
+          0,
+          14078
+        ],
+        [
+          "/media/m-eb4bc1644f6eb42e1bf9-480.webp",
+          0,
+          12112
+        ],
+        [
+          "/media/m-4c8cf4f9e527d8d726df-480.webp",
+          0,
+          15002
+        ],
+        [
+          "/media/m-a1f1f6c94889769d9bd5-480.webp",
+          0,
+          37476
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          0,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/architektur/",
+      "repeat": 0,
+      "cache": "cold",
+      "themeFrameMs": 25.299999952316284,
+      "lcp": 132,
+      "cls": 0.005740879790380659,
+      "transferSize": 602097,
+      "encodedBodySize": 599097,
+      "count": 10,
+      "resources": [
+        [
+          "/architektur/",
+          11617,
+          11317
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          23418,
+          23118
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          8738,
+          8438
+        ],
+        [
+          "/media/m-d47b9febb644395cad2b-834.webp",
+          71116,
+          70816
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          97608,
+          97308
+        ],
+        [
+          "/media/m-aeca1db2dfa114ff990c-800.webp",
+          91370,
+          91070
+        ],
+        [
+          "/media/m-87e80a1a43503250d010-800.webp",
+          60370,
+          60070
+        ],
+        [
+          "/media/m-d1170dc9ab574f1b84a7-800.webp",
+          111234,
+          110934
+        ],
+        [
+          "/media/m-8e042cfc1e6117a92aa7-747.webp",
+          51532,
+          51232
+        ],
+        [
+          "/media/m-7b2f0d4dc0692cbc6a25-800.webp",
+          75094,
+          74794
+        ]
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/architektur/",
+      "repeat": 0,
+      "cache": "warm",
+      "themeFrameMs": 29.69999998807907,
+      "lcp": 76,
+      "cls": 0,
+      "transferSize": 0,
+      "encodedBodySize": 599097,
+      "count": 10,
+      "resources": [
+        [
+          "/architektur/",
+          0,
+          11317
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          0,
+          23118
+        ],
+        [
+          "/media/m-d47b9febb644395cad2b-834.webp",
+          0,
+          70816
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          0,
+          8438
+        ],
+        [
+          "/media/m-aeca1db2dfa114ff990c-800.webp",
+          0,
+          91070
+        ],
+        [
+          "/media/m-87e80a1a43503250d010-800.webp",
+          0,
+          60070
+        ],
+        [
+          "/media/m-d1170dc9ab574f1b84a7-800.webp",
+          0,
+          110934
+        ],
+        [
+          "/media/m-8e042cfc1e6117a92aa7-747.webp",
+          0,
+          51232
+        ],
+        [
+          "/media/m-7b2f0d4dc0692cbc6a25-800.webp",
+          0,
+          74794
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          0,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/architektur/",
+      "repeat": 1,
+      "cache": "cold",
+      "themeFrameMs": 27.400000035762787,
+      "lcp": 120,
+      "cls": 0.005740879790380659,
+      "transferSize": 602097,
+      "encodedBodySize": 599097,
+      "count": 10,
+      "resources": [
+        [
+          "/architektur/",
+          11617,
+          11317
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          23418,
+          23118
+        ],
+        [
+          "/media/m-d47b9febb644395cad2b-834.webp",
+          71116,
+          70816
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          8738,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          97608,
+          97308
+        ],
+        [
+          "/media/m-aeca1db2dfa114ff990c-800.webp",
+          91370,
+          91070
+        ],
+        [
+          "/media/m-87e80a1a43503250d010-800.webp",
+          60370,
+          60070
+        ],
+        [
+          "/media/m-8e042cfc1e6117a92aa7-747.webp",
+          51532,
+          51232
+        ],
+        [
+          "/media/m-7b2f0d4dc0692cbc6a25-800.webp",
+          75094,
+          74794
+        ],
+        [
+          "/media/m-d1170dc9ab574f1b84a7-800.webp",
+          111234,
+          110934
+        ]
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/architektur/",
+      "repeat": 1,
+      "cache": "warm",
+      "themeFrameMs": 30.799999952316284,
+      "lcp": 28,
+      "cls": 0,
+      "transferSize": 0,
+      "encodedBodySize": 599097,
+      "count": 10,
+      "resources": [
+        [
+          "/architektur/",
+          0,
+          11317
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          0,
+          23118
+        ],
+        [
+          "/media/m-d47b9febb644395cad2b-834.webp",
+          0,
+          70816
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          0,
+          8438
+        ],
+        [
+          "/media/m-aeca1db2dfa114ff990c-800.webp",
+          0,
+          91070
+        ],
+        [
+          "/media/m-87e80a1a43503250d010-800.webp",
+          0,
+          60070
+        ],
+        [
+          "/media/m-d1170dc9ab574f1b84a7-800.webp",
+          0,
+          110934
+        ],
+        [
+          "/media/m-8e042cfc1e6117a92aa7-747.webp",
+          0,
+          51232
+        ],
+        [
+          "/media/m-7b2f0d4dc0692cbc6a25-800.webp",
+          0,
+          74794
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          0,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/architektur/",
+      "repeat": 2,
+      "cache": "cold",
+      "themeFrameMs": 30.80000001192093,
+      "lcp": 168,
+      "cls": 0.005740879790380659,
+      "transferSize": 602097,
+      "encodedBodySize": 599097,
+      "count": 10,
+      "resources": [
+        [
+          "/architektur/",
+          11617,
+          11317
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          23418,
+          23118
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          8738,
+          8438
+        ],
+        [
+          "/media/m-d47b9febb644395cad2b-834.webp",
+          71116,
+          70816
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          97608,
+          97308
+        ],
+        [
+          "/media/m-87e80a1a43503250d010-800.webp",
+          60370,
+          60070
+        ],
+        [
+          "/media/m-aeca1db2dfa114ff990c-800.webp",
+          91370,
+          91070
+        ],
+        [
+          "/media/m-d1170dc9ab574f1b84a7-800.webp",
+          111234,
+          110934
+        ],
+        [
+          "/media/m-8e042cfc1e6117a92aa7-747.webp",
+          51532,
+          51232
+        ],
+        [
+          "/media/m-7b2f0d4dc0692cbc6a25-800.webp",
+          75094,
+          74794
+        ]
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/architektur/",
+      "repeat": 2,
+      "cache": "warm",
+      "themeFrameMs": 30.100000023841858,
+      "lcp": 24,
+      "cls": 0,
+      "transferSize": 0,
+      "encodedBodySize": 599097,
+      "count": 10,
+      "resources": [
+        [
+          "/architektur/",
+          0,
+          11317
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          0,
+          23118
+        ],
+        [
+          "/media/m-d47b9febb644395cad2b-834.webp",
+          0,
+          70816
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          0,
+          8438
+        ],
+        [
+          "/media/m-aeca1db2dfa114ff990c-800.webp",
+          0,
+          91070
+        ],
+        [
+          "/media/m-87e80a1a43503250d010-800.webp",
+          0,
+          60070
+        ],
+        [
+          "/media/m-d1170dc9ab574f1b84a7-800.webp",
+          0,
+          110934
+        ],
+        [
+          "/media/m-8e042cfc1e6117a92aa7-747.webp",
+          0,
+          51232
+        ],
+        [
+          "/media/m-7b2f0d4dc0692cbc6a25-800.webp",
+          0,
+          74794
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          0,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/rift/",
+      "repeat": 0,
+      "cache": "cold",
+      "themeFrameMs": 87.30000001192093,
+      "lcp": 188,
+      "cls": 0.008878947743859313,
+      "transferSize": 182575,
+      "encodedBodySize": 181075,
+      "count": 5,
+      "resources": [
+        [
+          "/rift/",
+          25123,
+          24823
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          23418,
+          23118
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          8738,
+          8438
+        ],
+        [
+          "/media/f-be8af5a507bbce62042e.woff2",
+          27688,
+          27388
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          97608,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/rift/",
+      "repeat": 0,
+      "cache": "warm",
+      "themeFrameMs": 30,
+      "lcp": 60,
+      "cls": 0,
+      "transferSize": 0,
+      "encodedBodySize": 181075,
+      "count": 5,
+      "resources": [
+        [
+          "/rift/",
+          0,
+          24823
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          0,
+          23118
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          0,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          0,
+          97308
+        ],
+        [
+          "/media/f-be8af5a507bbce62042e.woff2",
+          0,
+          27388
+        ]
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/rift/",
+      "repeat": 1,
+      "cache": "cold",
+      "themeFrameMs": 50.299999952316284,
+      "lcp": 160,
+      "cls": 0.0039013661828060705,
+      "transferSize": 182575,
+      "encodedBodySize": 181075,
+      "count": 5,
+      "resources": [
+        [
+          "/rift/",
+          25123,
+          24823
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          23418,
+          23118
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          8738,
+          8438
+        ],
+        [
+          "/media/f-be8af5a507bbce62042e.woff2",
+          27688,
+          27388
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          97608,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/rift/",
+      "repeat": 1,
+      "cache": "warm",
+      "themeFrameMs": 32.90000003576279,
+      "lcp": 36,
+      "cls": 0,
+      "transferSize": 0,
+      "encodedBodySize": 181075,
+      "count": 5,
+      "resources": [
+        [
+          "/rift/",
+          0,
+          24823
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          0,
+          23118
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          0,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          0,
+          97308
+        ],
+        [
+          "/media/f-be8af5a507bbce62042e.woff2",
+          0,
+          27388
+        ]
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/rift/",
+      "repeat": 2,
+      "cache": "cold",
+      "themeFrameMs": 104.19999998807907,
+      "lcp": 208,
+      "cls": 0.010307634669174384,
+      "transferSize": 182575,
+      "encodedBodySize": 181075,
+      "count": 5,
+      "resources": [
+        [
+          "/rift/",
+          25123,
+          24823
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          23418,
+          23118
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          8738,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          97608,
+          97308
+        ],
+        [
+          "/media/f-be8af5a507bbce62042e.woff2",
+          27688,
+          27388
+        ]
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/rift/",
+      "repeat": 2,
+      "cache": "warm",
+      "themeFrameMs": 30.80000001192093,
+      "lcp": 44,
+      "cls": 0,
+      "transferSize": 0,
+      "encodedBodySize": 181075,
+      "count": 5,
+      "resources": [
+        [
+          "/rift/",
+          0,
+          24823
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          0,
+          23118
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          0,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          0,
+          97308
+        ],
+        [
+          "/media/f-be8af5a507bbce62042e.woff2",
+          0,
+          27388
+        ]
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/digitale-skulptur/",
+      "repeat": 0,
+      "cache": "cold",
+      "themeFrameMs": 28.69999998807907,
+      "lcp": 312,
+      "cls": 0.00727289951989026,
+      "transferSize": 390585,
+      "encodedBodySize": 386985,
+      "count": 12,
+      "resources": [
+        [
+          "/digitale-skulptur/",
+          11079,
+          10779
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          23418,
+          23118
+        ],
+        [
+          "/media/m-a1f1f6c94889769d9bd5-1000.webp",
+          103890,
+          103590
+        ],
+        [
+          "/media/m-1eb23dd70826af43b79d-480.webp",
+          19234,
+          18934
+        ],
+        [
+          "/media/m-27249fd06557695339a5-480.webp",
+          22676,
+          22376
+        ],
+        [
+          "/media/m-a1f1f6c94889769d9bd5-480.webp",
+          37776,
+          37476
+        ],
+        [
+          "/media/m-d3eba32d0f1583517825-480.webp",
+          16612,
+          16312
+        ],
+        [
+          "/media/m-e896daabc7a1f83ffc7f-480.webp",
+          13416,
+          13116
+        ],
+        [
+          "/media/m-d22981f726a60f9d6786-480.webp",
+          15136,
+          14836
+        ],
+        [
+          "/media/m-954820e81bd614935668-480.webp",
+          21002,
+          20702
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          8738,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          97608,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/digitale-skulptur/",
+      "repeat": 0,
+      "cache": "warm",
+      "themeFrameMs": 29.19999998807907,
+      "lcp": 64,
+      "cls": 0,
+      "transferSize": 0,
+      "encodedBodySize": 386985,
+      "count": 12,
+      "resources": [
+        [
+          "/digitale-skulptur/",
+          0,
+          10779
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          0,
+          23118
+        ],
+        [
+          "/media/m-a1f1f6c94889769d9bd5-1000.webp",
+          0,
+          103590
+        ],
+        [
+          "/media/m-a1f1f6c94889769d9bd5-480.webp",
+          0,
+          37476
+        ],
+        [
+          "/media/m-27249fd06557695339a5-480.webp",
+          0,
+          22376
+        ],
+        [
+          "/media/m-1eb23dd70826af43b79d-480.webp",
+          0,
+          18934
+        ],
+        [
+          "/media/m-d3eba32d0f1583517825-480.webp",
+          0,
+          16312
+        ],
+        [
+          "/media/m-e896daabc7a1f83ffc7f-480.webp",
+          0,
+          13116
+        ],
+        [
+          "/media/m-d22981f726a60f9d6786-480.webp",
+          0,
+          14836
+        ],
+        [
+          "/media/m-954820e81bd614935668-480.webp",
+          0,
+          20702
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          0,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          0,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/digitale-skulptur/",
+      "repeat": 1,
+      "cache": "cold",
+      "themeFrameMs": 29.19999998807907,
+      "lcp": 244,
+      "cls": 0.026071449813528807,
+      "transferSize": 390585,
+      "encodedBodySize": 386985,
+      "count": 12,
+      "resources": [
+        [
+          "/digitale-skulptur/",
+          11079,
+          10779
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          23418,
+          23118
+        ],
+        [
+          "/media/m-a1f1f6c94889769d9bd5-1000.webp",
+          103890,
+          103590
+        ],
+        [
+          "/media/m-a1f1f6c94889769d9bd5-480.webp",
+          37776,
+          37476
+        ],
+        [
+          "/media/m-1eb23dd70826af43b79d-480.webp",
+          19234,
+          18934
+        ],
+        [
+          "/media/m-27249fd06557695339a5-480.webp",
+          22676,
+          22376
+        ],
+        [
+          "/media/m-d3eba32d0f1583517825-480.webp",
+          16612,
+          16312
+        ],
+        [
+          "/media/m-e896daabc7a1f83ffc7f-480.webp",
+          13416,
+          13116
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          8738,
+          8438
+        ],
+        [
+          "/media/m-954820e81bd614935668-480.webp",
+          21002,
+          20702
+        ],
+        [
+          "/media/m-d22981f726a60f9d6786-480.webp",
+          15136,
+          14836
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          97608,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/digitale-skulptur/",
+      "repeat": 1,
+      "cache": "warm",
+      "themeFrameMs": 29.80000001192093,
+      "lcp": 36,
+      "cls": 0,
+      "transferSize": 0,
+      "encodedBodySize": 386985,
+      "count": 12,
+      "resources": [
+        [
+          "/digitale-skulptur/",
+          0,
+          10779
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          0,
+          23118
+        ],
+        [
+          "/media/m-a1f1f6c94889769d9bd5-1000.webp",
+          0,
+          103590
+        ],
+        [
+          "/media/m-a1f1f6c94889769d9bd5-480.webp",
+          0,
+          37476
+        ],
+        [
+          "/media/m-27249fd06557695339a5-480.webp",
+          0,
+          22376
+        ],
+        [
+          "/media/m-1eb23dd70826af43b79d-480.webp",
+          0,
+          18934
+        ],
+        [
+          "/media/m-d3eba32d0f1583517825-480.webp",
+          0,
+          16312
+        ],
+        [
+          "/media/m-e896daabc7a1f83ffc7f-480.webp",
+          0,
+          13116
+        ],
+        [
+          "/media/m-d22981f726a60f9d6786-480.webp",
+          0,
+          14836
+        ],
+        [
+          "/media/m-954820e81bd614935668-480.webp",
+          0,
+          20702
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          0,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          0,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/digitale-skulptur/",
+      "repeat": 2,
+      "cache": "cold",
+      "themeFrameMs": 37.69999998807907,
+      "lcp": 184,
+      "cls": 0.007867715734578618,
+      "transferSize": 390585,
+      "encodedBodySize": 386985,
+      "count": 12,
+      "resources": [
+        [
+          "/digitale-skulptur/",
+          11079,
+          10779
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          23418,
+          23118
+        ],
+        [
+          "/media/m-a1f1f6c94889769d9bd5-1000.webp",
+          103890,
+          103590
+        ],
+        [
+          "/media/m-27249fd06557695339a5-480.webp",
+          22676,
+          22376
+        ],
+        [
+          "/media/m-a1f1f6c94889769d9bd5-480.webp",
+          37776,
+          37476
+        ],
+        [
+          "/media/m-1eb23dd70826af43b79d-480.webp",
+          19234,
+          18934
+        ],
+        [
+          "/media/m-d3eba32d0f1583517825-480.webp",
+          16612,
+          16312
+        ],
+        [
+          "/media/m-e896daabc7a1f83ffc7f-480.webp",
+          13416,
+          13116
+        ],
+        [
+          "/media/m-d22981f726a60f9d6786-480.webp",
+          15136,
+          14836
+        ],
+        [
+          "/media/m-954820e81bd614935668-480.webp",
+          21002,
+          20702
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          8738,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          97608,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/digitale-skulptur/",
+      "repeat": 2,
+      "cache": "warm",
+      "themeFrameMs": 30.80000001192093,
+      "lcp": 56,
+      "cls": 0,
+      "transferSize": 0,
+      "encodedBodySize": 386985,
+      "count": 12,
+      "resources": [
+        [
+          "/digitale-skulptur/",
+          0,
+          10779
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          0,
+          23118
+        ],
+        [
+          "/media/m-a1f1f6c94889769d9bd5-1000.webp",
+          0,
+          103590
+        ],
+        [
+          "/media/m-a1f1f6c94889769d9bd5-480.webp",
+          0,
+          37476
+        ],
+        [
+          "/media/m-27249fd06557695339a5-480.webp",
+          0,
+          22376
+        ],
+        [
+          "/media/m-1eb23dd70826af43b79d-480.webp",
+          0,
+          18934
+        ],
+        [
+          "/media/m-d3eba32d0f1583517825-480.webp",
+          0,
+          16312
+        ],
+        [
+          "/media/m-e896daabc7a1f83ffc7f-480.webp",
+          0,
+          13116
+        ],
+        [
+          "/media/m-d22981f726a60f9d6786-480.webp",
+          0,
+          14836
+        ],
+        [
+          "/media/m-954820e81bd614935668-480.webp",
+          0,
+          20702
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          0,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          0,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/state-of-the-x/",
+      "repeat": 0,
+      "cache": "cold",
+      "themeFrameMs": 99.09999996423721,
+      "lcp": 156,
+      "cls": 0.0076642681608474796,
+      "transferSize": 214256,
+      "encodedBodySize": 212456,
+      "count": 6,
+      "resources": [
+        [
+          "/state-of-the-x/",
+          14182,
+          13882
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          23418,
+          23118
+        ],
+        [
+          "/media/m-2609cbe18ec3e867cbc3-1800.webp",
+          47268,
+          46968
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          8738,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          97608,
+          97308
+        ],
+        [
+          "/media/m-077f18111eb1d0e30351-800.webp",
+          23042,
+          22742
+        ]
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/state-of-the-x/",
+      "repeat": 0,
+      "cache": "warm",
+      "themeFrameMs": 30.5,
+      "lcp": 36,
+      "cls": 0,
+      "transferSize": 0,
+      "encodedBodySize": 212456,
+      "count": 6,
+      "resources": [
+        [
+          "/state-of-the-x/",
+          0,
+          13882
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          0,
+          23118
+        ],
+        [
+          "/media/m-2609cbe18ec3e867cbc3-1800.webp",
+          0,
+          46968
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          0,
+          8438
+        ],
+        [
+          "/media/m-077f18111eb1d0e30351-800.webp",
+          0,
+          22742
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          0,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/state-of-the-x/",
+      "repeat": 1,
+      "cache": "cold",
+      "themeFrameMs": 65.90000003576279,
+      "lcp": 232,
+      "cls": 0.02652769589522248,
+      "transferSize": 214256,
+      "encodedBodySize": 212456,
+      "count": 6,
+      "resources": [
+        [
+          "/state-of-the-x/",
+          14182,
+          13882
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          23418,
+          23118
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          8738,
+          8438
+        ],
+        [
+          "/media/m-2609cbe18ec3e867cbc3-1800.webp",
+          47268,
+          46968
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          97608,
+          97308
+        ],
+        [
+          "/media/m-077f18111eb1d0e30351-800.webp",
+          23042,
+          22742
+        ]
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/state-of-the-x/",
+      "repeat": 1,
+      "cache": "warm",
+      "themeFrameMs": 28.600000023841858,
+      "lcp": 40,
+      "cls": 0,
+      "transferSize": 0,
+      "encodedBodySize": 212456,
+      "count": 6,
+      "resources": [
+        [
+          "/state-of-the-x/",
+          0,
+          13882
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          0,
+          23118
+        ],
+        [
+          "/media/m-2609cbe18ec3e867cbc3-1800.webp",
+          0,
+          46968
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          0,
+          8438
+        ],
+        [
+          "/media/m-077f18111eb1d0e30351-800.webp",
+          0,
+          22742
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          0,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/state-of-the-x/",
+      "repeat": 2,
+      "cache": "cold",
+      "themeFrameMs": 53.299999952316284,
+      "lcp": 144,
+      "cls": 0.0076642681608474796,
+      "transferSize": 214256,
+      "encodedBodySize": 212456,
+      "count": 6,
+      "resources": [
+        [
+          "/state-of-the-x/",
+          14182,
+          13882
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          23418,
+          23118
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          8738,
+          8438
+        ],
+        [
+          "/media/m-2609cbe18ec3e867cbc3-1800.webp",
+          47268,
+          46968
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          97608,
+          97308
+        ],
+        [
+          "/media/m-077f18111eb1d0e30351-800.webp",
+          23042,
+          22742
+        ]
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/state-of-the-x/",
+      "repeat": 2,
+      "cache": "warm",
+      "themeFrameMs": 29.200000047683716,
+      "lcp": 28,
+      "cls": 0,
+      "transferSize": 0,
+      "encodedBodySize": 212456,
+      "count": 6,
+      "resources": [
+        [
+          "/state-of-the-x/",
+          0,
+          13882
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          0,
+          23118
+        ],
+        [
+          "/media/m-2609cbe18ec3e867cbc3-1800.webp",
+          0,
+          46968
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          0,
+          8438
+        ],
+        [
+          "/media/m-077f18111eb1d0e30351-800.webp",
+          0,
+          22742
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          0,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/work/",
+      "repeat": 0,
+      "cache": "cold",
+      "themeFrameMs": 31.19999998807907,
+      "lcp": 120,
+      "cls": 0.005740879790380659,
+      "transferSize": 374008,
+      "encodedBodySize": 370708,
+      "count": 11,
+      "resources": [
+        [
+          "/work/",
+          9050,
+          8750
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          23418,
+          23118
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          8738,
+          8438
+        ],
+        [
+          "/media/m-86ad9cbcd24bc36f62a7-960.webp",
+          27956,
+          27656
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          97608,
+          97308
+        ],
+        [
+          "/media/m-2609cbe18ec3e867cbc3-960.webp",
+          21462,
+          21162
+        ],
+        [
+          "/media/m-29535f7accb1d6c9d021-480.webp",
+          9820,
+          9520
+        ],
+        [
+          "/media/m-4566a0eabb7f0998ce40-800.webp",
+          28340,
+          28040
+        ],
+        [
+          "/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+          28424,
+          28124
+        ],
+        [
+          "/media/m-4c8cf4f9e527d8d726df-480.webp",
+          15302,
+          15002
+        ],
+        [
+          "/media/m-a1f1f6c94889769d9bd5-1000.webp",
+          103890,
+          103590
+        ]
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/work/",
+      "repeat": 0,
+      "cache": "warm",
+      "themeFrameMs": 31.099999964237213,
+      "lcp": 24,
+      "cls": 0,
+      "transferSize": 0,
+      "encodedBodySize": 370708,
+      "count": 11,
+      "resources": [
+        [
+          "/work/",
+          0,
+          8750
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          0,
+          23118
+        ],
+        [
+          "/media/m-86ad9cbcd24bc36f62a7-960.webp",
+          0,
+          27656
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          0,
+          8438
+        ],
+        [
+          "/media/m-2609cbe18ec3e867cbc3-960.webp",
+          0,
+          21162
+        ],
+        [
+          "/media/m-29535f7accb1d6c9d021-480.webp",
+          0,
+          9520
+        ],
+        [
+          "/media/m-4566a0eabb7f0998ce40-800.webp",
+          0,
+          28040
+        ],
+        [
+          "/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+          0,
+          28124
+        ],
+        [
+          "/media/m-4c8cf4f9e527d8d726df-480.webp",
+          0,
+          15002
+        ],
+        [
+          "/media/m-a1f1f6c94889769d9bd5-1000.webp",
+          0,
+          103590
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          0,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/work/",
+      "repeat": 1,
+      "cache": "cold",
+      "themeFrameMs": 30.400000035762787,
+      "lcp": 104,
+      "cls": 0.005740879790380659,
+      "transferSize": 374008,
+      "encodedBodySize": 370708,
+      "count": 11,
+      "resources": [
+        [
+          "/work/",
+          9050,
+          8750
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          23418,
+          23118
+        ],
+        [
+          "/media/m-86ad9cbcd24bc36f62a7-960.webp",
+          27956,
+          27656
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          8738,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          97608,
+          97308
+        ],
+        [
+          "/media/m-29535f7accb1d6c9d021-480.webp",
+          9820,
+          9520
+        ],
+        [
+          "/media/m-2609cbe18ec3e867cbc3-960.webp",
+          21462,
+          21162
+        ],
+        [
+          "/media/m-4c8cf4f9e527d8d726df-480.webp",
+          15302,
+          15002
+        ],
+        [
+          "/media/m-4566a0eabb7f0998ce40-800.webp",
+          28340,
+          28040
+        ],
+        [
+          "/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+          28424,
+          28124
+        ],
+        [
+          "/media/m-a1f1f6c94889769d9bd5-1000.webp",
+          103890,
+          103590
+        ]
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/work/",
+      "repeat": 1,
+      "cache": "warm",
+      "themeFrameMs": 30.5,
+      "lcp": 24,
+      "cls": 0,
+      "transferSize": 0,
+      "encodedBodySize": 370708,
+      "count": 11,
+      "resources": [
+        [
+          "/work/",
+          0,
+          8750
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          0,
+          23118
+        ],
+        [
+          "/media/m-86ad9cbcd24bc36f62a7-960.webp",
+          0,
+          27656
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          0,
+          8438
+        ],
+        [
+          "/media/m-2609cbe18ec3e867cbc3-960.webp",
+          0,
+          21162
+        ],
+        [
+          "/media/m-29535f7accb1d6c9d021-480.webp",
+          0,
+          9520
+        ],
+        [
+          "/media/m-4566a0eabb7f0998ce40-800.webp",
+          0,
+          28040
+        ],
+        [
+          "/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+          0,
+          28124
+        ],
+        [
+          "/media/m-4c8cf4f9e527d8d726df-480.webp",
+          0,
+          15002
+        ],
+        [
+          "/media/m-a1f1f6c94889769d9bd5-1000.webp",
+          0,
+          103590
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          0,
+          97308
+        ]
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/work/",
+      "repeat": 2,
+      "cache": "cold",
+      "themeFrameMs": 31.399999976158142,
+      "lcp": 116,
+      "cls": 0.005740879790380659,
+      "transferSize": 374008,
+      "encodedBodySize": 370708,
+      "count": 11,
+      "resources": [
+        [
+          "/work/",
+          9050,
+          8750
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          23418,
+          23118
+        ],
+        [
+          "/media/m-86ad9cbcd24bc36f62a7-960.webp",
+          27956,
+          27656
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          8738,
+          8438
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          97608,
+          97308
+        ],
+        [
+          "/media/m-2609cbe18ec3e867cbc3-960.webp",
+          21462,
+          21162
+        ],
+        [
+          "/media/m-29535f7accb1d6c9d021-480.webp",
+          9820,
+          9520
+        ],
+        [
+          "/media/m-4c8cf4f9e527d8d726df-480.webp",
+          15302,
+          15002
+        ],
+        [
+          "/media/m-4566a0eabb7f0998ce40-800.webp",
+          28340,
+          28040
+        ],
+        [
+          "/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+          28424,
+          28124
+        ],
+        [
+          "/media/m-a1f1f6c94889769d9bd5-1000.webp",
+          103890,
+          103590
+        ]
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/work/",
+      "repeat": 2,
+      "cache": "warm",
+      "themeFrameMs": 31.69999998807907,
+      "lcp": 24,
+      "cls": 0,
+      "transferSize": 0,
+      "encodedBodySize": 370708,
+      "count": 11,
+      "resources": [
+        [
+          "/work/",
+          0,
+          8750
+        ],
+        [
+          "/_astro/_..DqTwpsiJ.css",
+          0,
+          23118
+        ],
+        [
+          "/media/m-86ad9cbcd24bc36f62a7-960.webp",
+          0,
+          27656
+        ],
+        [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.3yPNdqOv.js",
+          0,
+          8438
+        ],
+        [
+          "/media/m-2609cbe18ec3e867cbc3-960.webp",
+          0,
+          21162
+        ],
+        [
+          "/media/m-29535f7accb1d6c9d021-480.webp",
+          0,
+          9520
+        ],
+        [
+          "/media/m-4566a0eabb7f0998ce40-800.webp",
+          0,
+          28040
+        ],
+        [
+          "/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+          0,
+          28124
+        ],
+        [
+          "/media/m-4c8cf4f9e527d8d726df-480.webp",
+          0,
+          15002
+        ],
+        [
+          "/media/m-a1f1f6c94889769d9bd5-1000.webp",
+          0,
+          103590
+        ],
+        [
+          "/media/f-0a37f7b438c7484c5d35.woff2",
+          0,
+          97308
+        ]
+      ]
+    }
+  ],
+  "chromium": "161.0.8219.4"
+}

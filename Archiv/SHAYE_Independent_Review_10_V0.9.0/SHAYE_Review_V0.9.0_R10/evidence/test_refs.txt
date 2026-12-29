@@ -1,0 +1,17 @@
+PASS cross-page good
+PASS cross-page missing
+PASS same-page good
+PASS same-page missing
+PASS named anchor
+PASS video poster missing
+PASS poster exists
+PASS srcset missing
+PASS external ignored
+PASS query preserved for resolution
+PASS object data missing
+PASS encoded fragment
+PASS disallowed javascript scheme
+PASS css url valid
+PASS css url missing rejected
+PASS D24 python -O does not bypass verify.py
+PASS 16/16 reference and -O gate tests

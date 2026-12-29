@@ -1,0 +1,26 @@
+---
+import { entry, group, site } from "../catalog";
+import Card from "./Card.astro";
+
+const curatedIds = new Set(site.curatedCases);
+const curated = site.curatedCases.map(entry);
+const archive = group("case").filter((x) => !curatedIds.has(x.id));
+---
+
+<section>
+  <h2>Kuratierte Auswahl</h2>
+  <div class="grid sequence">
+    {curated.map((x, i) => (
+      <Card item={x} large={i === 0} eager={i === 0} priority={i === 0} />
+    ))}
+  </div>
+</section>
+
+<section>
+  <h2>Weitere Arbeiten im Archiv</h2>
+  <div class="grid">
+    {archive.map((x) => (
+      <Card item={x} />
+    ))}
+  </div>
+</section>

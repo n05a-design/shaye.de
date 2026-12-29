@@ -1,0 +1,10 @@
+Rejected Unexpected reference commit
+Rejected Duplicate or invalid source ID
+Rejected Missing or invalid blob SHA: G-S01
+Rejected Reference URL/pin mismatch
+Rejected Unexpected reference versions
+Rejected Duplicate transfer ID
+Rejected Unknown source reference
+Rejected Invalid transfer decision
+Rejected Skill mirror drift: shaye-studio
+PASS 9 governance mutations

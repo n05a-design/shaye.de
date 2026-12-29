@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>SHAYE · Drei Perspektiven</title>
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0 auto;width:95%;background:#151516;color:#f7f6f1;font:16px/1.45 "Helvetica Neue",Arial,sans-serif;--line:1px solid #49494b;--signal:#ffdb46}
+header,form,.bar,.labels,nav,.prefs,.caption{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap}
+header,.bar,.caption{justify-content:space-between}
+header{margin:2rem 0 1.4rem}
+h1,h2,p{margin:0}h1{font-size:clamp(2rem,4vw,4.5rem);letter-spacing:-.06em;line-height:1}
+h1 span{font-weight:400;color:#bbb}
+small,.eyebrow,th{font:12px/1.4 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.065em;color:#d4d4d5}
+.eyebrow{display:block;color:var(--signal);margin-bottom:1rem}
+button,select,input,textarea{font:inherit;color:inherit;background:#262629;min-height:44px;border:1px solid #5b5b5e;padding:.55rem .78rem;border-radius:4px;max-width:100%}
+button,select,summary,label{cursor:pointer}select{color-scheme:dark}
+button:hover,a:hover,summary:hover,.active{color:var(--signal)}
+:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+a{color:inherit;text-underline-offset:.25em}
+nav a,.caption a{padding:.75rem .15rem;font-size:.95rem}
+nav{column-gap:1.6rem}
+form{padding:1rem 0;border-block:var(--line)}
+#route{max-width:min(100%,24rem);flex:1 1 14rem}
+.labels{column-gap:1.25rem}
+.labels label{display:flex;align-items:center;gap:.45rem;min-height:44px}
+input[type=checkbox]{accent-color:var(--signal);width:1.1rem;height:1.1rem;margin:0;min-height:auto}
+.bar{margin:.65rem 0}
+#shots{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:1.35vw;align-items:start}
+article{border-top:var(--line)}
+h2{font-size:clamp(1.05rem,1.42vw,1.6rem);letter-spacing:-.03em}
+h2 strong{color:var(--signal);padding-right:.4em}
+.caption{margin:.3rem 0}
+.photo{display:block;position:relative;background:#242427;max-width:100%;margin:auto}
+img{width:100%;height:auto;display:block}
+.crop{aspect-ratio:var(--ratio);overflow:hidden}
+.phone .photo{max-width:390px}
+article>small{display:block;margin:.75rem 0 1.3rem}
+#notes{margin-top:1.4rem;padding:1.35rem 0;border-top:var(--line)}
+.prefs{align-items:flex-end;margin:1.1rem 0}
+.prefs label{display:grid;gap:.4rem;font-size:.88rem;color:#dadadd}
+.prefs select,.prefs input{font-size:1rem;color:#fff}
+.grow{flex:1 1 18rem}
+details{border-block:var(--line);margin:1rem 0 3rem;padding:1rem 0}
+table{width:100%;border-collapse:collapse;table-layout:fixed;text-align:left;overflow-wrap:anywhere}
+td,th{padding:.8rem .35rem;border-bottom:var(--line)}
+#save{background:var(--signal);color:#141414;font-weight:bold}
+#status{color:var(--signal)}
+#tips{font-size:.92rem;color:#c3c3c6}
+@media(max-width:850px){#shots{grid-template-columns:1fr}#route{order:-1;flex-basis:100%}nav{gap:1rem}header{margin:1.25rem 0}form{gap:.4rem}.prefs label{flex:1 1 10rem}}
+</style>
+<header>
+<div><span class="eyebrow">SHAYE &nbsp; / &nbsp; Private Designstudien PA2 &nbsp; · &nbsp; HOLD</span>
+<h1>Drei Perspektiven<span>.</span></h1></div>
+<nav aria-label="Startseiten"><a href="http://127.0.0.1:4328/" target="_blank" rel="noopener">Bestand ↗</a><a href="http://127.0.0.1:4329/" target="_blank" rel="noopener">Editorial ↗</a><a href="http://127.0.0.1:4330/" target="_blank" rel="noopener">Immersiv ↗</a><a href="#notes">Bewerten ↓</a></nav>
+</header>
+<main><form id="filters" aria-label="Ansicht">
+<button type="button" id="prev" aria-label="Vorige Ansicht">←</button>
+<select id="route" aria-label="Seite"></select>
+<button type="button" id="next" aria-label="Nächste Ansicht">→</button>
+<select id="size" aria-label="Bildschirm"><option value="1440">Desktop · 1440 × 900</option><option value="390">Smartphone · 390 × 844</option></select>
+<select id="theme" aria-label="Farbmodus"><option value="light">Hell</option><option value="dark">Dunkel</option></select>
+<select id="cut" aria-label="Bildumfang"><option value="fold">Erster Bildschirm</option><option value="full">Ganze Seite</option></select>
+</form>
+<div class="bar"><div class="labels">
+<label><input type="checkbox" checked value="R">Bestand</label>
+<label><input type="checkbox" checked value="D">D · Editorial</label>
+<label><input type="checkbox" checked value="E">E · Immersiv</label>
+</div><small id="count" aria-live="polite"></small></div>
+<div id="shots"></div>
+<p id="tips">Bild anklicken für die Ganzseite in Originalansicht. Die Live-Seiten verwenden den im Browser gewählten Farbmodus.</p>
+<section id="notes">
+<h2>Meine Auswahl</h2>
+<p id="context"></p>
+<form class="prefs" id="vote">
+<label>Aspekt<select id="aspect"><option>Gesamte Seite</option><option>Navigation</option><option>Typografie</option><option>Raster</option><option>Bildwirkung</option><option>Projektaufbau</option><option>Interaktion</option><option>Kontaktführung</option><option>Footer</option></select></label>
+<label>Präferenz<select id="pick"><option>Offen</option><option>Bestand</option><option>D · Editorial</option><option>E · Immersiv</option><option>Kombination</option></select></label>
+<label class="grow">Was möchte ich übernehmen?<input id="note" maxlength="1600" placeholder="Detail oder Änderung festhalten"></label>
+<button id="save">Speichern</button>
+</form>
+<div class="bar"><p id="status" role="status">Nur in diesem Browser gespeichert. Für eine Übergabe bitte exportieren.</p><button id="export">Auswahl exportieren ↓</button></div>
+<details><summary id="summary">Bewertungsmatrix</summary>
+<table><thead><tr><th>Ansicht</th><th>Aspekt</th><th>Wahl</th><th>Notiz</th></tr></thead><tbody></tbody></table>
+</details>
+</section></main>
+<script>
+const routes={"/about/": "Profil", "/alarmstufe-brot/": "Alarmstufe Brot", "/architektur/": "Architektur", "/blog/balance/": "Balance", "/blog/branding/": "Branding", "/blog/design-thinking/": "Design Thinking", "/blog/farbenlehre/": "Farbenlehre", "/blog/hierarchie/": "Hierarchie", "/blog/": "Journal", "/blog/marketing/": "Marketing", "/blog/styleguide/": "Styleguide", "/digitale-skulptur/": "Digitale Skulptur", "/downloads/": "Downloads", "/fotografie/": "Fotografie", "/frontend/": "Frontend", "/frontend-magazin/": "Frontend Magazin", "/": "Startseite", "/jennifer-subke/": "Jennifer Subke", "/kinderbuch/": "Shai · Kinderbuch", "/kontakt/": "Kontakt", "/lab/c01-fullpage-mit-buttons/": "Motivwechsel", "/lab/c01-fullpage-mit-text/": "Text im Bild", "/lab/c03-fullpage/": "Vollbild mit Video", "/lab/c05-picture-fullscreen-test/": "Bild ohne Rand", "/lab/": "Lab", "/lab/variable-font/": "Schrift in Bewegung", "/landschaft/": "Landschaft", "/logos/": "Logos", "/oase/": "Oase", "/opaque/": "Opaque", "/portrait/": "Portrait", "/poster-und-prints/": "Poster und Prints", "/projects/chess-and-chains/": "Chess & Chains", "/projects/glide-to-do/": "Glide", "/projects/": "Software", "/projects/keyless/": "Keyless", "/projects/steps/": "STEPS", "/recht/": "Rechtliches", "/rift/": "Rift", "/shaye/": "Die Bedeutung von Shai", "/shaye-design/": "SHAYE Design", "/state-of-the-x/": "State of the Unknown", "/streetart/": "Streetart", "/suche/": "Suche", "/system/": "Designsystem", "/tierfotografie/": "Tierfotografie", "/tim/": "Tim von Trostorff", "/type/": "N05A Type Foundry", "/ulmer-fraktur/": "Ulmer Fraktur", "/walk-on/": "Walk On", "/work/": "Arbeiten"};
+const sites={R:['Bestand','WX01–05',4328],D:['Editorial','Professional',4329],E:['Experimental','Immersive',4330]};
+const el=id=>document.getElementById(id);
+const route=el('route'), size=el('size'),theme=el('theme'),cut=el('cut'),shots=el('shots');
+const keys=['/','menu','/work/','/oase/','/shaye-design/','/fotografie/','/architektur/','/type/','/rift/','/about/','/kontakt/','/projects/','/blog/','/lab/','/suche/'];
+routes.menu='Navigation';
+for(const path of new Set([...keys,...Object.keys(routes)]))route.add(new Option(routes[path],path));
+const checks=[...document.querySelectorAll('input[type=checkbox]')];
+const storage='shaye.study.pa2.v1';
+let votes={},pending=false;
+try{votes=JSON.parse(localStorage.getItem(storage)||'{}')}catch{}
+function anchor(link,text){
+ const a=document.createElement('a');a.target='_blank';a.rel='noopener';a.href=link;
+ if(text)a.textContent=text;return a
+}
+function selection(){return [route.value,size.value,theme.value,el('aspect').value]}
+function showVote(){
+ const entry=votes[JSON.stringify(selection())];
+ el('pick').value=entry?.pick||'Offen';el('note').value=entry?.note||'';
+ el('context').textContent=routes[route.value]+' · '+size.selectedOptions[0].text+' · '+theme.selectedOptions[0].text;
+ pending=false
+}
+function table(){
+ const body=document.querySelector('tbody');body.replaceChildren();
+ for(const v of Object.values(votes)){
+  const row=body.insertRow();
+  for(const field of [routes[v.path]+' · '+v.width+' · '+(v.theme==='dark'?'Dunkel':'Hell'),v.aspect,v.pick,v.note])row.insertCell().textContent=field;
+ }
+ el('summary').textContent='Bewertungsmatrix · '+body.rows.length+' Einträge';
+}
+function save(){
+ const [path,width,mode,aspect]=selection();
+ votes[JSON.stringify(selection())]={path,width,theme:mode,aspect,pick:el('pick').value,note:el('note').value};
+ try{localStorage.setItem(storage,JSON.stringify(votes));el('status').textContent='Lokal gespeichert · '+routes[path]+' / '+aspect}
+ catch{el('status').textContent='Browserspeicher gesperrt. Bitte vor dem Schließen exportieren.'}
+ pending=false;table()
+}
+function render(){
+ const phone=size.value==='390',menu=route.value==='menu',active=checks.filter(i=>i.checked);
+ const slug=menu?'menu':route.value.slice(1,-1).replaceAll('/','_')||'home';
+ cut.disabled=menu;
+ shots.replaceChildren();shots.style.setProperty('--n',active.length);shots.classList.toggle('phone',phone);
+ shots.style.setProperty('--ratio',phone?'390/844':'1440/900');
+ el('count').textContent=(route.selectedIndex+1)+' / '+route.length+' · '+(menu?'Menü':route.value);
+ for(const {value:key} of active){
+  const [name,desc,port]=sites[key],card=document.createElement('article');
+  const bar=document.createElement('div');bar.className='caption';const title=document.createElement('h2');
+  const strong=document.createElement('strong');strong.textContent=key==='R'?'':key;
+  title.append(strong,name);bar.append(title,anchor('http://127.0.0.1:'+port+(menu?'/':route.value),'Live ↗'));
+  const src='pa2/'+key+'/'+size.value+'-'+theme.value+'-'+slug+'.webp',a=anchor(src),img=new Image();
+  a.className='photo'+(cut.value==='fold'||menu?' crop':'');
+  img.alt=name+' · '+routes[route.value]+' · '+theme.selectedOptions[0].text;img.src=src;
+  img.onerror=()=>{a.textContent='Aufnahme nicht verfügbar'};a.append(img);
+  const caption=document.createElement('small');caption.textContent=desc+' · '+size.value+' px';
+  card.append(bar,a,caption);shots.append(card)
+ }
+ showVote()
+}
+el('vote').onsubmit=e=>{e.preventDefault();save()};
+for(const id of ['pick','note'])el(id).oninput=()=>{pending=true;el('status').textContent='Noch nicht gespeichert'};
+el('note').onchange=save;el('pick').onchange=save;
+el('aspect').onchange=showVote;
+el('filters').onchange=render;
+for(const c of checks)c.onchange=()=>{if(!checks.some(i=>i.checked))c.checked=true;render()};
+for(const id of ['next','prev'])el(id).onclick=()=>{route.selectedIndex=(route.selectedIndex+route.length+(id==='next'?1:-1))%route.length;render()};
+el('export').onclick=()=>{
+ if(pending)save();
+ const url=URL.createObjectURL(new Blob([JSON.stringify(Object.values(votes),null,2)],{type:'application/json'}));
+ const a=document.createElement('a');a.href=url;a.download='SHAYE-Auswahl.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)
+};
+table();render();
+</script></html>

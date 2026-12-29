@@ -1,0 +1,85 @@
+---
+import { axisLabel, db, site, variantById, type Entry } from "../catalog";
+
+interface Props {
+  item: Entry;
+}
+
+const { item } = Astro.props;
+const primaryId = site.familyConfig[item.id]?.primaryVariant;
+const ordered = db.variants.filter((x) => x.parent === item.id);
+const primary = primaryId ? variantById(primaryId) : ordered[0];
+const variants = [primary, ...ordered.filter((x) => x.id !== primary.id)];
+// Tracking is independent of the width axis. Keep the native spacing
+// for unknown faces and give the denser specimens additional room.
+const trackingFloor: Record<string, number> = {
+  rift: 0,
+  frontend: 0.01,
+  opaque: 0.02,
+  "ulmer-fraktur": 0.02,
+};
+const minimum = trackingFloor[item.id] ?? 0;
+const demo = item.id === "ulmer-fraktur";
+const defaultText = `${item.title} ${demo ? "25" : "0123"}`;
+---
+
+{demo && <p class="digit-note">Von den Ziffern zeigen diese fünf Demo-Schnitte nur 2 und 5.</p>}
+<form class="tester">
+  <label>
+    Textprobe
+    <textarea
+      rows="2"
+      data-default-text={defaultText}
+      style={`font-family:${primary.id}`}
+    >{defaultText}</textarea>
+  </label>
+  <div class="controls" hidden>
+    <label>
+      Variante
+      <select name="variant">
+        {variants.map((v) => {
+          const labels = Object.fromEntries(
+            Object.keys(v.axes).map((tag) => [tag, axisLabel(tag)]),
+          );
+          return (
+            <option
+              value={v.id}
+              data-axes={JSON.stringify(v.axes)}
+              data-axis-labels={JSON.stringify(labels)}
+            >
+              {v.name}
+            </option>
+          );
+        })}
+      </select>
+    </label>
+    <label>
+      Größe <output>72</output> px
+      <input type="range" min="18" max="180" value="72" name="size" />
+    </label>
+    <label>
+      Laufweite <output>{minimum}</output> em
+      <input
+        type="range"
+        min={minimum}
+        max="0.2"
+        step="0.01"
+        value={minimum}
+        name="tracking"
+      />
+    </label>
+    <label>
+      Zeilenhöhe <output>1.2</output>
+      <input
+        name="leading"
+        type="range"
+        min="0.9"
+        max="2"
+        step="0.05"
+        value="1.2"
+      />
+    </label>
+    <div class="axes"></div>
+    <button type="reset">Zurücksetzen</button>
+  </div>
+</form>

@@ -1,0 +1,50 @@
+{
+  "defaultDisplayFont": {
+    "id": "f-b463599f5500760fc0ee",
+    "requiredAxes": [
+      "wght",
+      "wdth",
+      "rift"
+    ]
+  },
+  "labMotionFont": {
+    "id": "f-b463599f5500760fc0ee",
+    "requiredAxes": [
+      "wght",
+      "FUTR",
+      "SRIF"
+    ]
+  },
+  "heroSlides": [
+    {
+      "series": "architektur",
+      "asset": "m-ce6ef7291b36c5701a84",
+      "alt": "Fixture Hero"
+    }
+  ],
+  "curatedCases": [
+    "oase"
+  ],
+  "curatedFoundry": "rift",
+  "systemDemo": {
+    "caseId": "oase",
+    "seriesId": "architektur",
+    "familyId": "rift"
+  },
+  "familyConfig": {
+    "rift": {
+      "primaryVariant": "f-b463599f5500760fc0ee",
+      "pairedFamily": "opaque"
+    },
+    "opaque": {
+      "primaryVariant": "f-f7193a2753b84c5d832e",
+      "pairedFamily": "rift"
+    }
+  },
+  "seriesCovers": {
+    "architektur": "m-ce6ef7291b36c5701a84"
+  },
+  "postCovers": {
+    "blog-farbenlehre": "m-ce6ef7291b36c5701a84"
+  }
+}

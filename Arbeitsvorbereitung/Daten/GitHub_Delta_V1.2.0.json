@@ -1,0 +1,44 @@
+{
+  "previous_head": "a6085fd2fbcb78f67c1773cbe56498b2719c0677619032ba1ae232fa3d34952a",
+  "head": "f4bba7f6fa3298069304dbb495245d7653d5298eadbb7ad1178a1b58e944642e",
+  "tree_truncated": false,
+  "previous": {
+    "files": 35704,
+    "dirs": 2762,
+    "bytes": 1299377857,
+    "unique_blobs": 8784,
+    "unique_bytes": 415551875
+  },
+  "current": {
+    "files": 22995,
+    "dirs": 1369,
+    "bytes": 1012251844,
+    "unique_blobs": 7631,
+    "unique_bytes": 342161663
+  },
+  "delta": {
+    "added": 0,
+    "changed": 0,
+    "removed": 12709
+  },
+  "removed_by_group": {
+    "store": 7779,
+    "misa": 4923,
+    "ssl": 3,
+    "auktionshaus": 2,
+    "wordpress": 2
+  },
+  "portfolio_candidate": {
+    "files": 14646,
+    "bytes": 840129421,
+    "unique_blobs": 562,
+    "unique_bytes": 190992153,
+    "html_paths": 122,
+    "html_unique_scanned": 62,
+    "css_paths": 116,
+    "css_unique_scanned": 40,
+    "unresolved_reference_occurrences_heuristic": 273
+  },
+  "gate_a0": "FAIL",
+  "scope": "Remote metadata and static content variants, not complete local/browser or security audit"
+}

@@ -1,0 +1,23 @@
+<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SHAYE · Entscheidungen</title>
+<style>
+*{box-sizing:border-box}body{max-width:76rem;margin:auto;padding:clamp(1rem,5vw,4rem);background:#121212;color:#e0e0e0;font:1rem/1.5 system-ui}h1{font-size:clamp(2rem,6vw,5rem);line-height:1;margin:1em 0 .4em;letter-spacing:-.05em}h2{border-top:1px solid #606060;padding-top:1rem;margin-top:3rem}a,small,output{color:#fedb43}label{display:block;margin:1rem 0}select,input,button{display:block;background:#323237;color:inherit;padding:.75rem;border:1px solid #999;font:inherit;width:100%;margin-top:.4rem}button{background:#fedb43;color:#121212;font-weight:700;cursor:pointer}details{padding:.75rem 0;border-bottom:1px solid #555;overflow-wrap:anywhere}summary{cursor:pointer;min-height:44px}pre{white-space:pre-wrap;overflow-wrap:anywhere}*:focus-visible{outline:3px solid #fedb43;outline-offset:3px}
+</style><main><small>SHAYE / 0.9.0 &nbsp; PRIVAT · HOLD</small><h1>Erster Auftritt</h1>
+<p>Das gesamte Portfolio ist als Zielumfang gewählt. Home und Hauptarbeiten sind offen. Belege folgen separat. Eine Arbeitsvorlage für die Auswahl. Änderungen bleiben bis zum Export im Fenster. Ein Export erteilt keine Freigabe. Die Vorschau läuft lokal auf Port 4328.</p>
+<form id="choices"><h2>01 &nbsp; Umfang und Home</h2>
+<label>Startumfang<select name="scope"><option>Offen</option><option>Kuratierter Start</option><option selected>Gesamtes Portfolio</option></select></label>
+<p><a href="http://127.0.0.1:4328/#home-a">A · Selected Work</a> / <a href="http://127.0.0.1:4328/#home-b">B · Typografie</a> / <a href="http://127.0.0.1:4328/#home-c">C · Fotografie</a></p>
+<label>Vorzugsvariante<select name="home"><option>Offen</option><option>A</option><option>B</option><option>C</option><option>Kombination</option></select></label>
+<label>Drei bis fünf Arbeiten in Reihenfolge<input name="works" placeholder="Oase, State of the Unknown, SHAYE Design, Frontend Magazin"></label>
+<h2>02 &nbsp; Angaben und Rechte</h2>
+<label>Profil, Kontakt, Impressum und Datenschutz · Belegverweise<input name="legal"></label>
+<label>Host, Zuständigkeit und Zielwurzel · keine Zugangsdaten<input name="host"></label>
+<label>Rollen, Journaltafeln, Lizenzbelege und Einschränkungen<input name="notes"></label>
+<button>Entwurf als JSON herunterladen</button></form>
+<h2>03 &nbsp; Nutzungsregister</h2><p>Vollständige Einträge stehen nur in der lokal generierten Fassung. Suche nach Route, ID oder Hash. Die Anzeige ist auf 60 Treffer begrenzt.</p>
+<label>Filter<input id="filter" type="search"></label><output id="count" aria-live="polite"></output><section id="rows"></section></main>
+<script>
+const data=/*REGISTER*/[],q=document.querySelector('#filter'),list=document.querySelector('#rows');
+function update(){const all=data.filter(r=>Object.values(r).join(' ').toLowerCase().includes(q.value.toLowerCase()));document.querySelector('#count').textContent=all.length+' Treffer · keine Freigaben';list.replaceChildren();for(const r of all.slice(0,60)){const d=document.createElement('details'),s=document.createElement('summary'),p=document.createElement('pre');s.textContent=[r.route,r.subjectId,r.role].join(' · ');p.textContent=JSON.stringify(r,null,2);d.append(s,p);list.append(d)}}
+q.oninput=update;update();
+document.querySelector('form').onsubmit=e=>{e.preventDefault();const a=document.createElement('a');a.download='SHAYE-Entscheidungsentwurf.json';a.href=URL.createObjectURL(new Blob([JSON.stringify({status:'DRAFT',release:'HOLD',choices:Object.fromEntries(new FormData(e.target))},null,2)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+</script></html>

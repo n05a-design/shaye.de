@@ -1,0 +1,72 @@
+[
+  {
+    "test": "S01 system theme label updates",
+    "expected_met": true,
+    "detail": "background=rgb(224, 224, 224), label=Dunkel"
+  },
+  {
+    "test": "S02 first click after system theme changes appearance",
+    "expected_met": true,
+    "detail": "rgb(18, 18, 18)"
+  },
+  {
+    "test": "S03 transient preview busy does not lock save",
+    "expected_met": true,
+    "detail": "Vorschau belegt · erneut versuchen"
+  },
+  {
+    "test": "S04 transient preview busy remains retryable",
+    "expected_met": true,
+    "detail": "Vorschau belegt · erneut versuchen"
+  },
+  {
+    "test": "S05 discard permits editing and saving after busy",
+    "expected_met": true,
+    "detail": "Ungespeicherte Änderungen"
+  },
+  {
+    "test": "S06 validation identifies invalid input semantically",
+    "expected_met": true,
+    "detail": "aria-invalid=true, aria-describedby=error-cases.oase.sections.context"
+  },
+  {
+    "test": "S07 undo restores field",
+    "expected_met": true,
+    "detail": "Fixture Kontext."
+  },
+  {
+    "test": "S08 redo restores field",
+    "expected_met": true,
+    "detail": "Undo-Test"
+  },
+  {
+    "test": "S09 committed save acknowledgement survives cleanup failure",
+    "expected_met": true,
+    "detail": "reportedError=false, persistedRevision=1, text=saved"
+  },
+  {
+    "test": "S10 save response corresponds to own committed revision",
+    "expected_met": true,
+    "detail": "returnedRevision=1, returnedText=first, latestRevision=2"
+  },
+  {
+    "test": "S11 stale revision cannot overwrite latest",
+    "expected_met": true,
+    "detail": "status409=true, latest=1"
+  },
+  {
+    "test": "S12 failure before commit preserves previous state",
+    "expected_met": true,
+    "detail": "error=true, revision=0"
+  },
+  {
+    "test": "S13 parallel preview build rejected",
+    "expected_met": true,
+    "detail": "409=true"
+  },
+  {
+    "test": "S14 stop during build cancels pending preview",
+    "expected_met": true,
+    "detail": "buildCompletedAfterStop=false, previewFolders=0"
+  }
+]

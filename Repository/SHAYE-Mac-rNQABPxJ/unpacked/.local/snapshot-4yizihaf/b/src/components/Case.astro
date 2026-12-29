@@ -1,0 +1,178 @@
+---
+import {
+  captionFor,
+  db,
+  editorial,
+  headings,
+  layouts,
+  link,
+  videoById,
+  type Entry,
+} from "../catalog";
+import type { CaseModule } from "../lib/schema";
+import Media from "./Media.astro";
+
+interface Props {
+  item: Entry;
+  demo?: "split" | "poster" | "cover";
+}
+
+const { item, demo } = Astro.props;
+const { id, title, summary } = item;
+const info = editorial[id];
+const layout = layouts[id];
+const alt = (asset: string) => captionFor(id, asset) || title;
+
+const heroModule = layout.modules[0];
+const heroAsset = "asset" in heroModule ? heroModule.asset : item.images[0];
+
+const blocks: CaseModule[] = demo
+  ? [{ type: demo, asset: heroAsset, crop: demo === "cover" ? "cover" : "contain" }]
+  : layout.modules;
+
+const Heading = demo ? "h3" : "h1";
+const statusLabels = {
+  concept_unconfirmed: "Konzept · Rolle & Produktionsstatus unbestätigt",
+  archive_draft: "Redaktioneller Entwurf · Eigene Rolle offen",
+  confirmed: "Bestätigte Projektdokumentation",
+};
+const defaultTitles: Record<string, string> = {
+  grid: "Anwendungen",
+  process: "Entwicklung",
+  sketch: "Bildideen",
+  moodboard: "Motivsammlung",
+  spreads: "Doppelseiten",
+  full: "Im Detail",
+  type: "Typografie",
+  palette: "Farbwelt",
+  comparison: "Varianten im Vergleich",
+  video: "Bewegte Plakate",
+};
+---
+
+{blocks.map((mod) => (
+  <>
+    {(mod.type === "split" || mod.type === "poster" || mod.type === "cover") && (
+      <section style={`--fit:${mod.crop ?? (mod.type === "cover" ? "cover" : "contain")};--point:${mod.focal?.[0] ?? 50}% ${mod.focal?.[1] ?? 50}%`} class={demo ? `lead ${mod.type}` : `lead ${mod.type} tone-${layout.tone}`}>
+        <aside aria-hidden="true">SHAYE　 /　 {info.label}　 ↓</aside>
+        <Media
+          asset={mod.asset}
+          alt={mod.caption || alt(mod.asset)}
+          slot={mod.type === "cover" ? "hero" : mod.type === "split" ? "split" : "poster"}
+          eager
+          priority={!demo}
+        />
+        <div>
+          <small>{info.label}</small>
+          <Heading>{title}</Heading>
+          {demo ? (
+            <a href={link(item.slug)}>Zum Projekt →</a>
+          ) : (
+            <a href="#strecke">Zur Bildstrecke ↓</a>
+          )}
+        </div>
+      </section>
+    )}
+    {mod.type === "overview" && (
+      <section class="essay">
+        <div>
+          <small>Aus dem Archiv</small>
+          <p>{summary || title}</p>
+        </div>
+        <div>
+          <h2>{info.label}</h2>
+          <small>{statusLabels[info.originStatus]}</small>
+          {Object.entries(info.sections)
+            .filter(([k]) => !["system", "outcome"].includes(k))
+            .map(([k, v]) => (
+              <article>
+                <h3>{headings[k as keyof typeof headings]}</h3>
+                <p>{v}</p>
+              </article>
+            ))}
+        </div>
+      </section>
+    )}
+    {mod.type === "comparison" && (
+      <section class={`module comparison tone-${layout.tone}`}>
+        <h2>{mod.title || defaultTitles.comparison}</h2>
+        <div class="compare">
+          {mod.assets.map((asset) => (
+            <figure>
+              <Media asset={asset} alt={alt(asset)} slot="gallery" />
+              <figcaption>{alt(asset)}</figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
+    )}
+    {mod.type === "video" && (
+      <section class={`module video tone-${layout.tone}`}>
+        <h2>{mod.title || defaultTitles.video}</h2>
+        <div class="clips">
+          {mod.videos.map((vid, i) => {
+            const v = videoById(vid);
+            return (
+              <figure>
+                <video
+                  controls
+                  muted
+                  playsinline
+                  preload="none"
+                  aria-label={`Stumme Studie ${i + 1}`}
+                  poster={db.media[v.poster].sizes[0].url}
+                  src={v.url}
+                ></video>
+                <figcaption>
+                  {alt(v.poster)} · ohne Ton · {v.duration.toFixed(1)} s
+                </figcaption>
+              </figure>
+            );
+          })}
+        </div>
+      </section>
+    )}
+    {mod.type === "system" && info.sections.system && (
+      <section class="statement">
+        <h2>Designsystem</h2>
+        <p>{info.sections.system}</p>
+      </section>
+    )}
+    {mod.type === "closing" && info.sections.outcome && (
+      <section>
+        <h2>Ergebnis</h2>
+        <p>{info.sections.outcome}</p>
+      </section>
+    )}
+    {(mod.type === "type" || mod.type === "palette" || mod.type === "full") && (
+      <section class={`module ${mod.type} tone-${layout.tone}`}>
+        <h2>{mod.title || defaultTitles[mod.type]}</h2>
+        <figure>
+          <Media asset={mod.asset} alt={mod.caption || alt(mod.asset)} slot="gallery-wide" />
+          <figcaption>{mod.caption || alt(mod.asset)}</figcaption>
+        </figure>
+      </section>
+    )}
+    {(mod.type === "grid" ||
+      mod.type === "process" ||
+      mod.type === "sketch" ||
+      mod.type === "moodboard" ||
+      mod.type === "spreads") && (
+      <section class={`module ${mod.type} tone-${layout.tone}`}>
+        <h2>{mod.title || defaultTitles[mod.type]}</h2>
+        <div>
+          {mod.assets.map((asset) => (
+            <figure>
+              <Media
+                asset={asset}
+                alt={alt(asset)}
+                slot={mod.type === "spreads" ? "spread" : "gallery"}
+              />
+              <figcaption>{alt(asset)}</figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
+    )}
+  </>
+))}

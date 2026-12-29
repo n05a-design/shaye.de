@@ -1,0 +1,81 @@
+"""A local assembly boundary. Only a caller with a separately pinned test grant may render."""
+from pathlib import Path
+from datetime import date
+import json,re,subprocess,tempfile
+from synthetic10 import ROOT, PROFILE, read_tree, digest, need, sha, render, graph
+
+
+def plan(catalog, content, paths, assets, downloads=()):
+    routes = sorted(paths)
+    need("/" in routes and len(set(routes)) == len(routes), "route set")
+    for route in routes:
+        need(re.fullmatch(r"/(?:[a-z0-9-]+/)*", route) and
+             route.split("/")[1] not in {"api","admin","studio","store","system","lab","variants","media","_astro"}, "route")
+    request = dict(catalog=catalog, content=content, paths=routes)
+    result = subprocess.run(["node", str(ROOT/"scripts/snapshot.mjs")], capture_output=True,
+                            input=json.dumps(request).encode())
+    need(result.returncode == 0, "selection: "+result.stderr.decode()[:500])
+    data = json.loads(result.stdout)
+    files = {"src/"+k:v for k,v in read_tree(ROOT/"src").items() if k != "render.ts"}
+    for name in ("build.py", "E.css", "base.css"):
+        files["variants/"+name] = (ROOT/"variants"/name).read_bytes()
+    files["astro.config.mjs"] = (ROOT/"scripts/profile08/config.mjs").read_bytes()
+    files["package.json"] = b'{"type":"module","version":"0.9.1","private":true}'
+    db = data["db"]
+    def add(url, expected):
+        need(re.fullmatch(r"/media/[a-z0-9-]+[.](woff2|webp|webm)",url), "asset path")
+        body = assets[url]
+        need(digest(body)==expected,"derivative hash")
+        files["public"+url] = body
+    for m in db["media"].values():
+        for size in m["sizes"]:
+            add(size["url"], size["sha256"])
+    for v in db["videos"]:
+        add(v["url"], v["outputSha256"])
+    for f in db["variants"]:
+        add("/media/"+f["id"]+".woff2", f["outputSha256"])
+    links = []
+    for item in downloads:
+        body = item["bytes"]
+        name = digest(body)
+        need("/downloads/" in routes and item["rights"]=="cleared" and name==item["sha256"]
+             and item["title"].strip() and body.decode().strip() and b"<" not in body, "download")
+        url = "/downloads/"+name+".txt"
+        need("public"+url not in files,"duplicate download")
+        files["public"+url] = body
+        links.append(dict(title=item["title"],url=url))
+    files["src/render.ts"] = ("export const projection = "+json.dumps(dict(PROFILE,files=links))+";").encode()
+    code = files["src/catalog.ts"].decode()
+    code = (code[:code.index("const contentDir")]+"const validated = JSON.parse("+
+            json.dumps(json.dumps(data))+");\n"+code[code.index("export const {"):])
+    files["src/catalog.ts"] = code.replace(".map((s) => sections.find",
+        ".filter(s=>sections.some(x=>x.slug===s)).map((s) => sections.find").encode()
+    uses = {}
+    def walk(path,value):
+        if isinstance(value,dict):
+            for k,v in value.items(): walk(path+[k],v)
+        elif isinstance(value,list):
+            for i,v in enumerate(value): walk(path+[i],v)
+        else:
+            uses[sha(path)] = sha([path,value])
+    walk([],dict(model=data,downloads=links,legal=PROFILE["legal"]))
+    return files,dict(routes=routes,source=sha(request),uses=uses,
+                      inputs={k:digest(v) for k,v in files.items()})
+
+
+def assemble(files, manifest, grant, trusted_digest):
+    need(sha(grant)==trusted_digest and grant["scope"]=="SYNTHETIC_ONLY"
+         and grant["revoked"] is False and date.fromisoformat(grant["expires"])>=date.today()
+         and grant["snapshot"]==sha(manifest) and grant["approved"]==manifest["uses"]
+         and {k:digest(v) for k,v in files.items()}==manifest["inputs"],"authority")
+    work=Path(tempfile.mkdtemp(dir=ROOT/".local",prefix="snapshot-"))
+    reports=[]
+    for name in ("a","b"):
+        site=render(files,work/name)
+        result=graph(site,set(manifest["routes"]))
+        referenced={url for urls in result["edges"].values() for url in urls}
+        need(all("/"+k in referenced for k in result["outputs"] if k.startswith(("media/","downloads/"))
+                 and not k.endswith("index.html")),"orphan resource")
+        reports.append(result)
+    need(reports[0]==reports[1],"rebuild")
+    return site,reports[0]
