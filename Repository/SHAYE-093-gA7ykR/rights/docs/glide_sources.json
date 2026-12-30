@@ -1,0 +1,236 @@
+{
+  "repository": "n05a-design/glide-to-do",
+  "branch": "entwicklung",
+  "commit": "72bd35ac8e7b81dc9c6d91a443b3b4cf7b314d86",
+  "license": "MPL-2.0",
+  "system_version_reported": "V1.141.39",
+  "shell": "0.24.1",
+  "bento": "0.12.0",
+  "sources": [
+    {
+      "id": "G-S01",
+      "path": "AGENTS.md",
+      "blob_sha": "62706b79135842e09c909723bf87f1c8da5574dc",
+      "url": "https://github.com/n05a-design/glide-to-do/blob/72bd35ac8e7b81dc9c6d91a443b3b4cf7b314d86/AGENTS.md",
+      "purpose": "Projekt-Einstieg und Referenzstand",
+      "inspection": "Quelltext bzw. Git-Baum abgeglichen; keine native Glide-Laufzeitabnahme in SHAYE"
+    },
+    {
+      "id": "G-S02",
+      "path": "01_Repository/Glide/AGENTS.md",
+      "blob_sha": "07d24773945db8d686da7ef47e581a882b367514",
+      "url": "https://github.com/n05a-design/glide-to-do/blob/72bd35ac8e7b81dc9c6d91a443b3b4cf7b314d86/01_Repository/Glide/AGENTS.md",
+      "purpose": "Preflight 10 und Abschluss 22",
+      "inspection": "Quelltext bzw. Git-Baum abgeglichen; keine native Glide-Laufzeitabnahme in SHAYE"
+    },
+    {
+      "id": "G-S03",
+      "path": "01_Repository/Glide/docs/DESIGN_RICHTLINIEN.md",
+      "blob_sha": "a49609ed881eb2f050b377c973c8e9a87333936d",
+      "url": "https://github.com/n05a-design/glide-to-do/blob/72bd35ac8e7b81dc9c6d91a443b3b4cf7b314d86/01_Repository/Glide/docs/DESIGN_RICHTLINIEN.md",
+      "purpose": "P1–P6, D115, B-Regeln, UI-Nachweis",
+      "inspection": "Quelltext bzw. Git-Baum abgeglichen; keine native Glide-Laufzeitabnahme in SHAYE"
+    },
+    {
+      "id": "G-S04",
+      "path": "01_Repository/Glide/src/glide/glide_shell/DESIGN_RICHTLINIEN.md",
+      "blob_sha": "e3ff219ef9ce674605fbf573487b8e6648b44777",
+      "url": "https://github.com/n05a-design/glide-to-do/blob/72bd35ac8e7b81dc9c6d91a443b3b4cf7b314d86/01_Repository/Glide/src/glide/glide_shell/DESIGN_RICHTLINIEN.md",
+      "purpose": "Portabler Vertrag, Shell-first, Ausnahmen",
+      "inspection": "Quelltext bzw. Git-Baum abgeglichen; keine native Glide-Laufzeitabnahme in SHAYE"
+    },
+    {
+      "id": "G-S05",
+      "path": "01_Repository/Glide/src/glide/glide_shell/design_contract.py",
+      "blob_sha": "f46267c6952e7aba4aa6834ab867f24999e0cbc3",
+      "url": "https://github.com/n05a-design/glide-to-do/blob/72bd35ac8e7b81dc9c6d91a443b3b4cf7b314d86/01_Repository/Glide/src/glide/glide_shell/design_contract.py",
+      "purpose": "Semantische Rollen und Drift-Gate",
+      "inspection": "Quelltext bzw. Git-Baum abgeglichen; keine native Glide-Laufzeitabnahme in SHAYE"
+    },
+    {
+      "id": "G-S06",
+      "path": "01_Repository/Glide/src/glide/glide_bento/BENTO_DESIGN_CONTRACT.md",
+      "blob_sha": "6638c48bd6bc1c9bb516a7cacc659ea04dff720b",
+      "url": "https://github.com/n05a-design/glide-to-do/blob/72bd35ac8e7b81dc9c6d91a443b3b4cf7b314d86/01_Repository/Glide/src/glide/glide_bento/BENTO_DESIGN_CONTRACT.md",
+      "purpose": "Bento P1–P6, Anatomie, Aktionen und Host-Rollen",
+      "inspection": "Quelltext bzw. Git-Baum abgeglichen; keine native Glide-Laufzeitabnahme in SHAYE"
+    },
+    {
+      "id": "G-S07",
+      "path": "01_Repository/Glide/docs/DOKUMENTENPFLEGE.md",
+      "blob_sha": "b23e36d9f46d2501b9791c3ed5e1219ad52f6f9c",
+      "url": "https://github.com/n05a-design/glide-to-do/blob/72bd35ac8e7b81dc9c6d91a443b3b4cf7b314d86/01_Repository/Glide/docs/DOKUMENTENPFLEGE.md",
+      "purpose": "Kanonische Dokumente und Pflegematrix",
+      "inspection": "Quelltext bzw. Git-Baum abgeglichen; keine native Glide-Laufzeitabnahme in SHAYE"
+    },
+    {
+      "id": "G-S08",
+      "path": ".agents/skills/design-richtlinien/SKILL.md",
+      "blob_sha": "997c10e54d819c5e1d813c29b87009685dda0bbe",
+      "url": "https://github.com/n05a-design/glide-to-do/blob/72bd35ac8e7b81dc9c6d91a443b3b4cf7b314d86/.agents/skills/design-richtlinien/SKILL.md",
+      "purpose": "Skill-Einstieg, Referenz statt Parallelregeln",
+      "inspection": "Quelltext bzw. Git-Baum abgeglichen; keine native Glide-Laufzeitabnahme in SHAYE"
+    },
+    {
+      "id": "G-S09",
+      "path": ".agents/skills/glide-aufbau/SKILL.md",
+      "blob_sha": "9e859b46a6507116a44e761af010f73f5c7f3a79",
+      "url": "https://github.com/n05a-design/glide-to-do/blob/72bd35ac8e7b81dc9c6d91a443b3b4cf7b314d86/.agents/skills/glide-aufbau/SKILL.md",
+      "purpose": "Schema/Skill-Kopplung und Darstellungstest",
+      "inspection": "Quelltext bzw. Git-Baum abgeglichen; keine native Glide-Laufzeitabnahme in SHAYE"
+    },
+    {
+      "id": "G-S10",
+      "path": ".agents/skills/glide-bento/SKILL.md",
+      "blob_sha": "c6b9dd2b6d0cb878804522a2f491ace532702d46",
+      "url": "https://github.com/n05a-design/glide-to-do/blob/72bd35ac8e7b81dc9c6d91a443b3b4cf7b314d86/.agents/skills/glide-bento/SKILL.md",
+      "purpose": "Host-Rollen und Schichtentrennung",
+      "inspection": "Quelltext bzw. Git-Baum abgeglichen; keine native Glide-Laufzeitabnahme in SHAYE"
+    },
+    {
+      "id": "G-S11",
+      "path": ".agents/skills/glide-shell/SKILL.md",
+      "blob_sha": "f5c0ad56d758b523856e9315c03152d6bdaabc7a",
+      "url": "https://github.com/n05a-design/glide-to-do/blob/72bd35ac8e7b81dc9c6d91a443b3b4cf7b314d86/.agents/skills/glide-shell/SKILL.md",
+      "purpose": "Framework- und Komponentenführung",
+      "inspection": "Quelltext bzw. Git-Baum abgeglichen; keine native Glide-Laufzeitabnahme in SHAYE"
+    },
+    {
+      "id": "G-S12",
+      "path": "01_Repository/Glide/tests/tools/test_design_richtlinien.py",
+      "blob_sha": "e09058095bad1046a30e00c5a1dee3846055042e",
+      "url": "https://github.com/n05a-design/glide-to-do/blob/72bd35ac8e7b81dc9c6d91a443b3b4cf7b314d86/01_Repository/Glide/tests/tools/test_design_richtlinien.py",
+      "purpose": "Skill-Namens-/Verweiskonformität",
+      "inspection": "Quelltext bzw. Git-Baum abgeglichen; keine native Glide-Laufzeitabnahme in SHAYE"
+    },
+    {
+      "id": "G-S13",
+      "path": "01_Repository/Glide/skills/glide-to-do/SKILL.md",
+      "blob_sha": "d27aac6122ad17af86ab10f229d0288052b385a8",
+      "url": "https://github.com/n05a-design/glide-to-do/blob/72bd35ac8e7b81dc9c6d91a443b3b4cf7b314d86/01_Repository/Glide/skills/glide-to-do/SKILL.md",
+      "purpose": "Produkt-Skill als getrennte Referenz; kein SHAYE-Entwicklungsskill",
+      "inspection": "Git-Baum; Versionstext bzw. Workflow-Diff geprüft, Produkt-Skill und Testdatei nur Blob-ID abgeglichen"
+    },
+    {
+      "id": "G-S14",
+      "path": ".github/workflows/python-app.yml",
+      "blob_sha": "3bf9f539cd8afd219e3d30fd6895d2da3c727ba8",
+      "url": "https://github.com/n05a-design/glide-to-do/blob/72bd35ac8e7b81dc9c6d91a443b3b4cf7b314d86/.github/workflows/python-app.yml",
+      "purpose": "T393 verpflichtende Ausführung, Skip ist kein PASS",
+      "inspection": "Git-Baum; Versionstext bzw. Workflow-Diff geprüft, Produkt-Skill und Testdatei nur Blob-ID abgeglichen"
+    },
+    {
+      "id": "G-S15",
+      "path": "01_Repository/Glide/tests/unit/test_shell_seitenleiste.py",
+      "blob_sha": "6fcf4823b08d10ae3217c9be540b096b791117dd",
+      "url": "https://github.com/n05a-design/glide-to-do/blob/72bd35ac8e7b81dc9c6d91a443b3b4cf7b314d86/01_Repository/Glide/tests/unit/test_shell_seitenleiste.py",
+      "purpose": "Fokuszeilen-Testreferenz; Web-Adaption separat",
+      "inspection": "Git-Baum; Versionstext bzw. Workflow-Diff geprüft, Produkt-Skill und Testdatei nur Blob-ID abgeglichen"
+    },
+    {
+      "id": "G-S16",
+      "path": "01_Repository/Glide/GLIDE_SYSTEM_VERSION",
+      "blob_sha": "12ce37388977ea48044947317d57982cd89f9672",
+      "url": "https://github.com/n05a-design/glide-to-do/blob/72bd35ac8e7b81dc9c6d91a443b3b4cf7b314d86/01_Repository/Glide/GLIDE_SYSTEM_VERSION",
+      "purpose": "Systemversionsquelle",
+      "inspection": "Git-Baum; Versionstext bzw. Workflow-Diff geprüft, Produkt-Skill und Testdatei nur Blob-ID abgeglichen"
+    },
+    {
+      "id": "G-S17",
+      "path": "01_Repository/Glide/VERSION",
+      "blob_sha": "9df886c42a1e2082f1471383d986fea4d531f8ac",
+      "url": "https://github.com/n05a-design/glide-to-do/blob/72bd35ac8e7b81dc9c6d91a443b3b4cf7b314d86/01_Repository/Glide/VERSION",
+      "purpose": "Produktversionsquelle",
+      "inspection": "Git-Baum; Versionstext bzw. Workflow-Diff geprüft, Produkt-Skill und Testdatei nur Blob-ID abgeglichen"
+    }
+  ],
+  "license_note": "Eigenständige SHAYE-Adaption von Prinzipien; keine Glide-Laufzeitdateien oder Drittanbieter-Referenztexte übernommen. Quellcodeübernahme nur separat mit Rechteprüfung und Lizenzhinweisen.",
+  "product_version": "1.4.2 (Entwicklungsstand; veröffentlichte Vorabversion laut AGENTS: 1.4.1)",
+  "previous_reference": "e98f2404de8d1a897a87148ecc349a6300e17935",
+  "reference_status": "inspected_development_not_consumer_release",
+  "main_at_inspection": "00980f87478e6e7c58f4af2fd24ac9089d7679c2",
+  "checked_on": "2026-12-26",
+  "r10_comparison": {
+    "upstream": "7bf1f17dc9899659a938808dd6b11faff502e502",
+    "checked": "2026-12-27",
+    "matched_pin_blobs": 17,
+    "version_only": [
+      "G-S01",
+      "G-S02",
+      "G-S03",
+      "G-S04",
+      "G-S06",
+      "G-S07",
+      "G-S13",
+      "G-S16",
+      "G-S17"
+    ],
+    "decision": "GT17 · Pin beibehalten, System V1.141.42, Shell 0.24.1, Bento 0.12.0. Kein fachlicher Transfer."
+  },
+  "delta_comparison": {
+    "upstream": "0b8fab4b9ea4e42885437fab51fafe0047143f3d",
+    "checked": "2026-12-27",
+    "matched_pin_blobs": 17,
+    "version_only": [
+      "G-S01",
+      "G-S02",
+      "G-S03",
+      "G-S04",
+      "G-S06",
+      "G-S07",
+      "G-S13",
+      "G-S16",
+      "G-S17"
+    ],
+    "decision": "GT17 · 17 Pin-Blobs im GitHub-Baum bestätigt. Acht identisch, neun reine Standänderungen. System V1.141.43, Produkt 1.4.4 in Entwicklung. Qualifizierter Pin bleibt aktiv.",
+    "commits_since_pin": 23
+  },
+  "recovery_comparison": {
+    "upstream": "ebc64887fe6210a0f12dbef550aa847617405301",
+    "checked": "2026-12-27",
+    "matched_pin_blobs": 17,
+    "version_only": [
+      "G-S01",
+      "G-S02",
+      "G-S03",
+      "G-S04",
+      "G-S06",
+      "G-S07",
+      "G-S13",
+      "G-S16",
+      "G-S17"
+    ],
+    "decision": "GT17 · Acht Quellen identisch, neun reine Standänderungen. Vier Entwicklungsskills bytegeprüft. System V1.141.44 und Produkt 1.4.5 in Entwicklung. Kein fachlicher Pin-Wechsel.",
+    "commits_since_pin": 25
+  },
+  "living_portfolio_comparison": {
+    "checked": "2026-12-28",
+    "upstream": "ebc64887fe6210a0f12dbef550aa847617405301",
+    "main": "e97196a149351e66453f61527101a78006c55e23",
+    "decision": "GT17 · entwicklung auch bei der Neuausrichtung auf KI-gestützte Aufnahme unverändert. main einen Commit voraus, null geänderte Dateien. Alle 17 Pfade geprüft, vier Entwicklungsskills bytegleich. Keine fachliche Änderung, Pin bleibt aktiv."
+  },
+  "website_comparison": {
+    "checked": "2026-12-28",
+    "upstream": "4e5284bf8ae3675f23fdc39eb9dbb49479fcd8c8",
+    "compared_to": "ebc64887fe6210a0f12dbef550aa847617405301",
+    "decision": "WX01–05 · GT17. Acht Commits, 44 Dateien. G-S01, G-S02, G-S03, G-S06 und G-S16 jeweils nur Stand- oder Versionszeile. G-S08 bis G-S11 unverändert. Kein neuer fachlicher Transfer, Pin bleibt aktiv."
+  },
+  "study_comparison": {
+    "checked": "2026-12-28",
+    "upstream": "6eea13b3c7f49ff942a21cb8a6c86dcca1612bef",
+    "compared_to": "4e5284bf8ae3675f23fdc39eb9dbb49479fcd8c8",
+    "decision": "GT17 · D/E. 17 Pfade geprüft. Gegen WX nur ein Glide-Integrationstest geändert, keine Änderung der Quellen oder der vier Entwicklungsskills. DO_NOT_COPY für die native Prüfung. Der bisherige Pin und der Web-Transfer bleiben gültig."
+  },
+  "pa2_comparison": {
+    "checked": "2026-12-28",
+    "upstream": "02b94eb69536d7e2bbf28e83acec9a5c8484ddc9",
+    "compared_to": "6eea13b3c7f49ff942a21cb8a6c86dcca1612bef",
+    "decision": "GT17 · 17 Referenzblobs gegenüber der letzten Studienprüfung unverändert. DO_NOT_COPY für Glide-Diagramme, native Shell, Fensterlebensdauer und die zugehörigen Tests. Kein Pinwechsel."
+  },
+  "oda_comparison": {
+    "checked": "2026-12-29",
+    "upstream": "933ce8068ab392fab10bc25a54c258ac3acbbfe2",
+    "compared_to": "02b94eb69536d7e2bbf28e83acec9a5c8484ddc9",
+    "decision": "GT17 · Zwei Commits und acht Dateien gegenüber PA2. Alle 17 Referenzpfade unverändert gegenüber PA2. Pin beibehalten. Kein neuer fachlicher Transfer."
+  }
+}

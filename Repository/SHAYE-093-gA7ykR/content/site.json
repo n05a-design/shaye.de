@@ -1,0 +1,80 @@
+{
+  "defaultDisplayFont": {
+    "id": "f-0a37f7b438c7484c5d35",
+    "requiredAxes": ["wght", "wdth", "rift"]
+  },
+  "labMotionFont": {
+    "id": "f-fd48de8b401f1e404e65",
+    "requiredAxes": ["wght", "FUTR", "SRIF"]
+  },
+  "heroSlides": [
+    {
+      "series": "streetart",
+      "asset": "m-7f07ee71de687c0a4bb0",
+      "alt": "Gelbe Bahn in Bewegung"
+    },
+    {
+      "series": "architektur",
+      "asset": "m-d47b9febb644395cad2b",
+      "alt": "Blick durch eine kreisrunde Öffnung im gerippten Dach"
+    },
+    {
+      "series": "landschaft",
+      "asset": "m-da7e52699282ddc4405e",
+      "alt": "Grüner Grat über dem Tal"
+    },
+    {
+      "kind": "case",
+      "target": "oase",
+      "asset": "m-86ad9cbcd24bc36f62a7",
+      "alt": "Oase-Logo als Umlaufbahn",
+      "scope": "private"
+    }
+  ],
+  "curatedCases": [
+    "oase",
+    "state-of-the-x",
+    "shaye-design",
+    "frontend-magazin"
+  ],
+  "curatedFoundry": "rift",
+  "systemDemo": {
+    "caseId": "oase",
+    "seriesId": "architektur",
+    "familyId": "rift"
+  },
+  "familyConfig": {
+    "rift": {
+      "primaryVariant": "f-0a37f7b438c7484c5d35",
+      "pairedFamily": "opaque"
+    },
+    "opaque": {
+      "primaryVariant": "f-be8af5a507bbce62042e",
+      "pairedFamily": "rift"
+    },
+    "frontend": {
+      "primaryVariant": "f-be5899b0442f87f07b74",
+      "pairedFamily": "rift"
+    },
+    "ulmer-fraktur": {
+      "primaryVariant": "f-7058a447308d696aee26",
+      "pairedFamily": "rift"
+    }
+  },
+  "seriesCovers": {
+    "architektur": "m-d47b9febb644395cad2b",
+    "landschaft": "m-0ea80798019f9b128811",
+    "portrait": "m-0f64df0f35920dd57db6",
+    "streetart": "m-4afe003d0127787eae69",
+    "tierfotografie": "m-be2a76959e748d4a4701"
+  },
+  "postCovers": {
+    "blog-branding": "m-70898b007c7b0383b3c4",
+    "blog-balance": "m-6bf80e807eb72faeb44a",
+    "blog-design-thinking": "m-590fcba9d1a5a9375f66",
+    "blog-farbenlehre": "m-ab4811f30fa825a864d9",
+    "blog-hierarchie": "m-152691680730527ade20",
+    "blog-marketing": "m-d522ad75c010477c6ba0",
+    "blog-styleguide": "m-ce3f1fd0c71dbefbc636"
+  }
+}

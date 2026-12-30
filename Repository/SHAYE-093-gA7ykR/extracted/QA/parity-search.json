@@ -1,0 +1,32 @@
+[
+  {
+    "route": "/suche/",
+    "width": 390,
+    "box": [
+      27,
+      478,
+      36,
+      491
+    ],
+    "hashes": [
+      "65cab00e4bce9da1212a2b0d3319cf22dd73d271ffc8040973d3bb893cb5049e",
+      "fec19d5df1b0f1185a31e7f39cb5d9ad0a4c8a5ff1b2894deaefe037b1fa6c68"
+    ],
+    "after": null
+  },
+  {
+    "route": "/suche/",
+    "width": 1440,
+    "box": [
+      1295,
+      519,
+      1304,
+      532
+    ],
+    "hashes": [
+      "4d60a92f26d963e05eb0abd9dcc2e959cd131f8fc3c494a603375ebd66b18698",
+      "bc4326b5a979fc9553c9cd841cdb26de425c66c3f59c08b3df2f5955745a6d7f"
+    ],
+    "after": null
+  }
+]

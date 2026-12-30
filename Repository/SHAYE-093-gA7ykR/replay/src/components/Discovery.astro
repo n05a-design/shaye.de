@@ -1,0 +1,37 @@
+---
+import { discover, discoverCategories, link } from "../catalog";
+const cats = discoverCategories(discover);
+---
+
+<section class="finder">
+  <div hidden class="row">
+    <label>
+      Suchbegriff
+      <input type="search" placeholder="z. B. Schrift, Python, Farbe" />
+    </label>
+    <label>
+      Bereich
+      <select>
+        <option value="">Alle Bereiche</option>
+        {cats.map((t) => (
+          <option value={t}>{t}</option>
+        ))}
+      </select>
+    </label>
+    <button type="button">Zurücksetzen</button>
+    <output aria-live="polite"></output>
+  </div>
+  <p class="empty" data-empty hidden>
+    Keine Treffer für diese Auswahl. Begriff anpassen oder Filter zurücksetzen.
+  </p>
+  {discover.map((x) => (
+    <a href={link(x.slug)} data-kind={x.kind} data-summary={x.summary}>
+      <small>{x.kind}</small>
+      <div>
+        <strong>{x.title}</strong>
+        {x.summary && <p class="result-summary">{x.summary.slice(0, 140)}{x.summary.length > 140 ? "…" : ""}</p>}
+      </div>
+      <span>{x.tags.join(" · ")}</span>
+    </a>
+  ))}
+</section>

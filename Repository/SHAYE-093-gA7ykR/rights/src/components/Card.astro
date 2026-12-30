@@ -1,0 +1,55 @@
+---
+import { captionFor, editorial, layouts, link, site, type Entry } from "../catalog";
+import Media, { type MediaSlot } from "./Media.astro";
+
+interface Props {
+  item: Entry;
+  large?: boolean;
+  eager?: boolean;
+  priority?: boolean;
+  slot?: MediaSlot;
+}
+
+const { item, large = false, eager = false, priority = false, slot } = Astro.props;
+
+function coverAssetFor(entry: Entry): string | undefined {
+  if (entry.kind === "series") return site.seriesCovers[entry.id];
+  if (entry.kind === "post") return site.postCovers[entry.id];
+  if (entry.kind === "case") {
+    const hero = layouts[entry.id]?.modules[0];
+    if (hero && "asset" in hero) return hero.asset;
+  }
+  return entry.images[0];
+}
+
+const asset = coverAssetFor(item);
+const alt = asset ? captionFor(item.id, asset) || item.title : "";
+const resolvedSlot: MediaSlot =
+  slot ?? (item.kind === "post" ? "journal-card" : large ? "card-large" : "card");
+---
+
+<a
+  class:list={["card", { large }]}
+  href={link(item.slug)}
+  data-series={item.kind === "series" ? item.id : undefined}
+>
+  {asset && (
+    <div class="picture">
+      <Media
+        asset={asset}
+        slot={resolvedSlot}
+        eager={eager}
+        priority={priority}
+        alt={alt}
+      />
+    </div>
+  )}
+  <div>
+    <h3>{item.title}</h3>
+    <span aria-hidden="true">→</span>
+  </div>
+  <small>
+    {editorial[item.id]?.label ||
+      (item.kind === "post" ? "Archivtext" : item.images.length + " Aufnahmen")}
+  </small>
+</a>

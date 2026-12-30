@@ -1,0 +1,4 @@
+Gesamte private und synthetische Ausgabe. Kein Upload.
+
+
+Ausgeschlossen sind der gesamte Entwicklerordner, Git, node_modules, .local, Studio, Lab, System, Variantenvergleich, Audit, Quellen, private Register, Testprotokolle, abweichende Medien, Rohbilder, Schriftquellen, Downloadarchive und sämtliche nicht explizit genehmigten Dateien. Die geschützten Anwendungen bleiben eigenständig. Das Manifest und die Sicherungen gehören außerhalb der Webwurzel. Es gibt keine automatische Veröffentlichung.

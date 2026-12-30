@@ -1,0 +1,834 @@
+[
+  {
+    "route": "/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "000262909f998003db72f81e8978b68bde7d3684fb84eb553dc89c8dfda451d3",
+      "000262909f998003db72f81e8978b68bde7d3684fb84eb553dc89c8dfda451d3"
+    ]
+  },
+  {
+    "route": "/about/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "e6430b28419d612af4086345fdf51074a574b9d106cbf0adf64aaaf36b4b2cbe",
+      "e6430b28419d612af4086345fdf51074a574b9d106cbf0adf64aaaf36b4b2cbe"
+    ]
+  },
+  {
+    "route": "/alarmstufe-brot/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "e062f03fef666dfd37c165b71413de258c358577b2cc75b2b905afd3c90bf3cc",
+      "e062f03fef666dfd37c165b71413de258c358577b2cc75b2b905afd3c90bf3cc"
+    ]
+  },
+  {
+    "route": "/architektur/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "109907ce5cc97ca8aa284b267786299171df52b14f1d0285c1a82be0b803d327",
+      "109907ce5cc97ca8aa284b267786299171df52b14f1d0285c1a82be0b803d327"
+    ]
+  },
+  {
+    "route": "/blog/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "ff69fbd1c86637445dc48c7791045ba1891b43d2a0d8247a438a768248770ce8",
+      "ff69fbd1c86637445dc48c7791045ba1891b43d2a0d8247a438a768248770ce8"
+    ]
+  },
+  {
+    "route": "/blog/balance/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "6e0b39c2e7bd89e515d2ff259b95c6f701b76e4388f25d4262c799f5c8036324",
+      "6e0b39c2e7bd89e515d2ff259b95c6f701b76e4388f25d4262c799f5c8036324"
+    ]
+  },
+  {
+    "route": "/blog/branding/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "72c029be77bbc0b28cf85d48aa4f3987abdec1df105d611b26e4309f43e5f653",
+      "72c029be77bbc0b28cf85d48aa4f3987abdec1df105d611b26e4309f43e5f653"
+    ]
+  },
+  {
+    "route": "/blog/design-thinking/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "b7c47a24460c7018cd17f1e97346efdeab19c21dbc0554376e9f5e67c1502196",
+      "b7c47a24460c7018cd17f1e97346efdeab19c21dbc0554376e9f5e67c1502196"
+    ]
+  },
+  {
+    "route": "/blog/farbenlehre/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "641813a1c0aec8ed31e1aa23886468327bc91e82040955f2a75739ebe8bebf0f",
+      "641813a1c0aec8ed31e1aa23886468327bc91e82040955f2a75739ebe8bebf0f"
+    ]
+  },
+  {
+    "route": "/blog/hierarchie/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "c459d7b51b43ca2b81a82f2eac37b7a06d7c273590dad5205f8c8c0a6ecafae8",
+      "c459d7b51b43ca2b81a82f2eac37b7a06d7c273590dad5205f8c8c0a6ecafae8"
+    ]
+  },
+  {
+    "route": "/blog/marketing/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "ea9312e322b3a110f326de920484509a0499dfbd62d1c2d507dc3601628a9e6b",
+      "ea9312e322b3a110f326de920484509a0499dfbd62d1c2d507dc3601628a9e6b"
+    ]
+  },
+  {
+    "route": "/blog/styleguide/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "c39388f1de14d9f33b0fb9b2c8c417bab22f164672dbd077c325b249ec84af21",
+      "c39388f1de14d9f33b0fb9b2c8c417bab22f164672dbd077c325b249ec84af21"
+    ]
+  },
+  {
+    "route": "/digitale-skulptur/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "e12d8fd26ea8246ea14627811bef423597d8ce5d12d7d5a68585a0e2090c7837",
+      "e12d8fd26ea8246ea14627811bef423597d8ce5d12d7d5a68585a0e2090c7837"
+    ]
+  },
+  {
+    "route": "/downloads/",
+    "width": 390,
+    "box": [
+      0,
+      398,
+      390,
+      884
+    ],
+    "hashes": [
+      "c97495bb9d0abd88a1b072ad1e67d4ea32f2bd1a8d845baf776861738a24baf5",
+      "f9d891a07fcbb73a92a8235fe70e7181d8f2fd77af23128f198645c5eb80fd17"
+    ],
+    "after": null
+  },
+  {
+    "route": "/fotografie/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "59891d6fb445e6260e6cd1a7b811e3ae2ca1c990f1d61790e544ef2ab6df4501",
+      "59891d6fb445e6260e6cd1a7b811e3ae2ca1c990f1d61790e544ef2ab6df4501"
+    ]
+  },
+  {
+    "route": "/frontend-magazin/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "1c2bb1d10078f0c2a28c829466e6b5ea9bb66dc1434969da0c98c15b31a4bed4",
+      "1c2bb1d10078f0c2a28c829466e6b5ea9bb66dc1434969da0c98c15b31a4bed4"
+    ]
+  },
+  {
+    "route": "/frontend/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "522a5b2d26dc631e737d98e2966626e828ee66a01602f19cbba120c8db18390d",
+      "522a5b2d26dc631e737d98e2966626e828ee66a01602f19cbba120c8db18390d"
+    ]
+  },
+  {
+    "route": "/jennifer-subke/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "240112a802ed404422c8dc6161d4453f5aad136ccceac38169ec2ffe1e47c0f5",
+      "240112a802ed404422c8dc6161d4453f5aad136ccceac38169ec2ffe1e47c0f5"
+    ]
+  },
+  {
+    "route": "/kinderbuch/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "f378f0d704367283e348f7e4c4b36d2ebb6c26b4addb8f77fb4aea460f8cf170",
+      "f378f0d704367283e348f7e4c4b36d2ebb6c26b4addb8f77fb4aea460f8cf170"
+    ]
+  },
+  {
+    "route": "/kontakt/",
+    "width": 390,
+    "box": [
+      0,
+      630,
+      390,
+      778
+    ],
+    "hashes": [
+      "fda548c2c6f7ea4b2f2e953c7ff6461ded1b9491f1abd3de6d498b72eab72180",
+      "33d5c23c9336c1d1592cc7e7f739929a55b928e84c547330de6860ef79fd589a"
+    ],
+    "after": null
+  },
+  {
+    "route": "/landschaft/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "98317069261b7b385013658c457a7708bfa01869cd13945a9e1ab82db9c2bfd4",
+      "98317069261b7b385013658c457a7708bfa01869cd13945a9e1ab82db9c2bfd4"
+    ]
+  },
+  {
+    "route": "/logos/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "6ed9401df7f785fdac871e79b552272016a1654d572fcd195b1fae42a940ea96",
+      "6ed9401df7f785fdac871e79b552272016a1654d572fcd195b1fae42a940ea96"
+    ]
+  },
+  {
+    "route": "/oase/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "ebcd21b4d1ca76d5b1e0e2fd6a5c6d7558e12ec2ccff06463398e94a128a1d43",
+      "ebcd21b4d1ca76d5b1e0e2fd6a5c6d7558e12ec2ccff06463398e94a128a1d43"
+    ]
+  },
+  {
+    "route": "/opaque/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "4717dc923623c982d2c5d148abc559e50c716aca67ca62192f349017b65905b2",
+      "4717dc923623c982d2c5d148abc559e50c716aca67ca62192f349017b65905b2"
+    ]
+  },
+  {
+    "route": "/portrait/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "847ea43e5001b840e98632a0c35e81a8d4fcaad44d3a95099ceec0a70fd1328a",
+      "847ea43e5001b840e98632a0c35e81a8d4fcaad44d3a95099ceec0a70fd1328a"
+    ]
+  },
+  {
+    "route": "/poster-und-prints/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "81de2a56cb0b830e5616de00919c3288b2e5c5658101d65750c4e6917c354eeb",
+      "81de2a56cb0b830e5616de00919c3288b2e5c5658101d65750c4e6917c354eeb"
+    ]
+  },
+  {
+    "route": "/projects/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "2472504e0f6983531319d00af44fb9b66adf665bb1fb4d0790d68dbb76bf96f7",
+      "2472504e0f6983531319d00af44fb9b66adf665bb1fb4d0790d68dbb76bf96f7"
+    ]
+  },
+  {
+    "route": "/projects/chess-and-chains/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "5ee5f3e496f6654b74207f264fea3e9855721a088177ad7f44bccd64f97aedcb",
+      "5ee5f3e496f6654b74207f264fea3e9855721a088177ad7f44bccd64f97aedcb"
+    ]
+  },
+  {
+    "route": "/projects/glide-to-do/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "7ac5e2ff25c55bb8dab9350b81c3aa53ad8f18bdd11344a4d13d61e51807279c",
+      "7ac5e2ff25c55bb8dab9350b81c3aa53ad8f18bdd11344a4d13d61e51807279c"
+    ]
+  },
+  {
+    "route": "/projects/keyless/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "4ed21c3eb7cd6e918381a27a92999d2f0c430e189598e641a61e5bcd9f76b49d",
+      "4ed21c3eb7cd6e918381a27a92999d2f0c430e189598e641a61e5bcd9f76b49d"
+    ]
+  },
+  {
+    "route": "/projects/steps/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "af893e10fc956e1c4e96c1fc3d68188ff445536cb29c8eb6058c0a7bee13541f",
+      "af893e10fc956e1c4e96c1fc3d68188ff445536cb29c8eb6058c0a7bee13541f"
+    ]
+  },
+  {
+    "route": "/recht/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "fec6bec1bb2904d0de118829167c2fec1b9950684cf4f0733d7130fdede20e41",
+      "fec6bec1bb2904d0de118829167c2fec1b9950684cf4f0733d7130fdede20e41"
+    ]
+  },
+  {
+    "route": "/rift/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "0f9777921ad71cfccf561f27c21f1c3c73a585661ced9fbc87205de12fe33260",
+      "0f9777921ad71cfccf561f27c21f1c3c73a585661ced9fbc87205de12fe33260"
+    ]
+  },
+  {
+    "route": "/shaye-design/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "4e64038ba97ab6c4662b0e6afe98a9e8c93d2f07f700e86ceddcf095a7fc7085",
+      "4e64038ba97ab6c4662b0e6afe98a9e8c93d2f07f700e86ceddcf095a7fc7085"
+    ]
+  },
+  {
+    "route": "/shaye/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "1b58cba2c61921e80624c872e72130c73158c62c709b330565c4bf3ecdd9ad70",
+      "1b58cba2c61921e80624c872e72130c73158c62c709b330565c4bf3ecdd9ad70"
+    ]
+  },
+  {
+    "route": "/state-of-the-x/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "8b5901e5a6544dc1729e6e1e934cd5952f4979478b325ef9fcbe75b4cfbea87b",
+      "8b5901e5a6544dc1729e6e1e934cd5952f4979478b325ef9fcbe75b4cfbea87b"
+    ]
+  },
+  {
+    "route": "/streetart/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "04bc409040cc83782462e0d37e8eaae511353d74a26695c28547bf1a466f319b",
+      "04bc409040cc83782462e0d37e8eaae511353d74a26695c28547bf1a466f319b"
+    ]
+  },
+  {
+    "route": "/suche/",
+    "width": 390,
+    "box": [
+      27,
+      478,
+      36,
+      491
+    ],
+    "hashes": [
+      "65cab00e4bce9da1212a2b0d3319cf22dd73d271ffc8040973d3bb893cb5049e",
+      "fec19d5df1b0f1185a31e7f39cb5d9ad0a4c8a5ff1b2894deaefe037b1fa6c68"
+    ],
+    "after": [
+      27,
+      478,
+      36,
+      491
+    ]
+  },
+  {
+    "route": "/tierfotografie/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "8502e63a21229fbed71e88c9b9f357b789f7ad60ca115b751a2e57f076fd739d",
+      "8502e63a21229fbed71e88c9b9f357b789f7ad60ca115b751a2e57f076fd739d"
+    ]
+  },
+  {
+    "route": "/tim/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "9d1f071d19659b6cbebc749ac451e5178f69cf48d29cdc2eb5e35c632416e916",
+      "9d1f071d19659b6cbebc749ac451e5178f69cf48d29cdc2eb5e35c632416e916"
+    ]
+  },
+  {
+    "route": "/type/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "cf55ac50636c3bd3033699612e1f6ddc04e80d4c9c989b301dfacf95a4a58d29",
+      "cf55ac50636c3bd3033699612e1f6ddc04e80d4c9c989b301dfacf95a4a58d29"
+    ]
+  },
+  {
+    "route": "/ulmer-fraktur/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "36700ae0547c105fa697daf4c28717e4cc43e8e31653883a430bcadeb17ecbbd",
+      "36700ae0547c105fa697daf4c28717e4cc43e8e31653883a430bcadeb17ecbbd"
+    ]
+  },
+  {
+    "route": "/walk-on/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "206b5259be9f9b852776a892f5f13b81dff64660756371c6a6fe04a6af10afc8",
+      "206b5259be9f9b852776a892f5f13b81dff64660756371c6a6fe04a6af10afc8"
+    ]
+  },
+  {
+    "route": "/work/",
+    "width": 390,
+    "box": null,
+    "hashes": [
+      "96659967e597b073c5adf70b6f946acb7a1c35dc5500868bf917d12ed700379b",
+      "96659967e597b073c5adf70b6f946acb7a1c35dc5500868bf917d12ed700379b"
+    ]
+  },
+  {
+    "route": "/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "177dd9c840a2b8d502b44ccb1000fb221c83f9e9d7d33d56fd1a0c8dc5263c52",
+      "177dd9c840a2b8d502b44ccb1000fb221c83f9e9d7d33d56fd1a0c8dc5263c52"
+    ]
+  },
+  {
+    "route": "/about/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "165c551e04731997789bdaaebbcf1d93af06b1a5d7a29d1ab09e15086b8df33d",
+      "165c551e04731997789bdaaebbcf1d93af06b1a5d7a29d1ab09e15086b8df33d"
+    ]
+  },
+  {
+    "route": "/alarmstufe-brot/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "559735245e0ea72548c786a546c4c94532ecfbddc3b70d59ee05fd0c90b0010d",
+      "559735245e0ea72548c786a546c4c94532ecfbddc3b70d59ee05fd0c90b0010d"
+    ]
+  },
+  {
+    "route": "/architektur/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "d27e17585cb89b44903fe44d3eb5eee9ec84861f466ae07c5691031af063f46f",
+      "d27e17585cb89b44903fe44d3eb5eee9ec84861f466ae07c5691031af063f46f"
+    ]
+  },
+  {
+    "route": "/blog/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "12c2d6c4c392f09f1523068159e48b36f1d9df12d64b8a1f06f07b5578302ba9",
+      "12c2d6c4c392f09f1523068159e48b36f1d9df12d64b8a1f06f07b5578302ba9"
+    ]
+  },
+  {
+    "route": "/blog/balance/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "26706adb23df5d56b19148bc63a530e6c221752eedecb4662ceb3aa1b6074a30",
+      "26706adb23df5d56b19148bc63a530e6c221752eedecb4662ceb3aa1b6074a30"
+    ]
+  },
+  {
+    "route": "/blog/branding/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "600d9e82747e6a4d604af87b1e7c1231247902e78a6879819c082523ecfda3f5",
+      "600d9e82747e6a4d604af87b1e7c1231247902e78a6879819c082523ecfda3f5"
+    ]
+  },
+  {
+    "route": "/blog/design-thinking/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "5592bec4fa66b4e3cd394e9ad9d04462b130b8bf49748c2a747d073f3ce64827",
+      "5592bec4fa66b4e3cd394e9ad9d04462b130b8bf49748c2a747d073f3ce64827"
+    ]
+  },
+  {
+    "route": "/blog/farbenlehre/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "887912973a571b2f3e03a7db9707bad9db90aecca5855aa46093e0ff26030c4e",
+      "887912973a571b2f3e03a7db9707bad9db90aecca5855aa46093e0ff26030c4e"
+    ]
+  },
+  {
+    "route": "/blog/hierarchie/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "21f51e3f9a50fc9f97d6cd0dfa9c248e91f4730a94b4cbfb61cd668b86a70268",
+      "21f51e3f9a50fc9f97d6cd0dfa9c248e91f4730a94b4cbfb61cd668b86a70268"
+    ]
+  },
+  {
+    "route": "/blog/marketing/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "170ba5a2e8ce12206dd01232f9ba6df03484903f7dedd10e10ddd181fbcaf962",
+      "170ba5a2e8ce12206dd01232f9ba6df03484903f7dedd10e10ddd181fbcaf962"
+    ]
+  },
+  {
+    "route": "/blog/styleguide/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "fba6d956da56f75d8aa64b901d9a5fcee5d3ceb79330cf5826777e7e32f7dd13",
+      "fba6d956da56f75d8aa64b901d9a5fcee5d3ceb79330cf5826777e7e32f7dd13"
+    ]
+  },
+  {
+    "route": "/digitale-skulptur/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "8d4f84349d3f0b773862ea453dc8d919aa4f78e5d2d8c6045f5d80a942f20b8c",
+      "8d4f84349d3f0b773862ea453dc8d919aa4f78e5d2d8c6045f5d80a942f20b8c"
+    ]
+  },
+  {
+    "route": "/downloads/",
+    "width": 1440,
+    "box": [
+      0,
+      626,
+      1440,
+      890
+    ],
+    "hashes": [
+      "71e8fccf4d8b5de5f042a965eb4dac23ac46cd35b8b8d2b66a86b6293bfb259d",
+      "e95dfc5799b07f59f032f58e88072267597c50a2ec3b4235f19bd3e5b7f414be"
+    ],
+    "after": null
+  },
+  {
+    "route": "/fotografie/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "10626c3f7f70f0ecb45c1128f3c6536b0ecf9aa64cdce5f786b29beeb17ef530",
+      "10626c3f7f70f0ecb45c1128f3c6536b0ecf9aa64cdce5f786b29beeb17ef530"
+    ]
+  },
+  {
+    "route": "/frontend-magazin/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "fd186e932b9252f758626b7f3e1e88e05b88e1b833cf7f7399fc6e6801c35180",
+      "fd186e932b9252f758626b7f3e1e88e05b88e1b833cf7f7399fc6e6801c35180"
+    ]
+  },
+  {
+    "route": "/frontend/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "72abb2ab2bbd2115c565bcd0630f9ebec1aacfea702881ceb4b8f22f35dd156c",
+      "72abb2ab2bbd2115c565bcd0630f9ebec1aacfea702881ceb4b8f22f35dd156c"
+    ]
+  },
+  {
+    "route": "/jennifer-subke/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "4e0129ed6c77bf9a7bd28ac9ddac6c1bf1537021c287fa768c9b703040425765",
+      "4e0129ed6c77bf9a7bd28ac9ddac6c1bf1537021c287fa768c9b703040425765"
+    ]
+  },
+  {
+    "route": "/kinderbuch/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "73134935a84d64e4eda14f55d2fae1674ca00a8750d681813b8fc3d73495b6a7",
+      "73134935a84d64e4eda14f55d2fae1674ca00a8750d681813b8fc3d73495b6a7"
+    ]
+  },
+  {
+    "route": "/kontakt/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "6b9f2f369633bf7782e21a0f80247a5fd97a82ccea141c07dea15759555f7cb5",
+      "6b9f2f369633bf7782e21a0f80247a5fd97a82ccea141c07dea15759555f7cb5"
+    ]
+  },
+  {
+    "route": "/landschaft/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "378162f4433fcf6a453a231881c6bb18422759ec66f594a35390a98d6d925d3e",
+      "378162f4433fcf6a453a231881c6bb18422759ec66f594a35390a98d6d925d3e"
+    ]
+  },
+  {
+    "route": "/logos/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "131b6d8f76e83cc7cd507c513b31c99537c315ff2d4364abead2ef854e952eae",
+      "131b6d8f76e83cc7cd507c513b31c99537c315ff2d4364abead2ef854e952eae"
+    ]
+  },
+  {
+    "route": "/oase/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "0b8f5cf3706168b155f8d1497ed04f171a19a9dcadb7d66acdf8431d46ceb90f",
+      "0b8f5cf3706168b155f8d1497ed04f171a19a9dcadb7d66acdf8431d46ceb90f"
+    ]
+  },
+  {
+    "route": "/opaque/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "7170f98a28cb36c587688a8f3071fc35620c3fce26bf21c758cd4872a0b8a7c2",
+      "7170f98a28cb36c587688a8f3071fc35620c3fce26bf21c758cd4872a0b8a7c2"
+    ]
+  },
+  {
+    "route": "/portrait/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "9b38a76ce9d421cb3ea068a04b27adc285ac8b115770b62b165af37f3db6915e",
+      "9b38a76ce9d421cb3ea068a04b27adc285ac8b115770b62b165af37f3db6915e"
+    ]
+  },
+  {
+    "route": "/poster-und-prints/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "76c994648506cadfc154e27af6a36dbe09f15f73694c98c6e2c4656ae22ac609",
+      "76c994648506cadfc154e27af6a36dbe09f15f73694c98c6e2c4656ae22ac609"
+    ]
+  },
+  {
+    "route": "/projects/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "fab4e4db72eed67b6dfed36ca122595002009891a4f6d9249a764539cf68cc96",
+      "fab4e4db72eed67b6dfed36ca122595002009891a4f6d9249a764539cf68cc96"
+    ]
+  },
+  {
+    "route": "/projects/chess-and-chains/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "a8c0233b1221a79fa9e34d0a65d3f2fcdb285d2453a6202c10e77377642fb567",
+      "a8c0233b1221a79fa9e34d0a65d3f2fcdb285d2453a6202c10e77377642fb567"
+    ]
+  },
+  {
+    "route": "/projects/glide-to-do/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "d292cbc8302f7718806838f29b03235714d261e152aa49d8b4a73b14757481ee",
+      "d292cbc8302f7718806838f29b03235714d261e152aa49d8b4a73b14757481ee"
+    ]
+  },
+  {
+    "route": "/projects/keyless/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "f05b52c1aed5604f8e085b81d3aa840e02dc2cc0b56395868bfb746243dfd1c5",
+      "f05b52c1aed5604f8e085b81d3aa840e02dc2cc0b56395868bfb746243dfd1c5"
+    ]
+  },
+  {
+    "route": "/projects/steps/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "7fb53a31fb6078e7462e8445e8235cab974c2690c861c41d9c6493e5c6d0177e",
+      "7fb53a31fb6078e7462e8445e8235cab974c2690c861c41d9c6493e5c6d0177e"
+    ]
+  },
+  {
+    "route": "/recht/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "9253c2d6efe4b62d7b1fef4e8c814e415fb7b54308fd3a01dc70e853152e017d",
+      "9253c2d6efe4b62d7b1fef4e8c814e415fb7b54308fd3a01dc70e853152e017d"
+    ]
+  },
+  {
+    "route": "/rift/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "7ebe6740726686c0e5a356f1b2f2497ccf2e75724cbe46567735b61756f844e5",
+      "7ebe6740726686c0e5a356f1b2f2497ccf2e75724cbe46567735b61756f844e5"
+    ]
+  },
+  {
+    "route": "/shaye-design/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "832db08546c2b6fda40a4a2bba86d52fa57b7eb987f7fb370d37efecafde9554",
+      "832db08546c2b6fda40a4a2bba86d52fa57b7eb987f7fb370d37efecafde9554"
+    ]
+  },
+  {
+    "route": "/shaye/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "87d008dba5c63412eab578d9e88dd0754605f774bca5baf6e4426e0dd499deeb",
+      "87d008dba5c63412eab578d9e88dd0754605f774bca5baf6e4426e0dd499deeb"
+    ]
+  },
+  {
+    "route": "/state-of-the-x/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "6fe04c9185277be27c8bc01c5abadd97d53bc2deb320b30d79240346449c9617",
+      "6fe04c9185277be27c8bc01c5abadd97d53bc2deb320b30d79240346449c9617"
+    ]
+  },
+  {
+    "route": "/streetart/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "21e4f097231513dc18ed078e40d59f0231223e42f41edb340f8e23985a52dfa7",
+      "21e4f097231513dc18ed078e40d59f0231223e42f41edb340f8e23985a52dfa7"
+    ]
+  },
+  {
+    "route": "/suche/",
+    "width": 1440,
+    "box": [
+      1295,
+      519,
+      1304,
+      532
+    ],
+    "hashes": [
+      "4d60a92f26d963e05eb0abd9dcc2e959cd131f8fc3c494a603375ebd66b18698",
+      "bc4326b5a979fc9553c9cd841cdb26de425c66c3f59c08b3df2f5955745a6d7f"
+    ],
+    "after": [
+      1295,
+      519,
+      1304,
+      532
+    ]
+  },
+  {
+    "route": "/tierfotografie/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "51c9f7b0a64218d8db07c6d6304b63c7e6da3c5fc3a85f33e564668e9fdf1383",
+      "51c9f7b0a64218d8db07c6d6304b63c7e6da3c5fc3a85f33e564668e9fdf1383"
+    ]
+  },
+  {
+    "route": "/tim/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "82157dd328457e934507ee90cc8d94381a5ee385815a59ca957678de94085c32",
+      "82157dd328457e934507ee90cc8d94381a5ee385815a59ca957678de94085c32"
+    ]
+  },
+  {
+    "route": "/type/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "32899ef7e6b471fa2f50d8578448e09348179793fb195b0dd949b00a28ed94c1",
+      "32899ef7e6b471fa2f50d8578448e09348179793fb195b0dd949b00a28ed94c1"
+    ]
+  },
+  {
+    "route": "/ulmer-fraktur/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "4b62e9766a71665ed9546c5602105df5457986c1085395786cef794fd8d0f4a0",
+      "4b62e9766a71665ed9546c5602105df5457986c1085395786cef794fd8d0f4a0"
+    ]
+  },
+  {
+    "route": "/walk-on/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "ac08b4fc762472b0daccaae111926d2a50fd59edea779ea62c0bf9a474d19ca0",
+      "ac08b4fc762472b0daccaae111926d2a50fd59edea779ea62c0bf9a474d19ca0"
+    ]
+  },
+  {
+    "route": "/work/",
+    "width": 1440,
+    "box": null,
+    "hashes": [
+      "a618c30418186e9f4df04eb703d3b18e2abc88872d7f0491692ce98b382b09b6",
+      "a618c30418186e9f4df04eb703d3b18e2abc88872d7f0491692ce98b382b09b6"
+    ]
+  }
+]

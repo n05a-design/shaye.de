@@ -1,0 +1,1 @@
+PASS 24 ['expiry', 'revoked', 'owner', 'scope', 'legal', 'cross-scope', 'missing-use', 'pin', 'missing', 'snapshot', 'approved', 'outputs', 'approvedRoutes', 'approvedAssets', 'approvedFiles', 'stage', 'rights', 'internal', 'media', 'usage rights', 'draft result', 'mid-run revocation', 'extra', 'private output even with hash'] 400 uses 28 files
