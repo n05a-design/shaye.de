@@ -1,0 +1,46 @@
+def contracts(browser, engine):
+    page = browser.new_page(reduced_motion="reduce", viewport={"width": 390, "height": 844})
+    try:
+        response = page.goto(BASE_PRIVATE + "/missing-rc1-check/")
+        check(engine + ": HTTP 404, noindex, no structured data",
+              response.status == 404 and page.locator('meta[name=robots][content*="noindex"]').count() == 1
+              and not page.locator('script[type="application/ld+json"]').count())
+        page.goto(BASE_PRIVATE + "/type/")
+        page.evaluate("document.fonts.ready")
+        roles = page.locator("main .line[data-family]").evaluate_all("""rows => rows.map(row => {
+          const sample = getComputedStyle(row.querySelector('.sample'));
+          const label = getComputedStyle(row.querySelector('span:not(.sample)'));
+          return [row.dataset.family, +sample.getPropertyValue('--optical-display'),
+                  +label.getPropertyValue('--optical-label'), sample.fontFamily, label.fontFamily,
+                  parseFloat(sample.fontSize) > parseFloat(label.fontSize)]
+        })""")
+        expected = {"rift": (1, 1, "0a37f7b438c7484c5d35"), "opaque": (1.02, 1.16, "be8af5a507bbce62042e"),
+                    "frontend": (1, 1.02, "be5899b0442f87f07b74"), "ulmer-fraktur": (.78, .86, "ef362b179d03d692dfd3")}
+        check(engine + ": optical roles and preview cuts", {r[0] for r in roles} == set(expected)
+              and all((d, l) == expected[k][:2] and expected[k][2] in a and expected[k][2] in b and bigger
+                      for k, d, l, a, b, bigger in roles), roles)
+        page.goto(BASE_PRIVATE + "/architektur/")
+        buttons = page.locator(".modes button[data-mode]")
+        states = []
+        for mode in ("1", "0", "1"):
+            if states:
+                page.locator(f'.modes button[data-mode="{mode}"]').click()
+            states.append((page.locator(".gallery").get_attribute("data-mode"),
+                           buttons.evaluate_all("bs=>bs.filter(b=>b.ariaPressed==='true').map(b=>b.dataset.mode)")))
+        check(engine + ": Masonry and ARIA agree", states == [(x, [x]) for x in ("1", "0", "1")], states)
+        page.goto(BASE_PRIVATE + "/about/")
+        fit = page.locator(".profile-intro img").first.evaluate("""async img=>{
+          await img.decode(); const r=img.getBoundingClientRect();
+          return getComputedStyle(img).objectFit==='contain'||Math.abs(r.width/r.height-img.naturalWidth/img.naturalHeight)<.01
+        }""")
+        check(engine + ": portrait proportions", fit)
+        c = page.locator("footer .signoff .flw-cap").first
+        c.hover()
+        state = c.evaluate("""el=>[getComputedStyle(el).fontVariationSettings,el.getAnimations().length,
+                                  el.parentElement.textContent.trim()]""")
+        check(engine + ": reduced motion, safe initial in one word",
+              '"wght" 450' in state[0] and '"wdth" 90' in state[0] and not state[1] and len(state[2]) > 1, state)
+    finally:
+        page.close()
+
+

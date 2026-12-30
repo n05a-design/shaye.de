@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0-RC1",
+  "baseVersion": "0.9.4",
+  "codeCommit": "27812d173d23338ac7126693714b04796fa2c11584865bbb25e6bb1ae14ecb23",
+  "gitHead": "84a9c66e805ac3f19b82a3b385f2124a1fb4f68166b462f8c9ec0caf675fce6e",
+  "release": "HOLD",
+  "fileCount": 281,
+  "note": "Sanitized portable RC1 review package (no .local, no private media, no screenshots, no nested archives, no owner secrets)."
+}

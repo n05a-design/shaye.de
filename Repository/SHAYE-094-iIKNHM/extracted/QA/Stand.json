@@ -1,0 +1,25 @@
+{
+  "source": "7947403c87e11748881ffa0000c88731feda4ade2c535a8759ab53555a1b76b0",
+  "docs": "f2e8f111b89f7fd213fab66cdae7f12729b43e050c57819d21c00e4369620fd0",
+  "release": "HOLD",
+  "privateManifest": "aa52f3d9890959093adf82a4e29c21810353e84c72f79f91b098f5a78baeb408",
+  "syntheticManifest": "3404321d60c0c4846bb9173556bb5ae9008c3fb9c4f3f8323793098773dfda01",
+  "qualifications": {
+    "Files": 655,
+    "Targets": 109,
+    "Chrome": 132,
+    "HTTP": 44,
+    "Studio": 39
+  },
+  "commands": [
+    "npm run check",
+    "npm run build",
+    "npm test",
+    "npm run qa:studio",
+    "python -B tests/release_atomic.py",
+    "python -B tests/indexing_policy.py",
+    "python -B tests/test_public_release.py",
+    "npm run release -- --private-static",
+    "npm run release -- --public"
+  ]
+}

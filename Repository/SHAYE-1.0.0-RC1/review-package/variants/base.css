@@ -1,0 +1,88 @@
+/* Private compositions retain Astro's controls, typography and theme state. */
+html:is([data-study],[data-design=E]) {--edge:clamp(1.1rem,3.8vw,5rem);--gap:clamp(1.1rem,2vw,2.4rem);--measure:120rem;--rule:1px solid var(--hair)}
+body :is(a,button,input,textarea,select,summary,[tabindex]) {scroll-margin-block:1.75rem}
+body :focus-visible {outline:3px solid #1972ed!important;outline-offset:3px;box-shadow:0 0 0 7px white,0 0 0 9px black;position:relative;z-index:5}
+body :is(header,footer) a {color:inherit}
+body .skip:focus-visible {position:fixed;inset:1rem auto auto 1rem;z-index:99}
+body .brand {color:var(--ink);letter-spacing:-.05em}
+body .chapter,.plate-count,.running,.return,.no,.channel,.direct {font:var(--folio);letter-spacing:.02em}
+body .chapter {display:block;margin-bottom:1rem}
+body .intro p {margin-inline:0;max-width:48ch}
+body .cover-page {padding:0;max-width:none;width:100%;margin:0}
+.cover-page h1,.cover-page h2 {color:inherit}
+.cover-page h1 em {font-style:normal;font-variation-settings:"wght" 330,"wdth" 40}
+.cover-page .opening-links {display:flex;flex-wrap:wrap;gap:1em;align-items:center}
+.cover-page .plate {display:grid;gap:.45rem;text-decoration:none}
+.cover-page .plate>div:not(.picture){display:flex;justify-content:space-between}
+.cover-page .plate img {width:100%;height:auto}
+body .manifest {margin-block:var(--edge)}
+body .manifest h2 {font-size:clamp(2rem,11vw,12rem)}
+body .hero .switch button {background:#121212;color:white;border:1px solid white}
+body .hero .slide a {color:white;background:#121212;padding:.65rem .85rem}
+body .hero .switch,body .hero .slide a {bottom:1.35rem}
+body .lead aside,body .lead .trajectory,body .lead:after {display:none}
+body .lead nav {display:flex;flex-wrap:wrap;gap:.25rem 1.25rem}
+body .lead nav a {text-decoration:underline;text-underline-offset:.22em;color:inherit}
+body .project-story .lead>img {position:static;order:0;z-index:auto;object-fit:contain;object-position:center;filter:none;height:auto;width:100%;aspect-ratio:auto}
+body .lead h1,body .lead h3 {max-width:100%;color:inherit;hyphens:auto}
+body .grid .card {display:block;text-decoration:none}
+body .grid .card[hidden]{display:none}
+body .grid .card .picture {margin:0 0 .7rem}
+body .grid .card .picture img {width:100%;height:auto;object-fit:contain}
+body .sequence .card small:before {content:none}
+body .grid .card:hover h3 {text-decoration:underline;text-underline-offset:.15em}
+body .profile-intro figure img {width:100%;height:auto}
+body .signoff {display:block;text-decoration:none;font-family:var(--rift);line-height:1.12;letter-spacing:-.04em}
+body .signoff:hover {text-decoration:underline}
+body .line .sample {line-height:1.2}
+body :is(.labrow,.tester,.finder,.softindex,.software) a:hover {text-decoration:underline}
+body .intro h1,body .profile-intro h1 {hyphens:auto;letter-spacing:-.045em}
+body .gallery figure figcaption {padding-block:.6em}
+body .gallery figure a {display:block}
+body .plate-count,body .return {display:inline-flex;align-items:center;min-height:44px}
+body .intro .billboard {display:block}
+body [data-part] {border-top:var(--rule)}
+body[data-page=kontakt] [data-part] {border-top:0}
+body .project-story .lead {container-type:normal;isolation:auto;min-height:0}
+@media(max-width:60rem) {
+ body header {display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;padding-block:.85rem}
+ body header #menu:not([hidden]) {display:block;margin-left:auto}
+ body header #menu[aria-expanded=false]:not([hidden]) + #primary {display:none}
+ body header #primary {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));order:5;flex-basis:100%;gap:.25rem .75rem;padding-block:1rem}
+ body header #primary a {font-size:.95rem;min-height:48px;line-height:1.15}
+ body header #theme {margin:0;order:3}
+ body .project-story .essay,body .profile-index,body .software .essay {grid-template-columns:1fr}
+}
+@media(max-width:45rem) {
+ body .hero .slide a {font-size:.85rem}
+ body .hero .switch {gap:.2rem}
+ body .hero .switch button {min-width:42px;padding-inline:.5em}
+ body .grid .card h3 {font-size:1.55rem}
+ body .cover-page .opening-links {gap:1rem}
+ body .manifest h2 {font-size:14vw}
+ body .gallery figure img {max-width:100%}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after {animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+body .study {--paper:#121212;--accent:var(--signal)}
+body .study video {aspect-ratio:2/1;width:100%;height:auto}
+body .hero .credit {position:absolute;left:var(--edge);top:1.2rem;background:#111;color:#fff;padding:.6rem .8rem;max-width:85%}
+body .hero .credit p {margin:0;font:var(--folio)}
+body .hero .slide a:focus-visible {position:absolute}
+body .grid .card>span {display:flex;flex-wrap:wrap;gap:.45rem;font:var(--folio);margin-top:.7rem}
+/* Reserve the search toolbar before hydration, including the result tally. */
+@media(scripting:enabled) {
+ .finder .row[hidden] {display:flex!important;visibility:hidden}
+ .finder .row output {min-width:6rem;min-height:1.55em}
+}
+@media(scripting:enabled) and (max-width:48rem) {
+ .finder .row[hidden] {display:grid!important}
+}
+body header:has(#menu[aria-expanded=true]) #theme {order:6}
+body .cover-page:target,body .manifest:target,body .hero:target {scroll-margin-block-start:1rem}
+body :is(button,input,select,textarea):focus-visible {z-index:6}
+body header #menu:focus-visible {outline-offset:1px}
+body .signoff:focus-visible,body .billboard:focus-visible,body .gallery figure a:focus-visible {
+ outline-offset:-6px!important;box-shadow:inset 0 0 0 9px white
+}

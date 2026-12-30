@@ -1,0 +1,1 @@
+PASS selection, JSON download, Studio save, restart, revision, caption and alt in preview

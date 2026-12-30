@@ -1,0 +1,264 @@
+---
+import {
+  db,
+  entry,
+  group,
+  lab,
+  link,
+  profile,
+  routes,
+  site,
+  software,
+  topics,
+} from "../catalog";
+import { projection } from "../render";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Media from "../components/Media.astro";
+import Card from "../components/Card.astro";
+import Case from "../components/Case.astro";
+import Discovery from "../components/Discovery.astro";
+import Foundry from "../components/Foundry.astro";
+import Gallery from "../components/Gallery.astro";
+import HomeView from "../components/HomeView.astro";
+import JournalPostView from "../components/JournalPostView.astro";
+import Lab from "../components/Lab.astro";
+import PhotographyIndexView from "../components/PhotographyIndexView.astro";
+import Software from "../components/Software.astro";
+import SystemLibraryView from "../components/SystemLibraryView.astro";
+import WorkIndexView from "../components/WorkIndexView.astro";
+
+export function getStaticPaths() {
+  return routes.map((page) => ({
+    params: { slug: page.slug || undefined },
+    props: { page },
+  }));
+}
+
+const { page } = Astro.props;
+const downloads = (projection as { files?: {url:string; title:string}[] }).files ?? [];
+const { slug, title, summary } = page;
+const item = db.pages.find((x) => x.slug === slug);
+const privateStatic = "privateStatic" in projection && projection.privateStatic === true;
+const portrait = slug === "about" && (!projection.distribution || privateStatic) ? entry("tim").images[0] : undefined;
+const experience = [...profile.career, ...profile.education, ...profile.skills, ...profile.responsibilities]
+  .filter(f => f.approved);
+---
+
+<BaseLayout distribution={projection.distribution} slug={slug} title={title} summary={summary} item={item}>
+  {!slug ? (
+    <HomeView distribution={projection.distribution} privateStatic={privateStatic} />
+  ) : item?.kind === "case" ? (
+    <Case item={item} />
+  ) : item?.kind === "family" ? (
+    <Foundry distribution={projection.distribution} item={item} />
+  ) : slug === "about" ? (
+    <section class="profile-intro">
+      <div>
+        <small>{title}</small>
+        <h1>{profile.name}</h1>
+        <p>{profile.positioning}</p>
+        <nav aria-label="Profil und Arbeiten">
+          <a class="action" href="/kontakt/">Kontakt ↗</a>
+          <a href="/work/">Alle Arbeiten →</a>
+        </nav>
+      </div>
+      {portrait && <figure>
+        <Media asset={portrait} slot="split" priority alt={profile.name} />
+        <figcaption><a href="/tim/">Fotografisches Profil →</a></figcaption>
+      </figure>}
+    </section>
+  ) : slug === "kontakt" ? (
+    <section class="contact-stage">
+      <h1 class="sr-only">{title}</h1>
+      <a class="contact-pill" href={`mailto:${profile.contact.email}`}>
+        {profile.contact.email}
+      </a>
+    </section>
+  ) : (
+    <div class="intro" data-section={slug.split("/")[0]}>
+      {item?.kind === "post" && (
+        <small>Journal · {topics[slug.slice(5)].join(" / ")}</small>
+      )}
+      <h1>{title}</h1>
+      {summary && <p>{summary}</p>}
+      {item?.kind === "post" && (
+        <nav aria-label="Artikelinhalt">
+          <a href="#strecke">Abbildungen ↓</a>
+          <a href="#mehr">Weitere Beiträge ↓</a>
+        </nav>
+      )}
+    </div>
+  )}
+
+  {item?.kind === "post" && <JournalPostView item={item} />}
+  {slug === "suche" && <Discovery />}
+  {slug === "system" && <SystemLibraryView />}
+  {slug === "work" && <WorkIndexView />}
+  {slug === "type" && (
+    <section>
+      <h2 class="type-ligatures">Schriftfamilien</h2>
+      {group("family").map((x) => (
+        <a class="line" href={link(x.slug)} data-family={x.id}>
+          <span style={`font-family:${site.familyConfig[x.id].primaryVariant}`} data-family={x.id}>
+            {x.title}
+          </span>
+          <b aria-hidden="true">→</b>
+        </a>
+      ))}
+    </section>
+  )}
+  {slug === "fotografie" && <PhotographyIndexView />}
+  {slug === "blog" && (
+    <section>
+      <h2>Gestaltungsgrundlagen</h2>
+      <div class="grid">
+        {group("post").map((x) => (
+          <Card item={x} />
+        ))}
+      </div>
+    </section>
+  )}
+  {(slug === "projects" || slug.startsWith("projects/")) && (
+    <Software slug={slug} />
+  )}
+  {slug === "lab" && (
+    <section>
+      <h2>Studien und Referenzen</h2>
+      {Object.entries(lab).map(([k, spec]) => (
+        <div class="labrow">
+          <small>
+            {spec.label} · {k}
+          </small>
+          {spec.mode === "archive" ? (
+            <p>{spec.title} · im Archiv</p>
+          ) : (
+            <a class="line" href={link("lab/" + k)}>
+              {spec.title} →
+            </a>
+          )}
+        </div>
+      ))}
+    </section>
+  )}
+  {slug.startsWith("lab/") && <Lab study={slug.slice(4)} />}
+  {slug === "about" && (
+    <section class="essay profile-index">
+      <div>
+        <h2>Über mich</h2>
+        <p>{entry("tim").summary}</p>
+        {!portrait && <a href="/tim/">Fotografisches Profil →</a>}
+        {experience.length > 0 && <div>
+          <h3>Erfahrung</h3>
+          {experience.map(f => <p>{f.period} · {f.text}</p>)}
+        </div>}
+      </div>
+      <div>
+        <h2>Arbeitsfelder</h2>
+        {group("case").some(p => p.professional && p.professional.audience !== "private" && p.professional.editorial !== "withdrawn") &&
+          <a class="line" href="/work/#professional">Berufliche Arbeiten ↗</a>}
+        <a class="line" href="/work/">Design <span>↗</span></a>
+        <a class="line" href="/type/">N05A Type Foundry <span>↗</span></a>
+        <a class="line" href="/fotografie/">Fotografie <span>↗</span></a>
+        <a class="line" href="/projects/">Software <span>↗</span></a>
+      </div>
+    </section>
+  )}
+
+  {slug === "downloads" && (
+    <section>
+      {downloads.map(f=><a class="line" download href={f.url}>{f.title}</a>)}
+      <h2>Schriftdemos</h2>
+      <p>
+        Die Archivpakete bleiben bis zur Freigabe gesperrt. Alle vier
+        Familien lassen sich in der <a href="/type/">Foundry</a> ausprobieren.
+      </p>
+      <ul>
+        {db.downloads.map((d) => (
+          <li>
+            <details>
+              <summary>
+                {d.name} · {Math.ceil(d.bytes / 1024)} KiB
+              </summary>
+              <p>Ausgabe gesperrt · Berechtigung und Lizenz je Archiv offen.</p>
+              <small>SHA-256 · {d.sha256}</small>
+            </details>
+          </li>
+        ))}
+      </ul>
+      <h2>Software</h2>
+      {software.flatMap((x) =>
+        x.release.map((r) => (
+          <a href={r}>{x.title} · Release auf GitHub ↗</a>
+        )),
+      )}
+    </section>
+  )}
+  {slug === "recht" && projection.distribution && !privateStatic && (
+    <>
+      <section id="impressum"><h2>Impressum</h2><p>{projection.legal.imprint}</p></section>
+      <section id="datenschutz"><h2>Datenschutz</h2><p>{projection.legal.privacy}</p></section>
+    </>
+  )}
+  {slug === "recht" && (!projection.distribution || privateStatic) && (
+    <>
+      <section id="impressum">
+        <h2>Impressum (offen)</h2>
+        <p>
+          Kein freigegebenes Impressum im privaten Entwurf. Historische Angaben
+          werden nicht ungeprüft übernommen.
+        </p>
+      </section>
+      <section id="datenschutz">
+        <h2>Datenschutz (offen)</h2>
+        <p>
+          Diese lokale Vorschau lädt Schriften, Bilder und Videos ausschließlich
+          lokal. Die gewählte Farbdarstellung wird im Browser unter{" "}
+          <code>shaye-theme</code> gespeichert. Externe Links öffnen die
+          jeweiligen Anbieter. Eine produktive Datenschutzerklärung ist erst
+          vor einem öffentlichen Betrieb zu erstellen.
+        </p>
+      </section>
+      <section id="urheberrecht">
+        <h2>Urheber- &amp; Nutzungsrechte (HOLD)</h2>
+        <p>
+          Für Bilder, Marken, Texte, Schriften und Demos ist keine Weitergabe
+          freigegeben. Die Softwareprojekte führen ihre eigenen Lizenzangaben
+          im jeweiligen Repository.
+        </p>
+        <a href="/kontakt/">Kontakt →</a>
+      </section>
+    </>
+  )}
+  {item && (
+    <section id="strecke">
+      <h2>{item.kind === "series" ? "Aufnahmen" : "Bildstrecke"}</h2>
+      <Gallery item={item} />
+    </section>
+  )}
+  {item && (
+    <section id="mehr">
+      {item.kind === "case" && (
+        <div class="signature">
+          <a href="/about/">{profile.name} <span>Profil →</span></a>
+          <a class="action" href="/kontakt/">Kontakt ↗</a>
+        </div>
+      )}
+      <h2>Weitersehen</h2>
+      <div class="row">
+        {group(item.kind)
+          .sort(
+            (a, b) =>
+              Number(topics[b.slug.slice(5)]?.[0] === topics[slug.slice(5)]?.[0]) -
+              Number(topics[a.slug.slice(5)]?.[0] === topics[slug.slice(5)]?.[0]),
+          )
+          .filter((x) => x.id !== item.id)
+          .slice(0, 4)
+          .map((x) => (
+            <a href={link(x.slug)}>{x.title} →</a>
+          ))}
+        {item.kind === "series" && <a href="/fotografie/">Alle Serien →</a>}
+        <a href="/work/">Alle Arbeiten →</a>
+      </div>
+    </section>
+  )}
+</BaseLayout>

@@ -1,0 +1,14 @@
+﻿ID;Bereich;Status;Nachweis
+1;Ausgangsstand;PASS;9dd1156 und öffentlicher HEAD geprüft. Git-Bundle wiederhergestellt.
+2;Vorarbeiten;PASS;655 identische Dateien gegenüber static2. Zwischenstand static separat.
+3;Projektablage;PARTIAL;Fünf QA-Ordner erfasst. Review-Allowlist erstellt. Eigentümermaßnahmen offen.
+4;Gestaltung;PASS;E unverändert. 88 Ansichten geprüft.
+5;Designabnahme;PARTIAL;Fünf persönliche Entscheidungen offen.
+6;Redaktion;PARTIAL;44 Routen erfasst. Texte, Rollen, Ergebnisse und Quellen offen.
+7;Öffentlicher Adapter;PARTIAL;18 Testseiten, 24 Negativfälle. Reale Freigabe fehlt.
+8;Rechte;PARTIAL;60 Gruppen, 203 Einzelverwendungen. Keine automatische Freigabe.
+9;Exportparität;PASS;83 identische Bilder und fünf einzeln bestätigte Unterschiede.
+10;Wartung;PASS;Build, Installation und statische Auslieferung lokal geprüft.
+11;Regression;PASS;396 private Browserfälle, 109 Ziele mit und ohne JS, 162 synthetische Fälle und 453 Negativprüfungen.
+12;Lieferung;PASS;Drei Archive mit Inhaltshashes und eigener Allowlist.
+13;Abschlussgrenzen;PASS;HOLD. Kein Push oder Deployment.

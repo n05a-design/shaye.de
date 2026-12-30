@@ -1,0 +1,4 @@
+BLOCKED interrupted
+BLOCKED corrupt
+BLOCKED extra
+PASS install, rollback, restore and reinstall 28 files 3 siblings

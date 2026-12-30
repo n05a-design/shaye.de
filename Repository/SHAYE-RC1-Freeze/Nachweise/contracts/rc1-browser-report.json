@@ -1,0 +1,81 @@
+{
+  "assertions": [
+    {
+      "name": "chromium: HTTP 404, noindex, no structured data",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "chromium: optical roles and preview cuts",
+      "pass": true,
+      "detail": "[['rift', 1, 1, 'f-0a37f7b438c7484c5d35', 'f-0a37f7b438c7484c5d35', True], ['opaque', 1.02, 1.16, 'f-be8af5a507bbce62042e', 'f-be8af5a507bbce62042e', True], ['frontend', 1, 1.02, 'f-be5899b0442f87f07b74', 'f-be5899b0442f87f07b74', True], ['ulmer-fraktur', 0.78, 0.86, 'f-ef362b179d03d692dfd3', 'f-ef362b179d03d692dfd3', True]]"
+    },
+    {
+      "name": "chromium: Masonry and ARIA agree",
+      "pass": true,
+      "detail": "[('1', ['1']), ('0', ['0']), ('1', ['1'])]"
+    },
+    {
+      "name": "chromium: portrait proportions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "chromium: reduced motion, safe initial in one word",
+      "pass": true,
+      "detail": "['\"wdth\" 90, \"wght\" 450', 0, 'Kontakt →']"
+    },
+    {
+      "name": "firefox: HTTP 404, noindex, no structured data",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "firefox: optical roles and preview cuts",
+      "pass": true,
+      "detail": "[['rift', 1, 1, 'f-0a37f7b438c7484c5d35', 'f-0a37f7b438c7484c5d35', True], ['opaque', 1.02, 1.16, 'f-be8af5a507bbce62042e', 'f-be8af5a507bbce62042e', True], ['frontend', 1, 1.02, 'f-be5899b0442f87f07b74', 'f-be5899b0442f87f07b74', True], ['ulmer-fraktur', 0.78, 0.86, 'f-ef362b179d03d692dfd3', 'f-ef362b179d03d692dfd3', True]]"
+    },
+    {
+      "name": "firefox: Masonry and ARIA agree",
+      "pass": true,
+      "detail": "[('1', ['1']), ('0', ['0']), ('1', ['1'])]"
+    },
+    {
+      "name": "firefox: portrait proportions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "firefox: reduced motion, safe initial in one word",
+      "pass": true,
+      "detail": "['\"wdth\" 90, \"wght\" 450', 0, 'Kontakt →']"
+    },
+    {
+      "name": "webkit: HTTP 404, noindex, no structured data",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "webkit: optical roles and preview cuts",
+      "pass": true,
+      "detail": "[['rift', 1, 1, 'f-0a37f7b438c7484c5d35', 'f-0a37f7b438c7484c5d35', True], ['opaque', 1.02, 1.16, 'f-be8af5a507bbce62042e', 'f-be8af5a507bbce62042e', True], ['frontend', 1, 1.02, 'f-be5899b0442f87f07b74', 'f-be5899b0442f87f07b74', True], ['ulmer-fraktur', 0.78, 0.86, 'f-ef362b179d03d692dfd3', 'f-ef362b179d03d692dfd3', True]]"
+    },
+    {
+      "name": "webkit: Masonry and ARIA agree",
+      "pass": true,
+      "detail": "[('1', ['1']), ('0', ['0']), ('1', ['1'])]"
+    },
+    {
+      "name": "webkit: portrait proportions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "webkit: reduced motion, safe initial in one word",
+      "pass": true,
+      "detail": "['\"wdth\" 90, \"wght\" 450', 0, 'Kontakt →']"
+    }
+  ],
+  "errors": [],
+  "engines": {}
+}

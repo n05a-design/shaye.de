@@ -1,0 +1,2668 @@
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 56996)
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 56995)
+Exception occurred during processing of request from ('127.0.0.1', 56998)
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+----------------------------------------
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 57131)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 57130)
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+----------------------------------------
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 57181)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+----------------------------------------
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 57182)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 57823)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 57827)
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 57828)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 57866)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 58484)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+----------------------------------------
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 58486)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 58573)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 58646)
+----------------------------------------
+----------------------------------------
+Traceback (most recent call last):
+Exception occurred during processing of request from ('127.0.0.1', 58645)
+Exception occurred during processing of request from ('127.0.0.1', 58644)
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 58660)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 58673)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 58711)
+Exception occurred during processing of request from ('127.0.0.1', 58712)
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 58776)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 58779)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 58857)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 58881)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 58962)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+----------------------------------------
+----------------------------------------
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+Exception occurred during processing of request from ('127.0.0.1', 58964)
+Exception occurred during processing of request from ('127.0.0.1', 58963)
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 58966)
+Traceback (most recent call last):
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 58999)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59084)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+----------------------------------------
+----------------------------------------
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+Exception occurred during processing of request from ('127.0.0.1', 59086)
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+Exception occurred during processing of request from ('127.0.0.1', 59087)
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59113)
+----------------------------------------
+Traceback (most recent call last):
+Exception occurred during processing of request from ('127.0.0.1', 59110)
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59109)
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+Traceback (most recent call last):
+----------------------------------------
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+Traceback (most recent call last):
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+Exception occurred during processing of request from ('127.0.0.1', 59112)
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59142)
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59140)
+Traceback (most recent call last):
+Traceback (most recent call last):
+Exception occurred during processing of request from ('127.0.0.1', 59141)
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+----------------------------------------
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59143)
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+----------------------------------------
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59145)
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+Traceback (most recent call last):
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+Traceback (most recent call last):
+BrokenPipeError: [Errno 32] Broken pipe
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+Exception occurred during processing of request from ('127.0.0.1', 59149)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+----------------------------------------
+BrokenPipeError: [Errno 32] Broken pipe
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+----------------------------------------
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59155)
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59157)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+----------------------------------------
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+Traceback (most recent call last):
+Exception occurred during processing of request from ('127.0.0.1', 59156)
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59228)
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59227)
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59226)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59244)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59290)
+Exception occurred during processing of request from ('127.0.0.1', 59291)
+Exception occurred during processing of request from ('127.0.0.1', 59292)
+Traceback (most recent call last):
+----------------------------------------
+Traceback (most recent call last):
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59294)
+Exception occurred during processing of request from ('127.0.0.1', 59295)
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59307)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59334)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59337)
+----------------------------------------
+----------------------------------------
+----------------------------------------
+Traceback (most recent call last):
+Exception occurred during processing of request from ('127.0.0.1', 59335)
+Exception occurred during processing of request from ('127.0.0.1', 59336)
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+----------------------------------------
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59338)
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+BrokenPipeError: [Errno 32] Broken pipe
+Traceback (most recent call last):
+----------------------------------------
+----------------------------------------
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59395)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59394)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59393)
+----------------------------------------
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+----------------------------------------
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Exception occurred during processing of request from ('127.0.0.1', 59398)
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+Traceback (most recent call last):
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59518)
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59519)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+Traceback (most recent call last):
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59608)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59685)
+Traceback (most recent call last):
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59686)
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59684)
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+Traceback (most recent call last):
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+----------------------------------------
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59762)
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59763)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+Traceback (most recent call last):
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59765)
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+----------------------------------------
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59817)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59818)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59873)
+Traceback (most recent call last):
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59874)
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59880)
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59881)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 60226)
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 60225)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 60827)
+Exception occurred during processing of request from ('127.0.0.1', 60825)
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 60829)
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 60903)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 60920)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 60921)
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 60922)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 60971)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 60974)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 61683)
+Traceback (most recent call last):
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 120, in do_GET
+    self._serve(False)
+    ~~~~~~~~~~~^^^^^^^
+  File "/Users/shaye/SHAYE-RC1-Freeze/serve_rc1.py", line 104, in _serve
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/shaye/.pyenv/versions/3.16.0a3/lib/python3.16/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------

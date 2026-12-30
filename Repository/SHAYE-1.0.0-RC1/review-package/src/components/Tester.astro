@@ -1,0 +1,110 @@
+---
+import { axisLabel, db, site, variantById, type Entry } from "../catalog";
+
+interface Props {
+  item: Entry;
+}
+
+const { item } = Astro.props;
+const primaryId = site.familyConfig[item.id]?.primaryVariant;
+const ordered = db.variants.filter((x) => x.parent === item.id);
+const primary = primaryId ? variantById(primaryId) : ordered[0];
+// OA-RC1-07: Rift tester offers exclusively SE-Rift-Variable.
+// OA-RC1-17: Ulmer Fraktur tester opens with the variable font while general previews use Filled.
+const variableFirst =
+  item.id === "ulmer-fraktur"
+    ? ordered.find((x) => Object.keys(x.axes).length > 0)
+    : undefined;
+const testerPrimary = variableFirst ?? primary;
+const variants =
+  item.id === "rift"
+    ? [primary]
+    : [testerPrimary, ...ordered.filter((x) => x.id !== testerPrimary.id)];
+const singleVariant = variants.length === 1;
+// Tracking is independent of the width axis. Keep the native spacing
+// for unknown faces and give the denser specimens additional room.
+const trackingFloor: Record<string, number> = {
+  rift: 0,
+  frontend: 0.01,
+  opaque: 0.02,
+  "ulmer-fraktur": 0.02,
+};
+const minimum = trackingFloor[item.id] ?? 0;
+const demo = item.id === "ulmer-fraktur";
+const defaultText = `${item.title} ${demo ? "25" : "0123"}`;
+const hiddenAxesFor = (variantId: string) =>
+  item.id === "rift" && variantId === primary.id ? "rift" : "";
+---
+
+{demo && <p class="digit-note">Von den Ziffern zeigen diese fünf Demo-Schnitte nur 2 und 5. Allgemeine Vorschauen nutzen den statischen Schnitt Filled.</p>}
+<form class="tester" data-family={item.id}>
+  <label>
+    Textprobe
+    <textarea
+      rows="2"
+      data-default-text={defaultText}
+      style={`font-family:${testerPrimary.id}`}
+    >{defaultText}</textarea>
+  </label>
+  <div class="controls" hidden>
+    <label hidden={singleVariant}>
+      Variante
+      <select name="variant" hidden={singleVariant}>
+        {variants.map((v) => {
+          const labels = Object.fromEntries(
+            Object.keys(v.axes).map((tag) => [tag, axisLabel(tag)]),
+          );
+          const hiddenAxes = hiddenAxesFor(v.id);
+          return (
+            <option
+              value={v.id}
+              data-axes={JSON.stringify(v.axes)}
+              data-axis-labels={JSON.stringify(labels)}
+              data-hidden-axes={hiddenAxes || undefined}
+            >
+              {v.name}
+            </option>
+          );
+        })}
+      </select>
+    </label>
+    <label>
+      Größe <output>72</output> px
+      <input type="range" min="18" max="180" value="72" name="size" />
+    </label>
+    <label>
+      Laufweite <output>{minimum}</output> em
+      <input
+        type="range"
+        min={minimum}
+        max="0.2"
+        step="0.01"
+        value={minimum}
+        name="tracking"
+      />
+    </label>
+    <label>
+      Zeilenhöhe <output>1.1</output>
+      <input
+        name="leading"
+        type="range"
+        min="0.9"
+        max="1.4"
+        step="0.05"
+        value="1.1"
+      />
+    </label>
+    <div class="axes"></div>
+    <button type="reset">Zurücksetzen</button>
+  </div>
+</form>
+{item.id === "rift" && (
+  <p class="digit-note tester-note">
+    Experimentelle Achsen (SE-Rift-Variable). Bei extremen Achsenkombinationen können Buchstaben und Zeilen überlappen. Der Regler „Rift“ ist hier ausgeblendet, da er in dieser Testzeichenfolge kaum sichtbare Glyphen verändert. Zurücksetzen stellt die Ausgangswerte wieder her.
+  </p>
+)}
+{demo && (
+  <p class="digit-note tester-note">
+    Hinweis zur Achse „Kontrast / Zwischenstreben (opsz)“: Diese Achse ist in der Originalschrift als optische Größe (opsz) angelegt. Die automatische Kopplung an die Schriftgröße ist deaktiviert, damit der Regler „Größe“ die Zwischenstreben nicht unbeabsichtigt verändert.
+  </p>
+)}

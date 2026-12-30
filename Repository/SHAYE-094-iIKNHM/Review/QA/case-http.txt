@@ -1,0 +1,12 @@
+PASS TLS TLSv1.2 44 routes, canonical, no-store, noindex
+PASS .html gzip
+PASS .css gzip
+PASS .js gzip
+PASS .xml gzip
+PASS .txt identity
+PASS .woff2 identity
+PASS .webp identity
+PASS .webm identity
+PASS case, missing, excluded paths, no directory listing
+PASS seven video ranges
+PASS 263 Counter({'Nicht aufgerufen': 194, 'Lokal 200': 47, 'Lokal 301 über DirectorySlash': 22}) Counter({'Außerhalb des Portfolios': 95, 'Entfernung prüfen': 73, 'Direkt': 47, '301 prüfen': 35, 'Ziel fehlt · prüfen': 7, 'Intern · ausgeschlossen': 6})

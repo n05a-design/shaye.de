@@ -1,0 +1,382 @@
+{
+  "assertions": [
+    {
+      "name": "chromium: OA-RC1-09 N05A label",
+      "pass": true,
+      "detail": "N05A/N05A Type Foundry"
+    },
+    {
+      "name": "chromium: OA-RC1-14 Profil border-inline-start removed",
+      "pass": true,
+      "detail": "0px"
+    },
+    {
+      "name": "chromium: OA-RC1-13 Oase hero object-fit cover",
+      "pass": true,
+      "detail": "cover"
+    },
+    {
+      "name": "chromium: OA-RC1-05 Manifest links consolidated",
+      "pass": true,
+      "detail": "['Alle Schriftfamilien →', 'Rift ausprobieren →'] / []"
+    },
+    {
+      "name": "chromium: OA-RC1-04 Rift Futur 100 toggle",
+      "pass": true,
+      "detail": "\"futr\" 100, \"wdth\" 0, \"wght\" 450"
+    },
+    {
+      "name": "chromium: OA-RC1-16 dlig enabled on Schriftfamilien",
+      "pass": true,
+      "detail": "\"dlig\", \"liga\""
+    },
+    {
+      "name": "chromium: OA-RC1-06 Opaque pair legible font",
+      "pass": true,
+      "detail": "\"Helvetica Neue\", Arial, sans-serif"
+    },
+    {
+      "name": "chromium: OA-RC1-07 Rift tester single variant",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "chromium: OA-RC1-07 Rift slider hidden",
+      "pass": true,
+      "detail": "False"
+    },
+    {
+      "name": "chromium: OA-RC1-07 Leading max <= 1.4",
+      "pass": true,
+      "detail": "1.4"
+    },
+    {
+      "name": "chromium: OA-RC1-07 Note outside tester form",
+      "pass": true,
+      "detail": "True"
+    },
+    {
+      "name": "chromium: OA-RC1-17 Ulmer tester optical-sizing none",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "chromium: OA-RC1-10 Fotografie Text vor Bild",
+      "pass": true,
+      "detail": "True"
+    },
+    {
+      "name": "chromium: OA-RC1-19 5 Serien hidden visually",
+      "pass": true,
+      "detail": "True"
+    },
+    {
+      "name": "chromium: OA-RC1-20 13 Fotografien badge",
+      "pass": true,
+      "detail": "13 Fotografien ↓"
+    },
+    {
+      "name": "chromium: OA-RC1-08 Masonry default mode=1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "chromium: OA-RC1-21 Profile buttons clear divider",
+      "pass": true,
+      "detail": "90.5"
+    },
+    {
+      "name": "chromium: OA-RC1-23 No footer signoff on kontakt",
+      "pass": true,
+      "detail": "False"
+    },
+    {
+      "name": "chromium: OA-RC1-23 mailto href",
+      "pass": true,
+      "detail": "mailto:mailme@shaye.de"
+    },
+    {
+      "name": "chromium: OA-RC1-23 Hover turns page yellow & pill black",
+      "pass": true,
+      "detail": "body=rgb(254, 219, 67), btn=rgb(16, 16, 16)"
+    },
+    {
+      "name": "chromium: OA-RC1-23 Hover does not leak theme",
+      "pass": true,
+      "detail": "None -> None"
+    },
+    {
+      "name": "chromium: Theme meta color-scheme explicit",
+      "pass": true,
+      "detail": "only light"
+    },
+    {
+      "name": "chromium: NoJS kontakt pill usable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "chromium: NoJS architektur masonry default",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "firefox: OA-RC1-09 N05A label",
+      "pass": true,
+      "detail": "N05A/N05A Type Foundry"
+    },
+    {
+      "name": "firefox: OA-RC1-14 Profil border-inline-start removed",
+      "pass": true,
+      "detail": "0px"
+    },
+    {
+      "name": "firefox: OA-RC1-13 Oase hero object-fit cover",
+      "pass": true,
+      "detail": "cover"
+    },
+    {
+      "name": "firefox: OA-RC1-05 Manifest links consolidated",
+      "pass": true,
+      "detail": "['Alle Schriftfamilien →', 'Rift ausprobieren →'] / []"
+    },
+    {
+      "name": "firefox: OA-RC1-04 Rift Futur 100 toggle",
+      "pass": true,
+      "detail": "\"futr\" 100, \"wdth\" 0, \"wght\" 450"
+    },
+    {
+      "name": "firefox: OA-RC1-16 dlig enabled on Schriftfamilien",
+      "pass": true,
+      "detail": "\"dlig\", \"liga\""
+    },
+    {
+      "name": "firefox: OA-RC1-06 Opaque pair legible font",
+      "pass": true,
+      "detail": "Helvetica Neue, Arial, sans-serif"
+    },
+    {
+      "name": "firefox: OA-RC1-07 Rift tester single variant",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "firefox: OA-RC1-07 Rift slider hidden",
+      "pass": true,
+      "detail": "False"
+    },
+    {
+      "name": "firefox: OA-RC1-07 Leading max <= 1.4",
+      "pass": true,
+      "detail": "1.4"
+    },
+    {
+      "name": "firefox: OA-RC1-07 Note outside tester form",
+      "pass": true,
+      "detail": "True"
+    },
+    {
+      "name": "firefox: OA-RC1-17 Ulmer tester optical-sizing none",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "firefox: OA-RC1-10 Fotografie Text vor Bild",
+      "pass": true,
+      "detail": "True"
+    },
+    {
+      "name": "firefox: OA-RC1-19 5 Serien hidden visually",
+      "pass": true,
+      "detail": "True"
+    },
+    {
+      "name": "firefox: OA-RC1-20 13 Fotografien badge",
+      "pass": true,
+      "detail": "13 Fotografien ↓"
+    },
+    {
+      "name": "firefox: OA-RC1-08 Masonry default mode=1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "firefox: OA-RC1-21 Profile buttons clear divider",
+      "pass": true,
+      "detail": "90.5"
+    },
+    {
+      "name": "firefox: OA-RC1-23 No footer signoff on kontakt",
+      "pass": true,
+      "detail": "False"
+    },
+    {
+      "name": "firefox: OA-RC1-23 mailto href",
+      "pass": true,
+      "detail": "mailto:mailme@shaye.de"
+    },
+    {
+      "name": "firefox: OA-RC1-23 Hover turns page yellow & pill black",
+      "pass": true,
+      "detail": "body=rgb(254, 219, 67), btn=rgb(16, 16, 16)"
+    },
+    {
+      "name": "firefox: OA-RC1-23 Hover does not leak theme",
+      "pass": true,
+      "detail": "None -> None"
+    },
+    {
+      "name": "firefox: Theme meta color-scheme explicit",
+      "pass": true,
+      "detail": "only light"
+    },
+    {
+      "name": "firefox: NoJS kontakt pill usable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "firefox: NoJS architektur masonry default",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "webkit: OA-RC1-09 N05A label",
+      "pass": true,
+      "detail": "N05A/N05A Type Foundry"
+    },
+    {
+      "name": "webkit: OA-RC1-14 Profil border-inline-start removed",
+      "pass": true,
+      "detail": "0px"
+    },
+    {
+      "name": "webkit: OA-RC1-13 Oase hero object-fit cover",
+      "pass": true,
+      "detail": "cover"
+    },
+    {
+      "name": "webkit: OA-RC1-05 Manifest links consolidated",
+      "pass": true,
+      "detail": "['Alle Schriftfamilien →', 'Rift ausprobieren →'] / []"
+    },
+    {
+      "name": "webkit: OA-RC1-04 Rift Futur 100 toggle",
+      "pass": true,
+      "detail": "\"futr\" 100, \"wdth\" 0, \"wght\" 450"
+    },
+    {
+      "name": "webkit: OA-RC1-16 dlig enabled on Schriftfamilien",
+      "pass": true,
+      "detail": "\"dlig\", \"liga\""
+    },
+    {
+      "name": "webkit: OA-RC1-06 Opaque pair legible font",
+      "pass": true,
+      "detail": "Helvetica Neue, Arial, sans-serif"
+    },
+    {
+      "name": "webkit: OA-RC1-07 Rift tester single variant",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "webkit: OA-RC1-07 Rift slider hidden",
+      "pass": true,
+      "detail": "False"
+    },
+    {
+      "name": "webkit: OA-RC1-07 Leading max <= 1.4",
+      "pass": true,
+      "detail": "1.4"
+    },
+    {
+      "name": "webkit: OA-RC1-07 Note outside tester form",
+      "pass": true,
+      "detail": "True"
+    },
+    {
+      "name": "webkit: OA-RC1-17 Ulmer tester optical-sizing none",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "webkit: OA-RC1-10 Fotografie Text vor Bild",
+      "pass": true,
+      "detail": "True"
+    },
+    {
+      "name": "webkit: OA-RC1-19 5 Serien hidden visually",
+      "pass": true,
+      "detail": "True"
+    },
+    {
+      "name": "webkit: OA-RC1-20 13 Fotografien badge",
+      "pass": true,
+      "detail": "13 Fotografien ↓"
+    },
+    {
+      "name": "webkit: OA-RC1-08 Masonry default mode=1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "webkit: OA-RC1-21 Profile buttons clear divider",
+      "pass": true,
+      "detail": "90.5"
+    },
+    {
+      "name": "webkit: OA-RC1-23 No footer signoff on kontakt",
+      "pass": true,
+      "detail": "False"
+    },
+    {
+      "name": "webkit: OA-RC1-23 mailto href",
+      "pass": true,
+      "detail": "mailto:mailme@shaye.de"
+    },
+    {
+      "name": "webkit: OA-RC1-23 Hover turns page yellow & pill black",
+      "pass": true,
+      "detail": "body=rgb(254, 219, 67), btn=rgb(16, 16, 16)"
+    },
+    {
+      "name": "webkit: OA-RC1-23 Hover does not leak theme",
+      "pass": true,
+      "detail": "None -> None"
+    },
+    {
+      "name": "webkit: Theme meta color-scheme explicit",
+      "pass": true,
+      "detail": "only light"
+    },
+    {
+      "name": "webkit: NoJS kontakt pill usable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "webkit: NoJS architektur masonry default",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "errors": [],
+  "engines": {
+    "chromium": {
+      "overflow_issues": [],
+      "page_errors": [],
+      "routes_checked": 46
+    },
+    "firefox": {
+      "overflow_issues": [],
+      "page_errors": [],
+      "routes_checked": 46
+    },
+    "webkit": {
+      "overflow_issues": [],
+      "page_errors": [],
+      "routes_checked": 46
+    }
+  }
+}

@@ -1,0 +1,71 @@
+---
+import { axisLabel, db, entry, link, site, variantById, type Entry } from "../catalog";
+import Tester from "./Tester.astro";
+
+interface Props {
+  distribution?: boolean;
+  item: Entry;
+  embedded?: boolean;
+}
+
+const { item, embedded = false } = Astro.props;
+const cfg = site.familyConfig[item.id];
+const primary = variantById(cfg.primaryVariant);
+const paired = entry(cfg.pairedFamily);
+const fonts = db.variants.filter((v) => v.parent === item.id);
+const variableVariant = fonts.find((v) => Object.keys(v.axes).length > 0);
+const axisTags = Object.keys((item.id === "ulmer-fraktur" && variableVariant ? variableVariant : primary).axes);
+const Heading = embedded ? "h3" : "h1";
+// Keep wdth at 0 when wght > 450 to prevent K diagonal overshoot in SE Rift Variable.
+const headingAxes = Object.entries({ wght: 650, wdth: 0 }).flatMap(([tag, value]) => {
+  const limits = primary.axes[tag];
+  if (!limits) return [];
+  const [min, , max] = limits;
+  return [`"${tag}" ${Math.max(min, Math.min(max, value))}`];
+});
+---
+
+<section class="specimen foundry-hero" style={`--face:${primary.id}`} data-family={item.id}>
+  <small>N05A Type Foundry · {fonts.length} {fonts.length === 1 ? "Variante" : "Varianten"}{item.id === "ulmer-fraktur" ? " · Vorschau: Filled" : ""}</small>
+  <Heading style={{ fontVariationSettings: headingAxes.join(", ") || "normal" }} data-family={item.id}>{item.title}</Heading>
+  <a class="action" href="#probe">Schrift testen ↓</a>
+  <div class="specimen-display" data-family={item.id} aria-hidden="true">Aa Bb {item.id === "ulmer-fraktur" ? "25" : "0123"}</div>
+  {item.summary && <p class="foundry-summary">{item.summary}</p>}
+  {axisTags.length > 0 && (
+    <p class="foundry-axes">
+      Achsen{item.id === "ulmer-fraktur" ? " (Variable-Tester)" : ""}: {axisTags.map(axisLabel).join(" · ")}
+    </p>
+  )}
+  <p class="foundry-pair">
+    Im Zusammenspiel mit <a href={link(paired.slug)}>{paired.title} →</a>
+  </p>
+</section>
+<section id="probe">
+  <h2>Schrift ausprobieren</h2>
+  <Tester item={item} />
+  <p>
+    {!Astro.props.distribution && "Private Probe · Demo-Bedingungen vom 26. Mai 2021 im Archiv. Nutzungsumfang je Datei ungeklärt."}
+  </p>
+  <a href="/downloads/">Varianten und Demos →</a>
+</section>
+<section>
+  <h2>Zeichenvorrat</h2>
+  <p>
+    Darstellbare Zeichen der Unicode-Zuordnung, ohne Leer- und Steuerzeichen.
+  </p>
+  {fonts.map((v, i) => (
+    <details open={!i}>
+      <summary>
+        {v.name} · {v.codes.length} Zeichen
+      </summary>
+      <small>{v.version}</small>
+      <div class="glyphs" style={`font-family:${v.id}`}>
+        {v.codes.map((cp) => (
+          <span title={"U+" + cp.toString(16).toUpperCase().padStart(4, "0")}>
+            {String.fromCodePoint(cp)}
+          </span>
+        ))}
+      </div>
+    </details>
+  ))}
+</section>

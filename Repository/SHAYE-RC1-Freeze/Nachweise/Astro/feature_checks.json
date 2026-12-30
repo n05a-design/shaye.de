@@ -1,0 +1,392 @@
+[
+  {
+    "id": "VP-390-home",
+    "title": "Width 390px overflow check",
+    "result": "PASS",
+    "detail": "overflow=0"
+  },
+  {
+    "id": "VP-390-work",
+    "title": "Width 390px overflow check",
+    "result": "PASS",
+    "detail": "overflow=0"
+  },
+  {
+    "id": "VP-390-oase",
+    "title": "Width 390px overflow check",
+    "result": "PASS",
+    "detail": "overflow=0"
+  },
+  {
+    "id": "VP-390-rift",
+    "title": "Width 390px overflow check",
+    "result": "PASS",
+    "detail": "overflow=0"
+  },
+  {
+    "id": "VP-390-fotografie",
+    "title": "Width 390px overflow check",
+    "result": "PASS",
+    "detail": "overflow=0"
+  },
+  {
+    "id": "VP-390-suche",
+    "title": "Width 390px overflow check",
+    "result": "PASS",
+    "detail": "overflow=0"
+  },
+  {
+    "id": "VP-390-system",
+    "title": "Width 390px overflow check",
+    "result": "PASS",
+    "detail": "overflow=0"
+  },
+  {
+    "id": "VP-1024-home",
+    "title": "Width 1024px overflow check",
+    "result": "PASS",
+    "detail": "overflow=0"
+  },
+  {
+    "id": "VP-1024-work",
+    "title": "Width 1024px overflow check",
+    "result": "PASS",
+    "detail": "overflow=0"
+  },
+  {
+    "id": "VP-1024-oase",
+    "title": "Width 1024px overflow check",
+    "result": "PASS",
+    "detail": "overflow=0"
+  },
+  {
+    "id": "VP-1024-rift",
+    "title": "Width 1024px overflow check",
+    "result": "PASS",
+    "detail": "overflow=0"
+  },
+  {
+    "id": "VP-1024-fotografie",
+    "title": "Width 1024px overflow check",
+    "result": "PASS",
+    "detail": "overflow=0"
+  },
+  {
+    "id": "VP-1024-suche",
+    "title": "Width 1024px overflow check",
+    "result": "PASS",
+    "detail": "overflow=0"
+  },
+  {
+    "id": "VP-1024-system",
+    "title": "Width 1024px overflow check",
+    "result": "PASS",
+    "detail": "overflow=0"
+  },
+  {
+    "id": "VP-1920-home",
+    "title": "Width 1920px overflow check",
+    "result": "PASS",
+    "detail": "overflow=0"
+  },
+  {
+    "id": "VP-1920-work",
+    "title": "Width 1920px overflow check",
+    "result": "PASS",
+    "detail": "overflow=0"
+  },
+  {
+    "id": "VP-1920-oase",
+    "title": "Width 1920px overflow check",
+    "result": "PASS",
+    "detail": "overflow=0"
+  },
+  {
+    "id": "VP-1920-rift",
+    "title": "Width 1920px overflow check",
+    "result": "PASS",
+    "detail": "overflow=0"
+  },
+  {
+    "id": "VP-1920-fotografie",
+    "title": "Width 1920px overflow check",
+    "result": "PASS",
+    "detail": "overflow=0"
+  },
+  {
+    "id": "VP-1920-suche",
+    "title": "Width 1920px overflow check",
+    "result": "PASS",
+    "detail": "overflow=0"
+  },
+  {
+    "id": "VP-1920-system",
+    "title": "Width 1920px overflow check",
+    "result": "PASS",
+    "detail": "overflow=0"
+  },
+  {
+    "id": "ZOOM200-home",
+    "title": "200% zoom viewport overflow check",
+    "result": "PASS",
+    "detail": "overflow=0"
+  },
+  {
+    "id": "ZOOM200-oase",
+    "title": "200% zoom viewport overflow check",
+    "result": "PASS",
+    "detail": "overflow=0"
+  },
+  {
+    "id": "ZOOM200-rift",
+    "title": "200% zoom viewport overflow check",
+    "result": "PASS",
+    "detail": "overflow=0"
+  },
+  {
+    "id": "ZOOM200-architektur",
+    "title": "200% zoom viewport overflow check",
+    "result": "PASS",
+    "detail": "overflow=0"
+  },
+  {
+    "id": "ZOOM200-suche",
+    "title": "200% zoom viewport overflow check",
+    "result": "PASS",
+    "detail": "overflow=0"
+  },
+  {
+    "id": "R04-order",
+    "title": "DOM vs visual primary nav order",
+    "result": "PASS",
+    "detail": "dom=['Arbeiten', 'Fotografie', 'N05A Type Foundry', 'Software', 'Journal', 'Lab', 'Profil', 'Kontakt', 'Suche'] vis=['Arbeiten', 'Fotografie', 'N05A Type Foundry', 'Software', 'Journal', 'Lab', 'Profil', 'Kontakt', 'Suche']"
+  },
+  {
+    "id": "R04-active-oase",
+    "title": "Active parent section",
+    "result": "PASS",
+    "detail": "got=/work/"
+  },
+  {
+    "id": "R04-active-architektur",
+    "title": "Active parent section",
+    "result": "PASS",
+    "detail": "got=/fotografie/"
+  },
+  {
+    "id": "R04-active-rift",
+    "title": "Active parent section",
+    "result": "PASS",
+    "detail": "got=/type/"
+  },
+  {
+    "id": "R04-active-blog/farbenlehre",
+    "title": "Active parent section",
+    "result": "PASS",
+    "detail": "got=/blog/"
+  },
+  {
+    "id": "R04-active-projects/glide-to-do",
+    "title": "Active parent section",
+    "result": "PASS",
+    "detail": "got=/projects/"
+  },
+  {
+    "id": "R04-active-lab/variable-font",
+    "title": "Active parent section",
+    "result": "PASS",
+    "detail": "got=/lab/"
+  },
+  {
+    "id": "D26-os-sync",
+    "title": "OS scheme switch updates paper & aria-pressed",
+    "result": "PASS",
+    "detail": "paper=#e0e0e0 pressed=true"
+  },
+  {
+    "id": "D26-persist",
+    "title": "Explicit theme toggle persists across reload",
+    "result": "PASS",
+    "detail": "toggle=false reload=false"
+  },
+  {
+    "id": "D26-storage-fallback",
+    "title": "Theme toggle works when localStorage throws",
+    "result": "PASS",
+    "detail": "pressed=true errs=[]"
+  },
+  {
+    "id": "R03-dialog-axe",
+    "title": "Axe clean with open gallery dialog",
+    "result": "PASS",
+    "detail": "[]"
+  },
+  {
+    "id": "R03-sync",
+    "title": "Dialog close syncs single-image view & focus",
+    "result": "PASS",
+    "detail": "before=Verschachtelte Fensterfronten dialog=Gläserner Aufbau auf einem Backsteinsockel after=Gläserner Aufbau auf einem Backsteinsockel"
+  },
+  {
+    "id": "R03-initial-hash",
+    "title": "Initial #tafel-3 hash reveals anchor",
+    "result": "PASS",
+    "detail": ""
+  },
+  {
+    "id": "R03-modifier-click",
+    "title": "Ctrl+Click on gallery link does not hijack to modal",
+    "result": "PASS",
+    "detail": "open=False"
+  },
+  {
+    "id": "D28-reorder",
+    "title": "ID-based filter unaffected by DOM reorder",
+    "result": "PASS",
+    "detail": "before=Landschaft after=Landschaft"
+  },
+  {
+    "id": "D27-initial",
+    "title": "Deep link query prefilled",
+    "result": "PASS",
+    "detail": ""
+  },
+  {
+    "id": "D27-preserve",
+    "title": "Unrelated query param and hash preserved",
+    "result": "PASS",
+    "detail": "http://127.0.0.1:4328/suche/?q=Rift&keep=1&kind=Software#ergebnisse"
+  },
+  {
+    "id": "D27-history",
+    "title": "Back button restores previous category state",
+    "result": "PASS",
+    "detail": "http://127.0.0.1:4328/suche/?q=Rift&keep=1#ergebnisse"
+  },
+  {
+    "id": "D27-reset",
+    "title": "Reset restores all discovery entries",
+    "result": "PASS",
+    "detail": ""
+  },
+  {
+    "id": "R05-reduced",
+    "title": "Reduced motion disables animation",
+    "result": "PASS",
+    "detail": "none"
+  },
+  {
+    "id": "R05-active",
+    "title": "Animation runs under no-preference",
+    "result": "PASS",
+    "detail": "rift-study"
+  },
+  {
+    "id": "R05-pause",
+    "title": "Lab motion pause control",
+    "result": "PASS",
+    "detail": "paused"
+  },
+  {
+    "id": "R05-replay-reset",
+    "title": "Lab motion replay/reset controls",
+    "result": "PASS",
+    "detail": "triggered without error"
+  },
+  {
+    "id": "R05-font-reset",
+    "title": "Full font tester reset restores text and size",
+    "result": "PASS",
+    "detail": "text='Rift 0123' size=72"
+  },
+  {
+    "id": "R06-all7",
+    "title": "All 7 videos present on digitale-skulptur",
+    "result": "PASS",
+    "detail": "count=7"
+  },
+  {
+    "id": "R06-durations",
+    "title": "All 7 videos report positive duration",
+    "result": "PASS",
+    "detail": "[4.671, 3.203, 3.403, 2.643, 2.335, 3.043, 3.236]"
+  },
+  {
+    "id": "R04-menu-axe",
+    "title": "Open mobile menu axe & overflow",
+    "result": "PASS",
+    "detail": "axe=[] ov=0"
+  },
+  {
+    "id": "R04-menu-escape",
+    "title": "Mobile menu Escape returns focus",
+    "result": "PASS",
+    "detail": ""
+  },
+  {
+    "id": "LIGHT-AXE-home",
+    "title": "Light mode axe clean",
+    "result": "PASS",
+    "detail": "[]"
+  },
+  {
+    "id": "LIGHT-AXE-oase",
+    "title": "Light mode axe clean",
+    "result": "PASS",
+    "detail": "[]"
+  },
+  {
+    "id": "LIGHT-AXE-frontend-magazin",
+    "title": "Light mode axe clean",
+    "result": "PASS",
+    "detail": "[]"
+  },
+  {
+    "id": "LIGHT-AXE-state-of-the-x",
+    "title": "Light mode axe clean",
+    "result": "PASS",
+    "detail": "[]"
+  },
+  {
+    "id": "LIGHT-AXE-shaye-design",
+    "title": "Light mode axe clean",
+    "result": "PASS",
+    "detail": "[]"
+  },
+  {
+    "id": "LIGHT-AXE-rift",
+    "title": "Light mode axe clean",
+    "result": "PASS",
+    "detail": "[]"
+  },
+  {
+    "id": "LIGHT-AXE-system",
+    "title": "Light mode axe clean",
+    "result": "PASS",
+    "detail": "[]"
+  },
+  {
+    "id": "LIGHT-AXE-suche",
+    "title": "Light mode axe clean",
+    "result": "PASS",
+    "detail": "[]"
+  },
+  {
+    "id": "R06-seek-chromium",
+    "title": "Video seek in chromium",
+    "result": "PASS",
+    "detail": "{\"seek\": {\"ok\": true, \"duration\": 4.671, \"currentTime\": 1.5, \"target\": 1.5}, \"range206Count\": 9}"
+  },
+  {
+    "id": "R06-seek-firefox",
+    "title": "Video seek in firefox",
+    "result": "PASS",
+    "detail": "{\"seek\": {\"ok\": true, \"duration\": 4.671, \"currentTime\": 1.5, \"target\": 1.5}, \"range206Count\": 1}"
+  },
+  {
+    "id": "R06-seek-webkit",
+    "title": "Video seek in webkit",
+    "result": "PASS",
+    "detail": "{\"seek\": {\"ok\": true, \"duration\": 4.671, \"currentTime\": 1.5, \"target\": 1.5}, \"range206Count\": 0}"
+  }
+]

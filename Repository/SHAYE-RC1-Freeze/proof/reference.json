@@ -1,0 +1,99 @@
+{
+  "commit": "a0f94cf1d6c472592ce1de9d95c17d52a09d4757597c20a0d7cff4c5d988cb50",
+  "version": "1.0.0-RC1",
+  "origin": "http://127.0.0.1:4364",
+  "belege": {
+    "OA-RC1-01": {
+      "Audit": "image15.png",
+      "RC1": "rc1-01-hero-studies.png"
+    },
+    "OA-RC1-02": {
+      "Audit": "image10.png",
+      "RC1": "rc1-02-03-15-16-type-overview.png"
+    },
+    "OA-RC1-03": {
+      "Audit": "image10.png",
+      "RC1": "rc1-02-03-15-16-type-overview.png"
+    },
+    "OA-RC1-04": {
+      "Audit": "image6.png",
+      "RC1": "rc1-04-rift-home-futr100.png"
+    },
+    "OA-RC1-05": {
+      "Audit": "image4.png",
+      "RC1": "rc1-05-manifest-rest.png"
+    },
+    "OA-RC1-06": {
+      "Audit": "image5.png",
+      "RC1": "rc1-06-rift-hero-opaque.png"
+    },
+    "OA-RC1-07": {
+      "Audit": "image7.png",
+      "RC1": "neu-7.png"
+    },
+    "OA-RC1-08": {
+      "V0.9.4": "vor-8.png",
+      "RC1": "rc1-08-architektur-masonry.png"
+    },
+    "OA-RC1-09": {
+      "V0.9.4": "vor-9.png",
+      "RC1": "rc1-09-14-index-menu.png"
+    },
+    "OA-RC1-10": {
+      "Audit": "image13.png",
+      "RC1": "rc1-10-19-fotografie.png"
+    },
+    "OA-RC1-11": {
+      "V0.9.4": "vor-11.png",
+      "RC1": "neu-11.png"
+    },
+    "OA-RC1-12": {
+      "Audit": "image1.png",
+      "RC1": "rc1-12-footer-kontakt-fixed.png"
+    },
+    "OA-RC1-13": {
+      "Audit": "image14.png",
+      "RC1": "rc1-13-oase-hero.png"
+    },
+    "OA-RC1-14": {
+      "Audit": "image12.png",
+      "RC1": "rc1-09-14-index-menu.png"
+    },
+    "OA-RC1-15": {
+      "Audit": "image16.png",
+      "RC1": "rc1-02-03-15-16-type-overview.png"
+    },
+    "OA-RC1-16": {
+      "Audit": "image16.png",
+      "RC1": "rc1-02-03-15-16-type-overview.png"
+    },
+    "OA-RC1-17": {
+      "V0.9.4": "vor-17.png",
+      "RC1": "rc1-17-ulmer-tester-140px.png"
+    },
+    "OA-RC1-18": {
+      "Audit": "image17.png",
+      "RC1": "rc1-18-software-hover.png"
+    },
+    "OA-RC1-19": {
+      "Audit": "image8.png",
+      "RC1": "rc1-10-19-fotografie.png"
+    },
+    "OA-RC1-20": {
+      "V0.9.4": "vor-20.png",
+      "RC1": "rc1-20-architektur-header.png"
+    },
+    "OA-RC1-21": {
+      "Audit": "image2.png",
+      "RC1": "rc1-21-profile-desktop.png"
+    },
+    "OA-RC1-22": {
+      "Audit": "image9.png",
+      "RC1": "rc1-22-oase-konzept-fixed.png"
+    },
+    "OA-RC1-23": {
+      "Audit": "image3.png",
+      "RC1": "rc1-23-kontakt-hover-yellow.png"
+    }
+  }
+}

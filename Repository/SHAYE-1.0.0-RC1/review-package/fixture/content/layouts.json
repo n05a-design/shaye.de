@@ -1,0 +1,24 @@
+{
+  "oase": {
+    "tone": "cobalt",
+    "modules": [
+      {
+        "type": "split",
+        "asset": "m-ce6ef7291b36c5701a84",
+        "crop": "contain"
+      },
+      {
+        "type": "overview"
+      },
+      {
+        "type": "video",
+        "videos": [
+          "v-5421191754e8634f613d"
+        ]
+      },
+      {
+        "type": "closing"
+      }
+    ]
+  }
+}

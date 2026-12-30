@@ -1,0 +1,8 @@
+03:38:57 [build] 18 page(s) built in 286ms
+03:38:57 [build] 18 page(s) built in 204ms
+03:38:58 [build] 18 page(s) built in 191ms
+03:38:59 [build] 18 page(s) built in 190ms
+PASS wrong indexing rejected False
+PASS offline fixture False 28 files
+PASS wrong indexing rejected True
+PASS offline fixture True 28 files
