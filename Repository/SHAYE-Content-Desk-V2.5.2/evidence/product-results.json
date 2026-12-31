@@ -1,0 +1,58 @@
+{
+  "browser": "144.0.7559.96",
+  "sha256": "4e04d29c7888ba3f660a8baf902322bae598cc8e99d0a6ec2062547b22b23e1b",
+  "results": [
+    {
+      "name": "Durchgängiger synthetischer Fotografie-Workflow inkl. Recovery",
+      "status": "PASS",
+      "detail": "UI capture → media → composition → review → actual ZIP → backup → reload/import → byte-verified reconnect → identical manifest."
+    },
+    {
+      "name": "V1.6↔V2.0 tatsächlicher Gesamtbackup-Roundtrip",
+      "status": "PASS",
+      "detail": "Original V1.6 program opens V2.0-generated backup and returns it; schema unchanged."
+    },
+    {
+      "name": "Empfängerwechsel und exakter Profilabgleich",
+      "status": "PASS",
+      "detail": "Service change resets positive attestations; substring no longer matches known profile."
+    },
+    {
+      "name": "Import- und Speicher-Bestandsschutz",
+      "status": "PASS",
+      "detail": "Unknown data rejected atomically; uninspected private browser storage cannot be deleted."
+    },
+    {
+      "name": "CSP-Hashbindung und Tastatur-Sprungziel",
+      "status": "PASS",
+      "detail": "Unknown inline script/handler rejected; CSP fetch blocked; keyboard skip-link targets visible section."
+    },
+    {
+      "name": "Mehrfachkodierte und mehrdeutige Zielpfade",
+      "status": "PASS",
+      "detail": "Five ambiguous encodings rejected, valid internal path preserved."
+    },
+    {
+      "name": "Unabhängige Empfängerverifikation gegen neu berechnete Hashes",
+      "status": "PASS",
+      "detail": "Five internally rehashed but semantically invalid archives rejected; valid rehash rejected against independently supplied manifest."
+    },
+    {
+      "name": "Abgleich der Empfänger-Feld- und Modul-Allowlist",
+      "status": "PASS",
+      "detail": "Browser allowlists independently mirrored in Python."
+    },
+    {
+      "name": "Ganzheitliche Responsive- und Theme-Geometrie",
+      "status": "PASS",
+      "detail": "90 theme/viewport/workspace combinations without horizontal document overflow."
+    },
+    {
+      "name": "Keine externen HTTP(S)-Anfragen oder JS-Laufzeitfehler",
+      "status": "PASS",
+      "detail": "0 / 0"
+    }
+  ],
+  "errors": [],
+  "externalRequests": []
+}

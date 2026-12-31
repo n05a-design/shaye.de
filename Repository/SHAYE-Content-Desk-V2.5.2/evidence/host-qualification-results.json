@@ -1,0 +1,82 @@
+{
+  "schema": "shaye-host-qualification/2",
+  "htmlSha256": "4e04d29c7888ba3f660a8baf902322bae598cc8e99d0a6ec2062547b22b23e1b",
+  "utc": "2026-12-31T15:26:38.207904+00:00",
+  "host": {
+    "os": "Linux",
+    "release": "6.18.64",
+    "architecture": "x86_64",
+    "python": "3.13.5",
+    "packages": {
+      "playwright": "1.57.0",
+      "Pillow": "12.3.0",
+      "fonttools": "4.63.0"
+    }
+  },
+  "status": "PARTIAL",
+  "scope": "Isolated synthetic host probes only. No real data, real product acceptance, Foundation integration or deployment.",
+  "publication": "HOLD",
+  "probeSha256": {
+    "native": "cd2b12243a5e39a9707c022a91cf7b8c0cb4ddbcf0902ef845aeecc6813d81ff",
+    "platform_matrix": "eb7d20938cb45b005398a6c90c430c635666bbc739ccfc766f62607574b445d3",
+    "native_recovery": "889976c9db290e9a415031c0c3bf73bacbff0d716e0652e26c2fa621ffaf2a24",
+    "native_restart": "84357b6a920ba477ce9d0e0bfede6761fbeaad2a5f7e4890cdb5e68cbfa84be8"
+  },
+  "runnerSha256": "09a0192d16d898972ea07618d8cd4af96f80d11d4ee43cd111a461713861330d",
+  "supportSha256": {
+    "tests/browser_support.py": "ae0844344a17f70aa93d39c39d36deecf900f7790075c0239495d2b8e3f85d0b",
+    "verify_intake.py": "38c6708cf2bf3bd76802dccec001568d1be6a677dc63ab00a2d2e13ade17b38b",
+    "intake_contract.json": "38b27ac9dff150db03bad28a40008d31766bc118914235db3603d2a0e8e8f940"
+  },
+  "results": {
+    "native": {
+      "status": "BLOCKED",
+      "checks": {
+        "file": "BLOCKED",
+        "http": "BLOCKED"
+      },
+      "exitCode": 0,
+      "reportSha256": "ab4166d74bbae7eba2a65e8ea616f902584d32b153ca5d5d8cd8d9df3d03a658",
+      "logSha256": "d0fd29f6658cada88af267d5a68ec2140919284b4e72d0bca91b8d11df9c6887"
+    },
+    "platform_matrix": {
+      "status": "BLOCKED",
+      "checks": {
+        "chromium": "PASS",
+        "firefox": "BLOCKED",
+        "webkit": "BLOCKED"
+      },
+      "exitCode": 0,
+      "reportSha256": "1418bd72e034d0a25a000967f01c54e531cf05c09f8421e75ebd012b1b5ebc01",
+      "logSha256": "6babe4f1f5ed4fe480c9322037f611fe3ef36855975dd7fe8866a294715b5baa"
+    },
+    "native_recovery": {
+      "status": "BLOCKED",
+      "checks": {
+        "chromium/file": "BLOCKED",
+        "chromium/http": "BLOCKED",
+        "firefox/file": "BLOCKED",
+        "firefox/http": "BLOCKED",
+        "webkit/file": "BLOCKED",
+        "webkit/http": "BLOCKED"
+      },
+      "exitCode": 0,
+      "reportSha256": "0b10a4d1a3b5447ec5666e80314fa7c805ebe04b8c040bb5bd4bdd2a6a87089e",
+      "logSha256": "28f2dc42b28a12c750fc679b9d26ac7d81f55ebd4874d8a1b851b0bb2548a868"
+    },
+    "native_restart": {
+      "status": "BLOCKED",
+      "checks": {
+        "chromium/file": "BLOCKED",
+        "chromium/http": "BLOCKED",
+        "firefox/file": "BLOCKED",
+        "firefox/http": "BLOCKED",
+        "webkit/file": "BLOCKED",
+        "webkit/http": "BLOCKED"
+      },
+      "exitCode": 0,
+      "reportSha256": "96369cd37daa3a7c9450dd9b7695c40d8de3c5b7d6d5685653a15aa43a921955",
+      "logSha256": "db2162c8a10dbe38aab30a1d77966d93cab982ff5c5f0be8f530d9968f098605"
+    }
+  }
+}

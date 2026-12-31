@@ -1,0 +1,63 @@
+{
+  "sha256": "4e04d29c7888ba3f660a8baf902322bae598cc8e99d0a6ec2062547b22b23e1b",
+  "referenceToolSha256": "1689f5b5ee9e49808d3252e9e35213ccba91bc79c9717b3ac7568c1d95b69152",
+  "results": [
+    {
+      "name": "Read-only local Foundation token capture",
+      "status": "PASS",
+      "detail": "Clean Git HEAD, source digest, literal tokens, no overwrite, dirty-worktree and source-tree refusal."
+    },
+    {
+      "name": "Token extraction negative cases",
+      "status": "PASS",
+      "detail": "Strict supported token syntax, no executable CSS imported."
+    },
+    {
+      "name": "Concept review and checkpointed layout handoff",
+      "status": "PASS",
+      "detail": "Actual media previews, historical dark/light colors, protected append, no duplicate note."
+    },
+    {
+      "name": "Contact sheet, curation and module application",
+      "status": "PASS",
+      "detail": "Existing M-IDs reordered through actual controls; evidence excluded; checkpoint before replacement."
+    },
+    {
+      "name": "Stable target and no accidental application after deletion",
+      "status": "PASS",
+      "detail": "Object-bound target follows move and invalidates on deletion."
+    },
+    {
+      "name": "Ambiguous media references fail closed",
+      "status": "PASS",
+      "detail": "Ambiguous filename does not silently select an image."
+    },
+    {
+      "name": "Token import and private rendered-image comparison",
+      "status": "PASS",
+      "detail": "Digest, schema, two real decoded local images, corrupt input refused and local clear."
+    },
+    {
+      "name": "Local variable font, specimen and persistent planning note",
+      "status": "PASS",
+      "detail": "Actual generated local variable font loaded in Chromium; fvar bounds and selected values; no rights elevation."
+    },
+    {
+      "name": "Moving image: local decode, time bounds and frame download",
+      "status": "PASS",
+      "detail": "Actual WebM decoding and seek, PNG download independently decoded; invalid range rejected, explicit poster assignment."
+    },
+    {
+      "name": "Private preview state and resource lifecycle",
+      "status": "PASS",
+      "detail": "Font face, video blob and render images removed on project switch."
+    },
+    {
+      "name": "Responsive and offline safety matrix",
+      "status": "PASS",
+      "detail": "30 width/theme/mode combinations, no duplicate IDs, runtime errors or external HTTP(S) requests."
+    }
+  ],
+  "runtime_errors": [],
+  "http_requests": []
+}

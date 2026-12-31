@@ -1,0 +1,97 @@
+{
+  "browser": "144.0.7559.96",
+  "method": "Chromium set_content, HTTP(S) intercepted; file:// blocked by environment",
+  "sha256": "4e04d29c7888ba3f660a8baf902322bae598cc8e99d0a6ec2062547b22b23e1b",
+  "results": [
+    {
+      "name": "Struktur: 10 Profile, 16 Module, 44 Routen, IDs/Labels und Export-Gate",
+      "status": "PASS"
+    },
+    {
+      "name": "3 Eingabetiefen, optionale Felder, Navigation, Profilerhalt, Slug und Dirty-Status",
+      "status": "PASS"
+    },
+    {
+      "name": "Review: vier Dimensionen und direkte Feldnavigation",
+      "status": "PASS"
+    },
+    {
+      "name": "Medien: Auswahl, Vorschauinvalidierung, Dublette, Sortierung, stabile IDs",
+      "status": "PASS"
+    },
+    {
+      "name": "Alle 16 Modultypen; Vergleich, nicht ausgewählte Medien und Posterprüfung",
+      "status": "PASS"
+    },
+    {
+      "name": "Profil case – Pflichtfelder und echter Markdown-Download",
+      "status": "PASS"
+    },
+    {
+      "name": "Profil professional – Pflichtfelder und echter Markdown-Download",
+      "status": "PASS"
+    },
+    {
+      "name": "Profil series – Pflichtfelder und echter Markdown-Download",
+      "status": "PASS"
+    },
+    {
+      "name": "Profil family – Pflichtfelder und echter Markdown-Download",
+      "status": "PASS"
+    },
+    {
+      "name": "Profil software – Pflichtfelder und echter Markdown-Download",
+      "status": "PASS"
+    },
+    {
+      "name": "Profil post – Pflichtfelder und echter Markdown-Download",
+      "status": "PASS"
+    },
+    {
+      "name": "Profil profile – Pflichtfelder und echter Markdown-Download",
+      "status": "PASS"
+    },
+    {
+      "name": "Profil experiment – Pflichtfelder und echter Markdown-Download",
+      "status": "PASS"
+    },
+    {
+      "name": "Profil download – Pflichtfelder und echter Markdown-Download",
+      "status": "PASS"
+    },
+    {
+      "name": "Profil other – Pflichtfelder und echter Markdown-Download",
+      "status": "PASS"
+    },
+    {
+      "name": "Original-V1.1-Export, synthetische V1.0-Migration, V2.0-Roundtrip und ID-Fortführung",
+      "status": "PASS"
+    },
+    {
+      "name": "Ungültige Importe transaktional abgewiesen; Daten und Dirty-Status erhalten",
+      "status": "PASS"
+    },
+    {
+      "name": "Entwurfsdownload, Vorschau als Text, Kopierweg und Reset",
+      "status": "PASS"
+    },
+    {
+      "name": "Änderungsauftrag, Pfadvalidierung und URL-Zugangsdaten",
+      "status": "PASS"
+    },
+    {
+      "name": "KI-Medienliste schließt beschränkte Medien und reine Belege aus; HOLD bleibt",
+      "status": "PASS"
+    },
+    {
+      "name": "5 Viewports × 9 Bereiche, Light/Dark, Tastaturfolge, Reduced Motion",
+      "status": "PASS"
+    },
+    {
+      "name": "Keine unbeabsichtigten HTTP(S)-Anfragen und JavaScript-Laufzeitfehler",
+      "status": "PASS"
+    }
+  ],
+  "runtime_errors": [],
+  "http_requests": []
+}

@@ -1,0 +1,67 @@
+{
+  "sha256": "4e04d29c7888ba3f660a8baf902322bae598cc8e99d0a6ec2062547b22b23e1b",
+  "bridgeSha256": "040d0cb26d72575601b432fb76f62b022165d926636b4186806e7be9966dda40",
+  "scope": "synthetic local Git checkout and actual browser export; native Foundation not executed",
+  "results": [
+    {
+      "name": "Git- und Routen-Snapshot",
+      "status": "PASS",
+      "detail": "Real local synthetic Git HEAD; exact route inventory bytes; source and snapshot digest."
+    },
+    {
+      "name": "Browser → Intake /2 → Bridge",
+      "status": "PASS",
+      "detail": "Actual browser inventory import, UI photo intake and confirmed downloaded ZIP; independent receiver verified manifest."
+    },
+    {
+      "name": "Korrekte private Planerzeugung",
+      "status": "PASS",
+      "detail": "Deterministic plan, no repository writes, explicit historical contract and HOLD."
+    },
+    {
+      "name": "CLI-Plan und Bestandsschutz",
+      "status": "PASS",
+      "detail": "CLI preview and plan, no overwrite of existing output, Git remains clean."
+    },
+    {
+      "name": "Privater Foto-Eingang und Planbindung",
+      "status": "PASS",
+      "detail": "Explicit rights supplied locally; native historical series.json shape; exact media bytes; confirmed plan hash; no automatic native import."
+    },
+    {
+      "name": "Stale Snapshot / Inventar",
+      "status": "PASS",
+      "detail": "Preview changes invalidate imported snapshot even with unchanged routes and HEAD."
+    },
+    {
+      "name": "Routen-, ID- und Sprungzielkonflikte",
+      "status": "PASS",
+      "detail": "Existing ID, route, missing/duplicate anchor and mismatched ID rejected; valid update only proposal."
+    },
+    {
+      "name": "Medienregister / Einschränkungen",
+      "status": "PASS",
+      "detail": "Restricted original and registered font derivative collision detected; no implicit rights transfer."
+    },
+    {
+      "name": "Fail-closed und keine Schreibzugriffe",
+      "status": "PASS",
+      "detail": "Missing/mismatched hashes or rights, path traversal, protected output and dirty checkout refused."
+    },
+    {
+      "name": "Defekte Bildbytes bei Foto-Staging",
+      "status": "PASS",
+      "detail": "Header-valid corrupt image fails full decoder in photo staging."
+    },
+    {
+      "name": "Private Vorschau: HTML-escaping und CSP",
+      "status": "PASS",
+      "detail": "Untrusted content escaped; CSP denies script/network."
+    },
+    {
+      "name": "Abschlussrevision / unveränderte Eingaben",
+      "status": "PASS",
+      "detail": "Input fixture unchanged after all tests."
+    }
+  ]
+}

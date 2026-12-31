@@ -1,0 +1,21 @@
+{
+  "sha256": "4e04d29c7888ba3f660a8baf902322bae598cc8e99d0a6ec2062547b22b23e1b",
+  "results": {
+    "chromium": {
+      "status": "PASS",
+      "version": "144.0.7559.96",
+      "context": "document only",
+      "responsiveCombinations": 54,
+      "synthetic1000ReferenceBuildMs": 58,
+      "detail": "UI form, actual ZIP + independent verifier, keyboard order, reduced motion, responsive geometry, 1000 references, no network/errors. Timing is single synthetic observation, not an SLA."
+    },
+    "firefox": {
+      "status": "BLOCKED",
+      "detail": "Executable not installed; no browser test claimed."
+    },
+    "webkit": {
+      "status": "BLOCKED",
+      "detail": "Executable not installed; no browser test claimed."
+    }
+  }
+}

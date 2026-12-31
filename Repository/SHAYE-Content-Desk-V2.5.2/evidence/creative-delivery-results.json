@@ -1,0 +1,17 @@
+{
+  "sha256": "4e04d29c7888ba3f660a8baf902322bae598cc8e99d0a6ec2062547b22b23e1b",
+  "results": [
+    {
+      "name": "Creative decisions in controlled agent intake /2",
+      "status": "PASS",
+      "detail": "Actual ZIP /2, independently verified digest, curated order, layout note, exact media bytes and excluded private proof."
+    },
+    {
+      "name": "Creative recovery and prior-version roundtrip",
+      "status": "PASS",
+      "detail": "V2.4 → unchanged V2.3 → V2.4 real recovery, preserved notes, sequence, verified media and reset AI permission."
+    }
+  ],
+  "runtime_errors": [],
+  "http_requests": []
+}

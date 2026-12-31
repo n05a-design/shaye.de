@@ -1,0 +1,40 @@
+{
+  "sha256": "4e04d29c7888ba3f660a8baf902322bae598cc8e99d0a6ec2062547b22b23e1b",
+  "checks": [
+    {
+      "name": "Referenzintegrität",
+      "status": "PASS",
+      "detail": "eed72cc0c09f3a9aa3221b60b0f98457613855d204f5cfed7dd5db64396d22b5"
+    },
+    {
+      "name": "Reproduzierbarer Build",
+      "status": "PASS",
+      "detail": "4e04d29c7888ba3f660a8baf902322bae598cc8e99d0a6ec2062547b22b23e1b"
+    },
+    {
+      "name": "JavaScript-Syntax",
+      "status": "PASS",
+      "detail": "node --check"
+    },
+    {
+      "name": "Vertragsgleichheit",
+      "status": "PASS",
+      "detail": "13 Definitionsobjekte inklusive 10 Profile, 16 Module, 44 Routen byteinhaltlich gleich (JSON-Vergleich)"
+    },
+    {
+      "name": "Validierungsregression",
+      "status": "PASS",
+      "detail": "34 Szenarien: identische Pflichtmeldungen und Warnungen gegenüber V1.1"
+    },
+    {
+      "name": "Erreichbare Prüfziele",
+      "status": "PASS",
+      "detail": "180 Meldungen in 34 Szenarien besitzen mindestens ein auflösbares Ziel (lazy Media Inspector)"
+    },
+    {
+      "name": "CSP-Verbindungssperre",
+      "status": "PASS",
+      "detail": "Expliziter fetch-Test abgewiesen, keine HTTP(S)-Anfrage ausgelöst"
+    }
+  ]
+}

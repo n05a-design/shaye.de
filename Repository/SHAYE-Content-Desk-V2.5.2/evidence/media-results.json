@@ -1,0 +1,76 @@
+{
+  "browser": "144.0.7559.96",
+  "sha256": "4e04d29c7888ba3f660a8baf902322bae598cc8e99d0a6ec2062547b22b23e1b",
+  "results": [
+    {
+      "name": "Streaming SHA-256 gegen unabhängige Referenz",
+      "status": "PASS",
+      "detail": "11 Größen inkl. Padding- und 1-MiB-Grenzen, hashlib-Referenz"
+    },
+    {
+      "name": "Mehrfachdateiauswahl, lokale Prüfung, Medienmanifest",
+      "status": "PASS",
+      "detail": "Bildabmessungen, WOFF2-Header, doppelte Bytes trotz unterschiedlicher Namen"
+    },
+    {
+      "name": "Galerie, Liste, Filter und Mehrfachbearbeitung",
+      "status": "PASS",
+      "detail": "Filter, Listenmodus, sichere Massenbearbeitung, Sperren bleiben erhalten"
+    },
+    {
+      "name": "Hash-gebundene Wiederverbindung nach Import",
+      "status": "PASS",
+      "detail": "Falsche Bytes gleicher Größe abgelehnt; Wiederverbindung nach JSON ohne ID-Verlust"
+    },
+    {
+      "name": "Projektwechsel und Dateinamensänderung",
+      "status": "PASS",
+      "detail": "Projektisolation, sitzungsgebundene Dateihandles, Invalidation bei Umbenennung"
+    },
+    {
+      "name": "Einzelinspector, Fokuspunkt, Sortierung und Review-Link",
+      "status": "PASS",
+      "detail": "Visueller Fokuspunkt, stabile IDs, direkte Navigation zu zuvor nicht gerendertem Feld"
+    },
+    {
+      "name": "Legacy-Reconnect und Hash-Importvalidierung",
+      "status": "PASS",
+      "detail": "Keine automatische Freigabe bei Alt-Referenzen; ungültiger Hash transaktional abgewiesen"
+    },
+    {
+      "name": "V1.3-Gesamtbackup importiert",
+      "status": "PASS",
+      "detail": "Tatsächlicher V1.3-Gesamtbackup-Export"
+    },
+    {
+      "name": "Datei-Drop und großer Medienbestand",
+      "status": "PASS",
+      "detail": "1000 Referenzen, max. 60 sichtbare Kacheln, 15 Editorfelder; synthetischer Aufbau 0.04 s"
+    },
+    {
+      "name": "Videometadaten und visuelle Umordnung",
+      "status": "PASS",
+      "detail": "Synthetisches WebM: Auflösung und Dauer; tatsächliche Drag-Sortierung"
+    },
+    {
+      "name": "Fotoserie mit 70 tatsächlichen Arbeitskopien",
+      "status": "PASS",
+      "detail": "70 lokal verbundene synthetische PNG-Dateien, Hashes, 2 Seiten"
+    },
+    {
+      "name": "Responsive Media Library und Dark/Light",
+      "status": "PASS",
+      "detail": "5 Viewports × 2 Ansichten, tatsächliche Browserbilder"
+    },
+    {
+      "name": "Keine Laufzeitfehler und keine externen HTTP(S)-Anfragen",
+      "status": "PASS",
+      "detail": [
+        null,
+        null
+      ]
+    }
+  ],
+  "runtime_errors": [],
+  "http_requests": []
+}

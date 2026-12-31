@@ -1,0 +1,60 @@
+{
+  "sha256": "4e04d29c7888ba3f660a8baf902322bae598cc8e99d0a6ec2062547b22b23e1b",
+  "results": [
+    {
+      "name": "Profile templates and reusable composition skeleton",
+      "status": "PASS",
+      "detail": "10 profiles, new draft only, safe module skeleton, original intact."
+    },
+    {
+      "name": "Profile completeness, optional composition and overwrite protection",
+      "status": "PASS",
+      "detail": "Existing alternative minimum groups and optional composition hint; no placeholder facts."
+    },
+    {
+      "name": "Dashboard counts and direct task navigation",
+      "status": "PASS",
+      "detail": "Active projects only, filters and actual project navigation."
+    },
+    {
+      "name": "Text reuse preview, confirmed overwrite, re-attestation and source protection",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Restricted, local-only and sensitive source exclusion",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Delta preview, actual local Markdown download and preservation of existing order",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Delta to actual agent intake /2 with independent verifier",
+      "status": "PASS",
+      "detail": "Actual ZIP /2, independently verified manifest and selected delta fields, explicit renewed permission."
+    },
+    {
+      "name": "Changed draft, changed input and unknown route invalidate delta",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Append semantics and duplicate field order blocked",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Portable recovery roundtrip with applied delta and unchanged contract",
+      "status": "PASS",
+      "detail": "Actual V2.3 → V2.2 → V2.3 recovery with preserved editorial fields."
+    },
+    {
+      "name": "Responsive and runtime checks",
+      "status": "PASS",
+      "detail": "20 combinations, unique IDs, no foreign requests or runtime errors."
+    }
+  ]
+}

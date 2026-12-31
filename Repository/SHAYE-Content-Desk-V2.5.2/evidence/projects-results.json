@@ -1,0 +1,53 @@
+{
+  "browser": "144.0.7559.96",
+  "sha256": "4e04d29c7888ba3f660a8baf902322bae598cc8e99d0a6ec2062547b22b23e1b",
+  "method": "Chromium set_content, storage shim with simulated cross-tab change; actual loopback HTTP bytes via urllib; browser navigation blocked by administrator; external hosting not tested",
+  "results": [
+    {
+      "name": "Loopback HTTP-Bytevergleich und Browserkontext: Projektstart, keine automatische Ablage",
+      "status": "PASS"
+    },
+    {
+      "name": "Projektisolation, Referenzen, Arbeitsstand und Suche",
+      "status": "PASS"
+    },
+    {
+      "name": "Versionswiederherstellung mit Schutzversion und Rückrollung",
+      "status": "PASS"
+    },
+    {
+      "name": "Duplikat ohne Freigabeübernahme, Archivierung, Rückholung",
+      "status": "PASS"
+    },
+    {
+      "name": "Versionierter Inventarimport, Vorschläge und Warnungen, unsicherer Pfad abgelehnt",
+      "status": "PASS"
+    },
+    {
+      "name": "Tatsächlicher Gesamtbackup-Download, atomare Validierung und Wiederherstellung",
+      "status": "PASS"
+    },
+    {
+      "name": "Simulierte Browserablage: Opt-in, zweiter Kontext, Konfliktschutz, Löschung",
+      "status": "PASS"
+    },
+    {
+      "name": "Simulierte Speicherquotenüberschreitung ohne Datenverlust",
+      "status": "PASS"
+    },
+    {
+      "name": "Tatsächlicher V1.2-Export in V2.0 importiert",
+      "status": "PASS"
+    },
+    {
+      "name": "Dashboard Dark/Light, Mobil, keine Fremdanfragen oder Laufzeitfehler",
+      "status": "PASS"
+    },
+    {
+      "name": "Native Speicherverweigerung im originlosen Browserkontext abgefangen",
+      "status": "PASS"
+    }
+  ],
+  "runtime_errors": [],
+  "external_requests": []
+}

@@ -1,0 +1,38 @@
+{
+  "sha256": "4e04d29c7888ba3f660a8baf902322bae598cc8e99d0a6ec2062547b22b23e1b",
+  "verifierSha256": "de1422f83e7472359b4b0c84ae4a78e15fc0b90d05b99d5f933e21d7cff36e20",
+  "results": [
+    {
+      "name": "Actual host evidence: exact integrity and consistent status",
+      "status": "PASS"
+    },
+    {
+      "name": "Altered report/log bytes rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Extra and missing evidence rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Wrong release and support revision rejected even with recomputed manifest",
+      "status": "PASS"
+    },
+    {
+      "name": "Contradictory status and per-probe checks rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Duplicate manifest and JSON keys rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Expected OS mismatch rejected (self-reported, not authenticated)",
+      "status": "PASS"
+    },
+    {
+      "name": "Synthetic PASS/FAIL aggregation is consistent and remains HOLD",
+      "status": "PASS"
+    }
+  ]
+}

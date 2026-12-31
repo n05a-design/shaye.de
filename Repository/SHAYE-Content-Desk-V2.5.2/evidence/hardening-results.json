@@ -1,0 +1,63 @@
+{
+  "browser": "144.0.7559.96",
+  "sha256": "4e04d29c7888ba3f660a8baf902322bae598cc8e99d0a6ec2062547b22b23e1b",
+  "results": [
+    {
+      "name": "PR-001: Inventarherkunft und Hash an Paket gebunden",
+      "status": "PASS",
+      "detail": "Actual exported inventory bytes independently hashed; historical content and imported catalog never mistaken for a verified HEAD."
+    },
+    {
+      "name": "PR-001: Inventarwechsel sperrt alte Ausgabe",
+      "status": "PASS",
+      "detail": "Changed catalog invalidates prepared bytes and selection."
+    },
+    {
+      "name": "PR-002: Privat- und Export-Mindestanforderungen getrennt",
+      "status": "PASS",
+      "detail": "Private master can be complete; explicit separate export gate and actual valid package without contact."
+    },
+    {
+      "name": "PR-003: Semantische Negativmatrix mit neu berechneten Hashes",
+      "status": "PASS",
+      "detail": "18 internally rehashed semantic/provenance mutations rejected, actual valid post and software exports verified."
+    },
+    {
+      "name": "PR-003: Vollständiger Browser-/Verifier-Vertragsabgleich",
+      "status": "PASS",
+      "detail": "Every exportable profile: exact enum, field kind, max length, field and minimum parity."
+    },
+    {
+      "name": "Kompatibilität: historisches Intake /1 und neues /2",
+      "status": "PASS",
+      "detail": "Actual historical V2.0 export accepted as legacy, invalid legacy enum rejected."
+    },
+    {
+      "name": "Nutzungsrahmenwechsel: positive Bestätigungen verfallen",
+      "status": "PASS",
+      "detail": "Changed usage/rights invalidates positive claims only; negative restrictions retained."
+    },
+    {
+      "name": "Medienrechte: Einzel- und Stapelbearbeitung",
+      "status": "PASS",
+      "detail": "Individual and batch changes invalidate positive media claims."
+    },
+    {
+      "name": "Recovery: historische Rechte, Schutzversion, fehlerhaftes Backup",
+      "status": "PASS",
+      "detail": "Historical snapshot untouched; recovery does not reactivate prior positive claims; malformed backup rejected without state change."
+    },
+    {
+      "name": "Routeninventar: fail-closed Import",
+      "status": "PASS",
+      "detail": "Ambiguous encoding and unknown inventory fields rejected atomically."
+    },
+    {
+      "name": "Keine externen Anfragen und Laufzeitfehler",
+      "status": "PASS",
+      "detail": null
+    }
+  ],
+  "errors": [],
+  "externalRequests": []
+}

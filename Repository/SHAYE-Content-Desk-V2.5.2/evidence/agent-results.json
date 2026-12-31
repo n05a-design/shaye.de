@@ -1,0 +1,87 @@
+{
+  "sha256": "4e04d29c7888ba3f660a8baf902322bae598cc8e99d0a6ec2062547b22b23e1b",
+  "results": [
+    {
+      "name": "Fail-closed Grundzustand und Pflichtauswahl",
+      "status": "PASS",
+      "detail": "Default deny and no preselection."
+    },
+    {
+      "name": "Unabh\u00e4ngige Sperren",
+      "status": "PASS",
+      "detail": "Denied, restricted, confidentiality, redaction, route collision, recipient mismatch."
+    },
+    {
+      "name": "Tats\u00e4chlicher Textpaket-Download und Datenschutz",
+      "status": "PASS",
+      "detail": "Python CRC, exact manifest hashes, allowlist, no private text."
+    },
+    {
+      "name": "Medien- und Kompositionspaket mit Hashpr\u00fcfung",
+      "status": "PASS",
+      "detail": "Actual PNG bytes, neutral name, reference normalization, excluded evidence."
+    },
+    {
+      "name": "Referenzabschluss ohne nicht ausgew\u00e4hlte Medien",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Best\u00e4tigung an exakten Entwurfsstand gebunden",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Auswahl\u00e4nderung invalidiert Best\u00e4tigung",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Privater Master bleibt vollst\u00e4ndig und separat",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Manifestgebundener Abnahmebericht, keine Zustands\u00e4nderung",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Tats\u00e4chlicher V1.5-Entwurfsimport",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Responsive Delivery",
+      "status": "PASS",
+      "detail": "5 viewport widths."
+    },
+    {
+      "name": "Dateisignatur trotz g\u00fcltigem Bytehash",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Drittmaterial mit ausdr\u00fccklich formulierten Nutzungsgrenzen",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Projektwechsel l\u00f6scht Ausgabebest\u00e4tigung",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Empf\u00e4ngerverifikation: manipulierte Pakete abweisen",
+      "status": "PASS",
+      "detail": "Independent recipient verifier rejects traversal, extra file and changed payload."
+    },
+    {
+      "name": "Keine externen Requests / JS-Fehler",
+      "status": "PASS",
+      "detail": "0 / 0"
+    }
+  ],
+  "errors": [],
+  "externalRequests": []
+}

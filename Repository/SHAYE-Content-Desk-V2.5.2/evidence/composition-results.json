@@ -1,0 +1,68 @@
+{
+  "browser": "144.0.7559.96",
+  "sha256": "4e04d29c7888ba3f660a8baf902322bae598cc8e99d0a6ec2062547b22b23e1b",
+  "results": [
+    {
+      "name": "16 visuelle Modultypen / RC1-Kardinalitäten",
+      "status": "PASS",
+      "detail": "Alle 16 über sichtbare Bibliothek hinzugefügt, passende Medien visuell zugeordnet."
+    },
+    {
+      "name": "Medientypen, Belege und Referenzkonflikte",
+      "status": "PASS",
+      "detail": "Beleg, nicht ausgewählt und falscher Typ ausgeschlossen; Typwechsel erhält Daten und prüft erneut."
+    },
+    {
+      "name": "Einzelmedium ersetzen, Mehrfachreferenzen umordnen",
+      "status": "PASS",
+      "detail": "Bestätigter Austausch, Tastatur-Schaltflächen und unveränderte Nutzungsangaben."
+    },
+    {
+      "name": "Sequenzierung via Maus und Tastatur",
+      "status": "PASS",
+      "detail": "Tatsächliches Drag & Drop und Enter über Pfeil-Button."
+    },
+    {
+      "name": "Vorlagen / Duplikat / Entfernen",
+      "status": "PASS",
+      "detail": "Additive Vorlage, unabhängiges Duplikat, bestätigte Löschung und Grundfolge."
+    },
+    {
+      "name": "Review-Sprung bei nicht aktivem Modul",
+      "status": "PASS",
+      "detail": "Lazy Inspector; keine stille Entfernung ungültiger oder doppelter Alt-Referenzen."
+    },
+    {
+      "name": "V1.4-Backup und Modulvertrag",
+      "status": "PASS",
+      "detail": "Tatsächlicher V1.4-Workspace-Export; semantisch unveränderte Medien- und Modulobjekte."
+    },
+    {
+      "name": "Projektisolation und Vorschau nach Wechsel",
+      "status": "PASS",
+      "detail": "Keine Vermischung von Modulen, M-IDs und Medienvorschauen."
+    },
+    {
+      "name": "Kapazität, Suchfilter und Modulgrenze",
+      "status": "PASS",
+      "detail": "300 Module, 1000 Referenzen, maximal 24 Kandidaten pro Seite, ein Editor."
+    },
+    {
+      "name": "Schematische responsive Vorschau",
+      "status": "PASS",
+      "detail": "5 Viewports × 2 Vorschauen; Dark/Light; Vorschau verändert Daten nicht."
+    },
+    {
+      "name": "Vorschau berücksichtigt Fit, Fokus und Video-Poster",
+      "status": "PASS",
+      "detail": "Fokuspunkt, Medien-/Modul-Fit und qualifizierter Posterbezug; keine Wiedergabe."
+    },
+    {
+      "name": "Sicherheit und keine automatische Freigabe",
+      "status": "PASS",
+      "detail": "Textinjektion bleibt Text; keine Netzwerkaufrufe und Laufzeitfehler."
+    }
+  ],
+  "runtime_errors": [],
+  "http_requests": []
+}

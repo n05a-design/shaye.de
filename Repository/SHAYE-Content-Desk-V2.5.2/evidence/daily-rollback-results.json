@@ -1,0 +1,11 @@
+{
+  "sha256": "4e04d29c7888ba3f660a8baf902322bae598cc8e99d0a6ec2062547b22b23e1b",
+  "referenceSha256": "3389a4e95952b8db81b2c3b2a26689e887554b757f6dd4f1581d652925645ad8",
+  "results": [
+    {
+      "name": "V2.5.2 to exact V2.5.1 to V2.5.2 recovery",
+      "status": "PASS",
+      "detail": "Actual archive downloads and imports, title, protection version and independently compared media bytes unchanged."
+    }
+  ]
+}

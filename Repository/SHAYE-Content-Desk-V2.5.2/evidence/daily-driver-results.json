@@ -1,0 +1,54 @@
+{
+  "sha256": "4e04d29c7888ba3f660a8baf902322bae598cc8e99d0a6ec2062547b22b23e1b",
+  "results": [
+    {
+      "name": "Stale asynchronous workspace import",
+      "status": "PASS",
+      "detail": "Delayed metadata import rejected after intervening edit; newer work retained."
+    },
+    {
+      "name": "File identity, not only file metadata",
+      "status": "PASS",
+      "detail": "Different File objects, same name/type/size/mtime, rejected by operation guard."
+    },
+    {
+      "name": "IndexedDB blocked-open cleanup (event double)",
+      "status": "PASS",
+      "detail": "Synthetic blocked open -> late upgrade abort and late handle close."
+    },
+    {
+      "name": "IndexedDB transaction conflict and stale write (event double)",
+      "status": "PASS",
+      "detail": "Synthetic compare-and-write/delete, stale guard, transaction abort, completion and connection close."
+    },
+    {
+      "name": "Editorial overwrite creates a restorable checkpoint",
+      "status": "PASS",
+      "detail": "UI reuse with protected original and actual version restore."
+    },
+    {
+      "name": "Workspace capacity and history fail closed",
+      "status": "PASS",
+      "detail": "100-project and 20-version boundaries, no silent eviction."
+    },
+    {
+      "name": "Actual multi-MiB media archive and independent SHA-256 roundtrip",
+      "status": "PASS",
+      "detail": {
+        "mediaBytes": 12591444,
+        "archiveBytes": 16791962,
+        "hashMs": 1070,
+        "exportMs": 1724,
+        "restoreMs": 6022,
+        "method": "4 deterministic PNGs; one measurement under test load, not a production SLA"
+      }
+    },
+    {
+      "name": "Daily-driver data protection messaging and UI",
+      "status": "PASS",
+      "detail": "320px viewport, status announcement, unique IDs, no foreign requests or page errors."
+    }
+  ],
+  "runtime_errors": [],
+  "http_requests": []
+}

@@ -1,0 +1,740 @@
+{
+  "version": 1,
+  "fields": {
+    "type": {
+      "type": "select",
+      "max": 4000,
+      "values": [
+        "case",
+        "professional",
+        "series",
+        "family",
+        "software",
+        "post",
+        "profile",
+        "experiment",
+        "download",
+        "other"
+      ]
+    },
+    "operation": {
+      "type": "select",
+      "max": 4000,
+      "values": [
+        "new",
+        "update",
+        "append"
+      ]
+    },
+    "title": {
+      "type": "text",
+      "max": 300
+    },
+    "id": {
+      "type": "text",
+      "max": 100
+    },
+    "target": {
+      "type": "text",
+      "max": 500
+    },
+    "subtitle": {
+      "type": "text",
+      "max": 4000
+    },
+    "period": {
+      "type": "text",
+      "max": 4000
+    },
+    "language": {
+      "type": "select",
+      "max": 4000,
+      "values": [
+        "de",
+        "en",
+        "de-en"
+      ]
+    },
+    "tags": {
+      "type": "text",
+      "max": 4000
+    },
+    "summary": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "targetDetail": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "client": {
+      "type": "text",
+      "max": 4000
+    },
+    "discipline": {
+      "type": "text",
+      "max": 4000
+    },
+    "audienceCase": {
+      "type": "text",
+      "max": 4000
+    },
+    "applicationRelevance": {
+      "type": "text",
+      "max": 4000
+    },
+    "context": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "challenge": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "research": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "strategy": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "idea": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "direction": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "system": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "execution": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "outcome": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "actualUse": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "role": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "responsibility": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "credits": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "employer": {
+      "type": "text",
+      "max": 4000
+    },
+    "employerPeriod": {
+      "type": "text",
+      "max": 4000
+    },
+    "workContext": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "contribution": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "team": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "workAudience": {
+      "type": "text",
+      "max": 4000
+    },
+    "seriesCategory": {
+      "type": "text",
+      "max": 4000
+    },
+    "location": {
+      "type": "text",
+      "max": 4000
+    },
+    "shootDate": {
+      "type": "text",
+      "max": 4000
+    },
+    "photoStory": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "photoTechnique": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "photoSelection": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "designer": {
+      "type": "text",
+      "max": 4000
+    },
+    "fontVersion": {
+      "type": "text",
+      "max": 4000
+    },
+    "fontClass": {
+      "type": "text",
+      "max": 4000
+    },
+    "fontPrimary": {
+      "type": "text",
+      "max": 4000
+    },
+    "fontPair": {
+      "type": "text",
+      "max": 4000
+    },
+    "fontLicense": {
+      "type": "text",
+      "max": 4000
+    },
+    "fontStory": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "fontStyles": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "fontAxes": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "fontFeatures": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "fontSpecimens": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "repo": {
+      "type": "url",
+      "max": 4000
+    },
+    "softwareVersion": {
+      "type": "text",
+      "max": 4000
+    },
+    "verifiedHead": {
+      "type": "text",
+      "max": 4000
+    },
+    "screenshotVersion": {
+      "type": "text",
+      "max": 4000
+    },
+    "tech": {
+      "type": "text",
+      "max": 4000
+    },
+    "license": {
+      "type": "text",
+      "max": 4000
+    },
+    "docsUrl": {
+      "type": "url",
+      "max": 4000
+    },
+    "releaseUrl": {
+      "type": "url",
+      "max": 4000
+    },
+    "downloadUrls": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "purpose": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "softwareAudience": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "softwareRole": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "softwareDescription": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "features": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "limitations": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "workflow": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "checkedDate": {
+      "type": "date",
+      "max": 4000
+    },
+    "marketingMaterials": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "postDate": {
+      "type": "date",
+      "max": 4000
+    },
+    "author": {
+      "type": "text",
+      "max": 4000
+    },
+    "topics": {
+      "type": "text",
+      "max": 4000
+    },
+    "intro": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "article": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "sources": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "postImages": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "profileName": {
+      "type": "text",
+      "max": 4000
+    },
+    "positioning": {
+      "type": "text",
+      "max": 4000
+    },
+    "career": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "education": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "skills": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "responsibilities": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "profileText": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "experimentType": {
+      "type": "text",
+      "max": 4000
+    },
+    "concept": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "interaction": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "implementation": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "experimentOutcome": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "fallback": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "downloadName": {
+      "type": "text",
+      "max": 4000
+    },
+    "downloadVersion": {
+      "type": "text",
+      "max": 4000
+    },
+    "downloadFormat": {
+      "type": "text",
+      "max": 4000
+    },
+    "downloadDescription": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "downloadLicense": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "downloadTarget": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "changeContent": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "changeContext": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "changeLimits": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "placement": {
+      "type": "select",
+      "max": 4000,
+      "values": [
+        "auto",
+        "work",
+        "photography",
+        "foundry",
+        "software",
+        "journal",
+        "profile",
+        "downloads",
+        "other"
+      ]
+    },
+    "home": {
+      "type": "select",
+      "max": 4000,
+      "values": [
+        "none",
+        "curated",
+        "hero",
+        "both"
+      ]
+    },
+    "cover": {
+      "type": "text",
+      "max": 4000
+    },
+    "weight": {
+      "type": "number",
+      "max": 4000
+    },
+    "tone": {
+      "type": "select",
+      "max": 4000,
+      "values": [
+        "auto",
+        "identity",
+        "cobalt",
+        "monochrome",
+        "signal",
+        "steel",
+        "carbon",
+        "surface"
+      ]
+    },
+    "header": {
+      "type": "select",
+      "max": 4000,
+      "values": [
+        "standard",
+        "text",
+        "individual"
+      ]
+    },
+    "mediaFit": {
+      "type": "select",
+      "max": 4000,
+      "values": [
+        "auto",
+        "cover",
+        "contain"
+      ]
+    },
+    "gallery": {
+      "type": "select",
+      "max": 4000,
+      "values": [
+        "masonry",
+        "individual",
+        "none"
+      ]
+    },
+    "visualGoal": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "references": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "seoTitle": {
+      "type": "text",
+      "max": 4000
+    },
+    "seoDescription": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "shareImage": {
+      "type": "text",
+      "max": 4000
+    },
+    "related": {
+      "type": "textarea",
+      "max": 40000
+    },
+    "sequenceNotes": {
+      "type": "textarea",
+      "max": 40000
+    }
+  },
+  "common": [
+    "type",
+    "operation",
+    "title",
+    "id",
+    "target",
+    "subtitle",
+    "period",
+    "language",
+    "tags",
+    "summary",
+    "targetDetail",
+    "placement",
+    "home",
+    "cover",
+    "weight",
+    "tone",
+    "header",
+    "mediaFit",
+    "gallery",
+    "visualGoal",
+    "references",
+    "seoTitle",
+    "seoDescription",
+    "shareImage",
+    "related",
+    "sequenceNotes"
+  ],
+  "profiles": {
+    "case": [
+      "client",
+      "discipline",
+      "audienceCase",
+      "applicationRelevance",
+      "context",
+      "challenge",
+      "research",
+      "strategy",
+      "idea",
+      "direction",
+      "system",
+      "execution",
+      "outcome",
+      "actualUse",
+      "role",
+      "responsibility",
+      "credits"
+    ],
+    "professional": [
+      "employer",
+      "employerPeriod",
+      "workContext",
+      "contribution",
+      "team",
+      "workAudience",
+      "applicationRelevance",
+      "context",
+      "challenge",
+      "research",
+      "strategy",
+      "idea",
+      "direction",
+      "system",
+      "execution",
+      "outcome",
+      "actualUse",
+      "role",
+      "responsibility",
+      "credits"
+    ],
+    "series": [
+      "seriesCategory",
+      "location",
+      "shootDate",
+      "photoStory",
+      "photoTechnique",
+      "photoSelection"
+    ],
+    "family": [
+      "designer",
+      "fontVersion",
+      "fontClass",
+      "fontPrimary",
+      "fontPair",
+      "fontLicense",
+      "fontStory",
+      "fontStyles",
+      "fontAxes",
+      "fontFeatures",
+      "fontSpecimens"
+    ],
+    "software": [
+      "repo",
+      "softwareVersion",
+      "verifiedHead",
+      "screenshotVersion",
+      "tech",
+      "license",
+      "docsUrl",
+      "releaseUrl",
+      "downloadUrls",
+      "purpose",
+      "softwareAudience",
+      "softwareRole",
+      "softwareDescription",
+      "features",
+      "limitations",
+      "workflow",
+      "checkedDate",
+      "marketingMaterials"
+    ],
+    "post": [
+      "postDate",
+      "author",
+      "topics",
+      "intro",
+      "article",
+      "sources",
+      "postImages"
+    ],
+    "profile": [
+      "profileName",
+      "positioning",
+      "career",
+      "education",
+      "skills",
+      "responsibilities",
+      "profileText"
+    ],
+    "experiment": [
+      "experimentType",
+      "concept",
+      "interaction",
+      "implementation",
+      "experimentOutcome",
+      "fallback"
+    ],
+    "other": [
+      "changeContent",
+      "changeContext",
+      "changeLimits"
+    ]
+  },
+  "minimum": {
+    "case": [
+      [
+        "role"
+      ],
+      [
+        "context",
+        "challenge",
+        "idea",
+        "direction",
+        "execution"
+      ]
+    ],
+    "professional": [
+      [
+        "employer"
+      ],
+      [
+        "contribution",
+        "role"
+      ],
+      [
+        "workContext",
+        "context",
+        "challenge"
+      ]
+    ],
+    "series": [
+      [
+        "photoStory"
+      ]
+    ],
+    "family": [
+      [
+        "fontStory",
+        "fontClass",
+        "fontSpecimens"
+      ]
+    ],
+    "software": [
+      [
+        "purpose"
+      ],
+      [
+        "softwareDescription",
+        "features"
+      ]
+    ],
+    "post": [
+      [
+        "article",
+        "intro"
+      ]
+    ],
+    "profile": [
+      [
+        "profileText",
+        "career",
+        "education",
+        "skills",
+        "responsibilities",
+        "positioning",
+        "profileName"
+      ]
+    ],
+    "experiment": [
+      [
+        "concept"
+      ]
+    ],
+    "other": [
+      [
+        "changeContent"
+      ]
+    ]
+  }
+}
