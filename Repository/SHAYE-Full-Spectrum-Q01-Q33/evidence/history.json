@@ -1,0 +1,249 @@
+{
+  "archiveHash": "0ea6add3f2f1a60325a2ae9f9569543610df3ce546c28a9bb8d2ec3952c1e33c",
+  "snapshot": "435e7899af3a3cf34ee4e348d2918d547baf3c5d55b1eafaf805b93c0045958b",
+  "nonmedia": 50,
+  "historical": {
+    "baseline": {
+      "lcpMs": {
+        "n": 5,
+        "median": 212,
+        "min": 208,
+        "max": 216,
+        "iqr": 6.0,
+        "values": [
+          208,
+          216,
+          208,
+          212,
+          212
+        ]
+      },
+      "fcpMs": {
+        "n": 5,
+        "median": 212,
+        "min": 208,
+        "max": 216,
+        "iqr": 6.0,
+        "values": [
+          208,
+          216,
+          208,
+          212,
+          212
+        ]
+      },
+      "cls": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0,
+        "iqr": 0.0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "tbtMs": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0,
+        "iqr": 0.0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "ttfbMs": {
+        "n": 5,
+        "median": 40,
+        "min": 40,
+        "max": 40,
+        "iqr": 0.0,
+        "values": [
+          40,
+          40,
+          40,
+          40,
+          40
+        ]
+      },
+      "loadMs": {
+        "n": 5,
+        "median": 186.7,
+        "min": 185.2,
+        "max": 192.5,
+        "iqr": 4.4,
+        "values": [
+          185.3,
+          192.5,
+          185.2,
+          186.7,
+          186.8
+        ]
+      },
+      "transferBytes": {
+        "n": 5,
+        "median": 124415,
+        "min": 124415,
+        "max": 124415,
+        "iqr": 0.0,
+        "values": [
+          124415,
+          124415,
+          124415,
+          124415,
+          124415
+        ]
+      },
+      "requests": {
+        "n": 5,
+        "median": 4,
+        "min": 4,
+        "max": 4,
+        "iqr": 0.0,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "lcpElement": "H1"
+    },
+    "optimized": {
+      "lcpMs": {
+        "n": 5,
+        "median": 252,
+        "min": 244,
+        "max": 256,
+        "iqr": 6.0,
+        "values": [
+          252,
+          244,
+          256,
+          252,
+          252
+        ]
+      },
+      "fcpMs": {
+        "n": 5,
+        "median": 252,
+        "min": 244,
+        "max": 256,
+        "iqr": 6.0,
+        "values": [
+          252,
+          244,
+          256,
+          252,
+          252
+        ]
+      },
+      "cls": {
+        "n": 5,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "iqr": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "tbtMs": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0,
+        "iqr": 0.0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "ttfbMs": {
+        "n": 5,
+        "median": 40,
+        "min": 40,
+        "max": 40.1,
+        "iqr": 0.1,
+        "values": [
+          40,
+          40.1,
+          40.1,
+          40,
+          40
+        ]
+      },
+      "loadMs": {
+        "n": 5,
+        "median": 250,
+        "min": 245.1,
+        "max": 252.7,
+        "iqr": 5.15,
+        "values": [
+          250,
+          245.1,
+          252.7,
+          249.5,
+          252.2
+        ]
+      },
+      "transferBytes": {
+        "n": 5,
+        "median": 196243,
+        "min": 196243,
+        "max": 196243,
+        "iqr": 0.0,
+        "values": [
+          196243,
+          196243,
+          196243,
+          196243,
+          196243
+        ]
+      },
+      "requests": {
+        "n": 5,
+        "median": 8,
+        "min": 8,
+        "max": 8,
+        "iqr": 0.0,
+        "values": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "lcpElement": "IMG"
+    }
+  },
+  "reconstructedCandidate": {
+    "suche/index.html": 7008,
+    "media/f-0a37f7b438c7484c5d35.woff2": 97308,
+    "_astro/_..CnGI4lup.css": 8015,
+    "_astro/composition.59ce1c97.css": 7260,
+    "media/m-eb4bc1644f6eb42e1bf9-960.webp": 28124,
+    "media/m-4c8cf4f9e527d8d726df-960.webp": 39210,
+    "_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": 3332,
+    "media/m-acb3ffd0f9a76bb95462-800.webp": 5986
+  },
+  "total": 196243,
+  "historicalResourceSelectionIsInference": true
+}

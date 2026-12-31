@@ -1,0 +1,22 @@
+{
+  "df_index": {
+    "status": "PASS",
+    "folder": "regression-a6w0m2ow",
+    "exitCode": 0
+  },
+  "df_geometry": {
+    "status": "PASS",
+    "folder": "regression-a6w0m2ow",
+    "exitCode": 0
+  },
+  "df_ink": {
+    "status": "PASS",
+    "folder": "regression-a6w0m2ow",
+    "exitCode": 0
+  },
+  "verify_rc1": {
+    "status": "FAIL",
+    "folder": "regression-a6w0m2ow",
+    "exitCode": 1
+  }
+}

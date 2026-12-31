@@ -1,0 +1,336 @@
+{
+  "routes44_count": 44,
+  "engines": {
+    "chromium": {
+      "version": "161.0.8219.4",
+      "unique_routes": 44,
+      "total_visits": 99,
+      "page_errors": [],
+      "console_errors": [],
+      "http_errors": [],
+      "overflow_errors": []
+    },
+    "firefox": {
+      "version": "162.0.1",
+      "unique_routes": 44,
+      "total_visits": 99,
+      "page_errors": [],
+      "console_errors": [],
+      "http_errors": [],
+      "overflow_errors": []
+    },
+    "webkit": {
+      "version": "27.2",
+      "unique_routes": 44,
+      "total_visits": 99,
+      "page_errors": [],
+      "console_errors": [],
+      "http_errors": [],
+      "overflow_errors": []
+    }
+  },
+  "assertions": [
+    {
+      "name": "REV-RC1-02: 109/109 Visual Review II case anchors preserved, 0 dups",
+      "pass": true,
+      "detail": "{'baseline_count': 109, 'missing_in_rc1': [], 'duplicate_ids': []}"
+    },
+    {
+      "name": "Section 30: All 14 #nachabnahme links & fragments valid",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "REV-RC1-07: New synthetic series routes & defaults to Masonry (data-mode=1)",
+      "pass": true,
+      "detail": "{'new_route_valid': True, 'gallery_default_mode_1': True}"
+    },
+    {
+      "name": "REV-RC1-01 [chromium 161.0.8219.4]: 44/44 routes (Desktop+Mobile) 0 errors, 0 overflow",
+      "pass": true,
+      "detail": "{'version': '161.0.8219.4', 'unique_routes': 44, 'total_visits': 99, 'page_errors': [], 'console_errors': [], 'http_errors': [], 'overflow_errors': []}"
+    },
+    {
+      "name": "REV-RC1-04 [chromium]: STEPS wraps only 'S', smooth wdth anim, 320px no overflow",
+      "pass": true,
+      "detail": "{'cap_text': 'S', 'full_text': 'STEPS', 'w0': 16, 'wMid': 25, 'wEnd': 28, 'sw320': 320}"
+    },
+    {
+      "name": "REV-RC1-02 [chromium] JS=True: /architektur/#tafel-3 resolves",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "REV-RC1-02 [chromium] JS=False: /architektur/#tafel-3 resolves",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Section 19 [chromium]: Kontakt 320/landscape/focus/no-theme-leak/back",
+      "pass": true,
+      "detail": "{'sw_k320': 320, 'pill_fits_320': True, 'sw_kland': 844, 'bg_focus': 'rgb(254, 219, 67)', 'home_bg': 'rgb(14, 14, 16)', 'back_bg': 'rgb(14, 14, 16)'}"
+    },
+    {
+      "name": "REV-RC1-01 [firefox 162.0.1]: 44/44 routes (Desktop+Mobile) 0 errors, 0 overflow",
+      "pass": true,
+      "detail": "{'version': '162.0.1', 'unique_routes': 44, 'total_visits': 99, 'page_errors': [], 'console_errors': [], 'http_errors': [], 'overflow_errors': []}"
+    },
+    {
+      "name": "REV-RC1-04 [firefox]: STEPS wraps only 'S', smooth wdth anim, 320px no overflow",
+      "pass": true,
+      "detail": "{'cap_text': 'S', 'full_text': 'STEPS', 'w0': 16, 'wMid': 27, 'wEnd': 28, 'sw320': 320}"
+    },
+    {
+      "name": "REV-RC1-02 [firefox] JS=True: /architektur/#tafel-3 resolves",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "REV-RC1-02 [firefox] JS=False: /architektur/#tafel-3 resolves",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Section 19 [firefox]: Kontakt 320/landscape/focus/no-theme-leak/back",
+      "pass": true,
+      "detail": "{'sw_k320': 320, 'pill_fits_320': True, 'sw_kland': 844, 'bg_focus': 'rgb(254, 219, 67)', 'home_bg': 'rgb(14, 14, 16)', 'back_bg': 'rgb(14, 14, 16)'}"
+    },
+    {
+      "name": "REV-RC1-01 [webkit 27.2]: 44/44 routes (Desktop+Mobile) 0 errors, 0 overflow",
+      "pass": true,
+      "detail": "{'version': '27.2', 'unique_routes': 44, 'total_visits': 99, 'page_errors': [], 'console_errors': [], 'http_errors': [], 'overflow_errors': []}"
+    },
+    {
+      "name": "REV-RC1-04 [webkit]: STEPS wraps only 'S', smooth wdth anim, 320px no overflow",
+      "pass": true,
+      "detail": "{'cap_text': 'S', 'full_text': 'STEPS', 'w0': 16, 'wMid': 25, 'wEnd': 28, 'sw320': 320}"
+    },
+    {
+      "name": "REV-RC1-02 [webkit] JS=True: /architektur/#tafel-3 resolves",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "REV-RC1-02 [webkit] JS=False: /architektur/#tafel-3 resolves",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Section 19 [webkit]: Kontakt 320/landscape/focus/no-theme-leak/back",
+      "pass": true,
+      "detail": "{'sw_k320': 320, 'pill_fits_320': True, 'sw_kland': 844, 'bg_focus': 'rgb(254, 219, 67)', 'home_bg': 'rgb(14, 14, 16)', 'back_bg': 'rgb(14, 14, 16)'}"
+    },
+    {
+      "name": "REV-RC1-08: Oase uncropped on mobile/tablet (100% vis) & full cover on desktop",
+      "pass": true,
+      "detail": "[{'vp': [320, 568], 'fit': 'contain', 'visW': 100, 'visH': 100}, {'vp': [390, 844], 'fit': 'contain', 'visW': 100, 'visH': 100}, {'vp': [768, 1024], 'fit': 'contain', 'visW': 100, 'visH': 100}, {'vp': [1440, 900], 'fit': 'cover', 'visW': 100, 'visH': 94}, {'vp': [1920, 1080], 'fit': 'cover', 'visW': 100, 'visH': 84}]"
+    },
+    {
+      "name": "REV-RC1-09: OS dark -> explicit site light holds after reload",
+      "pass": true,
+      "detail": "{'bg': 'rgb(243, 242, 237)', 'meta_color_scheme': 'only light'}"
+    },
+    {
+      "name": "REV-RC1-09: OS light -> explicit site dark holds after reload",
+      "pass": true,
+      "detail": "{'bg': 'rgb(14, 14, 16)', 'meta_color_scheme': 'only dark'}"
+    },
+    {
+      "name": "Section 22: axe-core 0 violations across 14 changed routes (Dark & Light)",
+      "pass": true,
+      "detail": "[]"
+    }
+  ],
+  "axe": {
+    "dark:/suche/": [],
+    "dark:/downloads/": [],
+    "dark:/": [],
+    "dark:/work/": [],
+    "dark:/fotografie/": [],
+    "dark:/architektur/": [],
+    "dark:/type/": [],
+    "dark:/rift/": [],
+    "dark:/ulmer-fraktur/": [],
+    "dark:/projects/": [],
+    "dark:/about/": [],
+    "dark:/oase/": [],
+    "dark:/kontakt/": [],
+    "dark:/blog/": [],
+    "light:/suche/": [],
+    "light:/downloads/": [],
+    "light:/": [],
+    "light:/work/": [],
+    "light:/fotografie/": [],
+    "light:/architektur/": [],
+    "light:/type/": [],
+    "light:/rift/": [],
+    "light:/ulmer-fraktur/": [],
+    "light:/projects/": [],
+    "light:/about/": [],
+    "light:/oase/": [],
+    "light:/kontakt/": [],
+    "light:/blog/": []
+  },
+  "performance_lab": {
+    "/suche/": {
+      "load_ms": 51.6
+    },
+    "/downloads/": {
+      "load_ms": 17.0
+    },
+    "/": {
+      "load_ms": 26.7
+    },
+    "/work/": {
+      "load_ms": 22.4
+    },
+    "/fotografie/": {
+      "load_ms": 13.8
+    },
+    "/architektur/": {
+      "load_ms": 14.7
+    },
+    "/type/": {
+      "load_ms": 23.4
+    },
+    "/rift/": {
+      "load_ms": 40.6
+    },
+    "/ulmer-fraktur/": {
+      "load_ms": 35.0
+    },
+    "/projects/": {
+      "load_ms": 17.4
+    },
+    "/about/": {
+      "load_ms": 17.9
+    },
+    "/oase/": {
+      "load_ms": 15.5
+    },
+    "/kontakt/": {
+      "load_ms": 13.9
+    },
+    "/blog/": {
+      "load_ms": 14.8
+    }
+  },
+  "oase_crop": [
+    {
+      "vp": [
+        320,
+        568
+      ],
+      "fit": "contain",
+      "visW": 100,
+      "visH": 100
+    },
+    {
+      "vp": [
+        390,
+        844
+      ],
+      "fit": "contain",
+      "visW": 100,
+      "visH": 100
+    },
+    {
+      "vp": [
+        768,
+        1024
+      ],
+      "fit": "contain",
+      "visW": 100,
+      "visH": 100
+    },
+    {
+      "vp": [
+        1440,
+        900
+      ],
+      "fit": "cover",
+      "visW": 100,
+      "visH": 94
+    },
+    {
+      "vp": [
+        1920,
+        1080
+      ],
+      "fit": "cover",
+      "visW": 100,
+      "visH": 84
+    }
+  ],
+  "flw_animation": {
+    "chromium": {
+      "cap_text": "S",
+      "full_text": "STEPS",
+      "w0": 16,
+      "wMid": 25,
+      "wEnd": 28,
+      "sw320": 320
+    },
+    "firefox": {
+      "cap_text": "S",
+      "full_text": "STEPS",
+      "w0": 16,
+      "wMid": 27,
+      "wEnd": 28,
+      "sw320": 320
+    },
+    "webkit": {
+      "cap_text": "S",
+      "full_text": "STEPS",
+      "w0": 16,
+      "wMid": 25,
+      "wEnd": 28,
+      "sw320": 320
+    }
+  },
+  "anchors_109": {
+    "baseline_count": 109,
+    "missing_in_rc1": [],
+    "duplicate_ids": []
+  },
+  "synthetic_masonry": {
+    "new_route_valid": true,
+    "gallery_default_mode_1": true
+  },
+  "kontakt_matrix": {
+    "chromium": {
+      "sw_k320": 320,
+      "pill_fits_320": true,
+      "sw_kland": 844,
+      "bg_focus": "rgb(254, 219, 67)",
+      "home_bg": "rgb(14, 14, 16)",
+      "back_bg": "rgb(14, 14, 16)"
+    },
+    "firefox": {
+      "sw_k320": 320,
+      "pill_fits_320": true,
+      "sw_kland": 844,
+      "bg_focus": "rgb(254, 219, 67)",
+      "home_bg": "rgb(14, 14, 16)",
+      "back_bg": "rgb(14, 14, 16)"
+    },
+    "webkit": {
+      "sw_k320": 320,
+      "pill_fits_320": true,
+      "sw_kland": 844,
+      "bg_focus": "rgb(254, 219, 67)",
+      "home_bg": "rgb(14, 14, 16)",
+      "back_bg": "rgb(14, 14, 16)"
+    }
+  },
+  "theme_repro": {
+    "os_dark_site_light": {
+      "bg": "rgb(243, 242, 237)",
+      "meta_color_scheme": "only light"
+    },
+    "os_light_site_dark": {
+      "bg": "rgb(14, 14, 16)",
+      "meta_color_scheme": "only dark"
+    }
+  }
+}

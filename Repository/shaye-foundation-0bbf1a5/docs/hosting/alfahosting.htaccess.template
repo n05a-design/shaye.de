@@ -1,0 +1,77 @@
+# SHAYE.DE · Vorbereitete .htaccess-Vorlage für Alfahosting (Apache)
+# STATUS: VORLAGE / HOLD — erst nach ausdrücklicher Freigabe, Prüfung des
+# konkreten Alfahosting-Tarifs und Schutz bestehender Anwendungen aktivieren!
+#
+# WICHTIGE SCHUTZHINWEISE:
+# - Keine globale Weiterleitung für fremde Domains/Subdomains oder geschützte
+#   Anwendungen (Listing Desk, Job-Profil, Musik-Scanner).
+# - HSTS (includeSubDomains / preload) erst aktivieren, wenn ALLE Subdomains
+#   dauerhaft HTTPS-fähig sind.
+# - HTTP->HTTPS / Canonical-Redirect erst aktivieren, wenn der Proxy/Header
+#   auf Alfahosting (aktuell nginx + Let's Encrypt) geprüft wurde.
+
+# Ausschließlich im isolierten Portfolio-DocumentRoot ohne fremde Unteranwendungen.
+DirectoryIndex index.html
+Options -Indexes
+ErrorDocument 404 /404.html
+
+# MIME-Typen (statisches Portfolio)
+AddType text/html .html
+AddType text/css .css
+AddType application/javascript .js
+AddType image/webp .webp
+AddType video/webm .webm
+AddType font/woff2 .woff2
+AddType application/xml .xml
+AddType text/plain .txt
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Geschützte/parallele Pfade unberührt lassen (Beispiele anpassen, falls im selben Webroot)
+  RewriteRule ^(listing-desk|job-profil|musik-scanner)(/|$) - [L]
+
+  # Private / interne Dateinamen blockieren (zusätzlicher Schutz, kein Ersatz für sauberen Upload)
+  RewriteRule (^|/)\.(?!well-known/) - [F,L]
+
+  # OPTIONAL: HTTP -> HTTPS (nur für shaye.de, erst nach Proxy-Test auf Alfahosting aktivieren)
+  # RewriteCond %{HTTPS} !=on
+  # RewriteCond %{HTTP:X-Forwarded-Proto} !https
+  # RewriteCond %{HTTP_HOST} ^(www\.)?shaye\.de$ [NC]
+  # RewriteRule ^ https://shaye.de%{REQUEST_URI} [R=301,L]
+
+  # OPTIONAL: www.shaye.de -> shaye.de (erst nach Eigentümerfreigabe aktivieren)
+  # RewriteCond %{HTTP_HOST} ^www\.shaye\.de$ [NC]
+  # RewriteRule ^ https://shaye.de%{REQUEST_URI} [R=301,L]
+
+  # Historische Weiterleitungen (aus URL-Register.csv) erst NACH Eigentümerfreigabe
+  # eintragen — KEINE pauschale Weiterleitung alter URLs auf die Startseite!
+</IfModule>
+
+# Komprimierung ausschließlich für Textformate (WebP/WebM/WOFF2 sind bereits komprimiert)
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript application/xml text/plain image/svg+xml
+</IfModule>
+
+# Differenzierte Cache-Steuerung: HTML immer revalidieren, immutable erst mit generierter, hashgeprüfter Dateiliste
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|xml|txt)$">
+    Header set Cache-Control "public, max-age=0, must-revalidate"
+    Header merge Vary "Accept-Encoding"
+  </FilesMatch>
+  <FilesMatch "\.(js|css)$">
+    Header set Cache-Control "public, max-age=0, must-revalidate"
+    Header merge Vary "Accept-Encoding"
+  </FilesMatch>
+  <FilesMatch "\.(webp|webm|woff2)$">
+    Header set Cache-Control "public, max-age=0, must-revalidate"
+  </FilesMatch>
+
+  # Grundlegende Sicherheitsheader (verträglich mit Inline-Font-CSS, Theme-Startskript & JSON-LD)
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+  # CSP zunächst im Report-Only- oder abgestimmten Modus testen, um Inline-Styles/Theme nicht zu brechen.
+  # Header always set Content-Security-Policy-Report-Only "default-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; frame-ancestors 'self';"
+</IfModule>

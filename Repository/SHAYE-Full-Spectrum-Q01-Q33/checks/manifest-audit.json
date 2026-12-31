@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "private_manifest_exists": true,
+  "sha256sums_exists": false,
+  "outputs_in_manifest": 656,
+  "manifest_excluded_from_webroot": true,
+  "webmanifest_decision": "No forced PWA/Service-Worker/invented-icons; minimal data-URI icon preserved."
+}

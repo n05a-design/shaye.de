@@ -1,0 +1,151 @@
+{
+  "status": "PASS",
+  "total": 24,
+  "detected": 24,
+  "mutations": [
+    {
+      "id": "M01",
+      "label": "Wrong canonical URL",
+      "detected": true,
+      "detail": "errors=1"
+    },
+    {
+      "id": "M02",
+      "label": "Duplicate metadata",
+      "detected": true,
+      "detail": "errors=1"
+    },
+    {
+      "id": "M03",
+      "label": "Missing sitemap route",
+      "detected": true,
+      "detail": "sitemap_exact=False"
+    },
+    {
+      "id": "M04",
+      "label": "Invalid JSON-LD syntax",
+      "detected": true,
+      "detail": "errors=1"
+    },
+    {
+      "id": "M05",
+      "label": "Private URL leak in public output",
+      "detected": true,
+      "detail": "synthetic10.graph rejected /system/ leak"
+    },
+    {
+      "id": "M06",
+      "label": "Missing image reference",
+      "detected": true,
+      "detail": "ref_errors=1"
+    },
+    {
+      "id": "M07",
+      "label": "Missing alt attribute",
+      "detected": true,
+      "detail": "missing_alt_count=1"
+    },
+    {
+      "id": "M08",
+      "label": "Corrupted WOFF2 font",
+      "detected": true,
+      "detail": "font_errors=1"
+    },
+    {
+      "id": "M09",
+      "label": "Tampered output SHA-256",
+      "detected": true,
+      "detail": "SHA-256 mismatch detected"
+    },
+    {
+      "id": "M10",
+      "label": "Corrupted media cache reset",
+      "detected": true,
+      "detail": "Corrupted cache discarded safely"
+    },
+    {
+      "id": "M11",
+      "label": "Shifted header element (DF-03)",
+      "detected": true,
+      "detail": "Playwright header-main delta=78.7px"
+    },
+    {
+      "id": "M12",
+      "label": "Reversed SHAYE wordmark width (DF-02)",
+      "detected": true,
+      "detail": "Playwright fvs=\"wdth\" 0, \"wght\" 450"
+    },
+    {
+      "id": "M13",
+      "label": "Restored underline on family specimen (DF-01)",
+      "detected": true,
+      "detail": "Playwright textDecorationLine=underline"
+    },
+    {
+      "id": "M14",
+      "label": "Removed noindex lock on private page",
+      "detected": true,
+      "detail": "errors=1"
+    },
+    {
+      "id": "M15",
+      "label": "Unauthorized PUBLIC release blocked",
+      "detected": true,
+      "detail": "exit_code=2"
+    },
+    {
+      "id": "M16",
+      "label": "Q33: Published prompt file",
+      "detected": true,
+      "detail": "allowlist=1,dev=0,local=0,pub=90,ext=0"
+    },
+    {
+      "id": "M17",
+      "label": "Q33: Included Agent Skill",
+      "detected": true,
+      "detail": "allowlist=1,dev=0,local=0,pub=90,ext=0"
+    },
+    {
+      "id": "M18",
+      "label": "Q33: Embedded source map with private path",
+      "detected": true,
+      "detail": "allowlist=1,dev=1,local=1,pub=90,ext=0"
+    },
+    {
+      "id": "M19",
+      "label": "Q33: Disallowed AI/debug comment",
+      "detected": true,
+      "detail": "allowlist=0,dev=1,local=0,pub=90,ext=0"
+    },
+    {
+      "id": "M20",
+      "label": "Q33: Private user path in HTML",
+      "detected": true,
+      "detail": "allowlist=0,dev=0,local=1,pub=90,ext=0"
+    },
+    {
+      "id": "M21",
+      "label": "Q33: Accidentally copied dev log",
+      "detected": true,
+      "detail": "allowlist=1,dev=0,local=0,pub=90,ext=0"
+    },
+    {
+      "id": "M22",
+      "label": "Q33: Unintended QA directory",
+      "detected": true,
+      "detail": "allowlist=1,dev=0,local=0,pub=90,ext=0"
+    },
+    {
+      "id": "M23",
+      "label": "Q33: Private manifest in webroot",
+      "detected": true,
+      "detail": "allowlist=1,dev=0,local=0,pub=90,ext=0"
+    },
+    {
+      "id": "M24",
+      "label": "Q33: Disallowed external AI API URL",
+      "detected": true,
+      "detail": "allowlist=0,dev=1,local=0,pub=90,ext=1"
+    }
+  ]
+}

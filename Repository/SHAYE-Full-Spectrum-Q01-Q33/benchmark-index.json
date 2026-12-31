@@ -1,0 +1,43 @@
+{
+  "product": {
+    "identity": {
+      "snapshot": "1e995861ee422b9b8bea516faa225b1fb183cfd9298ad8de34dc7d3f8994b596",
+      "content": "614633b52ebaf09f6b9e9bc0690700454d4992511a2cd70c243cc48a5218aa5d",
+      "manifest": "3ef1f7288592ebf020a0a7d4b84c28f74ce45d1edc861bb74ad045e4bf07844b",
+      "output": "65f61c7407d8029d111247925598bc10d8520440c84641e937bb96c5d5df6dbb",
+      "files": 656
+    },
+    "git": "69851ebba4406552e0c8ce444c49fffffdb03c0958e98969a1613771d5353a96",
+    "dirty": []
+  },
+  "measuredOriginal": {
+    "snapshot": "1e995861ee422b9b8bea516faa225b1fb183cfd9298ad8de34dc7d3f8994b596",
+    "content": "614633b52ebaf09f6b9e9bc0690700454d4992511a2cd70c243cc48a5218aa5d",
+    "manifest": "b517828e0845512e83ea95f60f51099e739908a547d42caddc868ba9cb7c878e",
+    "output": "65f61c7407d8029d111247925598bc10d8520440c84641e937bb96c5d5df6dbb",
+    "files": 656
+  },
+  "lighthouse": "checks/lighthouse/summary.json",
+  "search": "evidence/search-summary.json",
+  "throttled": "evidence/throttled.json",
+  "files": {
+    "checks/lighthouse/oase-desktop.json": "8d9a2d1d8484d9984499d2a9b97964dbc0ea7c7278736fe35b7f3c72bbc4729c",
+    "checks/lighthouse/architektur-mobile.json": "9c5af52f0104c9b6da6ecaf5dd3e97f368b78a07145106d49b8c1b759573fa98",
+    "checks/lighthouse/summary.json": "50ba0276de3f83d6442ca0e8263c8036f3e1dcafab99202ad80a1369e15614a3",
+    "checks/lighthouse/suche-desktop.json": "33a25b1786b2ae07fa8db4395349c641e0e88271f0ee9f3593434e09bf78e286",
+    "checks/lighthouse/suche-mobile.json": "867798b0fd3201fd4cc173b308876a82daf1778ae0b9baf9e07e86a55e71aa80",
+    "checks/lighthouse/rift-mobile.json": "3964cc9ab9f00d0524c724b899993a7d7a205e95707c5ceb82b20eb328606fbf",
+    "checks/lighthouse/kontakt-mobile.json": "5a544f6d500899615e665879b318f6fe096dc676d2a873e354405b8ad59696bf",
+    "checks/lighthouse/home-mobile.json": "1643d68d3870b6a2fcf925a040f761d5efd7eabe1649850b6bda707c52c18318",
+    "checks/lighthouse/home-desktop.json": "504cf11ee3750f1531c4f3b50044be05d5985e3f183be51c76fd72195a3fe7d2",
+    "checks/lighthouse/rift-desktop.json": "81176a4505b31713546185cd058b9e0afb2f1a4513034eafad4df59d3cce772d",
+    "checks/lighthouse/type-mobile.json": "07e298e3dec89684ef2a120be84f6a957bcc0df0ea94cebedcd51ee046238cea",
+    "checks/lighthouse/kontakt-desktop.json": "f0c50e5dbe68ce4e873cb36e8761d79cf3e08fc25b98e6581378b69c306d9c64",
+    "checks/lighthouse/oase-mobile.json": "de02635a0338cd5d4f3b6b5414d3a6e3cdaf05aa91d0ceb796d6cd9176b079bd",
+    "checks/lighthouse/architektur-desktop.json": "e399c10df678d359fbeec0c6e69cd16c13a7d4b8232215e3095b31c88a520aad",
+    "checks/lighthouse/type-desktop.json": "64f78ef85d728ca8131139d625ef2582be91bc420c4c4cad91283d96df6bb8be",
+    "checks/optimized-full.json": "00bc4534b7e124bb9159e029d99d465272df8674ab63cdccef004372f61bddb4",
+    "evidence/throttled.json": "d16a5e0b97679c686a04866f5831ce323fc95cc924c549ce29487674136e5f41",
+    "evidence/search.json": "958e69044175d98bde02590f46597a3b99b5833a14edf530c027488b9e12026f"
+  }
+}

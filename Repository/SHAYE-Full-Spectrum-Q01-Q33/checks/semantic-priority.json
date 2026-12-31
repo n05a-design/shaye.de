@@ -1,0 +1,3992 @@
+{
+  "identity": {
+    "snapshot": "1e995861ee422b9b8bea516faa225b1fb183cfd9298ad8de34dc7d3f8994b596",
+    "content": "614633b52ebaf09f6b9e9bc0690700454d4992511a2cd70c243cc48a5218aa5d",
+    "manifest": "3ef1f7288592ebf020a0a7d4b84c28f74ce45d1edc861bb74ad045e4bf07844b",
+    "output": "65f61c7407d8029d111247925598bc10d8520440c84641e937bb96c5d5df6dbb",
+    "files": 656
+  },
+  "status": "PASS",
+  "rows": {
+    "/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Gestaltung, Fotografie und kreative Technologie von Tim von Trostorff.",
+        "og:site_name": "SHAYE",
+        "og:title": "Home",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Gestaltung, Fotografie und kreative Technologie von Tim von Trostorff.",
+        "og:url": "https://preview.invalid/",
+        "og:image": "https://preview.invalid/media/m-7f07ee71de687c0a4bb0-1050.webp",
+        "og:image:width": "1050",
+        "og:image:height": "525",
+        "og:image:alt": "Streetart",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Home",
+        "twitter:description": "Gestaltung, Fotografie und kreative Technologie von Tim von Trostorff.",
+        "twitter:image": "https://preview.invalid/media/m-7f07ee71de687c0a4bb0-1050.webp",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "@id": "https://preview.invalid/#website",
+          "name": "SHAYE",
+          "url": "https://preview.invalid/",
+          "inLanguage": "de",
+          "author": {
+            "@id": "https://preview.invalid/about/#person"
+          },
+          "description": "Gestaltung, Fotografie und kreative Technologie von Tim von Trostorff."
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "Person",
+          "@id": "https://preview.invalid/about/#person",
+          "name": "Tim von Trostorff",
+          "url": "https://preview.invalid/about/",
+          "email": "mailto:mailme@shaye.de"
+        }
+      ],
+      "headings": [
+        "Tim von Trostorff",
+        "Ausgewählte Arbeiten",
+        "Oase",
+        "State of the Unknown",
+        "SHAYE Design",
+        "Frontend Magazin",
+        "Identität.Schrift.Digitales.",
+        "N05A Type Foundry",
+        "Fotografie",
+        "Profil",
+        "Software"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/media/m-7f07ee71de687c0a4bb0-1050.webp": "High",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/f-be8af5a507bbce62042e.woff2": "VeryHigh",
+        "/media/f-be5899b0442f87f07b74.woff2": "VeryHigh",
+        "/media/f-ef362b179d03d692dfd3.woff2": "VeryHigh",
+        "/media/m-86ad9cbcd24bc36f62a7-1800.webp": "Low",
+        "/media/m-2609cbe18ec3e867cbc3-960.webp": "Low",
+        "/media/m-29535f7accb1d6c9d021-800.webp": "Low",
+        "/media/m-4566a0eabb7f0998ce40-800.webp": "Low"
+      },
+      "high": [
+        "/media/m-7f07ee71de687c0a4bb0-1050.webp"
+      ]
+    },
+    "/about/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Tim von Trostorff · Gestaltung und Fotografie.",
+        "og:site_name": "SHAYE",
+        "og:title": "Profil",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Tim von Trostorff · Gestaltung und Fotografie.",
+        "og:url": "https://preview.invalid/about/",
+        "twitter:card": "summary",
+        "twitter:title": "Profil",
+        "twitter:description": "Tim von Trostorff · Gestaltung und Fotografie.",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "ProfilePage",
+          "@id": "https://preview.invalid/about/#webpage",
+          "url": "https://preview.invalid/about/",
+          "name": "Profil",
+          "description": "Tim von Trostorff · Gestaltung und Fotografie.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "mainEntity": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff",
+            "url": "https://preview.invalid/about/",
+            "email": "mailto:mailme@shaye.de"
+          }
+        }
+      ],
+      "headings": [
+        "Tim von Trostorff",
+        "Über mich",
+        "Arbeitsfelder"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/media/m-4a7fcd6e069259534d1c-800.webp": "High",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High"
+      },
+      "high": [
+        "/media/m-4a7fcd6e069259534d1c-800.webp"
+      ]
+    },
+    "/alarmstufe-brot/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Eine Auseinandersetzung mit der Veränderung in der traditionellen Brotkultur – genauer gesagt die Substitution in der Herstellung von Backwaren, durch die Bäcker von Maschinen ersetzt werden.",
+        "og:site_name": "SHAYE",
+        "og:title": "Alarmstufe Brot",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Eine Auseinandersetzung mit der Veränderung in der traditionellen Brotkultur – genauer gesagt die Substitution in der Herstellung von Backwaren, durch die Bäcker von Maschinen ersetzt werden.",
+        "og:url": "https://preview.invalid/alarmstufe-brot/",
+        "og:image": "https://preview.invalid/media/m-ae1a266d157cdd805d35-800.webp",
+        "og:image:width": "800",
+        "og:image:height": "400",
+        "og:image:alt": "Kampagnenübersicht",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Alarmstufe Brot",
+        "twitter:description": "Eine Auseinandersetzung mit der Veränderung in der traditionellen Brotkultur – genauer gesagt die Substitution in der Herstellung von Backwaren, durch die Bäcker von Maschinen ersetzt werden.",
+        "twitter:image": "https://preview.invalid/media/m-ae1a266d157cdd805d35-800.webp",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "CreativeWork",
+          "@id": "https://preview.invalid/alarmstufe-brot/#work",
+          "url": "https://preview.invalid/alarmstufe-brot/",
+          "name": "Alarmstufe Brot",
+          "description": "Eine Auseinandersetzung mit der Veränderung in der traditionellen Brotkultur – genauer gesagt die Substitution in der Herstellung von Backwaren, durch die Bäcker von Maschinen ersetzt werden.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "image": "https://preview.invalid/media/m-ae1a266d157cdd805d35-800.webp"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Alarmstufe Brot",
+              "item": "https://preview.invalid/alarmstufe-brot/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Alarmstufe Brot",
+        "Kampagne",
+        "Creative Direction",
+        "01 / Plakatmotive und Handwerk",
+        "Bildstrecke",
+        "Weitersehen"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/media/m-ae1a266d157cdd805d35-800.webp": "High",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/m-d800c65b9a75202d9438-800.webp": "Low",
+        "/media/m-dd6d3f09696e0a426594-480.webp": "Low",
+        "/media/m-b25e826f70b43b3ed4fc-480.webp": "Low",
+        "/media/m-07ae9afe41b3a7bd969e-480.webp": "Low",
+        "/media/m-b46d4b6c16ef83558584-480.webp": "Low",
+        "/media/m-7dd4145e084bacb27bd9-480.webp": "Low",
+        "/media/m-24026afdae7eb37ea857-480.webp": "Low",
+        "/media/m-9dbfee1bb410e066b571-480.webp": "Low",
+        "/media/m-a0e4d3c6f96c61d26a20-480.webp": "Low",
+        "/media/m-88a221ab8651984d7ba0-480.webp": "Low",
+        "/media/m-d0439eb2c58e6707e378-480.webp": "Low",
+        "/media/m-501f40ff21b9731c12bb-480.webp": "Low"
+      },
+      "high": [
+        "/media/m-ae1a266d157cdd805d35-800.webp"
+      ]
+    },
+    "/architektur/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Bei meiner Architekturfotografie achte ich auf klare Kanten und die Perspektive. Die Farbe spielt dabei eine sekundäre Rolle.",
+        "og:site_name": "SHAYE",
+        "og:title": "Architektur",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Bei meiner Architekturfotografie achte ich auf klare Kanten und die Perspektive. Die Farbe spielt dabei eine sekundäre Rolle.",
+        "og:url": "https://preview.invalid/architektur/",
+        "og:image": "https://preview.invalid/media/m-d47b9febb644395cad2b-834.webp",
+        "og:image:width": "834",
+        "og:image:height": "417",
+        "og:image:alt": "Blick durch eine kreisrunde Öffnung im gerippten Dach",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Architektur",
+        "twitter:description": "Bei meiner Architekturfotografie achte ich auf klare Kanten und die Perspektive. Die Farbe spielt dabei eine sekundäre Rolle.",
+        "twitter:image": "https://preview.invalid/media/m-d47b9febb644395cad2b-834.webp",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "CreativeWork",
+          "@id": "https://preview.invalid/architektur/#work",
+          "url": "https://preview.invalid/architektur/",
+          "name": "Architektur",
+          "description": "Bei meiner Architekturfotografie achte ich auf klare Kanten und die Perspektive. Die Farbe spielt dabei eine sekundäre Rolle.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "image": "https://preview.invalid/media/m-d47b9febb644395cad2b-834.webp"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Architektur",
+              "item": "https://preview.invalid/architektur/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Architektur",
+        "Aufnahmen",
+        "Weitersehen"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/media/m-d47b9febb644395cad2b-834.webp": "High",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/m-aeca1db2dfa114ff990c-480.webp": "Low",
+        "/media/m-87e80a1a43503250d010-480.webp": "Low",
+        "/media/m-d1170dc9ab574f1b84a7-480.webp": "Low",
+        "/media/m-8e042cfc1e6117a92aa7-480.webp": "Low",
+        "/media/m-7b2f0d4dc0692cbc6a25-480.webp": "Low",
+        "/media/m-8c9302e0c8ff0617b4b7-480.webp": "Low",
+        "/media/m-1467e158e0812d4d0629-480.webp": "Low",
+        "/media/m-3f7822d72ddd93befe03-480.webp": "Low",
+        "/media/m-aa2ac4aed6e31e5f89b8-480.webp": "Low",
+        "/media/m-76805fa378e58581b40e-480.webp": "Low",
+        "/media/m-bd62126b03babe426c45-480.webp": "Low",
+        "/media/m-96b0442b96148ba1493a-480.webp": "Low"
+      },
+      "high": [
+        "/media/m-d47b9febb644395cad2b-834.webp"
+      ]
+    },
+    "/blog/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Gedanken zu Design, Typografie und gestalterischen Fragestellungen.",
+        "og:site_name": "SHAYE",
+        "og:title": "Journal",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Gedanken zu Design, Typografie und gestalterischen Fragestellungen.",
+        "og:url": "https://preview.invalid/blog/",
+        "twitter:card": "summary",
+        "twitter:title": "Journal",
+        "twitter:description": "Gedanken zu Design, Typografie und gestalterischen Fragestellungen.",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "CollectionPage",
+          "@id": "https://preview.invalid/blog/#collection",
+          "url": "https://preview.invalid/blog/",
+          "name": "Journal",
+          "description": "Gedanken zu Design, Typografie und gestalterischen Fragestellungen.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@id": "https://preview.invalid/about/#person"
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Journal",
+              "item": "https://preview.invalid/blog/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Journal",
+        "Gestaltungsgrundlagen",
+        "Branding",
+        "Balance",
+        "Design Thinking",
+        "Farbenlehre",
+        "Hierarchie",
+        "Marketing",
+        "Styleguide"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/media/m-70898b007c7b0383b3c4-480.webp": "Medium",
+        "/media/m-6bf80e807eb72faeb44a-480.webp": "Medium",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/m-590fcba9d1a5a9375f66-480.webp": "Low",
+        "/media/m-ab4811f30fa825a864d9-480.webp": "Low",
+        "/media/m-152691680730527ade20-480.webp": "Low",
+        "/media/m-d522ad75c010477c6ba0-480.webp": "Low",
+        "/media/m-ce3f1fd0c71dbefbc636-480.webp": "Low"
+      },
+      "high": []
+    },
+    "/blog/balance/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Visuelles Gleichgewicht in Design, Balance kann mit mehreren Methoden gezielt eingesetzt werden. Z.B. Symmetrie / Asymmetrie, mit Texturen, Farben, Kontrast, Größe, Position, oder mit Formen/Muster. Allerdings kann man mit einem Off-Balance auch gezielt den Fokus auf etwas lenken.",
+        "og:site_name": "SHAYE",
+        "og:title": "Balance",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Visuelles Gleichgewicht in Design, Balance kann mit mehreren Methoden gezielt eingesetzt werden. Z.B. Symmetrie / Asymmetrie, mit Texturen, Farben, Kontrast, Größe, Position, oder mit Formen/Muster. Allerdings kann man mit einem Off-Balance auch gezielt den Fokus auf etwas lenken.",
+        "og:url": "https://preview.invalid/blog/balance/",
+        "og:image": "https://preview.invalid/media/m-6bf80e807eb72faeb44a-800.webp",
+        "og:image:width": "800",
+        "og:image:height": "400",
+        "og:image:alt": "Balance",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Balance",
+        "twitter:description": "Visuelles Gleichgewicht in Design, Balance kann mit mehreren Methoden gezielt eingesetzt werden. Z.B. Symmetrie / Asymmetrie, mit Texturen, Farben, Kontrast, Größe, Position, oder mit Formen/Muster. Allerdings kann man mit einem Off-Balance auch gezielt den Fokus auf etwas lenken.",
+        "twitter:image": "https://preview.invalid/media/m-6bf80e807eb72faeb44a-800.webp",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "@id": "https://preview.invalid/blog/balance/#article",
+          "url": "https://preview.invalid/blog/balance/",
+          "mainEntityOfPage": "https://preview.invalid/blog/balance/",
+          "headline": "Balance",
+          "description": "Visuelles Gleichgewicht in Design, Balance kann mit mehreren Methoden gezielt eingesetzt werden. Z.B. Symmetrie / Asymmetrie, mit Texturen, Farben, Kontrast, Größe, Position, oder mit Formen/Muster. Allerdings kann man mit einem Off-Balance auch gezielt den Fokus auf etwas lenken.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "image": "https://preview.invalid/media/m-6bf80e807eb72faeb44a-800.webp"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Balance",
+              "item": "https://preview.invalid/blog/balance/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Balance",
+        "Im Beitrag",
+        "Bildstrecke",
+        "Weitersehen"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/m-6bf80e807eb72faeb44a-480.webp": "Low",
+        "/media/m-2ac491620844d146a4e7-480.webp": "Low",
+        "/media/m-89f0c4cf4758a2063c8c-480.webp": "Low",
+        "/media/m-5f2ed37e15cf99a55738-480.webp": "Low",
+        "/media/m-1ae919237eea71d7519d-480.webp": "Low",
+        "/media/m-200c3ee46347faeddf38-480.webp": "Low",
+        "/media/m-d589929af4a952819676-480.webp": "Low"
+      },
+      "high": []
+    },
+    "/blog/branding/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Branding beschreibt die strategische Entwicklung einer Markenpersönlichkeit, welche Geschichte, Mission, Vision und Werte vereint. Dabei werden die Zielgruppe und Konkurrenten berücksichtigt, sowie eine umfassende Strategie entwickelt.",
+        "og:site_name": "SHAYE",
+        "og:title": "Branding",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Branding beschreibt die strategische Entwicklung einer Markenpersönlichkeit, welche Geschichte, Mission, Vision und Werte vereint. Dabei werden die Zielgruppe und Konkurrenten berücksichtigt, sowie eine umfassende Strategie entwickelt.",
+        "og:url": "https://preview.invalid/blog/branding/",
+        "og:image": "https://preview.invalid/media/m-70898b007c7b0383b3c4-800.webp",
+        "og:image:width": "800",
+        "og:image:height": "400",
+        "og:image:alt": "Branding",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Branding",
+        "twitter:description": "Branding beschreibt die strategische Entwicklung einer Markenpersönlichkeit, welche Geschichte, Mission, Vision und Werte vereint. Dabei werden die Zielgruppe und Konkurrenten berücksichtigt, sowie eine umfassende Strategie entwickelt.",
+        "twitter:image": "https://preview.invalid/media/m-70898b007c7b0383b3c4-800.webp",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "@id": "https://preview.invalid/blog/branding/#article",
+          "url": "https://preview.invalid/blog/branding/",
+          "mainEntityOfPage": "https://preview.invalid/blog/branding/",
+          "headline": "Branding",
+          "description": "Branding beschreibt die strategische Entwicklung einer Markenpersönlichkeit, welche Geschichte, Mission, Vision und Werte vereint. Dabei werden die Zielgruppe und Konkurrenten berücksichtigt, sowie eine umfassende Strategie entwickelt.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "image": "https://preview.invalid/media/m-70898b007c7b0383b3c4-800.webp"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Branding",
+              "item": "https://preview.invalid/blog/branding/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Branding",
+        "Im Beitrag",
+        "Bildstrecke",
+        "Weitersehen"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/m-70898b007c7b0383b3c4-480.webp": "Low",
+        "/media/m-5efebcba60b7d12c3224-480.webp": "Low",
+        "/media/m-20685c704e33412d9b5a-480.webp": "Low",
+        "/media/m-940be731920a2f94398c-480.webp": "Low",
+        "/media/m-017089df8ec7cd75b4e0-480.webp": "Low",
+        "/media/m-0a8ab2b212af70b8bb9d-480.webp": "Low",
+        "/media/m-0ba48bd1c35fea25f75d-480.webp": "Low",
+        "/media/m-ce17044ee74eb9c72f4c-480.webp": "Low",
+        "/media/m-a6c44633e4f7ab3c9567-480.webp": "Low",
+        "/media/m-775f542cc528b9576d81-480.webp": "Low",
+        "/media/m-b2370dc46115015c3b4c-480.webp": "Low",
+        "/media/m-f0928f74d1a6d35f0a7a-480.webp": "Low",
+        "/media/m-42225e72a90f6c00ec5c-480.webp": "Low"
+      },
+      "high": []
+    },
+    "/blog/design-thinking/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Kreativer Problemlösungs- und Innovationsprozess bei dem Menschen und Anpassungsfähigkeit im Mittelpunkt stehen. Am Wichtigsten beim Design Thinking ist, dass es nicht einen geraden Weg zur Lösung geben kann. Manche Schritte müssen angepasst, optimiert und wiederholt werden, um weiter zu kommen.",
+        "og:site_name": "SHAYE",
+        "og:title": "Design Thinking",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Kreativer Problemlösungs- und Innovationsprozess bei dem Menschen und Anpassungsfähigkeit im Mittelpunkt stehen. Am Wichtigsten beim Design Thinking ist, dass es nicht einen geraden Weg zur Lösung geben kann. Manche Schritte müssen angepasst, optimiert und wiederholt werden, um weiter zu kommen.",
+        "og:url": "https://preview.invalid/blog/design-thinking/",
+        "og:image": "https://preview.invalid/media/m-590fcba9d1a5a9375f66-1000.webp",
+        "og:image:width": "1000",
+        "og:image:height": "500",
+        "og:image:alt": "Design Thinking",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Design Thinking",
+        "twitter:description": "Kreativer Problemlösungs- und Innovationsprozess bei dem Menschen und Anpassungsfähigkeit im Mittelpunkt stehen. Am Wichtigsten beim Design Thinking ist, dass es nicht einen geraden Weg zur Lösung geben kann. Manche Schritte müssen angepasst, optimiert und wiederholt werden, um weiter zu kommen.",
+        "twitter:image": "https://preview.invalid/media/m-590fcba9d1a5a9375f66-1000.webp",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "@id": "https://preview.invalid/blog/design-thinking/#article",
+          "url": "https://preview.invalid/blog/design-thinking/",
+          "mainEntityOfPage": "https://preview.invalid/blog/design-thinking/",
+          "headline": "Design Thinking",
+          "description": "Kreativer Problemlösungs- und Innovationsprozess bei dem Menschen und Anpassungsfähigkeit im Mittelpunkt stehen. Am Wichtigsten beim Design Thinking ist, dass es nicht einen geraden Weg zur Lösung geben kann. Manche Schritte müssen angepasst, optimiert und wiederholt werden, um weiter zu kommen.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "image": "https://preview.invalid/media/m-590fcba9d1a5a9375f66-1000.webp"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Design Thinking",
+              "item": "https://preview.invalid/blog/design-thinking/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Design Thinking",
+        "Im Beitrag",
+        "Bildstrecke",
+        "Weitersehen"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/m-590fcba9d1a5a9375f66-480.webp": "Low",
+        "/media/m-8528f8dfaef2f4db7bcd-480.webp": "Low",
+        "/media/m-bf9d00fd9f578dd6e14e-480.webp": "Low",
+        "/media/m-fa4a26ec33a33cfc50df-480.webp": "Low",
+        "/media/m-f07e5a66fb01a09e7ad3-480.webp": "Low",
+        "/media/m-1b097fdb24c5510f522d-480.webp": "Low",
+        "/media/m-89e8fa7747d0ac1aa0ac-480.webp": "Low"
+      },
+      "high": []
+    },
+    "/blog/farbenlehre/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Farbenlehre nach Itten beschreibt die Zusammensetzung von Farbkombinationen und Kontrasten welche systematisch in Gegensätzen begründet und festgelegt sind. Die Farbenlehre beschäftigt sich außerdem mit der Ordnung, der Wahrnehmung und dem Mischen von Farben.",
+        "og:site_name": "SHAYE",
+        "og:title": "Farbenlehre",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Farbenlehre nach Itten beschreibt die Zusammensetzung von Farbkombinationen und Kontrasten welche systematisch in Gegensätzen begründet und festgelegt sind. Die Farbenlehre beschäftigt sich außerdem mit der Ordnung, der Wahrnehmung und dem Mischen von Farben.",
+        "og:url": "https://preview.invalid/blog/farbenlehre/",
+        "og:image": "https://preview.invalid/media/m-ab4811f30fa825a864d9-800.webp",
+        "og:image:width": "800",
+        "og:image:height": "400",
+        "og:image:alt": "Farbenlehre",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Farbenlehre",
+        "twitter:description": "Farbenlehre nach Itten beschreibt die Zusammensetzung von Farbkombinationen und Kontrasten welche systematisch in Gegensätzen begründet und festgelegt sind. Die Farbenlehre beschäftigt sich außerdem mit der Ordnung, der Wahrnehmung und dem Mischen von Farben.",
+        "twitter:image": "https://preview.invalid/media/m-ab4811f30fa825a864d9-800.webp",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "@id": "https://preview.invalid/blog/farbenlehre/#article",
+          "url": "https://preview.invalid/blog/farbenlehre/",
+          "mainEntityOfPage": "https://preview.invalid/blog/farbenlehre/",
+          "headline": "Farbenlehre",
+          "description": "Farbenlehre nach Itten beschreibt die Zusammensetzung von Farbkombinationen und Kontrasten welche systematisch in Gegensätzen begründet und festgelegt sind. Die Farbenlehre beschäftigt sich außerdem mit der Ordnung, der Wahrnehmung und dem Mischen von Farben.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "image": "https://preview.invalid/media/m-ab4811f30fa825a864d9-800.webp"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Farbenlehre",
+              "item": "https://preview.invalid/blog/farbenlehre/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Farbenlehre",
+        "Im Beitrag",
+        "Bildstrecke",
+        "Weitersehen"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/m-ab4811f30fa825a864d9-480.webp": "Low",
+        "/media/m-8febf348fa4e650e7904-480.webp": "Low",
+        "/media/m-dc7b59fa4f3aa279d007-480.webp": "Low",
+        "/media/m-04627848d5b62e854fb2-480.webp": "Low",
+        "/media/m-75217a4c7e7a86447ded-480.webp": "Low",
+        "/media/m-bbc4c1f0223af2522b66-480.webp": "Low",
+        "/media/m-44c02ffe87106215da55-480.webp": "Low",
+        "/media/m-4ef5aea578144ba8e80c-480.webp": "Low",
+        "/media/m-fd345070d21c373f563b-480.webp": "Low",
+        "/media/m-01f2575b1d421f242d98-480.webp": "Low",
+        "/media/m-615d9e1d997925df9549-480.webp": "Low",
+        "/media/m-b9b1b54740b8258252ee-480.webp": "Low",
+        "/media/m-3686788964d6a6e5de75-480.webp": "Low"
+      },
+      "high": []
+    },
+    "/blog/hierarchie/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Grafische Anordnung visueller Inhalte nach Wichtigkeit und Vorgaben der Raster. Visuelle Hierarchie baut auf Faktoren, wie Balance, Weißraum, Größe, Relation, Kontrast, Ausrichtung, Anordnung und Priorität. Am Wichtigsten bei einer erfolgreichen Hierarchie ist, dass die Intention direkt ersichtlich ist.",
+        "og:site_name": "SHAYE",
+        "og:title": "Hierarchie",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Grafische Anordnung visueller Inhalte nach Wichtigkeit und Vorgaben der Raster. Visuelle Hierarchie baut auf Faktoren, wie Balance, Weißraum, Größe, Relation, Kontrast, Ausrichtung, Anordnung und Priorität. Am Wichtigsten bei einer erfolgreichen Hierarchie ist, dass die Intention direkt ersichtlich ist.",
+        "og:url": "https://preview.invalid/blog/hierarchie/",
+        "og:image": "https://preview.invalid/media/m-152691680730527ade20-800.webp",
+        "og:image:width": "800",
+        "og:image:height": "400",
+        "og:image:alt": "Hierarchie",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Hierarchie",
+        "twitter:description": "Grafische Anordnung visueller Inhalte nach Wichtigkeit und Vorgaben der Raster. Visuelle Hierarchie baut auf Faktoren, wie Balance, Weißraum, Größe, Relation, Kontrast, Ausrichtung, Anordnung und Priorität. Am Wichtigsten bei einer erfolgreichen Hierarchie ist, dass die Intention direkt ersichtlich ist.",
+        "twitter:image": "https://preview.invalid/media/m-152691680730527ade20-800.webp",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "@id": "https://preview.invalid/blog/hierarchie/#article",
+          "url": "https://preview.invalid/blog/hierarchie/",
+          "mainEntityOfPage": "https://preview.invalid/blog/hierarchie/",
+          "headline": "Hierarchie",
+          "description": "Grafische Anordnung visueller Inhalte nach Wichtigkeit und Vorgaben der Raster. Visuelle Hierarchie baut auf Faktoren, wie Balance, Weißraum, Größe, Relation, Kontrast, Ausrichtung, Anordnung und Priorität. Am Wichtigsten bei einer erfolgreichen Hierarchie ist, dass die Intention direkt ersichtlich ist.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "image": "https://preview.invalid/media/m-152691680730527ade20-800.webp"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Hierarchie",
+              "item": "https://preview.invalid/blog/hierarchie/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Hierarchie",
+        "Im Beitrag",
+        "Bildstrecke",
+        "Weitersehen"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/m-152691680730527ade20-480.webp": "Low",
+        "/media/m-68694cafbb48972ab016-480.webp": "Low",
+        "/media/m-03514b5bb0748c1eb791-480.webp": "Low",
+        "/media/m-3c54b257852f1fa90763-480.webp": "Low",
+        "/media/m-c62fd89a5c1163c4ab41-480.webp": "Low",
+        "/media/m-c3df34602244757f74e0-480.webp": "Low",
+        "/media/m-8010c454c841e40e839f-480.webp": "Low",
+        "/media/m-8ec4f905430a3b1651ef-480.webp": "Low",
+        "/media/m-6bf80e807eb72faeb44a-480.webp": "Low"
+      },
+      "high": []
+    },
+    "/blog/marketing/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Kunden- und marktorientiertes Konzept in der Unternehmensführung. Das Ziel ist, die Bedürfnisse der Kunden zu befriedigen. Die Kunden sollen dabei zur Kaufentscheidung bewegt werden. Wesentlich dafür sind Mehrwert, Nutzen für den Kunden und Vertrauen in das Unternehmen.",
+        "og:site_name": "SHAYE",
+        "og:title": "Marketing",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Kunden- und marktorientiertes Konzept in der Unternehmensführung. Das Ziel ist, die Bedürfnisse der Kunden zu befriedigen. Die Kunden sollen dabei zur Kaufentscheidung bewegt werden. Wesentlich dafür sind Mehrwert, Nutzen für den Kunden und Vertrauen in das Unternehmen.",
+        "og:url": "https://preview.invalid/blog/marketing/",
+        "og:image": "https://preview.invalid/media/m-d522ad75c010477c6ba0-800.webp",
+        "og:image:width": "800",
+        "og:image:height": "400",
+        "og:image:alt": "Marketing",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Marketing",
+        "twitter:description": "Kunden- und marktorientiertes Konzept in der Unternehmensführung. Das Ziel ist, die Bedürfnisse der Kunden zu befriedigen. Die Kunden sollen dabei zur Kaufentscheidung bewegt werden. Wesentlich dafür sind Mehrwert, Nutzen für den Kunden und Vertrauen in das Unternehmen.",
+        "twitter:image": "https://preview.invalid/media/m-d522ad75c010477c6ba0-800.webp",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "@id": "https://preview.invalid/blog/marketing/#article",
+          "url": "https://preview.invalid/blog/marketing/",
+          "mainEntityOfPage": "https://preview.invalid/blog/marketing/",
+          "headline": "Marketing",
+          "description": "Kunden- und marktorientiertes Konzept in der Unternehmensführung. Das Ziel ist, die Bedürfnisse der Kunden zu befriedigen. Die Kunden sollen dabei zur Kaufentscheidung bewegt werden. Wesentlich dafür sind Mehrwert, Nutzen für den Kunden und Vertrauen in das Unternehmen.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "image": "https://preview.invalid/media/m-d522ad75c010477c6ba0-800.webp"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Marketing",
+              "item": "https://preview.invalid/blog/marketing/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Marketing",
+        "Im Beitrag",
+        "Bildstrecke",
+        "Weitersehen"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/m-d522ad75c010477c6ba0-480.webp": "Low",
+        "/media/m-c17558c6eead0b28306d-480.webp": "Low",
+        "/media/m-c2caaabc1072c59ec4c6-480.webp": "Low",
+        "/media/m-4236e47a7260c5805d26-480.webp": "Low",
+        "/media/m-9dd55b7b4ac2f4e8a509-480.webp": "Low",
+        "/media/m-2b223138193289ec023e-480.webp": "Low",
+        "/media/m-cd637da6308c3980e2c1-480.webp": "Low",
+        "/media/m-172477d1527d854e45f8-480.webp": "Low",
+        "/media/m-845035ba1f6112a656f1-480.webp": "Low",
+        "/media/m-f81bcd3fab6e16da712a-480.webp": "Low"
+      },
+      "high": []
+    },
+    "/blog/styleguide/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Hier entsteht ein Blogbeitrag zum Thema Styleguide.",
+        "og:site_name": "SHAYE",
+        "og:title": "Styleguide",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Hier entsteht ein Blogbeitrag zum Thema Styleguide.",
+        "og:url": "https://preview.invalid/blog/styleguide/",
+        "og:image": "https://preview.invalid/media/m-ce3f1fd0c71dbefbc636-800.webp",
+        "og:image:width": "800",
+        "og:image:height": "400",
+        "og:image:alt": "Styleguide",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Styleguide",
+        "twitter:description": "Hier entsteht ein Blogbeitrag zum Thema Styleguide.",
+        "twitter:image": "https://preview.invalid/media/m-ce3f1fd0c71dbefbc636-800.webp",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "@id": "https://preview.invalid/blog/styleguide/#article",
+          "url": "https://preview.invalid/blog/styleguide/",
+          "mainEntityOfPage": "https://preview.invalid/blog/styleguide/",
+          "headline": "Styleguide",
+          "description": "Hier entsteht ein Blogbeitrag zum Thema Styleguide.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "image": "https://preview.invalid/media/m-ce3f1fd0c71dbefbc636-800.webp"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Styleguide",
+              "item": "https://preview.invalid/blog/styleguide/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Styleguide",
+        "Im Beitrag",
+        "Bildstrecke",
+        "Weitersehen"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/m-ce3f1fd0c71dbefbc636-480.webp": "Low",
+        "/media/m-5e1c17a312d1f354470e-480.webp": "Low"
+      },
+      "high": []
+    },
+    "/digitale-skulptur/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Entwürfe für das Marketing eines öffentlichen Kreativ-Wettbewerbs, der sich auf digitale Kunstwerke spezialisiert. Zukunftsweisend mit Animationen, welche auf Printmedien mit dem Handy animiert werden können. (Artivive)",
+        "og:site_name": "SHAYE",
+        "og:title": "Digitale Skulptur",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Entwürfe für das Marketing eines öffentlichen Kreativ-Wettbewerbs, der sich auf digitale Kunstwerke spezialisiert. Zukunftsweisend mit Animationen, welche auf Printmedien mit dem Handy animiert werden können. (Artivive)",
+        "og:url": "https://preview.invalid/digitale-skulptur/",
+        "og:image": "https://preview.invalid/media/m-a1f1f6c94889769d9bd5-1000.webp",
+        "og:image:width": "1000",
+        "og:image:height": "500",
+        "og:image:alt": "Schaufläche",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Digitale Skulptur",
+        "twitter:description": "Entwürfe für das Marketing eines öffentlichen Kreativ-Wettbewerbs, der sich auf digitale Kunstwerke spezialisiert. Zukunftsweisend mit Animationen, welche auf Printmedien mit dem Handy animiert werden können. (Artivive)",
+        "twitter:image": "https://preview.invalid/media/m-a1f1f6c94889769d9bd5-1000.webp",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "CreativeWork",
+          "@id": "https://preview.invalid/digitale-skulptur/#work",
+          "url": "https://preview.invalid/digitale-skulptur/",
+          "name": "Digitale Skulptur",
+          "description": "Entwürfe für das Marketing eines öffentlichen Kreativ-Wettbewerbs, der sich auf digitale Kunstwerke spezialisiert. Zukunftsweisend mit Animationen, welche auf Printmedien mit dem Handy animiert werden können. (Artivive)",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "image": "https://preview.invalid/media/m-a1f1f6c94889769d9bd5-1000.webp"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Digitale Skulptur",
+              "item": "https://preview.invalid/digitale-skulptur/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Digitale Skulptur",
+        "Motion Design",
+        "Creative Direction",
+        "01 / Bewegte Plakate",
+        "Bildstrecke",
+        "Weitersehen"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/media/m-a1f1f6c94889769d9bd5-1000.webp": "High",
+        "/media/m-a1f1f6c94889769d9bd5-480.webp": "Medium",
+        "/media/m-27249fd06557695339a5-480.webp": "Medium",
+        "/media/m-1eb23dd70826af43b79d-480.webp": "Medium",
+        "/media/m-d3eba32d0f1583517825-480.webp": "Medium",
+        "/media/m-e896daabc7a1f83ffc7f-480.webp": "Low",
+        "/media/m-d22981f726a60f9d6786-480.webp": "Low",
+        "/media/m-954820e81bd614935668-480.webp": "Low",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHN2ZyB2ZXJzaW9uPSIxLjEiIGlkPSJMYXllcl8xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4PSIwcHgiIHk9IjBweCIKCSB2aWV3Qm94PSIwIDAgMjQgMjQiIHN0eWxlPSJlbmFibGUtYmFja2dyb3VuZDpuZXcgMCAwIDI1NSAyNTU7IiB4bWw6c3BhY2U9InByZXNlcnZlIiBmaWxsPSJXaW5kb3ciPgo8Zz4KCTxjaXJjbGUgY3g9IjEyIiBjeT0iNiIgcj0iMiIvPgoJPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMiIvPgoJPGNpcmNsZSBjeD0iMTIiIGN5PSIxOCIgcj0iMiIvPgo8L2c+Cjwvc3ZnPgo=": "Low",
+        "image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDE5LjIuMSwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDYuMDAgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMSIgaWQ9IkxheWVyXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjAgMCAxOTYgMTk2IiBzdHlsZT0iZW5hYmxlLWJhY2tncm91bmQ6bmV3IDAgMCAxOTYgMTk2OyIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSI+CjxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik05OCw0OXY0Yy0yNC45LDAtNDUsMjAuMS00NSw0NQoJYzAsMTgsMTAuNiwzMy42LDI1LjksNDAuOGwtMS43LDMuNmMwLjEsMCwwLjIsMC4xLDAuMywwLjFjLTAuMSwwLTAuMi0wLjEtMC4zLTAuMWwwLDBDNjAuNSwxMzQuNSw0OSwxMTcuNiw0OSw5OAoJQzQ5LDcwLjksNzAuOSw0OSw5OCw0OXoiLz4KPC9zdmc+Cg==": "Low",
+        "image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDE5LjIuMSwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDYuMDAgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMSIgaWQ9IkxheWVyXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjAgMCAxOTYgMTk2IiBzdHlsZT0iZW5hYmxlLWJhY2tncm91bmQ6bmV3IDAgMCAxOTYgMTk2OyIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSI+CjxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0xNDcsOThjMCwxOS42LTExLjUsMzYuNS0yOC4yLDQ0LjRsMCwwYy0wLjEsMC0wLjIsMC4xLTAuMywwLjEKCWMwLjEsMCwwLjItMC4xLDAuMy0wLjFsLTEuNy0zLjZDMTMyLjQsMTMxLjYsMTQzLDExNiwxNDMsOThjMC0yNC45LTIwLjEtNDUtNDUtNDV2LTRDMTI1LjEsNDksMTQ3LDcwLjksMTQ3LDk4eiIvPgo8L3N2Zz4K": "Low",
+        "image/svg+xml;base64,PHN2ZyBmaWxsPSJXaW5kb3ciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogICAgPHBhdGggZD0iTTggNXYxNGwxMS03eiIvPgogICAgPHBhdGggZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgo8L3N2Zz4K": "Low",
+        "image/svg+xml;base64,PHN2ZyBmaWxsPSJXaW5kb3ciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogICAgPHBhdGggZD0iTTE2LjUgMTJjMC0xLjc3LTEuMDItMy4yOS0yLjUtNC4wM3YyLjIxbDIuNDUgMi40NWMuMDMtLjIuMDUtLjQxLjA1LS42M3ptMi41IDBjMCAuOTQtLjIgMS44Mi0uNTQgMi42NGwxLjUxIDEuNTFDMjAuNjMgMTQuOTEgMjEgMTMuNSAyMSAxMmMwLTQuMjgtMi45OS03Ljg2LTctOC43N3YyLjA2YzIuODkuODYgNSAzLjU0IDUgNi43MXpNNC4yNyAzTDMgNC4yNyA3LjczIDlIM3Y2aDRsNSA1di02LjczbDQuMjUgNC4yNWMtLjY3LjUyLTEuNDIuOTMtMi4yNSAxLjE4djIuMDZjMS4zOC0uMzEgMi42My0uOTUgMy42OS0xLjgxTDE5LjczIDIxIDIxIDE5LjczbC05LTlMNC4yNyAzek0xMiA0TDkuOTEgNi4wOSAxMiA4LjE4VjR6Ii8+CiAgICA8cGF0aCBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+Cjwvc3ZnPgo=": "Low",
+        "image/svg+xml;base64,PHN2ZyBmaWxsPSJXaW5kb3ciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogICAgPHBhdGggZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogICAgPHBhdGggZD0iTTcgMTRINXY1aDV2LTJIN3YtM3ptLTItNGgyVjdoM1Y1SDV2NXptMTIgN2gtM3YyaDV2LTVoLTJ2M3pNMTQgNXYyaDN2M2gyVjVoLTV6Ii8+Cjwvc3ZnPgo=": "Low"
+      },
+      "high": [
+        "/media/m-a1f1f6c94889769d9bd5-1000.webp"
+      ]
+    },
+    "/downloads/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Schriftdemos und Software-Releases.",
+        "og:site_name": "SHAYE",
+        "og:title": "Downloads",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Schriftdemos und Software-Releases.",
+        "og:url": "https://preview.invalid/downloads/",
+        "twitter:card": "summary",
+        "twitter:title": "Downloads",
+        "twitter:description": "Schriftdemos und Software-Releases.",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          "@id": "https://preview.invalid/downloads/#webpage",
+          "url": "https://preview.invalid/downloads/",
+          "name": "Downloads",
+          "description": "Schriftdemos und Software-Releases.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Downloads",
+              "item": "https://preview.invalid/downloads/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Downloads",
+        "Schriftdemos",
+        "Software"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High"
+      },
+      "high": []
+    },
+    "/fotografie/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Fotografische Serien.",
+        "og:site_name": "SHAYE",
+        "og:title": "Fotografie",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Fotografische Serien.",
+        "og:url": "https://preview.invalid/fotografie/",
+        "twitter:card": "summary",
+        "twitter:title": "Fotografie",
+        "twitter:description": "Fotografische Serien.",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "CollectionPage",
+          "@id": "https://preview.invalid/fotografie/#collection",
+          "url": "https://preview.invalid/fotografie/",
+          "name": "Fotografie",
+          "description": "Fotografische Serien.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@id": "https://preview.invalid/about/#person"
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Fotografie",
+              "item": "https://preview.invalid/fotografie/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Fotografie",
+        "Serien",
+        "Architektur",
+        "Landschaft",
+        "Portrait",
+        "Streetart",
+        "Tierfotografie"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/media/m-d47b9febb644395cad2b-834.webp": "High",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/m-0ea80798019f9b128811-834.webp": "Low",
+        "/media/m-0f64df0f35920dd57db6-834.webp": "Low",
+        "/media/m-4afe003d0127787eae69-834.webp": "Low",
+        "/media/m-be2a76959e748d4a4701-834.webp": "Low"
+      },
+      "high": [
+        "/media/m-d47b9febb644395cad2b-834.webp"
+      ]
+    },
+    "/frontend-magazin/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Editorial Design eines Magazins, das sich auf Frontend und Webdesign spezialisiert. Ein zeitloses Medium zur Dokumentation der schnelllebigen digitalen Welt.",
+        "og:site_name": "SHAYE",
+        "og:title": "Frontend Magazin",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Editorial Design eines Magazins, das sich auf Frontend und Webdesign spezialisiert. Ein zeitloses Medium zur Dokumentation der schnelllebigen digitalen Welt.",
+        "og:url": "https://preview.invalid/frontend-magazin/",
+        "og:image": "https://preview.invalid/media/m-4566a0eabb7f0998ce40-800.webp",
+        "og:image:width": "800",
+        "og:image:height": "398",
+        "og:image:alt": "Titelseite",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Frontend Magazin",
+        "twitter:description": "Editorial Design eines Magazins, das sich auf Frontend und Webdesign spezialisiert. Ein zeitloses Medium zur Dokumentation der schnelllebigen digitalen Welt.",
+        "twitter:image": "https://preview.invalid/media/m-4566a0eabb7f0998ce40-800.webp",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "CreativeWork",
+          "@id": "https://preview.invalid/frontend-magazin/#work",
+          "url": "https://preview.invalid/frontend-magazin/",
+          "name": "Frontend Magazin",
+          "description": "Editorial Design eines Magazins, das sich auf Frontend und Webdesign spezialisiert. Ein zeitloses Medium zur Dokumentation der schnelllebigen digitalen Welt.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "image": "https://preview.invalid/media/m-4566a0eabb7f0998ce40-800.webp"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Frontend Magazin",
+              "item": "https://preview.invalid/frontend-magazin/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Frontend Magazin",
+        "Editorial Design",
+        "Creative Direction",
+        "01 / Editorial-Doppelseiten",
+        "02 / Aufgeschlagene Ausgabe",
+        "03 / Raster, Stapel und Farbfächer",
+        "Weitersehen"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/media/m-4566a0eabb7f0998ce40-800.webp": "High",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/m-84b8b4a405937c4a15ff-800.webp": "Low",
+        "/media/m-9646631a4afde11c2b46-800.webp": "Low",
+        "/media/m-2c4a2b215c997f619ae4-800.webp": "Low"
+      },
+      "high": [
+        "/media/m-4566a0eabb7f0998ce40-800.webp"
+      ]
+    },
+    "/frontend/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Eine neue Grotesk, die mit ihrer markanten Charakteristik überzeugt. Aussagekräftig, mit unkonventionellen Ecken für eine technische Anmutung. Perfekt für technische Headlines und aussagekräftige Short-Term-Paragrafen.",
+        "og:site_name": "SHAYE",
+        "og:title": "Frontend",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Eine neue Grotesk, die mit ihrer markanten Charakteristik überzeugt. Aussagekräftig, mit unkonventionellen Ecken für eine technische Anmutung. Perfekt für technische Headlines und aussagekräftige Short-Term-Paragrafen.",
+        "og:url": "https://preview.invalid/frontend/",
+        "og:image": "https://preview.invalid/media/m-34f4ebc2d8ee6bd9bc3d-800.webp",
+        "og:image:width": "800",
+        "og:image:height": "400",
+        "og:image:alt": "Frontend",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Frontend",
+        "twitter:description": "Eine neue Grotesk, die mit ihrer markanten Charakteristik überzeugt. Aussagekräftig, mit unkonventionellen Ecken für eine technische Anmutung. Perfekt für technische Headlines und aussagekräftige Short-Term-Paragrafen.",
+        "twitter:image": "https://preview.invalid/media/m-34f4ebc2d8ee6bd9bc3d-800.webp",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "CreativeWork",
+          "@id": "https://preview.invalid/frontend/#work",
+          "url": "https://preview.invalid/frontend/",
+          "name": "Frontend",
+          "description": "Eine neue Grotesk, die mit ihrer markanten Charakteristik überzeugt. Aussagekräftig, mit unkonventionellen Ecken für eine technische Anmutung. Perfekt für technische Headlines und aussagekräftige Short-Term-Paragrafen.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "image": "https://preview.invalid/media/m-34f4ebc2d8ee6bd9bc3d-800.webp"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Frontend",
+              "item": "https://preview.invalid/frontend/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Frontend",
+        "Schrift ausprobieren",
+        "Zeichenvorrat",
+        "Bildstrecke",
+        "Weitersehen"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/f-be5899b0442f87f07b74.woff2": "VeryHigh",
+        "/media/m-34f4ebc2d8ee6bd9bc3d-480.webp": "Low",
+        "/media/m-621e385f21e58ae90131-480.webp": "Low",
+        "/media/m-3a5e4cb4b6305b309362-480.webp": "Low",
+        "/media/m-5788ee9f793d89d40b23-480.webp": "Low",
+        "/media/m-50c766722e47dc9d35b2-480.webp": "Low",
+        "/media/m-af76814a42887f8ddb92-480.webp": "Low"
+      },
+      "high": []
+    },
+    "/jennifer-subke/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Responsive Webdesign mit vielen Facetten, Ansprüchen und Herausforderungen. Stringentes Design mit nahtlosem Übergang innerhalb der Viewports, organischem Muster und ein ruhiges Feeling in einem inklusiven Design.",
+        "og:site_name": "SHAYE",
+        "og:title": "Jennifer Subke",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Responsive Webdesign mit vielen Facetten, Ansprüchen und Herausforderungen. Stringentes Design mit nahtlosem Übergang innerhalb der Viewports, organischem Muster und ein ruhiges Feeling in einem inklusiven Design.",
+        "og:url": "https://preview.invalid/jennifer-subke/",
+        "og:image": "https://preview.invalid/media/m-eb4bc1644f6eb42e1bf9-1000.webp",
+        "og:image:width": "1000",
+        "og:image:height": "500",
+        "og:image:alt": "Website auf Bildschirm und Telefon",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Jennifer Subke",
+        "twitter:description": "Responsive Webdesign mit vielen Facetten, Ansprüchen und Herausforderungen. Stringentes Design mit nahtlosem Übergang innerhalb der Viewports, organischem Muster und ein ruhiges Feeling in einem inklusiven Design.",
+        "twitter:image": "https://preview.invalid/media/m-eb4bc1644f6eb42e1bf9-1000.webp",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "CreativeWork",
+          "@id": "https://preview.invalid/jennifer-subke/#work",
+          "url": "https://preview.invalid/jennifer-subke/",
+          "name": "Jennifer Subke",
+          "description": "Responsive Webdesign mit vielen Facetten, Ansprüchen und Herausforderungen. Stringentes Design mit nahtlosem Übergang innerhalb der Viewports, organischem Muster und ein ruhiges Feeling in einem inklusiven Design.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "image": "https://preview.invalid/media/m-eb4bc1644f6eb42e1bf9-1000.webp"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Jennifer Subke",
+              "item": "https://preview.invalid/jennifer-subke/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Jennifer Subke",
+        "Webdesign",
+        "Creative Direction",
+        "01 / Typografie",
+        "02 / Farbwelt",
+        "03 / Mobile Ansichten und Formen",
+        "Bildstrecke",
+        "Weitersehen"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/media/m-eb4bc1644f6eb42e1bf9-1000.webp": "High",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/m-49530601f60cdf027627-800.webp": "Low",
+        "/media/m-dc9d4262a5891967bb5a-800.webp": "Low",
+        "/media/m-b1fe48c3f7115fa174e7-800.webp": "Low"
+      },
+      "high": [
+        "/media/m-eb4bc1644f6eb42e1bf9-1000.webp"
+      ]
+    },
+    "/kinderbuch/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Der Leser begleitet zwei Glyphen dabei, wie sie wieder Farbe in ihre Welt bringen. Dabei stoßen sie auf Hindernisse, die sie überwinden müssen.",
+        "og:site_name": "SHAYE",
+        "og:title": "Shai · Kinderbuch",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Der Leser begleitet zwei Glyphen dabei, wie sie wieder Farbe in ihre Welt bringen. Dabei stoßen sie auf Hindernisse, die sie überwinden müssen.",
+        "og:url": "https://preview.invalid/kinderbuch/",
+        "og:image": "https://preview.invalid/media/m-644c57a79d41d9d0163a-1500.webp",
+        "og:image:width": "1500",
+        "og:image:height": "748",
+        "og:image:alt": "Aufgeschlagenes Buch",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Shai · Kinderbuch",
+        "twitter:description": "Der Leser begleitet zwei Glyphen dabei, wie sie wieder Farbe in ihre Welt bringen. Dabei stoßen sie auf Hindernisse, die sie überwinden müssen.",
+        "twitter:image": "https://preview.invalid/media/m-644c57a79d41d9d0163a-1500.webp",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "CreativeWork",
+          "@id": "https://preview.invalid/kinderbuch/#work",
+          "url": "https://preview.invalid/kinderbuch/",
+          "name": "Shai · Kinderbuch",
+          "description": "Der Leser begleitet zwei Glyphen dabei, wie sie wieder Farbe in ihre Welt bringen. Dabei stoßen sie auf Hindernisse, die sie überwinden müssen.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "image": "https://preview.invalid/media/m-644c57a79d41d9d0163a-1500.webp"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Shai · Kinderbuch",
+              "item": "https://preview.invalid/kinderbuch/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Shai · Kinderbuch",
+        "Illustration",
+        "Creative Direction",
+        "01 / Umschlag und Zeichenstudien",
+        "02 / Von Schwarzweiß zur Farbe",
+        "Weitersehen"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/media/m-644c57a79d41d9d0163a-1500.webp": "High",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/m-84564b476bfa687410a2-1500.webp": "Low",
+        "/media/m-531a9f19d0a9447558f3-480.webp": "Low",
+        "/media/m-8728afd2b07283d3be75-480.webp": "Low",
+        "/media/m-4da855377190cd4bc9a4-1800.webp": "Low"
+      },
+      "high": [
+        "/media/m-644c57a79d41d9d0163a-1500.webp"
+      ]
+    },
+    "/kontakt/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Direkter Kontakt zu Tim von Trostorff.",
+        "og:site_name": "SHAYE",
+        "og:title": "Kontakt",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Direkter Kontakt zu Tim von Trostorff.",
+        "og:url": "https://preview.invalid/kontakt/",
+        "twitter:card": "summary",
+        "twitter:title": "Kontakt",
+        "twitter:description": "Direkter Kontakt zu Tim von Trostorff.",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "ContactPage",
+          "@id": "https://preview.invalid/kontakt/#webpage",
+          "url": "https://preview.invalid/kontakt/",
+          "name": "Kontakt",
+          "description": "Direkter Kontakt zu Tim von Trostorff.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "mainEntity": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff",
+            "email": "mailto:mailme@shaye.de"
+          }
+        }
+      ],
+      "headings": [
+        "Kontakt"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High"
+      },
+      "high": []
+    },
+    "/landschaft/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Die Abbildung und der Kontrast zwischen der belebten und unbelebten Umwelt. Besonders interessant ist die Kraft und Schönheit der Natur, aber auch der Einfluss der Menschen.",
+        "og:site_name": "SHAYE",
+        "og:title": "Landschaft",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Die Abbildung und der Kontrast zwischen der belebten und unbelebten Umwelt. Besonders interessant ist die Kraft und Schönheit der Natur, aber auch der Einfluss der Menschen.",
+        "og:url": "https://preview.invalid/landschaft/",
+        "og:image": "https://preview.invalid/media/m-0ea80798019f9b128811-834.webp",
+        "og:image:width": "834",
+        "og:image:height": "417",
+        "og:image:alt": "Abendlicht am Wasser",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Landschaft",
+        "twitter:description": "Die Abbildung und der Kontrast zwischen der belebten und unbelebten Umwelt. Besonders interessant ist die Kraft und Schönheit der Natur, aber auch der Einfluss der Menschen.",
+        "twitter:image": "https://preview.invalid/media/m-0ea80798019f9b128811-834.webp",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "CreativeWork",
+          "@id": "https://preview.invalid/landschaft/#work",
+          "url": "https://preview.invalid/landschaft/",
+          "name": "Landschaft",
+          "description": "Die Abbildung und der Kontrast zwischen der belebten und unbelebten Umwelt. Besonders interessant ist die Kraft und Schönheit der Natur, aber auch der Einfluss der Menschen.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "image": "https://preview.invalid/media/m-0ea80798019f9b128811-834.webp"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Landschaft",
+              "item": "https://preview.invalid/landschaft/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Landschaft",
+        "Aufnahmen",
+        "Weitersehen"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/media/m-0ea80798019f9b128811-834.webp": "High",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/m-c37af8c579b33a09c897-480.webp": "Low",
+        "/media/m-52fbe27a6c5d01c019d8-480.webp": "Low",
+        "/media/m-bdfecebf4c634896733a-480.webp": "Low",
+        "/media/m-f387d4641bcbd745dc92-480.webp": "Low",
+        "/media/m-f45fa31c67da33dc0939-480.webp": "Low",
+        "/media/m-98f65529508a8ba4f247-480.webp": "Low",
+        "/media/m-da7e52699282ddc4405e-480.webp": "Low",
+        "/media/m-f5bb0d3e9fad1dacf97f-480.webp": "Low",
+        "/media/m-1088c0a18683f4d4676c-480.webp": "Low",
+        "/media/m-75fd336127ed0970f502-480.webp": "Low",
+        "/media/m-09b6fa77c1b97e39ab0f-480.webp": "Low",
+        "/media/m-2ae499e127717072f734-480.webp": "Low"
+      },
+      "high": [
+        "/media/m-0ea80798019f9b128811-834.webp"
+      ]
+    },
+    "/logos/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Diverse Prototypen oder Designstudien, die durch unterschiedliche Kreativ-Übungen entstanden sind. Sie funktionieren als Sammlung und Schaubild meiner kreativen Problemlösungskompetenz.",
+        "og:site_name": "SHAYE",
+        "og:title": "Logos",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Diverse Prototypen oder Designstudien, die durch unterschiedliche Kreativ-Übungen entstanden sind. Sie funktionieren als Sammlung und Schaubild meiner kreativen Problemlösungskompetenz.",
+        "og:url": "https://preview.invalid/logos/",
+        "og:image": "https://preview.invalid/media/m-acb3ffd0f9a76bb95462-800.webp",
+        "og:image:width": "800",
+        "og:image:height": "400",
+        "og:image:alt": "Bergkontur im Kreis",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Logos",
+        "twitter:description": "Diverse Prototypen oder Designstudien, die durch unterschiedliche Kreativ-Übungen entstanden sind. Sie funktionieren als Sammlung und Schaubild meiner kreativen Problemlösungskompetenz.",
+        "twitter:image": "https://preview.invalid/media/m-acb3ffd0f9a76bb95462-800.webp",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "CreativeWork",
+          "@id": "https://preview.invalid/logos/#work",
+          "url": "https://preview.invalid/logos/",
+          "name": "Logos",
+          "description": "Diverse Prototypen oder Designstudien, die durch unterschiedliche Kreativ-Übungen entstanden sind. Sie funktionieren als Sammlung und Schaubild meiner kreativen Problemlösungskompetenz.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "image": "https://preview.invalid/media/m-acb3ffd0f9a76bb95462-800.webp"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Logos",
+              "item": "https://preview.invalid/logos/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Logos",
+        "Visual Identity",
+        "Creative Direction",
+        "01 / Zeichenstudien",
+        "Bildstrecke",
+        "Weitersehen"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/media/m-acb3ffd0f9a76bb95462-800.webp": "High",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/m-37b06202d2e7313ee154-800.webp": "Low",
+        "/media/m-346576ca0a22546a4374-480.webp": "Low",
+        "/media/m-9531272d649d8e33407f-480.webp": "Low",
+        "/media/m-d4da06302f39a64250d3-480.webp": "Low",
+        "/media/m-b94865cb32873a60fc37-480.webp": "Low",
+        "/media/m-b444a447dfd73f8cd5d6-480.webp": "Low",
+        "/media/m-c9cb71279e760683d6fe-480.webp": "Low",
+        "/media/m-b428320098843221d582-480.webp": "Low",
+        "/media/m-501d32c815d5c7123708-480.webp": "Low",
+        "/media/m-4aa19b8b5544f7b8208a-480.webp": "Low",
+        "/media/m-cb18c7bfd4c902a1734d-480.webp": "Low"
+      },
+      "high": [
+        "/media/m-acb3ffd0f9a76bb95462-800.webp"
+      ]
+    },
+    "/oase/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "„Oase“ ist ein App-Prototyp, der sich mit dem Onboarding zu einem neuen Raumfahrtprogramm beschäftigt. Hier geht es um die Rekrutierung und Vorbereitung neuer Astronauten sowie das Erledigen von Aufgaben und Erlernen von Skills.",
+        "og:site_name": "SHAYE",
+        "og:title": "Oase",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "„Oase“ ist ein App-Prototyp, der sich mit dem Onboarding zu einem neuen Raumfahrtprogramm beschäftigt. Hier geht es um die Rekrutierung und Vorbereitung neuer Astronauten sowie das Erledigen von Aufgaben und Erlernen von Skills.",
+        "og:url": "https://preview.invalid/oase/",
+        "og:image": "https://preview.invalid/media/m-86ad9cbcd24bc36f62a7-960.webp",
+        "og:image:width": "960",
+        "og:image:height": "480",
+        "og:image:alt": "Oase-Logo als Umlaufbahn",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Oase",
+        "twitter:description": "„Oase“ ist ein App-Prototyp, der sich mit dem Onboarding zu einem neuen Raumfahrtprogramm beschäftigt. Hier geht es um die Rekrutierung und Vorbereitung neuer Astronauten sowie das Erledigen von Aufgaben und Erlernen von Skills.",
+        "twitter:image": "https://preview.invalid/media/m-86ad9cbcd24bc36f62a7-960.webp",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "CreativeWork",
+          "@id": "https://preview.invalid/oase/#work",
+          "url": "https://preview.invalid/oase/",
+          "name": "Oase",
+          "description": "„Oase“ ist ein App-Prototyp, der sich mit dem Onboarding zu einem neuen Raumfahrtprogramm beschäftigt. Hier geht es um die Rekrutierung und Vorbereitung neuer Astronauten sowie das Erledigen von Aufgaben und Erlernen von Skills.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "image": "https://preview.invalid/media/m-86ad9cbcd24bc36f62a7-960.webp"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Oase",
+              "item": "https://preview.invalid/oase/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Oase",
+        "App-Konzept",
+        "Ausgangslage",
+        "Aufgabe",
+        "Creative Direction",
+        "01 / Farbwelt",
+        "02 / Typografie",
+        "03 / Onboarding und Missionsgrafiken",
+        "Ergebnis",
+        "Weitersehen"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/media/m-86ad9cbcd24bc36f62a7-1800.webp": "High",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/m-b7ebd6599c85552ea51b-960.webp": "Low",
+        "/media/m-ea0b56d66bf04c457532-960.webp": "Low",
+        "/media/m-a76ccbb0afe047403608-960.webp": "Low",
+        "/media/m-5baf12067362676cdadd-960.webp": "Low"
+      },
+      "high": [
+        "/media/m-86ad9cbcd24bc36f62a7-1800.webp"
+      ]
+    },
+    "/opaque/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Eine Displayschrift, die mit ihrer bold, markanten Charakteristik überzeugt. Aussagekräftig, mit abgerundeten Ecken für eine dynamische und moderne Anmutung.",
+        "og:site_name": "SHAYE",
+        "og:title": "Opaque",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Eine Displayschrift, die mit ihrer bold, markanten Charakteristik überzeugt. Aussagekräftig, mit abgerundeten Ecken für eine dynamische und moderne Anmutung.",
+        "og:url": "https://preview.invalid/opaque/",
+        "og:image": "https://preview.invalid/media/m-0e5ad2843a0343aec567-800.webp",
+        "og:image:width": "800",
+        "og:image:height": "400",
+        "og:image:alt": "Opaque",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Opaque",
+        "twitter:description": "Eine Displayschrift, die mit ihrer bold, markanten Charakteristik überzeugt. Aussagekräftig, mit abgerundeten Ecken für eine dynamische und moderne Anmutung.",
+        "twitter:image": "https://preview.invalid/media/m-0e5ad2843a0343aec567-800.webp",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "CreativeWork",
+          "@id": "https://preview.invalid/opaque/#work",
+          "url": "https://preview.invalid/opaque/",
+          "name": "Opaque",
+          "description": "Eine Displayschrift, die mit ihrer bold, markanten Charakteristik überzeugt. Aussagekräftig, mit abgerundeten Ecken für eine dynamische und moderne Anmutung.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "image": "https://preview.invalid/media/m-0e5ad2843a0343aec567-800.webp"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Opaque",
+              "item": "https://preview.invalid/opaque/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Opaque",
+        "Schrift ausprobieren",
+        "Zeichenvorrat",
+        "Bildstrecke",
+        "Weitersehen"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/f-be8af5a507bbce62042e.woff2": "VeryHigh",
+        "/media/m-0e5ad2843a0343aec567-480.webp": "Low",
+        "/media/m-302a157d2dd08cca7a9a-480.webp": "Low",
+        "/media/m-38dcb860d7938335bba5-480.webp": "Low",
+        "/media/m-06b35d7733e9cadd76f0-480.webp": "Low",
+        "/media/m-cd1fafac3f472e535be9-480.webp": "Low",
+        "/media/m-7894907707993c3b2c90-480.webp": "Low"
+      },
+      "high": []
+    },
+    "/portrait/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Abbildungen von menschlichen Emotionen, oder die Darstellung von Personen in aussagekräftigen Situationen bzw. Szenarien. Abgrenzung in Natürlich, Street oder Indoor Portraits.",
+        "og:site_name": "SHAYE",
+        "og:title": "Portrait",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Abbildungen von menschlichen Emotionen, oder die Darstellung von Personen in aussagekräftigen Situationen bzw. Szenarien. Abgrenzung in Natürlich, Street oder Indoor Portraits.",
+        "og:url": "https://preview.invalid/portrait/",
+        "og:image": "https://preview.invalid/media/m-0f64df0f35920dd57db6-834.webp",
+        "og:image:width": "834",
+        "og:image:height": "417",
+        "og:image:alt": "Profil vor einer Backsteinwand",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Portrait",
+        "twitter:description": "Abbildungen von menschlichen Emotionen, oder die Darstellung von Personen in aussagekräftigen Situationen bzw. Szenarien. Abgrenzung in Natürlich, Street oder Indoor Portraits.",
+        "twitter:image": "https://preview.invalid/media/m-0f64df0f35920dd57db6-834.webp",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "CreativeWork",
+          "@id": "https://preview.invalid/portrait/#work",
+          "url": "https://preview.invalid/portrait/",
+          "name": "Portrait",
+          "description": "Abbildungen von menschlichen Emotionen, oder die Darstellung von Personen in aussagekräftigen Situationen bzw. Szenarien. Abgrenzung in Natürlich, Street oder Indoor Portraits.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "image": "https://preview.invalid/media/m-0f64df0f35920dd57db6-834.webp"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Portrait",
+              "item": "https://preview.invalid/portrait/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Portrait",
+        "Aufnahmen",
+        "Weitersehen"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/media/m-0f64df0f35920dd57db6-834.webp": "High",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/m-3a5eafff4192631dc855-480.webp": "Low",
+        "/media/m-941cfd2205d914ccc9ee-480.webp": "Low",
+        "/media/m-56f484d65a836c74dccb-480.webp": "Low",
+        "/media/m-53482da91a7ce458e8e8-480.webp": "Low",
+        "/media/m-c6349b262388ee20f5bb-480.webp": "Low",
+        "/media/m-4a7fcd6e069259534d1c-480.webp": "Low",
+        "/media/m-83a880c6dab887c06636-480.webp": "Low",
+        "/media/m-da4c29f431f14b6eae28-480.webp": "Low",
+        "/media/m-8fa80c4a6bd017cfc866-480.webp": "Low",
+        "/media/m-a47d90df35b543846465-480.webp": "Low",
+        "/media/m-288a9daf4131fcc0b25f-480.webp": "Low",
+        "/media/m-e28c4370a40699cae700-480.webp": "Low"
+      },
+      "high": [
+        "/media/m-0f64df0f35920dd57db6-834.webp"
+      ]
+    },
+    "/poster-und-prints/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Poster und Prints",
+        "og:site_name": "SHAYE",
+        "og:title": "Poster und Prints",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Poster und Prints",
+        "og:url": "https://preview.invalid/poster-und-prints/",
+        "og:image": "https://preview.invalid/media/m-7655fcf253d9d45c5922-1000.webp",
+        "og:image:width": "1000",
+        "og:image:height": "500",
+        "og:image:alt": "Vier Plakatentwürfe",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Poster und Prints",
+        "twitter:description": "Poster und Prints",
+        "twitter:image": "https://preview.invalid/media/m-7655fcf253d9d45c5922-1000.webp",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "CreativeWork",
+          "@id": "https://preview.invalid/poster-und-prints/#work",
+          "url": "https://preview.invalid/poster-und-prints/",
+          "name": "Poster und Prints",
+          "description": "Poster und Prints",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "image": "https://preview.invalid/media/m-7655fcf253d9d45c5922-1000.webp"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Poster und Prints",
+              "item": "https://preview.invalid/poster-und-prints/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Poster und Prints",
+        "Print",
+        "Creative Direction",
+        "01 / Plakatserien und Muster",
+        "Bildstrecke",
+        "Weitersehen"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/media/m-7655fcf253d9d45c5922-1000.webp": "High",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/m-5e901c706b29cea0a808-1000.webp": "Low",
+        "/media/m-e86d8aeb0aec19373d29-480.webp": "Low",
+        "/media/m-3114f5d50f0b26a188d8-480.webp": "Low",
+        "/media/m-583804bfd78912ff0c02-480.webp": "Low",
+        "/media/m-ada7c2f5ae1c91d1695c-480.webp": "Low",
+        "/media/m-9164d1a8a9c8fed43ce8-480.webp": "Low"
+      },
+      "high": [
+        "/media/m-7655fcf253d9d45c5922-1000.webp"
+      ]
+    },
+    "/projects/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Persönliche Softwareprojekte und ihre Repositories.",
+        "og:site_name": "SHAYE",
+        "og:title": "Software",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Persönliche Softwareprojekte und ihre Repositories.",
+        "og:url": "https://preview.invalid/projects/",
+        "twitter:card": "summary",
+        "twitter:title": "Software",
+        "twitter:description": "Persönliche Softwareprojekte und ihre Repositories.",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "CollectionPage",
+          "@id": "https://preview.invalid/projects/#collection",
+          "url": "https://preview.invalid/projects/",
+          "name": "Software",
+          "description": "Persönliche Softwareprojekte und ihre Repositories.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@id": "https://preview.invalid/about/#person"
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Software",
+              "item": "https://preview.invalid/projects/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Software",
+        "Repositories"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High"
+      },
+      "high": []
+    },
+    "/projects/chess-and-chains/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Offline-first desktop chess project with local two-player games, demo puzzles and original SVG pieces. Development prototype.",
+        "og:site_name": "SHAYE",
+        "og:title": "Chess & Chains",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Offline-first desktop chess project with local two-player games, demo puzzles and original SVG pieces. Development prototype.",
+        "og:url": "https://preview.invalid/projects/chess-and-chains/",
+        "twitter:card": "summary",
+        "twitter:title": "Chess & Chains",
+        "twitter:description": "Offline-first desktop chess project with local two-player games, demo puzzles and original SVG pieces. Development prototype.",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "SoftwareApplication",
+          "@id": "https://preview.invalid/projects/chess-and-chains/#software",
+          "url": "https://preview.invalid/projects/chess-and-chains/",
+          "name": "Chess & Chains",
+          "description": "Offline-first desktop chess project with local two-player games, demo puzzles and original SVG pieces. Development prototype.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "codeRepository": "https://github.com/n05a-design/chess-and-chains"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Chess & Chains",
+              "item": "https://preview.invalid/projects/chess-and-chains/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Chess & Chains",
+        "Funktionen",
+        "Entwicklungsstand"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/media/m-ca4e82ec4c909d1cf051-1280.webp": "High",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High"
+      },
+      "high": [
+        "/media/m-ca4e82ec4c909d1cf051-1280.webp"
+      ]
+    },
+    "/projects/glide-to-do/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Desktop planner for projects, tasks, day planning, pinboards and pixel drawings. Connect tasks with pages and notes and shape your ideas.",
+        "og:site_name": "SHAYE",
+        "og:title": "Glide",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Desktop planner for projects, tasks, day planning, pinboards and pixel drawings. Connect tasks with pages and notes and shape your ideas.",
+        "og:url": "https://preview.invalid/projects/glide-to-do/",
+        "twitter:card": "summary",
+        "twitter:title": "Glide",
+        "twitter:description": "Desktop planner for projects, tasks, day planning, pinboards and pixel drawings. Connect tasks with pages and notes and shape your ideas.",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "SoftwareApplication",
+          "@id": "https://preview.invalid/projects/glide-to-do/#software",
+          "url": "https://preview.invalid/projects/glide-to-do/",
+          "name": "Glide",
+          "description": "Desktop planner for projects, tasks, day planning, pinboards and pixel drawings. Connect tasks with pages and notes and shape your ideas.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "codeRepository": "https://github.com/n05a-design/glide-to-do"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Glide",
+              "item": "https://preview.invalid/projects/glide-to-do/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Glide",
+        "Funktionen",
+        "Entwicklungsstand"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/media/m-fd65fe8dafaf4b81c56c-1800.webp": "High",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High"
+      },
+      "high": [
+        "/media/m-fd65fe8dafaf4b81c56c-1800.webp"
+      ]
+    },
+    "/projects/keyless/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "A lightweight, personal keyboard shortcut companion for faster workflows.",
+        "og:site_name": "SHAYE",
+        "og:title": "Keyless",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "A lightweight, personal keyboard shortcut companion for faster workflows.",
+        "og:url": "https://preview.invalid/projects/keyless/",
+        "twitter:card": "summary",
+        "twitter:title": "Keyless",
+        "twitter:description": "A lightweight, personal keyboard shortcut companion for faster workflows.",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "SoftwareApplication",
+          "@id": "https://preview.invalid/projects/keyless/#software",
+          "url": "https://preview.invalid/projects/keyless/",
+          "name": "Keyless",
+          "description": "A lightweight, personal keyboard shortcut companion for faster workflows.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "codeRepository": "https://github.com/n05a-design/keyless"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Keyless",
+              "item": "https://preview.invalid/projects/keyless/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Keyless",
+        "Funktionen",
+        "Entwicklungsstand"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High"
+      },
+      "high": []
+    },
+    "/projects/steps/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Steps – An independent, open-source app for creating chord and drum progressions, exploring harmony, exporting MIDI files, and learning music theory.",
+        "og:site_name": "SHAYE",
+        "og:title": "STEPS",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Steps – An independent, open-source app for creating chord and drum progressions, exploring harmony, exporting MIDI files, and learning music theory.",
+        "og:url": "https://preview.invalid/projects/steps/",
+        "twitter:card": "summary",
+        "twitter:title": "STEPS",
+        "twitter:description": "Steps – An independent, open-source app for creating chord and drum progressions, exploring harmony, exporting MIDI files, and learning music theory.",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "SoftwareApplication",
+          "@id": "https://preview.invalid/projects/steps/#software",
+          "url": "https://preview.invalid/projects/steps/",
+          "name": "STEPS",
+          "description": "Steps – An independent, open-source app for creating chord and drum progressions, exploring harmony, exporting MIDI files, and learning music theory.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "codeRepository": "https://github.com/n05a-design/steps"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "STEPS",
+              "item": "https://preview.invalid/projects/steps/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "STEPS",
+        "Funktionen",
+        "Entwicklungsstand"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High"
+      },
+      "high": []
+    },
+    "/recht/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Quellen, Nutzungsrechte und rechtliche Hinweise.",
+        "og:site_name": "SHAYE",
+        "og:title": "Rechtliches",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Quellen, Nutzungsrechte und rechtliche Hinweise.",
+        "og:url": "https://preview.invalid/recht/",
+        "twitter:card": "summary",
+        "twitter:title": "Rechtliches",
+        "twitter:description": "Quellen, Nutzungsrechte und rechtliche Hinweise.",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          "@id": "https://preview.invalid/recht/#webpage",
+          "url": "https://preview.invalid/recht/",
+          "name": "Rechtliches",
+          "description": "Quellen, Nutzungsrechte und rechtliche Hinweise.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Rechtliches",
+              "item": "https://preview.invalid/recht/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Rechtliches",
+        "Impressum (offen)",
+        "Datenschutz (offen)",
+        "Urheber- & Nutzungsrechte (HOLD)"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High"
+      },
+      "high": []
+    },
+    "/rift/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Eine zukunftsweisende, variable Schriftart. Zielgruppen- und anwendungsspezifische Anpassungen anhand von Parametern. Untersuchung des Potenzials einer variablen Schrift.",
+        "og:site_name": "SHAYE",
+        "og:title": "Rift",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Eine zukunftsweisende, variable Schriftart. Zielgruppen- und anwendungsspezifische Anpassungen anhand von Parametern. Untersuchung des Potenzials einer variablen Schrift.",
+        "og:url": "https://preview.invalid/rift/",
+        "og:image": "https://preview.invalid/media/m-f5f7d35b68b39866ce12-1000.webp",
+        "og:image:width": "1000",
+        "og:image:height": "500",
+        "og:image:alt": "Rift",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Rift",
+        "twitter:description": "Eine zukunftsweisende, variable Schriftart. Zielgruppen- und anwendungsspezifische Anpassungen anhand von Parametern. Untersuchung des Potenzials einer variablen Schrift.",
+        "twitter:image": "https://preview.invalid/media/m-f5f7d35b68b39866ce12-1000.webp",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "CreativeWork",
+          "@id": "https://preview.invalid/rift/#work",
+          "url": "https://preview.invalid/rift/",
+          "name": "Rift",
+          "description": "Eine zukunftsweisende, variable Schriftart. Zielgruppen- und anwendungsspezifische Anpassungen anhand von Parametern. Untersuchung des Potenzials einer variablen Schrift.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "image": "https://preview.invalid/media/m-f5f7d35b68b39866ce12-1000.webp"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Rift",
+              "item": "https://preview.invalid/rift/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Rift",
+        "Schrift ausprobieren",
+        "Zeichenvorrat",
+        "Bildstrecke",
+        "Weitersehen"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/m-f5f7d35b68b39866ce12-480.webp": "Low",
+        "/media/m-5dd12cfa103e8c88bd22-480.webp": "Low",
+        "/media/m-5013a25099ca32dfef5a-480.webp": "Low",
+        "/media/m-9164d1a8a9c8fed43ce8-480.webp": "Low",
+        "/media/m-d21c01370e2a2f23d1ce-480.webp": "Low",
+        "/media/m-538e54a48b0927e4f10f-480.webp": "Low"
+      },
+      "high": []
+    },
+    "/shaye-design/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Mein Name ist Tim von Trostorff, ein durch Innovation bewegter [web] Designer. Spezialisiert in Schriftentwicklung und darin, eine moderne Präsenz zu gestalten.",
+        "og:site_name": "SHAYE",
+        "og:title": "SHAYE Design",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Mein Name ist Tim von Trostorff, ein durch Innovation bewegter [web] Designer. Spezialisiert in Schriftentwicklung und darin, eine moderne Präsenz zu gestalten.",
+        "og:url": "https://preview.invalid/shaye-design/",
+        "og:image": "https://preview.invalid/media/m-29535f7accb1d6c9d021-800.webp",
+        "og:image:width": "800",
+        "og:image:height": "400",
+        "og:image:alt": "Wortmarke im Konstruktionsraster",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "SHAYE Design",
+        "twitter:description": "Mein Name ist Tim von Trostorff, ein durch Innovation bewegter [web] Designer. Spezialisiert in Schriftentwicklung und darin, eine moderne Präsenz zu gestalten.",
+        "twitter:image": "https://preview.invalid/media/m-29535f7accb1d6c9d021-800.webp",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "CreativeWork",
+          "@id": "https://preview.invalid/shaye-design/#work",
+          "url": "https://preview.invalid/shaye-design/",
+          "name": "SHAYE Design",
+          "description": "Mein Name ist Tim von Trostorff, ein durch Innovation bewegter [web] Designer. Spezialisiert in Schriftentwicklung und darin, eine moderne Präsenz zu gestalten.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "image": "https://preview.invalid/media/m-29535f7accb1d6c9d021-800.webp"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "SHAYE Design",
+              "item": "https://preview.invalid/shaye-design/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "SHAYE Design",
+        "Visual Identity",
+        "Aufgabe",
+        "Creative Direction",
+        "Umsetzung",
+        "01 / Konstruktion und Varianten",
+        "02 / Wortmarke und Signatur",
+        "03 / Farbwelt",
+        "Designsystem",
+        "Bildstrecke",
+        "Weitersehen"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/media/m-29535f7accb1d6c9d021-800.webp": "High",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/m-a8e9b1255d4f3355e038-800.webp": "Low",
+        "/media/m-f51457b06027c2b6cd5a-800.webp": "Low",
+        "/media/m-c1a0cc479d015eea5e91-800.webp": "Low"
+      },
+      "high": [
+        "/media/m-29535f7accb1d6c9d021-800.webp"
+      ]
+    },
+    "/shaye/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Shai – „ von der Sonne bestrahlt werden “. Das Licht als Mittler für die Sichtbarkeit der Dinge. Visuelle Kommunikation ist das Übertragen und Wahrnehmen von Informationen. Als Gegenteil dazu bedeutet Hei „dunkel, schwarz und Schatten“.",
+        "og:site_name": "SHAYE",
+        "og:title": "Die Bedeutung von Shai",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Shai – „ von der Sonne bestrahlt werden “. Das Licht als Mittler für die Sichtbarkeit der Dinge. Visuelle Kommunikation ist das Übertragen und Wahrnehmen von Informationen. Als Gegenteil dazu bedeutet Hei „dunkel, schwarz und Schatten“.",
+        "og:url": "https://preview.invalid/shaye/",
+        "og:image": "https://preview.invalid/media/m-9beb889168ce3ee4aefd-878.webp",
+        "og:image:width": "878",
+        "og:image:height": "439",
+        "og:image:alt": "Farbige Wortmarke",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Die Bedeutung von Shai",
+        "twitter:description": "Shai – „ von der Sonne bestrahlt werden “. Das Licht als Mittler für die Sichtbarkeit der Dinge. Visuelle Kommunikation ist das Übertragen und Wahrnehmen von Informationen. Als Gegenteil dazu bedeutet Hei „dunkel, schwarz und Schatten“.",
+        "twitter:image": "https://preview.invalid/media/m-9beb889168ce3ee4aefd-878.webp",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "CreativeWork",
+          "@id": "https://preview.invalid/shaye/#work",
+          "url": "https://preview.invalid/shaye/",
+          "name": "Die Bedeutung von Shai",
+          "description": "Shai – „ von der Sonne bestrahlt werden “. Das Licht als Mittler für die Sichtbarkeit der Dinge. Visuelle Kommunikation ist das Übertragen und Wahrnehmen von Informationen. Als Gegenteil dazu bedeutet Hei „dunkel, schwarz und Schatten“.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "image": "https://preview.invalid/media/m-9beb889168ce3ee4aefd-878.webp"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Die Bedeutung von Shai",
+              "item": "https://preview.invalid/shaye/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Die Bedeutung von Shai",
+        "Zeichenstudie",
+        "Creative Direction",
+        "01 / Zeichenstudien im Kontrast",
+        "Bildstrecke",
+        "Weitersehen"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/media/m-9beb889168ce3ee4aefd-878.webp": "High",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/m-1340cd6b3d9ca3523e49-800.webp": "Low",
+        "/media/m-2295b6cf4cb9eccb3a70-480.webp": "Low",
+        "/media/m-99c9238ed0a2e9f1746d-480.webp": "Low",
+        "/media/m-84d6c593d9790bf2ef23-480.webp": "Low",
+        "/media/m-6d1101a2d9e2142f9e77-480.webp": "Low",
+        "/media/m-ea40338fa0ad97ea55a0-480.webp": "Low"
+      },
+      "high": [
+        "/media/m-9beb889168ce3ee4aefd-878.webp"
+      ]
+    },
+    "/state-of-the-x/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Streetwear und High Fashion kollidieren zunehmend in der heutigen Modeindustrie. „State of the Unknown“ ist ein Prototyp einer Streetwear-Marke, welcher sich gegen Fast Fashion und für nachhaltige Textilien einsetzt.",
+        "og:site_name": "SHAYE",
+        "og:title": "State of the Unknown",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Streetwear und High Fashion kollidieren zunehmend in der heutigen Modeindustrie. „State of the Unknown“ ist ein Prototyp einer Streetwear-Marke, welcher sich gegen Fast Fashion und für nachhaltige Textilien einsetzt.",
+        "og:url": "https://preview.invalid/state-of-the-x/",
+        "og:image": "https://preview.invalid/media/m-2609cbe18ec3e867cbc3-960.webp",
+        "og:image:width": "960",
+        "og:image:height": "480",
+        "og:image:alt": "Leuchtschild an der Fassade",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "State of the Unknown",
+        "twitter:description": "Streetwear und High Fashion kollidieren zunehmend in der heutigen Modeindustrie. „State of the Unknown“ ist ein Prototyp einer Streetwear-Marke, welcher sich gegen Fast Fashion und für nachhaltige Textilien einsetzt.",
+        "twitter:image": "https://preview.invalid/media/m-2609cbe18ec3e867cbc3-960.webp",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "CreativeWork",
+          "@id": "https://preview.invalid/state-of-the-x/#work",
+          "url": "https://preview.invalid/state-of-the-x/",
+          "name": "State of the Unknown",
+          "description": "Streetwear und High Fashion kollidieren zunehmend in der heutigen Modeindustrie. „State of the Unknown“ ist ein Prototyp einer Streetwear-Marke, welcher sich gegen Fast Fashion und für nachhaltige Textilien einsetzt.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "image": "https://preview.invalid/media/m-2609cbe18ec3e867cbc3-960.webp"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "State of the Unknown",
+              "item": "https://preview.invalid/state-of-the-x/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "State of the Unknown",
+        "Branding · Streetwear",
+        "Ausgangslage",
+        "Strategie",
+        "Creative Direction",
+        "Umsetzung",
+        "01 / Markenauftritt im Raum",
+        "02 / Verpackung, Etiketten und Textilien",
+        "Ergebnis",
+        "Bildstrecke",
+        "Weitersehen"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/media/m-2609cbe18ec3e867cbc3-1800.webp": "High",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/m-077f18111eb1d0e30351-800.webp": "Low",
+        "/media/m-9a22d05509d3935f33c5-800.webp": "Low"
+      },
+      "high": [
+        "/media/m-2609cbe18ec3e867cbc3-1800.webp"
+      ]
+    },
+    "/streetart/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Momentaufnahmen der Kontaktpunkte der Kunst im Allta g und Fotografien im urbanen öffentlichen Raum. Einzelne Situationen, Menschen oder urbane Kunst werden in Szene gesetzt.",
+        "og:site_name": "SHAYE",
+        "og:title": "Streetart",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Momentaufnahmen der Kontaktpunkte der Kunst im Allta g und Fotografien im urbanen öffentlichen Raum. Einzelne Situationen, Menschen oder urbane Kunst werden in Szene gesetzt.",
+        "og:url": "https://preview.invalid/streetart/",
+        "og:image": "https://preview.invalid/media/m-4afe003d0127787eae69-834.webp",
+        "og:image:width": "834",
+        "og:image:height": "417",
+        "og:image:alt": "Schriftzug an einer Hauswand",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Streetart",
+        "twitter:description": "Momentaufnahmen der Kontaktpunkte der Kunst im Allta g und Fotografien im urbanen öffentlichen Raum. Einzelne Situationen, Menschen oder urbane Kunst werden in Szene gesetzt.",
+        "twitter:image": "https://preview.invalid/media/m-4afe003d0127787eae69-834.webp",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "CreativeWork",
+          "@id": "https://preview.invalid/streetart/#work",
+          "url": "https://preview.invalid/streetart/",
+          "name": "Streetart",
+          "description": "Momentaufnahmen der Kontaktpunkte der Kunst im Allta g und Fotografien im urbanen öffentlichen Raum. Einzelne Situationen, Menschen oder urbane Kunst werden in Szene gesetzt.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "image": "https://preview.invalid/media/m-4afe003d0127787eae69-834.webp"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Streetart",
+              "item": "https://preview.invalid/streetart/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Streetart",
+        "Aufnahmen",
+        "Weitersehen"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/media/m-4afe003d0127787eae69-834.webp": "High",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/m-31e694decbdd93331e1e-480.webp": "Low",
+        "/media/m-96a245db07cb80c1d0d7-480.webp": "Low",
+        "/media/m-4ccc5fc8c34af7f121c8-480.webp": "Low",
+        "/media/m-86197fa65b2727be039b-480.webp": "Low",
+        "/media/m-c9575fd7a105e7d6a0a2-480.webp": "Low",
+        "/media/m-251a4d7cb9540038aae6-480.webp": "Low",
+        "/media/m-aa2ac4aed6e31e5f89b8-480.webp": "Low",
+        "/media/m-7f07ee71de687c0a4bb0-480.webp": "Low",
+        "/media/m-67c2e4e87e97ab33ee34-480.webp": "Low",
+        "/media/m-1803c4d28029b954ef3c-480.webp": "Low",
+        "/media/m-8cccf13c12aa97ed4ff0-480.webp": "Low",
+        "/media/m-15da3acdf409c2866aef-480.webp": "Low",
+        "/media/m-bd3f7a674e712a5dcfeb-480.webp": "Low",
+        "/media/m-dbea9a6764968664d494-480.webp": "Low",
+        "/media/m-2a2cb8fa6d801d8539c2-480.webp": "Low",
+        "/media/m-2d4a9dcf6493147b9ed1-480.webp": "Low"
+      },
+      "high": [
+        "/media/m-4afe003d0127787eae69-834.webp"
+      ]
+    },
+    "/suche/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Arbeiten und Themen entdecken.",
+        "og:site_name": "SHAYE",
+        "og:title": "Suche",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Arbeiten und Themen entdecken.",
+        "og:url": "https://preview.invalid/suche/",
+        "twitter:card": "summary",
+        "twitter:title": "Suche",
+        "twitter:description": "Arbeiten und Themen entdecken.",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          "@id": "https://preview.invalid/suche/#webpage",
+          "url": "https://preview.invalid/suche/",
+          "name": "Suche",
+          "description": "Arbeiten und Themen entdecken.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Suche",
+              "item": "https://preview.invalid/suche/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Suche"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/media/m-eb4bc1644f6eb42e1bf9-960.webp": "High",
+        "/media/m-4c8cf4f9e527d8d726df-960.webp": "Medium",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/m-a1f1f6c94889769d9bd5-960.webp": "Low",
+        "/media/m-ae1a266d157cdd805d35-800.webp": "Low",
+        "/media/m-4566a0eabb7f0998ce40-800.webp": "Low",
+        "/media/m-644c57a79d41d9d0163a-960.webp": "Low",
+        "/media/m-7655fcf253d9d45c5922-960.webp": "Low",
+        "/media/m-acb3ffd0f9a76bb95462-800.webp": "Low",
+        "/media/m-9beb889168ce3ee4aefd-878.webp": "Low",
+        "/media/m-29535f7accb1d6c9d021-800.webp": "Low",
+        "/media/m-86ad9cbcd24bc36f62a7-960.webp": "Low",
+        "/media/m-2609cbe18ec3e867cbc3-960.webp": "Low",
+        "/media/m-d47b9febb644395cad2b-834.webp": "Low",
+        "/media/m-0ea80798019f9b128811-834.webp": "Low",
+        "/media/m-0f64df0f35920dd57db6-834.webp": "Low",
+        "/media/m-4afe003d0127787eae69-834.webp": "Low",
+        "/media/m-be2a76959e748d4a4701-834.webp": "Low",
+        "/media/m-f5f7d35b68b39866ce12-960.webp": "Low"
+      },
+      "high": [
+        "/media/m-eb4bc1644f6eb42e1bf9-960.webp"
+      ]
+    },
+    "/tierfotografie/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Es gehört Schnelligkeit und Geschick dazu, um Emotionen und Anmutung von Tieren einzufangen. Wenig ist so erfüllend, wie den perfekten Moment zu erwischen.",
+        "og:site_name": "SHAYE",
+        "og:title": "Tierfotografie",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Es gehört Schnelligkeit und Geschick dazu, um Emotionen und Anmutung von Tieren einzufangen. Wenig ist so erfüllend, wie den perfekten Moment zu erwischen.",
+        "og:url": "https://preview.invalid/tierfotografie/",
+        "og:image": "https://preview.invalid/media/m-be2a76959e748d4a4701-834.webp",
+        "og:image:width": "834",
+        "og:image:height": "417",
+        "og:image:alt": "Elefant im Seitenlicht",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Tierfotografie",
+        "twitter:description": "Es gehört Schnelligkeit und Geschick dazu, um Emotionen und Anmutung von Tieren einzufangen. Wenig ist so erfüllend, wie den perfekten Moment zu erwischen.",
+        "twitter:image": "https://preview.invalid/media/m-be2a76959e748d4a4701-834.webp",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "CreativeWork",
+          "@id": "https://preview.invalid/tierfotografie/#work",
+          "url": "https://preview.invalid/tierfotografie/",
+          "name": "Tierfotografie",
+          "description": "Es gehört Schnelligkeit und Geschick dazu, um Emotionen und Anmutung von Tieren einzufangen. Wenig ist so erfüllend, wie den perfekten Moment zu erwischen.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "image": "https://preview.invalid/media/m-be2a76959e748d4a4701-834.webp"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Tierfotografie",
+              "item": "https://preview.invalid/tierfotografie/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Tierfotografie",
+        "Aufnahmen",
+        "Weitersehen"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/media/m-be2a76959e748d4a4701-834.webp": "High",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/m-53e9d21e76b139a671f5-480.webp": "Low",
+        "/media/m-403b9e0989e2e812af7e-480.webp": "Low",
+        "/media/m-dab5bdd115cb0357a5f9-480.webp": "Low",
+        "/media/m-2f0dcff91f91a4793e74-480.webp": "Low",
+        "/media/m-f849b9c817669e0c58fc-480.webp": "Low",
+        "/media/m-6f513a8bbf5a309bca58-480.webp": "Low",
+        "/media/m-90d6746991568e4daa1c-480.webp": "Low",
+        "/media/m-20134f7559bd740e5e8a-480.webp": "Low",
+        "/media/m-9ded9b66a406df3d7501-480.webp": "Low",
+        "/media/m-97ecf9cf4226dcd260aa-480.webp": "Low",
+        "/media/m-5b95dc5a4312b701f5a6-480.webp": "Low",
+        "/media/m-3cabbbd3f79b93663222-480.webp": "Low",
+        "/media/m-115ef192d961cec21f90-480.webp": "Low"
+      },
+      "high": [
+        "/media/m-be2a76959e748d4a4701-834.webp"
+      ]
+    },
+    "/tim/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Aufgewachsen in einem kleinen Dorf in der Nähe von Ulm. Viel Zeit in der Werkstatt oder am Computer verbracht. Mit der Kamera groß geworden, längere Zeit in Berlin verbracht, immer am Versuchen, den Nerv der Zeit zu treffen.",
+        "og:site_name": "SHAYE",
+        "og:title": "Tim von Trostorff",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Aufgewachsen in einem kleinen Dorf in der Nähe von Ulm. Viel Zeit in der Werkstatt oder am Computer verbracht. Mit der Kamera groß geworden, längere Zeit in Berlin verbracht, immer am Versuchen, den Nerv der Zeit zu treffen.",
+        "og:url": "https://preview.invalid/tim/",
+        "og:image": "https://preview.invalid/media/m-4a7fcd6e069259534d1c-800.webp",
+        "og:image:width": "800",
+        "og:image:height": "400",
+        "og:image:alt": "Tim von Trostorff",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Tim von Trostorff",
+        "twitter:description": "Aufgewachsen in einem kleinen Dorf in der Nähe von Ulm. Viel Zeit in der Werkstatt oder am Computer verbracht. Mit der Kamera groß geworden, längere Zeit in Berlin verbracht, immer am Versuchen, den Nerv der Zeit zu treffen.",
+        "twitter:image": "https://preview.invalid/media/m-4a7fcd6e069259534d1c-800.webp",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          "@id": "https://preview.invalid/tim/#webpage",
+          "url": "https://preview.invalid/tim/",
+          "name": "Tim von Trostorff",
+          "description": "Aufgewachsen in einem kleinen Dorf in der Nähe von Ulm. Viel Zeit in der Werkstatt oder am Computer verbracht. Mit der Kamera groß geworden, längere Zeit in Berlin verbracht, immer am Versuchen, den Nerv der Zeit zu treffen.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Tim von Trostorff",
+              "item": "https://preview.invalid/tim/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Tim von Trostorff",
+        "Bildstrecke",
+        "Weitersehen"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/media/m-4a7fcd6e069259534d1c-800.webp": "High",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/m-50ce5761723ee05bc7a2-480.webp": "Low",
+        "/media/m-8dda97a1d002a5a49b78-480.webp": "Low",
+        "/media/m-29ce676963b3d419f5d9-480.webp": "Low",
+        "/media/m-ac66cf0268d633c52d56-480.webp": "Low"
+      },
+      "high": [
+        "/media/m-4a7fcd6e069259534d1c-800.webp"
+      ]
+    },
+    "/type/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Vier Schriftfamilien zum Ausprobieren.",
+        "og:site_name": "SHAYE",
+        "og:title": "N05A Type Foundry",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Vier Schriftfamilien zum Ausprobieren.",
+        "og:url": "https://preview.invalid/type/",
+        "twitter:card": "summary",
+        "twitter:title": "N05A Type Foundry",
+        "twitter:description": "Vier Schriftfamilien zum Ausprobieren.",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "CollectionPage",
+          "@id": "https://preview.invalid/type/#collection",
+          "url": "https://preview.invalid/type/",
+          "name": "N05A Type Foundry",
+          "description": "Vier Schriftfamilien zum Ausprobieren.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@id": "https://preview.invalid/about/#person"
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "N05A Type Foundry",
+              "item": "https://preview.invalid/type/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "N05A Type Foundry",
+        "Schriftfamilien"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/f-be8af5a507bbce62042e.woff2": "VeryHigh",
+        "/media/f-be5899b0442f87f07b74.woff2": "VeryHigh",
+        "/media/f-ef362b179d03d692dfd3.woff2": "VeryHigh"
+      },
+      "high": []
+    },
+    "/ulmer-fraktur/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Neuinterpretation einer Blackletter Typeface mit einer facettenreichen Persönlichkeit. Inspiriert von der Plakativität alter Berliner Straßenschilder. Das Ziel war es, die Inspiration in das digitale, variable Zeitalter zu holen.",
+        "og:site_name": "SHAYE",
+        "og:title": "Ulmer Fraktur",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Neuinterpretation einer Blackletter Typeface mit einer facettenreichen Persönlichkeit. Inspiriert von der Plakativität alter Berliner Straßenschilder. Das Ziel war es, die Inspiration in das digitale, variable Zeitalter zu holen.",
+        "og:url": "https://preview.invalid/ulmer-fraktur/",
+        "og:image": "https://preview.invalid/media/m-0340dbcdf68308b9e944-800.webp",
+        "og:image:width": "800",
+        "og:image:height": "400",
+        "og:image:alt": "Ulmer Fraktur",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Ulmer Fraktur",
+        "twitter:description": "Neuinterpretation einer Blackletter Typeface mit einer facettenreichen Persönlichkeit. Inspiriert von der Plakativität alter Berliner Straßenschilder. Das Ziel war es, die Inspiration in das digitale, variable Zeitalter zu holen.",
+        "twitter:image": "https://preview.invalid/media/m-0340dbcdf68308b9e944-800.webp",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "CreativeWork",
+          "@id": "https://preview.invalid/ulmer-fraktur/#work",
+          "url": "https://preview.invalid/ulmer-fraktur/",
+          "name": "Ulmer Fraktur",
+          "description": "Neuinterpretation einer Blackletter Typeface mit einer facettenreichen Persönlichkeit. Inspiriert von der Plakativität alter Berliner Straßenschilder. Das Ziel war es, die Inspiration in das digitale, variable Zeitalter zu holen.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "image": "https://preview.invalid/media/m-0340dbcdf68308b9e944-800.webp"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Ulmer Fraktur",
+              "item": "https://preview.invalid/ulmer-fraktur/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Ulmer Fraktur",
+        "Schrift ausprobieren",
+        "Zeichenvorrat",
+        "Bildstrecke",
+        "Weitersehen"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/f-ef362b179d03d692dfd3.woff2": "VeryHigh",
+        "/media/f-7058a447308d696aee26.woff2": "VeryHigh",
+        "/media/m-0340dbcdf68308b9e944-480.webp": "Low",
+        "/media/m-d22aec82f181fba76c79-480.webp": "Low",
+        "/media/m-a3d78a9f80ff06dc3050-480.webp": "Low",
+        "/media/m-3949b5a9a923f94cca0f-480.webp": "Low",
+        "/media/m-aa5e3c6cbda901ec6fb4-480.webp": "Low",
+        "/media/m-880873c49104302aade5-480.webp": "Low",
+        "/media/m-9826fe7d1b7f5f82055b-480.webp": "Low",
+        "/media/m-b15bcaf61bb09f643130-480.webp": "Low",
+        "/media/m-2c281fa59f7e81f895fc-480.webp": "Low"
+      },
+      "high": []
+    },
+    "/walk-on/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Mit dieser App macht das Spazieren wieder Spaß. Man wählt einfach sein Ziel aus und die Länge des Umwegs, den man gehen möchte – schon kann man loslaufen.",
+        "og:site_name": "SHAYE",
+        "og:title": "Walk On",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Mit dieser App macht das Spazieren wieder Spaß. Man wählt einfach sein Ziel aus und die Länge des Umwegs, den man gehen möchte – schon kann man loslaufen.",
+        "og:url": "https://preview.invalid/walk-on/",
+        "og:image": "https://preview.invalid/media/m-4c8cf4f9e527d8d726df-960.webp",
+        "og:image:width": "960",
+        "og:image:height": "480",
+        "og:image:alt": "Berglandschaft mit Wortmarke",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Walk On",
+        "twitter:description": "Mit dieser App macht das Spazieren wieder Spaß. Man wählt einfach sein Ziel aus und die Länge des Umwegs, den man gehen möchte – schon kann man loslaufen.",
+        "twitter:image": "https://preview.invalid/media/m-4c8cf4f9e527d8d726df-960.webp",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "CreativeWork",
+          "@id": "https://preview.invalid/walk-on/#work",
+          "url": "https://preview.invalid/walk-on/",
+          "name": "Walk On",
+          "description": "Mit dieser App macht das Spazieren wieder Spaß. Man wählt einfach sein Ziel aus und die Länge des Umwegs, den man gehen möchte – schon kann man loslaufen.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@type": "Person",
+            "@id": "https://preview.invalid/about/#person",
+            "name": "Tim von Trostorff"
+          },
+          "image": "https://preview.invalid/media/m-4c8cf4f9e527d8d726df-960.webp"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Walk On",
+              "item": "https://preview.invalid/walk-on/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Walk On",
+        "App-Konzept",
+        "Creative Direction",
+        "01 / Wegführung und Interaktion",
+        "02 / Typografie",
+        "Bildstrecke",
+        "Weitersehen"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/media/m-4c8cf4f9e527d8d726df-1800.webp": "High",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/m-24734d8261afae49fcc3-1800.webp": "Low",
+        "/media/m-dad85c4dda7196aaccda-960.webp": "Low",
+        "/media/m-65cf53c46aefb35eb8e2-1800.webp": "Low"
+      },
+      "high": [
+        "/media/m-4c8cf4f9e527d8d726df-1800.webp"
+      ]
+    },
+    "/work/": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Projekte zwischen visueller Identität und digitalem Produkt.",
+        "og:site_name": "SHAYE",
+        "og:title": "Arbeiten",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Projekte zwischen visueller Identität und digitalem Produkt.",
+        "og:url": "https://preview.invalid/work/",
+        "twitter:card": "summary",
+        "twitter:title": "Arbeiten",
+        "twitter:description": "Projekte zwischen visueller Identität und digitalem Produkt.",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "CollectionPage",
+          "@id": "https://preview.invalid/work/#collection",
+          "url": "https://preview.invalid/work/",
+          "name": "Arbeiten",
+          "description": "Projekte zwischen visueller Identität und digitalem Produkt.",
+          "inLanguage": "de",
+          "isPartOf": {
+            "@id": "https://preview.invalid/#website"
+          },
+          "author": {
+            "@id": "https://preview.invalid/about/#person"
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "SHAYE",
+              "item": "https://preview.invalid/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Arbeiten",
+              "item": "https://preview.invalid/work/"
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Arbeiten",
+        "Ausgewählte Arbeiten",
+        "Oase",
+        "State of the Unknown",
+        "SHAYE Design",
+        "Frontend Magazin",
+        "Weitere Arbeiten im Archiv",
+        "Jennifer Subke",
+        "Walk On",
+        "Digitale Skulptur",
+        "Alarmstufe Brot",
+        "Shai · Kinderbuch",
+        "Poster und Prints",
+        "Logos",
+        "Die Bedeutung von Shai"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/media/m-86ad9cbcd24bc36f62a7-1800.webp": "High",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High",
+        "/media/m-2609cbe18ec3e867cbc3-960.webp": "Low",
+        "/media/m-29535f7accb1d6c9d021-800.webp": "Low",
+        "/media/m-4566a0eabb7f0998ce40-800.webp": "Low",
+        "/media/m-eb4bc1644f6eb42e1bf9-1000.webp": "Low"
+      },
+      "high": [
+        "/media/m-86ad9cbcd24bc36f62a7-1800.webp"
+      ]
+    },
+    "/404.html": {
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "color-scheme": "dark light",
+        "theme-color": "#f3f2ed",
+        "description": "Diese Seite wurde nicht gefunden.",
+        "og:site_name": "SHAYE",
+        "og:title": "404 — SHAYE",
+        "og:type": "website",
+        "og:locale": "de_DE",
+        "og:description": "Diese Seite wurde nicht gefunden.",
+        "twitter:card": "summary",
+        "twitter:title": "404 — SHAYE",
+        "twitter:description": "Diese Seite wurde nicht gefunden.",
+        "robots": "noindex,nofollow"
+      },
+      "jsonld": [],
+      "headings": [
+        "404"
+      ],
+      "navigation": [
+        "Arbeiten",
+        "Fotografie",
+        "N05A",
+        "Software",
+        "Journal",
+        "Profil",
+        "Kontakt",
+        "Suche"
+      ],
+      "requests": {
+        "/media/f-0a37f7b438c7484c5d35.woff2": "High",
+        "/_astro/_..CnGI4lup.css": "VeryHigh",
+        "/_astro/composition.6c43ece2.css": "VeryHigh",
+        "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js": "High"
+      },
+      "high": []
+    }
+  },
+  "errors": []
+}

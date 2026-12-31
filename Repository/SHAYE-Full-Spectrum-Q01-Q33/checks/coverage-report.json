@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-31T12:54:55.781789+00:00",
+  "inventory_entries": 1994,
+  "routes_total": 45,
+  "routes_checked_runtime": 45,
+  "media_webp_checked": 589,
+  "media_webm_checked": 7,
+  "fonts_woff2_checked": 10,
+  "browsers_emulated": [
+    "chromium",
+    "firefox",
+    "webkit"
+  ],
+  "browsers_unverified_native": [
+    "native-safari",
+    "native-edge",
+    "physical-ios",
+    "physical-android"
+  ],
+  "axe_runs": 90,
+  "visual_comparisons": 88,
+  "mutation_controls": "24/24",
+  "requirements_counts": {
+    "PASS": 22,
+    "PARTIAL": 9,
+    "FAIL": 1,
+    "BLOCKED": 1
+  }
+}

@@ -1,0 +1,71 @@
+---
+import { captionFor, db, plates, type Entry } from "../catalog";
+import Media from "./Media.astro";
+
+interface Props {
+  item: Entry;
+}
+
+const { item } = Astro.props;
+const modes = [{ id: 1, name: "Standard" }, { id: 0, name: "Vollbild" }];
+const defaultLabel =
+  item.kind === "series"
+    ? "Fotografie"
+    : item.kind === "profile"
+      ? "Aufnahme"
+      : "Abbildung";
+---
+
+<div class="gallery-widget" data-gallery-id={item.id}>
+  {item.images.length > 0 && (
+    <>
+      <div class="modes row" role="group" aria-label="Bildanordnung" hidden>
+        {modes.map(({ id, name }) => (
+          <button type="button" data-mode={id} aria-pressed={id === 1 ? "true" : "false"}>
+            {name}
+          </button>
+        ))}
+      </div>
+    </>
+  )}
+  <div class="gallery" data-mode="1">
+    {item.images.map((asset, i) => {
+      const alt =
+        captionFor(item.id, asset) ||
+        plates[item.id]?.[i] ||
+        `${item.title} · ${defaultLabel} ${i + 1}`;
+      return (
+        <figure id={`tafel-${i + 1}`} data-asset={asset}>
+          <a
+            href={db.media[asset].sizes.at(-1)!.url}
+            aria-label={`Vergrößern – ${alt}`}
+          >
+            <Media
+              asset={asset}
+              slot={i % 5 === 0 ? "gallery-wide" : "gallery"}
+              eager={i === 0 && item.kind === "series"}
+              alt={item.alt?.[asset] || alt}
+            />
+          </a>
+          <figcaption>{alt}</figcaption>
+        </figure>
+      );
+    })}
+  </div>
+  {item.images.length === 0 && <p>Keine Abbildungen hinterlegt.</p>}
+  <dialog aria-label={`Bildbetrachter · ${item.title}`}>
+    <div>
+      <button type="button" data-close>Schließen ×</button>
+    </div>
+    <img alt="" />
+    <div>
+      <button type="button" data-step="-1" aria-label="Vorheriges Bild">
+        ←
+      </button>
+      <span aria-live="polite"></span>
+      <button type="button" data-step="1" aria-label="Nächstes Bild">
+        →
+      </button>
+    </div>
+  </dialog>
+</div>

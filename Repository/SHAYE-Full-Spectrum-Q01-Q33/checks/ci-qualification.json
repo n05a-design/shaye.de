@@ -1,0 +1,22 @@
+{
+  "status": "BLOCKED",
+  "local_workflows_valid": true,
+  "workflows": [
+    {
+      "file": ".github/workflows/ci-quality.yml",
+      "uses_count": 6,
+      "unpinned_actions": [],
+      "has_minimal_contents_read": true,
+      "no_pull_request_target": true
+    },
+    {
+      "file": ".github/workflows/security.yml",
+      "uses_count": 6,
+      "unpinned_actions": [],
+      "has_minimal_contents_read": true,
+      "no_pull_request_target": true
+    }
+  ],
+  "historic_github_repo": "https://github.com/n05a-design/shaye.de (read-only audited, PUBLIC, distinct SHA-1 archive repo)",
+  "reason_blocked": "Remote push and external GitHub Runner execution intentionally blocked without explicit owner authorization."
+}

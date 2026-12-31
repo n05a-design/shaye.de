@@ -1,0 +1,2063 @@
+{
+  "version": "1.0.0-RC1 · Audit III",
+  "commit": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16",
+  "snapshot": "afed07ff7827b0b750d51a479b8c4f94b233abbf1e5e03f651bd26dfaf7565fe",
+  "origin": "http://127.0.0.1:4376",
+  "belege": {
+    "A3-01": {
+      "Original 5": "image5.png",
+      "Original 12": "image12.png",
+      "Vorher": "A3-01-Vorher.png",
+      "Nachher": "A3-01-Nachher.png"
+    },
+    "A3-02": {
+      "Original 5": "image5.png",
+      "Vorher": "A3-02-Vorher.png",
+      "Nachher": "A3-02-Nachher.png"
+    },
+    "A3-03": {
+      "Original 7": "image7.png",
+      "Vorher": "A3-03-Vorher.png",
+      "Nachher": "A3-03-Nachher.png"
+    },
+    "A3-04": {
+      "Original 12": "image12.png",
+      "Vorher": "A3-04-Vorher.png",
+      "Nachher": "A3-04-Nachher.png"
+    },
+    "A3-05": {
+      "Original 5": "image5.png",
+      "Original 7": "image7.png",
+      "Vorher": "A3-05-Vorher.png",
+      "Nachher": "A3-05-Nachher.png"
+    },
+    "A3-06": {
+      "Original 7": "image7.png",
+      "Original 14": "image14.png",
+      "Original 8": "image8.png",
+      "Vorher": "A3-06-Vorher.png",
+      "Nachher": "A3-06-Nachher.png"
+    },
+    "A3-07": {
+      "Original 9": "image9.png",
+      "Vorher": "A3-07-Vorher.png",
+      "Nachher": "A3-07-Nachher.png"
+    },
+    "A3-08": {
+      "Original 4": "image4.png",
+      "Vorher": "A3-08-Vorher.png",
+      "Nachher": "A3-08-Nachher.png"
+    },
+    "A3-09": {
+      "Original 13": "image13.png",
+      "Vorher": "A3-09-Vorher.png",
+      "Nachher": "A3-09-Nachher.png"
+    },
+    "A3-11": {
+      "Original 6": "image6.png",
+      "Vorher": "A3-11-Vorher.png",
+      "Nachher": "A3-11-Nachher.png"
+    },
+    "A3-12": {
+      "Original 16": "image16.png",
+      "Vorher": "A3-12-Vorher.png",
+      "Nachher": "A3-12-Nachher.png"
+    },
+    "A3-13": {
+      "Original 11": "image11.png",
+      "Vorher": "A3-13-Vorher.png",
+      "Nachher": "A3-13-Nachher.png"
+    },
+    "A3-14": {
+      "Original 2": "image2.png",
+      "Original 10": "image10.png",
+      "Original 15": "image15.png",
+      "Original 3": "image3.png",
+      "Vorher": "A3-14-Vorher.png",
+      "Nachher": "A3-14-Nachher.png"
+    },
+    "A3-15": {
+      "Original 17": "image17.png",
+      "Original 1": "image1.png",
+      "Vorher": "A3-15-Vorher.png",
+      "Nachher": "A3-15-Nachher.png"
+    }
+  },
+  "matrix": [
+    {
+      "group": "Aktionen",
+      "name": "Alle Arbeiten",
+      "route": "/",
+      "dark": {
+        "Normal": "m-0-dark-0.png",
+        "Hover": "m-0-dark-1.png",
+        "Fokus": "m-0-dark-2.png",
+        "Aktiv": "m-0-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-0-light-0.png",
+        "Hover": "m-0-light-1.png",
+        "Fokus": "m-0-light-2.png",
+        "Aktiv": "m-0-light-3.png"
+      }
+    },
+    {
+      "group": "Aktionen",
+      "name": "Alle Schriftfamilien · Gelb",
+      "route": "/",
+      "dark": {
+        "Normal": "m-1-dark-0.png",
+        "Hover": "m-1-dark-1.png",
+        "Fokus": "m-1-dark-2.png",
+        "Aktiv": "m-1-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-1-light-0.png",
+        "Hover": "m-1-light-1.png",
+        "Fokus": "m-1-light-2.png",
+        "Aktiv": "m-1-light-3.png"
+      }
+    },
+    {
+      "group": "Aktionen",
+      "name": "Schrift testen",
+      "route": "/rift/",
+      "dark": {
+        "Normal": "m-2-dark-0.png",
+        "Hover": "m-2-dark-1.png",
+        "Fokus": "m-2-dark-2.png",
+        "Aktiv": "m-2-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-2-light-0.png",
+        "Hover": "m-2-light-1.png",
+        "Fokus": "m-2-light-2.png",
+        "Aktiv": "m-2-light-3.png"
+      }
+    },
+    {
+      "group": "Aktionen",
+      "name": "Profil · Projektabschluss",
+      "route": "/oase/#mehr",
+      "dark": {
+        "Normal": "m-3-dark-0.png",
+        "Hover": "m-3-dark-1.png",
+        "Fokus": "m-3-dark-2.png",
+        "Aktiv": "m-3-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-3-light-0.png",
+        "Hover": "m-3-light-1.png",
+        "Fokus": "m-3-light-2.png",
+        "Aktiv": "m-3-light-3.png"
+      }
+    },
+    {
+      "group": "Aktionen",
+      "name": "Kontakt",
+      "route": "/about/",
+      "dark": {
+        "Normal": "m-4-dark-0.png",
+        "Hover": "m-4-dark-1.png",
+        "Fokus": "m-4-dark-2.png",
+        "Aktiv": "m-4-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-4-light-0.png",
+        "Hover": "m-4-light-1.png",
+        "Fokus": "m-4-light-2.png",
+        "Aktiv": "m-4-light-3.png"
+      }
+    },
+    {
+      "group": "Aktionen",
+      "name": "Bereich · sekundär",
+      "route": "/work/",
+      "dark": {
+        "Normal": "m-5-dark-0.png",
+        "Hover": "m-5-dark-1.png",
+        "Fokus": "m-5-dark-2.png",
+        "Aktiv": "m-5-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-5-light-0.png",
+        "Hover": "m-5-light-1.png",
+        "Fokus": "m-5-light-2.png",
+        "Aktiv": "m-5-light-3.png"
+      }
+    },
+    {
+      "group": "Textlinks",
+      "name": "Streetart · Bild",
+      "route": "/",
+      "dark": {
+        "Normal": "m-6-dark-0.png",
+        "Hover": "m-6-dark-1.png",
+        "Fokus": "m-6-dark-2.png",
+        "Aktiv": "m-6-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-6-light-0.png",
+        "Hover": "m-6-light-1.png",
+        "Fokus": "m-6-light-2.png",
+        "Aktiv": "m-6-light-3.png"
+      }
+    },
+    {
+      "group": "Textlinks",
+      "name": "Profil",
+      "route": "/",
+      "dark": {
+        "Normal": "m-7-dark-0.png",
+        "Hover": "m-7-dark-1.png",
+        "Fokus": "m-7-dark-2.png",
+        "Aktiv": "m-7-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-7-light-0.png",
+        "Hover": "m-7-light-1.png",
+        "Fokus": "m-7-light-2.png",
+        "Aktiv": "m-7-light-3.png"
+      }
+    },
+    {
+      "group": "Textlinks",
+      "name": "Kontakt",
+      "route": "/",
+      "dark": {
+        "Normal": "m-8-dark-0.png",
+        "Hover": "m-8-dark-1.png",
+        "Fokus": "m-8-dark-2.png",
+        "Aktiv": "m-8-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-8-light-0.png",
+        "Hover": "m-8-light-1.png",
+        "Fokus": "m-8-light-2.png",
+        "Aktiv": "m-8-light-3.png"
+      }
+    },
+    {
+      "group": "Textlinks",
+      "name": "Journal · im Absatz",
+      "route": "/about/",
+      "dark": {
+        "Normal": "m-9-dark-0.png",
+        "Hover": "m-9-dark-1.png",
+        "Fokus": "m-9-dark-2.png",
+        "Aktiv": "m-9-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-9-light-0.png",
+        "Hover": "m-9-light-1.png",
+        "Fokus": "m-9-light-2.png",
+        "Aktiv": "m-9-light-3.png"
+      }
+    },
+    {
+      "group": "Textlinks",
+      "name": "Software ansehen",
+      "route": "/",
+      "dark": {
+        "Normal": "m-10-dark-0.png",
+        "Hover": "m-10-dark-1.png",
+        "Fokus": "m-10-dark-2.png",
+        "Aktiv": "m-10-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-10-light-0.png",
+        "Hover": "m-10-light-1.png",
+        "Fokus": "m-10-light-2.png",
+        "Aktiv": "m-10-light-3.png"
+      }
+    },
+    {
+      "group": "Textlinks",
+      "name": "Rift ausprobieren · Gelb",
+      "route": "/#schrift",
+      "dark": {
+        "Normal": "m-11-dark-0.png",
+        "Hover": "m-11-dark-1.png",
+        "Fokus": "m-11-dark-2.png",
+        "Aktiv": "m-11-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-11-light-0.png",
+        "Hover": "m-11-light-1.png",
+        "Fokus": "m-11-light-2.png",
+        "Aktiv": "m-11-light-3.png"
+      }
+    },
+    {
+      "group": "Textlinks",
+      "name": "Rechtliches · Gelb",
+      "route": "/",
+      "dark": {
+        "Normal": "m-12-dark-0.png",
+        "Hover": "m-12-dark-1.png",
+        "Fokus": "m-12-dark-2.png",
+        "Aktiv": "m-12-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-12-light-0.png",
+        "Hover": "m-12-light-1.png",
+        "Fokus": "m-12-light-2.png",
+        "Aktiv": "m-12-light-3.png"
+      }
+    },
+    {
+      "group": "Titel",
+      "name": "Projekt",
+      "route": "/work/",
+      "dark": {
+        "Normal": "m-13-dark-0.png",
+        "Hover": "m-13-dark-1.png",
+        "Fokus": "m-13-dark-2.png",
+        "Aktiv": "m-13-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-13-light-0.png",
+        "Hover": "m-13-light-1.png",
+        "Fokus": "m-13-light-2.png",
+        "Aktiv": "m-13-light-3.png"
+      }
+    },
+    {
+      "group": "Titel",
+      "name": "Artikel",
+      "route": "/blog/",
+      "dark": {
+        "Normal": "m-14-dark-0.png",
+        "Hover": "m-14-dark-1.png",
+        "Fokus": "m-14-dark-2.png",
+        "Aktiv": "m-14-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-14-light-0.png",
+        "Hover": "m-14-light-1.png",
+        "Fokus": "m-14-light-2.png",
+        "Aktiv": "m-14-light-3.png"
+      }
+    },
+    {
+      "group": "Titel",
+      "name": "Software",
+      "route": "/projects/",
+      "dark": {
+        "Normal": "m-15-dark-0.png",
+        "Hover": "m-15-dark-1.png",
+        "Fokus": "m-15-dark-2.png",
+        "Aktiv": "m-15-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-15-light-0.png",
+        "Hover": "m-15-light-1.png",
+        "Fokus": "m-15-light-2.png",
+        "Aktiv": "m-15-light-3.png"
+      }
+    },
+    {
+      "group": "Titel",
+      "name": "Fotografie",
+      "route": "/fotografie/",
+      "dark": {
+        "Normal": "m-16-dark-0.png",
+        "Hover": "m-16-dark-1.png",
+        "Fokus": "m-16-dark-2.png",
+        "Aktiv": "m-16-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-16-light-0.png",
+        "Hover": "m-16-light-1.png",
+        "Fokus": "m-16-light-2.png",
+        "Aktiv": "m-16-light-3.png"
+      }
+    },
+    {
+      "group": "Titel",
+      "name": "Suche · Bild",
+      "route": "/suche/",
+      "dark": {
+        "Normal": "m-17-dark-0.png",
+        "Hover": "m-17-dark-1.png",
+        "Fokus": "m-17-dark-2.png",
+        "Aktiv": "m-17-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-17-light-0.png",
+        "Hover": "m-17-light-1.png",
+        "Fokus": "m-17-light-2.png",
+        "Aktiv": "m-17-light-3.png"
+      }
+    },
+    {
+      "group": "Titel",
+      "name": "Signatur",
+      "route": "/oase/#mehr",
+      "dark": {
+        "Normal": "m-18-dark-0.png",
+        "Hover": "m-18-dark-1.png",
+        "Fokus": "m-18-dark-2.png",
+        "Aktiv": "m-18-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-18-light-0.png",
+        "Hover": "m-18-light-1.png",
+        "Fokus": "m-18-light-2.png",
+        "Aktiv": "m-18-light-3.png"
+      }
+    },
+    {
+      "group": "Titel",
+      "name": "Kategorie",
+      "route": "/",
+      "dark": {
+        "Normal": "m-19-dark-0.png",
+        "Hover": "m-19-dark-1.png",
+        "Fokus": "m-19-dark-2.png",
+        "Aktiv": "m-19-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-19-light-0.png",
+        "Hover": "m-19-light-1.png",
+        "Fokus": "m-19-light-2.png",
+        "Aktiv": "m-19-light-3.png"
+      }
+    },
+    {
+      "group": "Titel",
+      "name": "Arbeitsfeld",
+      "route": "/about/",
+      "dark": {
+        "Normal": "m-20-dark-0.png",
+        "Hover": "m-20-dark-1.png",
+        "Fokus": "m-20-dark-2.png",
+        "Aktiv": "m-20-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-20-light-0.png",
+        "Hover": "m-20-light-1.png",
+        "Fokus": "m-20-light-2.png",
+        "Aktiv": "m-20-light-3.png"
+      }
+    },
+    {
+      "group": "Marke und Bühne",
+      "name": "SHAYE · Header",
+      "route": "/",
+      "dark": {
+        "Normal": "m-21-dark-0.png",
+        "Hover": "m-21-dark-1.png",
+        "Fokus": "m-21-dark-2.png",
+        "Aktiv": "m-21-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-21-light-0.png",
+        "Hover": "m-21-light-1.png",
+        "Fokus": "m-21-light-2.png",
+        "Aktiv": "m-21-light-3.png"
+      }
+    },
+    {
+      "group": "Marke und Bühne",
+      "name": "SHAYE · Bühne",
+      "route": "/",
+      "dark": {
+        "Normal": "m-22-dark-0.png",
+        "Hover": "m-22-dark-1.png",
+        "Fokus": "m-22-dark-2.png",
+        "Aktiv": "m-22-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-22-light-0.png",
+        "Hover": "m-22-light-1.png",
+        "Fokus": "m-22-light-2.png",
+        "Aktiv": "m-22-light-3.png"
+      }
+    },
+    {
+      "group": "Marke und Bühne",
+      "name": "Futur · Schrift.",
+      "route": "/#schrift",
+      "dark": {
+        "Normal": "m-23-dark-0.png",
+        "Hover": "m-23-dark-1.png",
+        "Fokus": "m-23-dark-2.png",
+        "Aktiv": "m-23-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-23-light-0.png",
+        "Hover": "m-23-light-1.png",
+        "Fokus": "m-23-light-2.png",
+        "Aktiv": "m-23-light-3.png"
+      }
+    },
+    {
+      "group": "Marke und Bühne",
+      "name": "Kontakt · Mono",
+      "route": "/oase/#mehr",
+      "dark": {
+        "Normal": "m-24-dark-0.png",
+        "Hover": "m-24-dark-1.png",
+        "Fokus": "m-24-dark-2.png",
+        "Aktiv": "m-24-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-24-light-0.png",
+        "Hover": "m-24-light-1.png",
+        "Fokus": "m-24-light-2.png",
+        "Aktiv": "m-24-light-3.png"
+      }
+    },
+    {
+      "group": "Marke und Bühne",
+      "name": "E-Mail · Mono",
+      "route": "/kontakt/",
+      "dark": {
+        "Normal": "m-25-dark-0.png",
+        "Hover": "m-25-dark-1.png",
+        "Fokus": "m-25-dark-2.png",
+        "Aktiv": "m-25-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-25-light-0.png",
+        "Hover": "m-25-light-1.png",
+        "Fokus": "m-25-light-2.png",
+        "Aktiv": "m-25-light-3.png"
+      }
+    },
+    {
+      "group": "Steuerung",
+      "name": "Standard",
+      "route": "/architektur/#strecke",
+      "dark": {
+        "Normal": "m-26-dark-0.png",
+        "Hover": "m-26-dark-1.png",
+        "Fokus": "m-26-dark-2.png",
+        "Aktiv": "m-26-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-26-light-0.png",
+        "Hover": "m-26-light-1.png",
+        "Fokus": "m-26-light-2.png",
+        "Aktiv": "m-26-light-3.png"
+      }
+    },
+    {
+      "group": "Steuerung",
+      "name": "Index",
+      "route": "/",
+      "dark": {
+        "Normal": "m-27-dark-0.png",
+        "Hover": "m-27-dark-1.png",
+        "Fokus": "m-27-dark-2.png",
+        "Aktiv": "m-27-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-27-light-0.png",
+        "Hover": "m-27-light-1.png",
+        "Fokus": "m-27-light-2.png",
+        "Aktiv": "m-27-light-3.png"
+      }
+    },
+    {
+      "group": "Steuerung",
+      "name": "Galerie",
+      "route": "/architektur/#strecke",
+      "dark": {
+        "Normal": "m-28-dark-0.png",
+        "Hover": "m-28-dark-1.png",
+        "Fokus": "m-28-dark-2.png",
+        "Aktiv": "m-28-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-28-light-0.png",
+        "Hover": "m-28-light-1.png",
+        "Fokus": "m-28-light-2.png",
+        "Aktiv": "m-28-light-3.png"
+      }
+    },
+    {
+      "group": "Steuerung",
+      "name": "Slider",
+      "route": "/",
+      "dark": {
+        "Normal": "m-29-dark-0.png",
+        "Hover": "m-29-dark-1.png",
+        "Fokus": "m-29-dark-2.png",
+        "Aktiv": "m-29-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-29-light-0.png",
+        "Hover": "m-29-light-1.png",
+        "Fokus": "m-29-light-2.png",
+        "Aktiv": "m-29-light-3.png"
+      }
+    },
+    {
+      "group": "Steuerung",
+      "name": "Schrifttester",
+      "route": "/rift/#probe",
+      "dark": {
+        "Normal": "m-30-dark-0.png",
+        "Hover": "m-30-dark-1.png",
+        "Fokus": "m-30-dark-2.png",
+        "Aktiv": "m-30-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-30-light-0.png",
+        "Hover": "m-30-light-1.png",
+        "Fokus": "m-30-light-2.png",
+        "Aktiv": "m-30-light-3.png"
+      }
+    },
+    {
+      "group": "Überschriften",
+      "name": "H1 · Seite",
+      "route": "/suche/",
+      "dark": {
+        "Normal": "m-31-dark-0.png"
+      },
+      "light": {
+        "Normal": "m-31-light-0.png"
+      }
+    },
+    {
+      "group": "Überschriften",
+      "name": "H1 · Projekt",
+      "route": "/oase/",
+      "dark": {
+        "Normal": "m-32-dark-0.png"
+      },
+      "light": {
+        "Normal": "m-32-light-0.png"
+      }
+    },
+    {
+      "group": "Überschriften",
+      "name": "H1 · Artikel",
+      "route": "/blog/balance/",
+      "dark": {
+        "Normal": "m-33-dark-0.png"
+      },
+      "light": {
+        "Normal": "m-33-light-0.png"
+      }
+    },
+    {
+      "group": "Überschriften",
+      "name": "H2 · Profil",
+      "route": "/about/",
+      "dark": {
+        "Normal": "m-34-dark-0.png"
+      },
+      "light": {
+        "Normal": "m-34-light-0.png"
+      }
+    },
+    {
+      "group": "Überschriften",
+      "name": "H3 · Projektkontext",
+      "route": "/oase/",
+      "dark": {
+        "Normal": "m-35-dark-0.png"
+      },
+      "light": {
+        "Normal": "m-35-light-0.png"
+      }
+    },
+    {
+      "group": "Lesetext",
+      "name": "Oase",
+      "route": "/oase/#kontext",
+      "dark": {
+        "Normal": "m-36-dark-0.png"
+      },
+      "light": {
+        "Normal": "m-36-light-0.png"
+      }
+    },
+    {
+      "group": "Lesetext",
+      "name": "Rift",
+      "route": "/rift/",
+      "dark": {
+        "Normal": "m-37-dark-0.png"
+      },
+      "light": {
+        "Normal": "m-37-light-0.png"
+      }
+    },
+    {
+      "group": "Lesetext",
+      "name": "Software",
+      "route": "/projects/glide-to-do/",
+      "dark": {
+        "Normal": "m-38-dark-0.png"
+      },
+      "light": {
+        "Normal": "m-38-light-0.png"
+      }
+    },
+    {
+      "group": "Lesetext",
+      "name": "Fotografie · Serienintro",
+      "route": "/architektur/",
+      "dark": {
+        "Normal": "m-39-dark-0.png"
+      },
+      "light": {
+        "Normal": "m-39-light-0.png"
+      }
+    },
+    {
+      "group": "Lesetext",
+      "name": "Journal",
+      "route": "/blog/",
+      "dark": {
+        "Normal": "m-40-dark-0.png"
+      },
+      "light": {
+        "Normal": "m-40-light-0.png"
+      }
+    },
+    {
+      "group": "Vorschau",
+      "name": "Suche · breite Vorlage",
+      "route": "/suche/",
+      "dark": {
+        "Normal": "m-41-dark-0.png"
+      },
+      "light": {
+        "Normal": "m-41-light-0.png"
+      }
+    },
+    {
+      "group": "Vorschau",
+      "name": "Suche · Fotografie",
+      "route": "/suche/",
+      "dark": {
+        "Normal": "m-42-dark-0.png"
+      },
+      "light": {
+        "Normal": "m-42-light-0.png"
+      }
+    },
+    {
+      "group": "Vorschau",
+      "name": "Fotografie · Panorama",
+      "route": "/fotografie/",
+      "dark": {
+        "Normal": "m-43-dark-0.png"
+      },
+      "light": {
+        "Normal": "m-43-light-0.png"
+      }
+    },
+    {
+      "group": "Vorschau",
+      "name": "Artikel",
+      "route": "/blog/",
+      "dark": {
+        "Normal": "m-44-dark-0.png"
+      },
+      "light": {
+        "Normal": "m-44-light-0.png"
+      }
+    },
+    {
+      "group": "Vorschau",
+      "name": "Projekt",
+      "route": "/work/",
+      "dark": {
+        "Normal": "m-45-dark-0.png"
+      },
+      "light": {
+        "Normal": "m-45-light-0.png"
+      }
+    },
+    {
+      "group": "Titel",
+      "name": "Kategorie · eingebetteter Link",
+      "route": "/",
+      "dark": {
+        "Normal": "m-46-dark-0.png",
+        "Hover": "m-46-dark-1.png",
+        "Fokus": "m-46-dark-2.png",
+        "Aktiv": "m-46-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-46-light-0.png",
+        "Hover": "m-46-light-1.png",
+        "Fokus": "m-46-light-2.png",
+        "Aktiv": "m-46-light-3.png"
+      }
+    },
+    {
+      "group": "Rift · Formvergleich",
+      "name": "Gewicht 450 · Breite 0 · Rift 100",
+      "route": "/",
+      "dark": {
+        "Glyphenstudie": "glyph-450-0-100.png"
+      },
+      "light": {
+        "Glyphenstudie": "glyph-450-0-100.png"
+      }
+    },
+    {
+      "group": "Rift · Formvergleich",
+      "name": "Gewicht 450 · Breite 30 · Rift 100",
+      "route": "/",
+      "dark": {
+        "Glyphenstudie": "glyph-450-30-100.png"
+      },
+      "light": {
+        "Glyphenstudie": "glyph-450-30-100.png"
+      }
+    },
+    {
+      "group": "Rift · Formvergleich",
+      "name": "Gewicht 450 · Breite 50 · Rift 100",
+      "route": "/",
+      "dark": {
+        "Glyphenstudie": "glyph-450-50-100.png"
+      },
+      "light": {
+        "Glyphenstudie": "glyph-450-50-100.png"
+      }
+    },
+    {
+      "group": "Rift · Formvergleich",
+      "name": "Gewicht 450 · Breite 50 · Rift 0",
+      "route": "/",
+      "dark": {
+        "Glyphenstudie": "glyph-450-50-0.png"
+      },
+      "light": {
+        "Glyphenstudie": "glyph-450-50-0.png"
+      }
+    },
+    {
+      "group": "Rift · Formvergleich",
+      "name": "Gewicht 600 · Breite 30 · Rift 0",
+      "route": "/",
+      "dark": {
+        "Glyphenstudie": "glyph-600-30-0.png"
+      },
+      "light": {
+        "Glyphenstudie": "glyph-600-30-0.png"
+      }
+    },
+    {
+      "group": "Rift · Formvergleich",
+      "name": "Gewicht 600 · Breite 50 · Rift 0",
+      "route": "/",
+      "dark": {
+        "Glyphenstudie": "glyph-600-50-0.png"
+      },
+      "light": {
+        "Glyphenstudie": "glyph-600-50-0.png"
+      }
+    },
+    {
+      "group": "Rift · Formvergleich",
+      "name": "Gewicht 760 · Breite 0 · Rift 100",
+      "route": "/",
+      "dark": {
+        "Glyphenstudie": "glyph-760-0-100.png"
+      },
+      "light": {
+        "Glyphenstudie": "glyph-760-0-100.png"
+      }
+    },
+    {
+      "group": "Rift · Formvergleich",
+      "name": "Gewicht 760 · Breite 36 · Rift 100",
+      "route": "/",
+      "dark": {
+        "Glyphenstudie": "glyph-760-36-100.png"
+      },
+      "light": {
+        "Glyphenstudie": "glyph-760-36-100.png"
+      }
+    }
+  ],
+  "dimensions": {
+    "m-0-light-0.png": [
+      226,
+      84
+    ],
+    "m-0-light-1.png": [
+      226,
+      84
+    ],
+    "m-0-light-2.png": [
+      226,
+      84
+    ],
+    "m-0-light-3.png": [
+      226,
+      84
+    ],
+    "m-0-dark-0.png": [
+      226,
+      84
+    ],
+    "m-0-dark-1.png": [
+      226,
+      84
+    ],
+    "m-0-dark-2.png": [
+      226,
+      84
+    ],
+    "m-0-dark-3.png": [
+      226,
+      84
+    ],
+    "m-1-light-0.png": [
+      248,
+      84
+    ],
+    "m-1-light-1.png": [
+      248,
+      84
+    ],
+    "m-1-light-2.png": [
+      248,
+      84
+    ],
+    "m-1-light-3.png": [
+      248,
+      84
+    ],
+    "m-1-dark-0.png": [
+      248,
+      84
+    ],
+    "m-1-dark-1.png": [
+      248,
+      84
+    ],
+    "m-1-dark-2.png": [
+      248,
+      84
+    ],
+    "m-1-dark-3.png": [
+      248,
+      84
+    ],
+    "m-2-light-0.png": [
+      197,
+      84
+    ],
+    "m-2-light-1.png": [
+      197,
+      84
+    ],
+    "m-2-light-2.png": [
+      197,
+      84
+    ],
+    "m-2-light-3.png": [
+      197,
+      84
+    ],
+    "m-2-dark-0.png": [
+      197,
+      84
+    ],
+    "m-2-dark-1.png": [
+      197,
+      84
+    ],
+    "m-2-dark-2.png": [
+      197,
+      84
+    ],
+    "m-2-dark-3.png": [
+      197,
+      84
+    ],
+    "m-3-light-0.png": [
+      141,
+      84
+    ],
+    "m-3-light-1.png": [
+      141,
+      84
+    ],
+    "m-3-light-2.png": [
+      141,
+      84
+    ],
+    "m-3-light-3.png": [
+      141,
+      84
+    ],
+    "m-3-dark-0.png": [
+      141,
+      84
+    ],
+    "m-3-dark-1.png": [
+      141,
+      84
+    ],
+    "m-3-dark-2.png": [
+      141,
+      84
+    ],
+    "m-3-dark-3.png": [
+      141,
+      84
+    ],
+    "m-4-light-0.png": [
+      162,
+      84
+    ],
+    "m-4-light-1.png": [
+      162,
+      84
+    ],
+    "m-4-light-2.png": [
+      162,
+      84
+    ],
+    "m-4-light-3.png": [
+      162,
+      84
+    ],
+    "m-4-dark-0.png": [
+      162,
+      84
+    ],
+    "m-4-dark-1.png": [
+      162,
+      84
+    ],
+    "m-4-dark-2.png": [
+      162,
+      84
+    ],
+    "m-4-dark-3.png": [
+      162,
+      84
+    ],
+    "m-5-light-0.png": [
+      143,
+      80
+    ],
+    "m-5-light-1.png": [
+      143,
+      80
+    ],
+    "m-5-light-2.png": [
+      143,
+      80
+    ],
+    "m-5-light-3.png": [
+      143,
+      80
+    ],
+    "m-5-dark-0.png": [
+      143,
+      80
+    ],
+    "m-5-dark-1.png": [
+      143,
+      80
+    ],
+    "m-5-dark-2.png": [
+      143,
+      80
+    ],
+    "m-5-dark-3.png": [
+      143,
+      80
+    ],
+    "m-6-light-0.png": [
+      146,
+      85
+    ],
+    "m-6-light-1.png": [
+      146,
+      85
+    ],
+    "m-6-light-2.png": [
+      146,
+      85
+    ],
+    "m-6-light-3.png": [
+      146,
+      85
+    ],
+    "m-6-dark-0.png": [
+      146,
+      85
+    ],
+    "m-6-dark-1.png": [
+      146,
+      85
+    ],
+    "m-6-dark-2.png": [
+      146,
+      85
+    ],
+    "m-6-dark-3.png": [
+      146,
+      85
+    ],
+    "m-7-light-0.png": [
+      87,
+      80
+    ],
+    "m-7-light-1.png": [
+      87,
+      80
+    ],
+    "m-7-light-2.png": [
+      87,
+      80
+    ],
+    "m-7-light-3.png": [
+      87,
+      80
+    ],
+    "m-7-dark-0.png": [
+      87,
+      80
+    ],
+    "m-7-dark-1.png": [
+      87,
+      80
+    ],
+    "m-7-dark-2.png": [
+      87,
+      80
+    ],
+    "m-7-dark-3.png": [
+      87,
+      80
+    ],
+    "m-8-light-0.png": [
+      107,
+      80
+    ],
+    "m-8-light-1.png": [
+      107,
+      80
+    ],
+    "m-8-light-2.png": [
+      107,
+      80
+    ],
+    "m-8-light-3.png": [
+      107,
+      80
+    ],
+    "m-8-dark-0.png": [
+      107,
+      80
+    ],
+    "m-8-dark-1.png": [
+      107,
+      80
+    ],
+    "m-8-dark-2.png": [
+      107,
+      80
+    ],
+    "m-8-dark-3.png": [
+      107,
+      80
+    ],
+    "m-9-light-0.png": [
+      146,
+      80
+    ],
+    "m-9-light-1.png": [
+      146,
+      80
+    ],
+    "m-9-light-2.png": [
+      146,
+      80
+    ],
+    "m-9-light-3.png": [
+      146,
+      80
+    ],
+    "m-9-dark-0.png": [
+      146,
+      80
+    ],
+    "m-9-dark-1.png": [
+      146,
+      80
+    ],
+    "m-9-dark-2.png": [
+      146,
+      80
+    ],
+    "m-9-dark-3.png": [
+      146,
+      80
+    ],
+    "m-10-light-0.png": [
+      183,
+      56
+    ],
+    "m-10-light-1.png": [
+      183,
+      56
+    ],
+    "m-10-light-2.png": [
+      183,
+      56
+    ],
+    "m-10-light-3.png": [
+      183,
+      56
+    ],
+    "m-10-dark-0.png": [
+      183,
+      56
+    ],
+    "m-10-dark-1.png": [
+      183,
+      56
+    ],
+    "m-10-dark-2.png": [
+      183,
+      56
+    ],
+    "m-10-dark-3.png": [
+      183,
+      56
+    ],
+    "m-11-light-0.png": [
+      177,
+      80
+    ],
+    "m-11-light-1.png": [
+      177,
+      80
+    ],
+    "m-11-light-2.png": [
+      177,
+      80
+    ],
+    "m-11-light-3.png": [
+      177,
+      80
+    ],
+    "m-11-dark-0.png": [
+      177,
+      80
+    ],
+    "m-11-dark-1.png": [
+      177,
+      80
+    ],
+    "m-11-dark-2.png": [
+      177,
+      80
+    ],
+    "m-11-dark-3.png": [
+      177,
+      80
+    ],
+    "m-12-light-0.png": [
+      111,
+      80
+    ],
+    "m-12-light-1.png": [
+      111,
+      80
+    ],
+    "m-12-light-2.png": [
+      111,
+      80
+    ],
+    "m-12-light-3.png": [
+      111,
+      80
+    ],
+    "m-12-dark-0.png": [
+      111,
+      80
+    ],
+    "m-12-dark-1.png": [
+      111,
+      80
+    ],
+    "m-12-dark-2.png": [
+      111,
+      80
+    ],
+    "m-12-dark-3.png": [
+      111,
+      80
+    ],
+    "m-13-light-0.png": [
+      540,
+      83
+    ],
+    "m-13-light-1.png": [
+      540,
+      83
+    ],
+    "m-13-light-2.png": [
+      540,
+      83
+    ],
+    "m-13-light-3.png": [
+      540,
+      83
+    ],
+    "m-13-dark-0.png": [
+      540,
+      83
+    ],
+    "m-13-dark-1.png": [
+      540,
+      83
+    ],
+    "m-13-dark-2.png": [
+      540,
+      83
+    ],
+    "m-13-dark-3.png": [
+      540,
+      83
+    ],
+    "m-14-light-0.png": [
+      270,
+      83
+    ],
+    "m-14-light-1.png": [
+      270,
+      83
+    ],
+    "m-14-light-2.png": [
+      270,
+      83
+    ],
+    "m-14-light-3.png": [
+      270,
+      83
+    ],
+    "m-14-dark-0.png": [
+      270,
+      83
+    ],
+    "m-14-dark-1.png": [
+      270,
+      83
+    ],
+    "m-14-dark-2.png": [
+      270,
+      83
+    ],
+    "m-14-dark-3.png": [
+      270,
+      83
+    ],
+    "m-15-light-0.png": [
+      241,
+      93
+    ],
+    "m-15-light-1.png": [
+      241,
+      93
+    ],
+    "m-15-light-2.png": [
+      241,
+      93
+    ],
+    "m-15-light-3.png": [
+      241,
+      93
+    ],
+    "m-15-dark-0.png": [
+      241,
+      93
+    ],
+    "m-15-dark-1.png": [
+      241,
+      93
+    ],
+    "m-15-dark-2.png": [
+      241,
+      93
+    ],
+    "m-15-dark-3.png": [
+      241,
+      93
+    ],
+    "m-16-light-0.png": [
+      430,
+      108
+    ],
+    "m-16-light-1.png": [
+      430,
+      108
+    ],
+    "m-16-light-2.png": [
+      430,
+      108
+    ],
+    "m-16-light-3.png": [
+      430,
+      108
+    ],
+    "m-16-dark-0.png": [
+      430,
+      108
+    ],
+    "m-16-dark-1.png": [
+      430,
+      108
+    ],
+    "m-16-dark-2.png": [
+      430,
+      108
+    ],
+    "m-16-dark-3.png": [
+      430,
+      108
+    ],
+    "m-17-light-0.png": [
+      462,
+      97
+    ],
+    "m-17-light-1.png": [
+      462,
+      97
+    ],
+    "m-17-light-2.png": [
+      462,
+      97
+    ],
+    "m-17-light-3.png": [
+      462,
+      97
+    ],
+    "m-17-dark-0.png": [
+      462,
+      97
+    ],
+    "m-17-dark-1.png": [
+      462,
+      97
+    ],
+    "m-17-dark-2.png": [
+      462,
+      97
+    ],
+    "m-17-dark-3.png": [
+      462,
+      97
+    ],
+    "m-18-light-0.png": [
+      571,
+      101
+    ],
+    "m-18-light-1.png": [
+      571,
+      101
+    ],
+    "m-18-light-2.png": [
+      571,
+      101
+    ],
+    "m-18-light-3.png": [
+      571,
+      101
+    ],
+    "m-18-dark-0.png": [
+      571,
+      101
+    ],
+    "m-18-dark-1.png": [
+      571,
+      101
+    ],
+    "m-18-dark-2.png": [
+      571,
+      101
+    ],
+    "m-18-dark-3.png": [
+      571,
+      101
+    ],
+    "m-19-light-0.png": [
+      633,
+      93
+    ],
+    "m-19-light-1.png": [
+      633,
+      93
+    ],
+    "m-19-light-2.png": [
+      633,
+      93
+    ],
+    "m-19-light-3.png": [
+      633,
+      93
+    ],
+    "m-19-dark-0.png": [
+      633,
+      93
+    ],
+    "m-19-dark-1.png": [
+      633,
+      93
+    ],
+    "m-19-dark-2.png": [
+      633,
+      93
+    ],
+    "m-19-dark-3.png": [
+      633,
+      93
+    ],
+    "m-20-light-0.png": [
+      720,
+      124
+    ],
+    "m-20-light-1.png": [
+      720,
+      124
+    ],
+    "m-20-light-2.png": [
+      720,
+      124
+    ],
+    "m-20-light-3.png": [
+      720,
+      124
+    ],
+    "m-20-dark-0.png": [
+      720,
+      124
+    ],
+    "m-20-dark-1.png": [
+      720,
+      124
+    ],
+    "m-20-dark-2.png": [
+      720,
+      124
+    ],
+    "m-20-dark-3.png": [
+      720,
+      124
+    ],
+    "m-21-light-0.png": [
+      178,
+      75
+    ],
+    "m-21-light-1.png": [
+      178,
+      75
+    ],
+    "m-21-light-2.png": [
+      178,
+      75
+    ],
+    "m-21-light-3.png": [
+      178,
+      75
+    ],
+    "m-21-dark-0.png": [
+      178,
+      75
+    ],
+    "m-21-dark-1.png": [
+      178,
+      75
+    ],
+    "m-21-dark-2.png": [
+      178,
+      75
+    ],
+    "m-21-dark-3.png": [
+      178,
+      75
+    ],
+    "m-22-light-0.png": [
+      1192,
+      324
+    ],
+    "m-22-light-1.png": [
+      1192,
+      324
+    ],
+    "m-22-light-2.png": [
+      1192,
+      324
+    ],
+    "m-22-light-3.png": [
+      1192,
+      324
+    ],
+    "m-22-dark-0.png": [
+      1192,
+      324
+    ],
+    "m-22-dark-1.png": [
+      1192,
+      324
+    ],
+    "m-22-dark-2.png": [
+      1192,
+      324
+    ],
+    "m-22-dark-3.png": [
+      1192,
+      324
+    ],
+    "m-23-light-0.png": [
+      446,
+      183
+    ],
+    "m-23-light-1.png": [
+      446,
+      183
+    ],
+    "m-23-light-2.png": [
+      446,
+      183
+    ],
+    "m-23-light-3.png": [
+      446,
+      183
+    ],
+    "m-23-dark-0.png": [
+      446,
+      183
+    ],
+    "m-23-dark-1.png": [
+      446,
+      183
+    ],
+    "m-23-dark-2.png": [
+      446,
+      183
+    ],
+    "m-23-dark-3.png": [
+      446,
+      183
+    ],
+    "m-24-light-0.png": [
+      1284,
+      250
+    ],
+    "m-24-light-1.png": [
+      1284,
+      250
+    ],
+    "m-24-light-2.png": [
+      1284,
+      250
+    ],
+    "m-24-light-3.png": [
+      1284,
+      250
+    ],
+    "m-24-dark-0.png": [
+      1284,
+      250
+    ],
+    "m-24-dark-1.png": [
+      1284,
+      250
+    ],
+    "m-24-dark-2.png": [
+      1284,
+      250
+    ],
+    "m-24-dark-3.png": [
+      1284,
+      250
+    ],
+    "m-25-light-0.png": [
+      673,
+      197
+    ],
+    "m-25-light-1.png": [
+      673,
+      197
+    ],
+    "m-25-light-2.png": [
+      673,
+      197
+    ],
+    "m-25-light-3.png": [
+      673,
+      197
+    ],
+    "m-25-dark-0.png": [
+      673,
+      197
+    ],
+    "m-25-dark-1.png": [
+      673,
+      197
+    ],
+    "m-25-dark-2.png": [
+      673,
+      197
+    ],
+    "m-25-dark-3.png": [
+      673,
+      197
+    ],
+    "m-26-light-0.png": [
+      108,
+      80
+    ],
+    "m-26-light-1.png": [
+      108,
+      80
+    ],
+    "m-26-light-2.png": [
+      108,
+      80
+    ],
+    "m-26-light-3.png": [
+      108,
+      80
+    ],
+    "m-26-dark-0.png": [
+      108,
+      80
+    ],
+    "m-26-dark-1.png": [
+      108,
+      80
+    ],
+    "m-26-dark-2.png": [
+      108,
+      80
+    ],
+    "m-26-dark-3.png": [
+      108,
+      80
+    ],
+    "m-27-light-0.png": [
+      138,
+      80
+    ],
+    "m-27-light-1.png": [
+      138,
+      80
+    ],
+    "m-27-light-2.png": [
+      138,
+      80
+    ],
+    "m-27-light-3.png": [
+      138,
+      80
+    ],
+    "m-27-dark-0.png": [
+      138,
+      80
+    ],
+    "m-27-dark-1.png": [
+      138,
+      80
+    ],
+    "m-27-dark-2.png": [
+      138,
+      80
+    ],
+    "m-27-dark-3.png": [
+      138,
+      80
+    ],
+    "m-28-light-0.png": [
+      95,
+      80
+    ],
+    "m-28-light-1.png": [
+      95,
+      80
+    ],
+    "m-28-light-2.png": [
+      95,
+      80
+    ],
+    "m-28-light-3.png": [
+      95,
+      80
+    ],
+    "m-28-dark-0.png": [
+      95,
+      80
+    ],
+    "m-28-dark-1.png": [
+      95,
+      80
+    ],
+    "m-28-dark-2.png": [
+      95,
+      80
+    ],
+    "m-28-dark-3.png": [
+      95,
+      80
+    ],
+    "m-29-light-0.png": [
+      212,
+      90
+    ],
+    "m-29-light-1.png": [
+      212,
+      90
+    ],
+    "m-29-light-2.png": [
+      212,
+      90
+    ],
+    "m-29-light-3.png": [
+      212,
+      90
+    ],
+    "m-29-dark-0.png": [
+      212,
+      90
+    ],
+    "m-29-dark-1.png": [
+      212,
+      90
+    ],
+    "m-29-dark-2.png": [
+      212,
+      90
+    ],
+    "m-29-dark-3.png": [
+      212,
+      90
+    ],
+    "m-30-light-0.png": [
+      255,
+      80
+    ],
+    "m-30-light-1.png": [
+      255,
+      80
+    ],
+    "m-30-light-2.png": [
+      255,
+      80
+    ],
+    "m-30-light-3.png": [
+      255,
+      80
+    ],
+    "m-30-dark-0.png": [
+      255,
+      80
+    ],
+    "m-30-dark-1.png": [
+      255,
+      80
+    ],
+    "m-30-dark-2.png": [
+      255,
+      80
+    ],
+    "m-30-dark-3.png": [
+      255,
+      80
+    ],
+    "m-31-light-0.png": [
+      325,
+      149
+    ],
+    "m-31-dark-0.png": [
+      325,
+      149
+    ],
+    "m-32-light-0.png": [
+      1143,
+      140
+    ],
+    "m-32-dark-0.png": [
+      1143,
+      140
+    ],
+    "m-33-light-0.png": [
+      299,
+      126
+    ],
+    "m-33-dark-0.png": [
+      299,
+      126
+    ],
+    "m-34-light-0.png": [
+      629,
+      93
+    ],
+    "m-34-dark-0.png": [
+      629,
+      93
+    ],
+    "m-35-light-0.png": [
+      716,
+      64
+    ],
+    "m-35-dark-0.png": [
+      716,
+      64
+    ],
+    "m-36-light-0.png": [
+      939,
+      494
+    ],
+    "m-36-dark-0.png": [
+      939,
+      494
+    ],
+    "m-37-light-0.png": [
+      1011,
+      363
+    ],
+    "m-37-dark-0.png": [
+      1011,
+      363
+    ],
+    "m-38-light-0.png": [
+      576,
+      129
+    ],
+    "m-38-dark-0.png": [
+      576,
+      129
+    ],
+    "m-39-light-0.png": [
+      576,
+      129
+    ],
+    "m-39-dark-0.png": [
+      576,
+      129
+    ],
+    "m-40-light-0.png": [
+      576,
+      98
+    ],
+    "m-40-dark-0.png": [
+      576,
+      98
+    ],
+    "m-41-light-0.png": [
+      642,
+      391
+    ],
+    "m-41-dark-0.png": [
+      642,
+      391
+    ],
+    "m-42-light-0.png": [
+      642,
+      391
+    ],
+    "m-42-dark-0.png": [
+      642,
+      391
+    ],
+    "m-43-light-0.png": [
+      1284,
+      594
+    ],
+    "m-43-dark-0.png": [
+      1284,
+      594
+    ],
+    "m-44-light-0.png": [
+      216,
+      130
+    ],
+    "m-44-dark-0.png": [
+      216,
+      130
+    ],
+    "m-45-light-0.png": [
+      644,
+      344
+    ],
+    "m-45-dark-0.png": [
+      644,
+      344
+    ],
+    "m-46-light-0.png": [
+      595,
+      93
+    ],
+    "m-46-light-1.png": [
+      595,
+      93
+    ],
+    "m-46-light-2.png": [
+      595,
+      93
+    ],
+    "m-46-light-3.png": [
+      595,
+      93
+    ],
+    "m-46-dark-0.png": [
+      595,
+      93
+    ],
+    "m-46-dark-1.png": [
+      595,
+      93
+    ],
+    "m-46-dark-2.png": [
+      595,
+      93
+    ],
+    "m-46-dark-3.png": [
+      595,
+      93
+    ],
+    "glyph-450-0-100.png": [
+      1366,
+      236
+    ],
+    "glyph-450-30-100.png": [
+      1366,
+      236
+    ],
+    "glyph-450-50-100.png": [
+      1366,
+      236
+    ],
+    "glyph-450-50-0.png": [
+      1366,
+      236
+    ],
+    "glyph-600-30-0.png": [
+      1366,
+      236
+    ],
+    "glyph-600-50-0.png": [
+      1366,
+      236
+    ],
+    "glyph-760-0-100.png": [
+      1366,
+      236
+    ],
+    "glyph-760-36-100.png": [
+      1366,
+      236
+    ]
+  }
+}

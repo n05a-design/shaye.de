@@ -1,0 +1,623 @@
+{
+  "status": "PASS",
+  "comparisons": 88,
+  "max_diff_pct": 0.0,
+  "diffs": [
+    {
+      "candidate": "228e61f8e37d941a4a3909758377373aa4c5c2933375620a0f4ed5fd90efbd8e",
+      "reference": "228e61f8e37d941a4a3909758377373aa4c5c2933375620a0f4ed5fd90efbd8e",
+      "route": "/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "6f90a6c485e3251754a60b0a7725d0d6b9fddf2fe651f303dc56b04fc9fb9f79",
+      "reference": "6f90a6c485e3251754a60b0a7725d0d6b9fddf2fe651f303dc56b04fc9fb9f79",
+      "route": "/about/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "4d30515e80f787ec5eaede2e056862ae41f63dcbda4ec582d9c156bcdd067a10",
+      "reference": "4d30515e80f787ec5eaede2e056862ae41f63dcbda4ec582d9c156bcdd067a10",
+      "route": "/alarmstufe-brot/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "2303e7b7a73e1d8b5a6b43eb9baab12dd5f5d2fcf0448c6d7c2f96fd540e1e80",
+      "reference": "2303e7b7a73e1d8b5a6b43eb9baab12dd5f5d2fcf0448c6d7c2f96fd540e1e80",
+      "route": "/architektur/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "4eb9252b83fc6566d9002f3378b93ac93c86e8e5b9cc0d72b473eef86f57e0dd",
+      "reference": "4eb9252b83fc6566d9002f3378b93ac93c86e8e5b9cc0d72b473eef86f57e0dd",
+      "route": "/blog/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "bcf758bd509ea131b1c7f58692a943e3bf5ebc805d9b3973bdb16198010eccb0",
+      "reference": "bcf758bd509ea131b1c7f58692a943e3bf5ebc805d9b3973bdb16198010eccb0",
+      "route": "/blog/balance/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "4d012f95ff38514f84665f42e6520edf90a4533e72eaaee38a71f0696cb2df9e",
+      "reference": "4d012f95ff38514f84665f42e6520edf90a4533e72eaaee38a71f0696cb2df9e",
+      "route": "/blog/branding/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "6b67d760bf85a5fe9e1b1e18b98c6a00eb8263822713f0cdd84cd58e017e461e",
+      "reference": "6b67d760bf85a5fe9e1b1e18b98c6a00eb8263822713f0cdd84cd58e017e461e",
+      "route": "/blog/design-thinking/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "eda9b26564f9d685a1b3b4f50fa9862c29f2948cb7ab7677760cfe32a00a66f2",
+      "reference": "eda9b26564f9d685a1b3b4f50fa9862c29f2948cb7ab7677760cfe32a00a66f2",
+      "route": "/blog/farbenlehre/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "0bdaac55a6bc7e5a8b3587a2b0c312b152063c2782726ccbdb180e4cc5a66600",
+      "reference": "0bdaac55a6bc7e5a8b3587a2b0c312b152063c2782726ccbdb180e4cc5a66600",
+      "route": "/blog/hierarchie/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "f3492314a8cb9f0e60d077e0e1f2148ee427a0eecf15ea145a9a3abc4d65d705",
+      "reference": "f3492314a8cb9f0e60d077e0e1f2148ee427a0eecf15ea145a9a3abc4d65d705",
+      "route": "/blog/marketing/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "b51434e267870f7cf60b39f084a710852a306f3497d9502ce3971f008dd594e7",
+      "reference": "b51434e267870f7cf60b39f084a710852a306f3497d9502ce3971f008dd594e7",
+      "route": "/blog/styleguide/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "14470cba4f993af0ef1c768f1a97e6b983166fc179c3f55bc24bb75f90cfde06",
+      "reference": "14470cba4f993af0ef1c768f1a97e6b983166fc179c3f55bc24bb75f90cfde06",
+      "route": "/digitale-skulptur/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "ded4ef12359671f802fae2ce189c63d6e8671748b653830425d314445742b006",
+      "reference": "ded4ef12359671f802fae2ce189c63d6e8671748b653830425d314445742b006",
+      "route": "/downloads/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "9c71f2231f95486d8b39515696a2a13820f5c47bc1a64c6bcadd535508ffcb23",
+      "reference": "9c71f2231f95486d8b39515696a2a13820f5c47bc1a64c6bcadd535508ffcb23",
+      "route": "/fotografie/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "06725e71a2333f2bfd3728625c94ceb3a7c117b52cd792178eb4995912af336d",
+      "reference": "06725e71a2333f2bfd3728625c94ceb3a7c117b52cd792178eb4995912af336d",
+      "route": "/frontend-magazin/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "9bfe27ad54adc690e073ffdbcea0bb95ae90c9fabb7abad528781fa56da43602",
+      "reference": "9bfe27ad54adc690e073ffdbcea0bb95ae90c9fabb7abad528781fa56da43602",
+      "route": "/frontend/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "c4f871304ec926318650a570f5ae18d61e612084580a4ae3f507c51be71d4db0",
+      "reference": "c4f871304ec926318650a570f5ae18d61e612084580a4ae3f507c51be71d4db0",
+      "route": "/jennifer-subke/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "39861bf03d3c7b461c71094e83ed1ad2308dfeaf90fc31fd52ae4c623833fd7d",
+      "reference": "39861bf03d3c7b461c71094e83ed1ad2308dfeaf90fc31fd52ae4c623833fd7d",
+      "route": "/kinderbuch/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "28f164deaa7251b00a5db5b804f10d90259613a7e760fa381ea183d30ed989db",
+      "reference": "28f164deaa7251b00a5db5b804f10d90259613a7e760fa381ea183d30ed989db",
+      "route": "/kontakt/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "ee6789ed8f7751e3dced63f8c520f2ca849d3911abe3460f01bd4154e0fcf44c",
+      "reference": "ee6789ed8f7751e3dced63f8c520f2ca849d3911abe3460f01bd4154e0fcf44c",
+      "route": "/landschaft/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "4de244db2fbc4a00650d63869f51e3bba7fc2afb3c72d12a7b305f2e395b615f",
+      "reference": "4de244db2fbc4a00650d63869f51e3bba7fc2afb3c72d12a7b305f2e395b615f",
+      "route": "/logos/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "9e993f74bfc5da0559bd5a2830c91ad6a8c2f95b069de61e7d873487943e5511",
+      "reference": "9e993f74bfc5da0559bd5a2830c91ad6a8c2f95b069de61e7d873487943e5511",
+      "route": "/oase/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "d5328a4004a4f5aaa03aa2741a69ff8b1b889fd353993e166f24cbc8c137f84e",
+      "reference": "d5328a4004a4f5aaa03aa2741a69ff8b1b889fd353993e166f24cbc8c137f84e",
+      "route": "/opaque/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "b68eb02c871bee5e23b65d3bce7c8307960e3e6558abdec05b35f5d67046d065",
+      "reference": "b68eb02c871bee5e23b65d3bce7c8307960e3e6558abdec05b35f5d67046d065",
+      "route": "/portrait/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "807c2d5cf3b72d620ecce7eab145c055977cb022690c16fcb17643b91ed326ae",
+      "reference": "807c2d5cf3b72d620ecce7eab145c055977cb022690c16fcb17643b91ed326ae",
+      "route": "/poster-und-prints/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "5510253ffb820463a300d119bdef87be96db42daba32b32d84e21c84f4e7325c",
+      "reference": "5510253ffb820463a300d119bdef87be96db42daba32b32d84e21c84f4e7325c",
+      "route": "/projects/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "64165861ee3a0dd5e50438944215ffbfee836577bf87359a16a117d78dff2cd4",
+      "reference": "64165861ee3a0dd5e50438944215ffbfee836577bf87359a16a117d78dff2cd4",
+      "route": "/projects/chess-and-chains/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "ce0e8d33ca9250b34398346ad2b82caaf13baf90a1523575a983db7cdcf488d4",
+      "reference": "ce0e8d33ca9250b34398346ad2b82caaf13baf90a1523575a983db7cdcf488d4",
+      "route": "/projects/glide-to-do/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "137f1779ee8f87950627b417c460743b766f9eeb15d8a78d8f7d7f49b036b86d",
+      "reference": "137f1779ee8f87950627b417c460743b766f9eeb15d8a78d8f7d7f49b036b86d",
+      "route": "/projects/keyless/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "b09812b1373754639aa68bf93c3724974bdbc461e8c116c7bbef32af857caaf1",
+      "reference": "b09812b1373754639aa68bf93c3724974bdbc461e8c116c7bbef32af857caaf1",
+      "route": "/projects/steps/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "e72d2cdd9451b0fa70420d5eb5c5367ca24fd154b9c6137670409c6dd5a262d1",
+      "reference": "e72d2cdd9451b0fa70420d5eb5c5367ca24fd154b9c6137670409c6dd5a262d1",
+      "route": "/recht/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "1c35c9c961098a15a7c1dc95527439176f053eb1a068971441c425d8f8e414e6",
+      "reference": "1c35c9c961098a15a7c1dc95527439176f053eb1a068971441c425d8f8e414e6",
+      "route": "/rift/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "338d5737829b30a9daae7ed7117c489662449cfde12f1b0040f6df543f6f27db",
+      "reference": "338d5737829b30a9daae7ed7117c489662449cfde12f1b0040f6df543f6f27db",
+      "route": "/shaye-design/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "5ca90af6653db221538006c3f53071ff2acf970c158c13d318c83e5ddf805a45",
+      "reference": "5ca90af6653db221538006c3f53071ff2acf970c158c13d318c83e5ddf805a45",
+      "route": "/shaye/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "6c8d2e7ee311e789c5b740319dc0fa65541959c3b5938acc36fc75ba7d6b102d",
+      "reference": "6c8d2e7ee311e789c5b740319dc0fa65541959c3b5938acc36fc75ba7d6b102d",
+      "route": "/state-of-the-x/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "1a48030912f6b1efabb5247aaa77a1dd6a463fcef1f52bea4d5f99c8ac9aa408",
+      "reference": "1a48030912f6b1efabb5247aaa77a1dd6a463fcef1f52bea4d5f99c8ac9aa408",
+      "route": "/streetart/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "b8b8cacbc821b762120c4394a2f45a1d194203f819b2a0233e9bc8096a39ef27",
+      "reference": "b8b8cacbc821b762120c4394a2f45a1d194203f819b2a0233e9bc8096a39ef27",
+      "route": "/suche/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "2b0a71eb29a25e91a93ea439548665b3e002419e419a9994ffaac039bc5dfd72",
+      "reference": "2b0a71eb29a25e91a93ea439548665b3e002419e419a9994ffaac039bc5dfd72",
+      "route": "/tierfotografie/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "9b0a52d69b4a1533cff8436b45c718c797b883cccc67b9cee560eb6d6d341592",
+      "reference": "9b0a52d69b4a1533cff8436b45c718c797b883cccc67b9cee560eb6d6d341592",
+      "route": "/tim/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "f840a38436b2fce38509fdd0b01118cf53eb9d83e076b1338287dd3cac6ebe4f",
+      "reference": "f840a38436b2fce38509fdd0b01118cf53eb9d83e076b1338287dd3cac6ebe4f",
+      "route": "/type/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "9f0d61532c0f26b5a79f9368ae4b4e8094a885c177600bc2d5299658ef0827f3",
+      "reference": "9f0d61532c0f26b5a79f9368ae4b4e8094a885c177600bc2d5299658ef0827f3",
+      "route": "/ulmer-fraktur/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "8dabf788e6d9327ccbccb21bf3537aa08541d6573a4e4cef450b84b0bcba7e1b",
+      "reference": "8dabf788e6d9327ccbccb21bf3537aa08541d6573a4e4cef450b84b0bcba7e1b",
+      "route": "/walk-on/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "f92be3387868e72e8e67411a3f25fc1b81c28a05542fb6a83b37ae69f9523afc",
+      "reference": "f92be3387868e72e8e67411a3f25fc1b81c28a05542fb6a83b37ae69f9523afc",
+      "route": "/work/",
+      "theme": "dark",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "7d029c89941508430c86171e32293daa9685dc3a1d2b3d551b1bafb9550772a0",
+      "reference": "7d029c89941508430c86171e32293daa9685dc3a1d2b3d551b1bafb9550772a0",
+      "route": "/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "e7814a25be1d3be488e539b02c05a80c330e496990b22179519ceb4b7e5cd31b",
+      "reference": "e7814a25be1d3be488e539b02c05a80c330e496990b22179519ceb4b7e5cd31b",
+      "route": "/about/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "7f72edc00b652d13591b884296b76dd317e207dd911a6464a468c7102006d0b1",
+      "reference": "7f72edc00b652d13591b884296b76dd317e207dd911a6464a468c7102006d0b1",
+      "route": "/alarmstufe-brot/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "67dbef17f8cb3fd6d5687dfc1456d34dd0688ee701608cfc524860052d5736bd",
+      "reference": "67dbef17f8cb3fd6d5687dfc1456d34dd0688ee701608cfc524860052d5736bd",
+      "route": "/architektur/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "a537d573f6118e928f04737625868b561be5adb0e55e86ae2bccb7d8e20ef045",
+      "reference": "a537d573f6118e928f04737625868b561be5adb0e55e86ae2bccb7d8e20ef045",
+      "route": "/blog/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "83f725a49ab8dfc39771ff6202b3dfb11cd647158f2da2af7d9630a941384c4e",
+      "reference": "83f725a49ab8dfc39771ff6202b3dfb11cd647158f2da2af7d9630a941384c4e",
+      "route": "/blog/balance/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "79cd857575b9bf8d05299b6ecf7017b4b092cc0c03ef62306fd2c6262c7438b7",
+      "reference": "79cd857575b9bf8d05299b6ecf7017b4b092cc0c03ef62306fd2c6262c7438b7",
+      "route": "/blog/branding/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "7bbe1abc6adda7b9a74269ec5d251efcceffe267d4c32ff0ae9d19e6eae62a9c",
+      "reference": "7bbe1abc6adda7b9a74269ec5d251efcceffe267d4c32ff0ae9d19e6eae62a9c",
+      "route": "/blog/design-thinking/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "a11db162f7c023f3ff8cce557978ea50c4f2f9662704519e4ff6c179e62943ce",
+      "reference": "a11db162f7c023f3ff8cce557978ea50c4f2f9662704519e4ff6c179e62943ce",
+      "route": "/blog/farbenlehre/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "048a43a681c2995443dab0ec7ef6f4e19c3be19a0b46f4bb65ace678eeda7e39",
+      "reference": "048a43a681c2995443dab0ec7ef6f4e19c3be19a0b46f4bb65ace678eeda7e39",
+      "route": "/blog/hierarchie/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "f87ee61c846ddedb54997d950512550cb1b6ad391e9ff0ff28bfdf8eb18ce966",
+      "reference": "f87ee61c846ddedb54997d950512550cb1b6ad391e9ff0ff28bfdf8eb18ce966",
+      "route": "/blog/marketing/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "9a117366b9d03163a489e5c4fee2f11adeea21a89e304b63b9307b2228037bf7",
+      "reference": "9a117366b9d03163a489e5c4fee2f11adeea21a89e304b63b9307b2228037bf7",
+      "route": "/blog/styleguide/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "265ac260b8ca532c4e0afd96290d20104d5243f3f811f159519cd15c60e99a17",
+      "reference": "265ac260b8ca532c4e0afd96290d20104d5243f3f811f159519cd15c60e99a17",
+      "route": "/digitale-skulptur/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "61f6dacd64e999a24096d5584f4d211be59c611bc9c289a66044d9080630f530",
+      "reference": "61f6dacd64e999a24096d5584f4d211be59c611bc9c289a66044d9080630f530",
+      "route": "/downloads/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "84a829674cff16497f2f095f6e500cecfad53d1faeb068517e4d3a36a5909578",
+      "reference": "84a829674cff16497f2f095f6e500cecfad53d1faeb068517e4d3a36a5909578",
+      "route": "/fotografie/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "e4f1b9c38e76a2474c1bb47d564272cc704cf279d4bd0e1001e27a78d713bcce",
+      "reference": "e4f1b9c38e76a2474c1bb47d564272cc704cf279d4bd0e1001e27a78d713bcce",
+      "route": "/frontend-magazin/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "fd1f560fbf2172b6b027294398bdffaf9e7cc9b8aac4bbc751c073787af6c98d",
+      "reference": "fd1f560fbf2172b6b027294398bdffaf9e7cc9b8aac4bbc751c073787af6c98d",
+      "route": "/frontend/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "58f30d5acf208f0991889b2183aff171c9dfd53ec14762d9240a6ae6c3f70843",
+      "reference": "58f30d5acf208f0991889b2183aff171c9dfd53ec14762d9240a6ae6c3f70843",
+      "route": "/jennifer-subke/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "05e96f0ac48b652465b4710afa2563895df32ca0110d6fd211a7abc007996ea8",
+      "reference": "05e96f0ac48b652465b4710afa2563895df32ca0110d6fd211a7abc007996ea8",
+      "route": "/kinderbuch/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "161ff960ccb5853dce2b7e4cdc5b6c102bbc0cdf9f451b0b4ec73912033cee05",
+      "reference": "161ff960ccb5853dce2b7e4cdc5b6c102bbc0cdf9f451b0b4ec73912033cee05",
+      "route": "/kontakt/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "3dd00862f1ece38c883932645c9faccc2a1a7246f4d43652961ae4db34835c38",
+      "reference": "3dd00862f1ece38c883932645c9faccc2a1a7246f4d43652961ae4db34835c38",
+      "route": "/landschaft/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "d0c816d5516ecb81e5deb4eec7c8553568fa883e017372fb93b6376b9dd37f6d",
+      "reference": "d0c816d5516ecb81e5deb4eec7c8553568fa883e017372fb93b6376b9dd37f6d",
+      "route": "/logos/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "a636fc440e12a9904837d572d3a2e4253a77810a946403832ff3e255e35be459",
+      "reference": "a636fc440e12a9904837d572d3a2e4253a77810a946403832ff3e255e35be459",
+      "route": "/oase/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "900bdc719cd29410e3b4b4f9ec810e850fbc968bbf3332059390c77e282b305f",
+      "reference": "900bdc719cd29410e3b4b4f9ec810e850fbc968bbf3332059390c77e282b305f",
+      "route": "/opaque/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "f7d869980ac721852baef87f8f2a01deb9cfdce54811147fa8ed6423b0cdbb3d",
+      "reference": "f7d869980ac721852baef87f8f2a01deb9cfdce54811147fa8ed6423b0cdbb3d",
+      "route": "/portrait/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "020aee72e8b28ecd6bcad7e5679e6494a93a23e40751ebc1d4627ff45df4db2f",
+      "reference": "020aee72e8b28ecd6bcad7e5679e6494a93a23e40751ebc1d4627ff45df4db2f",
+      "route": "/poster-und-prints/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "ad5bb6b9a3562755ac2db06fb0800bd5d9a6498f9ece39177f29269f13c8a5d3",
+      "reference": "ad5bb6b9a3562755ac2db06fb0800bd5d9a6498f9ece39177f29269f13c8a5d3",
+      "route": "/projects/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "cac70f40037681c4f9e9fd2fd5bec78bd22f11b1f19e4d673a1ef0c0e42a554b",
+      "reference": "cac70f40037681c4f9e9fd2fd5bec78bd22f11b1f19e4d673a1ef0c0e42a554b",
+      "route": "/projects/chess-and-chains/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "187b35a8d1bcb2eef7ee6b6dc711408472203c0a36cb275143b3a6602e826655",
+      "reference": "187b35a8d1bcb2eef7ee6b6dc711408472203c0a36cb275143b3a6602e826655",
+      "route": "/projects/glide-to-do/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "5322b8204df63719b1f395901a7c2db7835ab40005c8682d752bab5b83fdde2d",
+      "reference": "5322b8204df63719b1f395901a7c2db7835ab40005c8682d752bab5b83fdde2d",
+      "route": "/projects/keyless/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "6602bce390b316aa351b1954ee3d3607949a9a0bbdb606de7ea48bfd140fcd8e",
+      "reference": "6602bce390b316aa351b1954ee3d3607949a9a0bbdb606de7ea48bfd140fcd8e",
+      "route": "/projects/steps/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "ff43a6258d0b0ceae67bce6d3044fb97f7b9e52f7088a507932f5ee4d222841b",
+      "reference": "ff43a6258d0b0ceae67bce6d3044fb97f7b9e52f7088a507932f5ee4d222841b",
+      "route": "/recht/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "9bb9f9985ca8cad628d620d5e367899340c3ce16f2c60e525c1aaa3fc12ead1b",
+      "reference": "9bb9f9985ca8cad628d620d5e367899340c3ce16f2c60e525c1aaa3fc12ead1b",
+      "route": "/rift/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "61f3ac52bccdc4efb457143622aaad84f357492ec472a4c2c6a49c359379401d",
+      "reference": "61f3ac52bccdc4efb457143622aaad84f357492ec472a4c2c6a49c359379401d",
+      "route": "/shaye-design/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "2ea2a2f4cfefcd8c19a3c06e7376dc3dc6c721aec51d565c4f8792216bb2a68e",
+      "reference": "2ea2a2f4cfefcd8c19a3c06e7376dc3dc6c721aec51d565c4f8792216bb2a68e",
+      "route": "/shaye/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "effac5d4cf86d9dc509e3ca6e9798619a7ea29b585cfe362cd4e7cc2a5692ad4",
+      "reference": "effac5d4cf86d9dc509e3ca6e9798619a7ea29b585cfe362cd4e7cc2a5692ad4",
+      "route": "/state-of-the-x/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "bff5a4cb4843bb2af42bd8aca77e2853998e42a6987b6d20741b20d74e2b64ab",
+      "reference": "bff5a4cb4843bb2af42bd8aca77e2853998e42a6987b6d20741b20d74e2b64ab",
+      "route": "/streetart/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "ba05660638dd6f0d55d815062cd29aa5392e657a61af9ee03b7b280c3521ddfd",
+      "reference": "ba05660638dd6f0d55d815062cd29aa5392e657a61af9ee03b7b280c3521ddfd",
+      "route": "/suche/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "fc2961e648f4254f55b72de95793c31bd9672ca451461384020bb584369f6d15",
+      "reference": "fc2961e648f4254f55b72de95793c31bd9672ca451461384020bb584369f6d15",
+      "route": "/tierfotografie/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "d3d9b20494cad0bcc4268f5ebffd269dc943ad5a0a7c6bc9a9c207f113444b39",
+      "reference": "d3d9b20494cad0bcc4268f5ebffd269dc943ad5a0a7c6bc9a9c207f113444b39",
+      "route": "/tim/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "38e60feffbd826ad1b45f20d336318e924e9b35a91b7630a1a42f084afc56680",
+      "reference": "38e60feffbd826ad1b45f20d336318e924e9b35a91b7630a1a42f084afc56680",
+      "route": "/type/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "5ad860c06ad655a018dec02d4d660edff00226a84bfc0ec81fce232824f74b4e",
+      "reference": "5ad860c06ad655a018dec02d4d660edff00226a84bfc0ec81fce232824f74b4e",
+      "route": "/ulmer-fraktur/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "fd061f666d4cc7ccb095aa99eab9fad49e3279a1d3581464fd5fc84fc52c073c",
+      "reference": "fd061f666d4cc7ccb095aa99eab9fad49e3279a1d3581464fd5fc84fc52c073c",
+      "route": "/walk-on/",
+      "theme": "light",
+      "diff_pct": 0.0
+    },
+    {
+      "candidate": "8bb18516875c32ef4672aa976aae72d7862122d25c8e5699f26c673ce81f3a20",
+      "reference": "8bb18516875c32ef4672aa976aae72d7862122d25c8e5699f26c673ce81f3a20",
+      "route": "/work/",
+      "theme": "light",
+      "diff_pct": 0.0
+    }
+  ]
+}

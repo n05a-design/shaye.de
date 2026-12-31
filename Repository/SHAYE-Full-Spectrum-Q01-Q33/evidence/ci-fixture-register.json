@@ -1,0 +1,11 @@
+{
+  "generated_at": "2026-12-31T12:51:17.312422+00:00",
+  "profile": "quick (fixture)",
+  "commit": "d41969c9b60dace9ba35e79397bc163baddd62e67a3d8b582eb436315356daec",
+  "checks": {
+    "Q01": "PASS",
+    "Q02": "PASS",
+    "Q03": "PARTIAL",
+    "Q04": "PARTIAL"
+  }
+}

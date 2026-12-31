@@ -1,0 +1,565 @@
+{
+  "1": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 0, \"wght\" 650",
+      100.40625,
+      "0.4512px"
+    ],
+    [
+      "word",
+      "f-0a37f7b438c7484c5d35, \"SHAYE Word Fallback\", sans-serif",
+      "\"rift\" 100, \"wdth\" 0, \"wght\" 900",
+      978.671875,
+      "normal"
+    ],
+    [
+      "manifest-word manifest-weight",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 0, \"wdth\" 0, \"wght\" 360",
+      497.75,
+      "0.726px"
+    ],
+    [
+      "manifest-word manifest-width",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 100, \"wdth\" 80, \"wght\" 360",
+      448.375,
+      "0.726px"
+    ],
+    [
+      "manifest-word manifest-mono",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 0, \"wdth\" 0, \"wght\" 450",
+      508.953125,
+      "0.726px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.453125,
+      "0.924px"
+    ]
+  ],
+  "2": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 0, \"wght\" 650",
+      100.40625,
+      "0.4512px"
+    ],
+    [
+      "word",
+      "f-0a37f7b438c7484c5d35, \"SHAYE Word Fallback\", sans-serif",
+      "\"rift\" 100, \"wdth\" 0, \"wght\" 760",
+      954.796875,
+      "normal"
+    ],
+    [
+      "manifest-word manifest-weight",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 0, \"wdth\" 0, \"wght\" 360",
+      497.75,
+      "0.726px"
+    ],
+    [
+      "manifest-word manifest-width",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 100, \"wdth\" 80, \"wght\" 360",
+      448.375,
+      "0.726px"
+    ],
+    [
+      "manifest-word manifest-mono",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 0, \"wdth\" 0, \"wght\" 450",
+      508.953125,
+      "0.726px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.453125,
+      "0.924px"
+    ]
+  ],
+  "3": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 0, \"wght\" 650",
+      100.40625,
+      "0.4512px"
+    ],
+    [
+      "word",
+      "f-0a37f7b438c7484c5d35, \"SHAYE Word Fallback\", sans-serif",
+      "\"rift\" 100, \"wdth\" 0, \"wght\" 760",
+      954.796875,
+      "normal"
+    ],
+    [
+      "manifest-word manifest-weight",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 0, \"wdth\" 0, \"wght\" 360",
+      497.75,
+      "0.726px"
+    ],
+    [
+      "manifest-word manifest-width",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 100, \"wdth\" 0, \"wght\" 360",
+      404.09375,
+      "0.726px"
+    ],
+    [
+      "manifest-word manifest-mono",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 0, \"wdth\" 0, \"wght\" 450",
+      508.953125,
+      "0.726px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.453125,
+      "0.924px"
+    ]
+  ],
+  "4": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 0, \"wght\" 650",
+      100.40625,
+      "0.4512px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.453125,
+      "0.924px"
+    ]
+  ],
+  "5": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 0, \"wght\" 650",
+      100.40625,
+      "0.4512px"
+    ],
+    [
+      "word",
+      "f-0a37f7b438c7484c5d35, \"SHAYE Word Fallback\", sans-serif",
+      "\"rift\" 100, \"wdth\" 0, \"wght\" 760",
+      954.796875,
+      "normal"
+    ],
+    [
+      "manifest-word manifest-weight",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 0, \"wdth\" 0, \"wght\" 360",
+      497.75,
+      "0.726px"
+    ],
+    [
+      "manifest-word manifest-width",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 100, \"wdth\" 80, \"wght\" 360",
+      448.375,
+      "0.726px"
+    ],
+    [
+      "manifest-word manifest-mono",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 0, \"wdth\" 0, \"wght\" 450",
+      508.953125,
+      "0.726px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.453125,
+      "0.924px"
+    ]
+  ],
+  "6": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 0, \"wght\" 650",
+      100.40625,
+      "0.4512px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.453125,
+      "0.924px"
+    ]
+  ],
+  "7": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 0, \"wght\" 650",
+      100.40625,
+      "0.4512px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.453125,
+      "0.924px"
+    ]
+  ],
+  "8": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 0, \"wght\" 650",
+      100.40625,
+      "0.4512px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.453125,
+      "0.924px"
+    ]
+  ],
+  "9": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 0, \"wght\" 650",
+      100.40625,
+      "0.4512px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.453125,
+      "0.924px"
+    ]
+  ],
+  "10": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 0, \"wght\" 650",
+      100.40625,
+      "0.4512px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.453125,
+      "0.924px"
+    ]
+  ],
+  "11": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 0, \"wght\" 650",
+      100.40625,
+      "0.4512px"
+    ],
+    [
+      "",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 100, \"wght\" 580",
+      572.375,
+      "0.7128px"
+    ],
+    [
+      "flw-wrap",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 100, \"wght\" 580",
+      503.65625,
+      "0.7128px"
+    ],
+    [
+      "flw-cap",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 90, \"wght\" 450",
+      54.359375,
+      "0.7128px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.453125,
+      "0.924px"
+    ]
+  ],
+  "12": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 0, \"wght\" 650",
+      100.40625,
+      "0.4512px"
+    ],
+    [
+      "",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 10, \"wght\" 580",
+      573.921875,
+      "0.7128px"
+    ],
+    [
+      "flw-wrap",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 10, \"wght\" 580",
+      505.203125,
+      "0.7128px"
+    ],
+    [
+      "flw-cap",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 10, \"wght\" 580",
+      55.90625,
+      "0.7128px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      884.265625,
+      "0.924px"
+    ]
+  ],
+  "13": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 0, \"wght\" 650",
+      100.40625,
+      "0.4512px"
+    ],
+    [
+      "contact-pill",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"futr\" 100, \"wdth\" 0, \"wght\" 700",
+      502.59375,
+      "normal"
+    ]
+  ],
+  "14": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 0, \"wght\" 650",
+      100.40625,
+      "0.4512px"
+    ],
+    [
+      "word",
+      "f-0a37f7b438c7484c5d35, \"SHAYE Word Fallback\", sans-serif",
+      "\"rift\" 100, \"wdth\" 0, \"wght\" 760",
+      954.796875,
+      "normal"
+    ],
+    [
+      "manifest-word manifest-weight",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 0, \"wdth\" 0, \"wght\" 360",
+      497.75,
+      "0.726px"
+    ],
+    [
+      "manifest-word manifest-width",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 100, \"wdth\" 80, \"wght\" 360",
+      448.375,
+      "0.726px"
+    ],
+    [
+      "manifest-word manifest-mono",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 0, \"wdth\" 0, \"wght\" 450",
+      508.953125,
+      "0.726px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.453125,
+      "0.924px"
+    ]
+  ],
+  "15": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 0, \"wght\" 650",
+      100.40625,
+      "0.4512px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.453125,
+      "0.924px"
+    ]
+  ],
+  "16": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 0, \"wght\" 650",
+      100.40625,
+      "0.4512px"
+    ],
+    [
+      "word",
+      "f-0a37f7b438c7484c5d35, \"SHAYE Word Fallback\", sans-serif",
+      "\"rift\" 100, \"wdth\" 0, \"wght\" 760",
+      954.796875,
+      "normal"
+    ],
+    [
+      "manifest-word manifest-weight",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 0, \"wdth\" 0, \"wght\" 900",
+      552.484375,
+      "0.726px"
+    ],
+    [
+      "manifest-word manifest-width",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 100, \"wdth\" 35, \"wght\" 340",
+      423.984375,
+      "0.726px"
+    ],
+    [
+      "manifest-word manifest-mono",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 0, \"wdth\" 0, \"wght\" 450",
+      508.953125,
+      "0.726px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.453125,
+      "0.924px"
+    ]
+  ],
+  "17": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 0, \"wght\" 650",
+      100.40625,
+      "0.4512px"
+    ],
+    [
+      "word",
+      "f-0a37f7b438c7484c5d35, \"SHAYE Word Fallback\", sans-serif",
+      "\"rift\" 100, \"wdth\" 0, \"wght\" 760",
+      954.796875,
+      "normal"
+    ],
+    [
+      "manifest-word manifest-weight",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 0, \"wdth\" 0, \"wght\" 360",
+      497.75,
+      "0.726px"
+    ],
+    [
+      "manifest-word manifest-width",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 100, \"wdth\" 35, \"wght\" 340",
+      423.984375,
+      "0.726px"
+    ],
+    [
+      "manifest-word manifest-mono",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 100, \"rift\" 0, \"wdth\" 0, \"wght\" 450",
+      594.9375,
+      "0.726px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.453125,
+      "0.924px"
+    ]
+  ],
+  "18": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 0, \"wght\" 650",
+      100.40625,
+      "0.4512px"
+    ],
+    [
+      "",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 10, \"wght\" 580",
+      573.921875,
+      "0.7128px"
+    ],
+    [
+      "flw-wrap",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 10, \"wght\" 580",
+      505.203125,
+      "0.7128px"
+    ],
+    [
+      "flw-cap",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 10, \"wght\" 580",
+      55.90625,
+      "0.7128px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.453125,
+      "0.924px"
+    ]
+  ],
+  "19": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 0, \"wght\" 650",
+      100.40625,
+      "0.4512px"
+    ],
+    [
+      "contact-pill",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"futr\" 0, \"wdth\" 0, \"wght\" 450",
+      487.484375,
+      "normal"
+    ]
+  ]
+}

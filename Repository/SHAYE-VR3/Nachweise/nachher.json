@@ -1,0 +1,544 @@
+{
+  "1": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 30, \"wght\" 600",
+      122.0625,
+      "0.376px"
+    ],
+    [
+      "word",
+      "f-0a37f7b438c7484c5d35, \"SHAYE Word Fallback\", sans-serif",
+      "\"rift\" 100, \"wdth\" 36, \"wght\" 760",
+      1216.390625,
+      "normal"
+    ],
+    [
+      "manifest-word manifest-weight",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 0, \"wdth\" 0, \"wght\" 360",
+      497.75,
+      "0.726px"
+    ],
+    [
+      "manifest-word manifest-futur",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"futr\" 0, \"mono\" 0, \"rift\" 100, \"wdth\" 80, \"wght\" 360",
+      448.375,
+      "0.726px"
+    ],
+    [
+      "manifest-word manifest-mono",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 0, \"wdth\" 0, \"wght\" 450",
+      508.953125,
+      "0.726px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.46875,
+      "0.924px"
+    ]
+  ],
+  "2": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 50, \"wght\" 600",
+      137.390625,
+      "0.376px"
+    ],
+    [
+      "word",
+      "f-0a37f7b438c7484c5d35, \"SHAYE Word Fallback\", sans-serif",
+      "\"rift\" 100, \"wdth\" 0, \"wght\" 760",
+      954.796875,
+      "normal"
+    ],
+    [
+      "manifest-word manifest-weight",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 0, \"wdth\" 0, \"wght\" 360",
+      497.75,
+      "0.726px"
+    ],
+    [
+      "manifest-word manifest-futur",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"futr\" 0, \"mono\" 0, \"rift\" 100, \"wdth\" 80, \"wght\" 360",
+      448.375,
+      "0.726px"
+    ],
+    [
+      "manifest-word manifest-mono",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 0, \"wdth\" 0, \"wght\" 450",
+      508.953125,
+      "0.726px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.46875,
+      "0.924px"
+    ]
+  ],
+  "3": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 30, \"wght\" 600",
+      122.0625,
+      "0.376px"
+    ],
+    [
+      "word",
+      "f-0a37f7b438c7484c5d35, \"SHAYE Word Fallback\", sans-serif",
+      "\"rift\" 100, \"wdth\" 0, \"wght\" 760",
+      954.796875,
+      "normal"
+    ],
+    [
+      "manifest-word manifest-weight",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 0, \"wdth\" 0, \"wght\" 360",
+      497.75,
+      "0.726px"
+    ],
+    [
+      "manifest-word manifest-futur",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"futr\" 100, \"mono\" 0, \"rift\" 100, \"wdth\" 80, \"wght\" 360",
+      447.65625,
+      "0.726px"
+    ],
+    [
+      "manifest-word manifest-mono",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 0, \"wdth\" 0, \"wght\" 450",
+      508.953125,
+      "0.726px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.46875,
+      "0.924px"
+    ]
+  ],
+  "4": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 30, \"wght\" 600",
+      122.0625,
+      "0.376px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.46875,
+      "0.924px"
+    ]
+  ],
+  "5": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 30, \"wght\" 600",
+      122.0625,
+      "0.376px"
+    ],
+    [
+      "word",
+      "f-0a37f7b438c7484c5d35, \"SHAYE Word Fallback\", sans-serif",
+      "\"rift\" 100, \"wdth\" 0, \"wght\" 760",
+      954.796875,
+      "normal"
+    ],
+    [
+      "manifest-word manifest-weight",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 0, \"wdth\" 0, \"wght\" 360",
+      497.75,
+      "0.726px"
+    ],
+    [
+      "manifest-word manifest-futur",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"futr\" 0, \"mono\" 0, \"rift\" 100, \"wdth\" 80, \"wght\" 360",
+      448.375,
+      "0.726px"
+    ],
+    [
+      "manifest-word manifest-mono",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 0, \"wdth\" 0, \"wght\" 450",
+      508.953125,
+      "0.726px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.46875,
+      "0.924px"
+    ]
+  ],
+  "6": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 30, \"wght\" 600",
+      122.0625,
+      "0.376px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.46875,
+      "0.924px"
+    ]
+  ],
+  "7": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 30, \"wght\" 600",
+      122.0625,
+      "0.376px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.46875,
+      "0.924px"
+    ]
+  ],
+  "8": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 30, \"wght\" 600",
+      122.0625,
+      "0.376px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.46875,
+      "0.924px"
+    ]
+  ],
+  "9": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 30, \"wght\" 600",
+      122.0625,
+      "0.376px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.46875,
+      "0.924px"
+    ]
+  ],
+  "10": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 30, \"wght\" 600",
+      122.0625,
+      "0.376px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.46875,
+      "0.924px"
+    ]
+  ],
+  "11": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 30, \"wght\" 600",
+      122.0625,
+      "0.376px"
+    ],
+    [
+      "",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "normal",
+      563.59375,
+      "0.7128px"
+    ],
+    [
+      "signature-name",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 90, \"wght\" 450",
+      470.984375,
+      "0.7128px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.46875,
+      "0.924px"
+    ]
+  ],
+  "12": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 30, \"wght\" 600",
+      122.0625,
+      "0.376px"
+    ],
+    [
+      "",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "normal",
+      519.578125,
+      "0.7128px"
+    ],
+    [
+      "signature-name",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 0, \"wght\" 450",
+      426.96875,
+      "0.7128px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      839.390625,
+      "0.924px"
+    ]
+  ],
+  "13": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 30, \"wght\" 600",
+      122.0625,
+      "0.376px"
+    ],
+    [
+      "contact-pill",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 100, \"wdth\" 0, \"wght\" 450",
+      476.15625,
+      "normal"
+    ]
+  ],
+  "14": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 30, \"wght\" 600",
+      122.0625,
+      "0.376px"
+    ],
+    [
+      "word",
+      "f-0a37f7b438c7484c5d35, \"SHAYE Word Fallback\", sans-serif",
+      "\"rift\" 100, \"wdth\" 0, \"wght\" 760",
+      954.796875,
+      "normal"
+    ],
+    [
+      "manifest-word manifest-weight",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 0, \"wdth\" 0, \"wght\" 360",
+      497.75,
+      "0.726px"
+    ],
+    [
+      "manifest-word manifest-futur",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"futr\" 0, \"mono\" 0, \"rift\" 100, \"wdth\" 80, \"wght\" 360",
+      448.375,
+      "0.726px"
+    ],
+    [
+      "manifest-word manifest-mono",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 0, \"wdth\" 0, \"wght\" 450",
+      508.953125,
+      "0.726px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.46875,
+      "0.924px"
+    ]
+  ],
+  "15": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 30, \"wght\" 600",
+      122.0625,
+      "0.376px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.46875,
+      "0.924px"
+    ]
+  ],
+  "16": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 30, \"wght\" 600",
+      122.0625,
+      "0.376px"
+    ],
+    [
+      "word",
+      "f-0a37f7b438c7484c5d35, \"SHAYE Word Fallback\", sans-serif",
+      "\"rift\" 100, \"wdth\" 0, \"wght\" 760",
+      954.796875,
+      "normal"
+    ],
+    [
+      "manifest-word manifest-weight",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 0, \"wdth\" 0, \"wght\" 900",
+      552.484375,
+      "0.726px"
+    ],
+    [
+      "manifest-word manifest-futur",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 100, \"wdth\" 35, \"wght\" 340",
+      423.984375,
+      "0.726px"
+    ],
+    [
+      "manifest-word manifest-mono",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 0, \"wdth\" 0, \"wght\" 450",
+      508.953125,
+      "0.726px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.46875,
+      "0.924px"
+    ]
+  ],
+  "17": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 30, \"wght\" 600",
+      122.0625,
+      "0.376px"
+    ],
+    [
+      "word",
+      "f-0a37f7b438c7484c5d35, \"SHAYE Word Fallback\", sans-serif",
+      "\"rift\" 100, \"wdth\" 0, \"wght\" 760",
+      954.796875,
+      "normal"
+    ],
+    [
+      "manifest-word manifest-weight",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"rift\" 0, \"wdth\" 0, \"wght\" 360",
+      497.75,
+      "0.726px"
+    ],
+    [
+      "manifest-word manifest-futur",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 100, \"wdth\" 35, \"wght\" 340",
+      423.984375,
+      "0.726px"
+    ],
+    [
+      "manifest-word manifest-mono",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 100, \"rift\" 0, \"wdth\" 0, \"wght\" 450",
+      594.9375,
+      "0.726px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.46875,
+      "0.924px"
+    ]
+  ],
+  "18": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 30, \"wght\" 600",
+      122.0625,
+      "0.376px"
+    ],
+    [
+      "",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "normal",
+      519.578125,
+      "0.7128px"
+    ],
+    [
+      "signature-name",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 0, \"wght\" 450",
+      426.96875,
+      "0.7128px"
+    ],
+    [
+      "signoff",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"rift\" 85, \"wdth\" 0, \"wght\" 450",
+      811.46875,
+      "0.924px"
+    ]
+  ],
+  "19": [
+    [
+      "brand",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"wdth\" 30, \"wght\" 600",
+      122.0625,
+      "0.376px"
+    ],
+    [
+      "contact-pill",
+      "f-0a37f7b438c7484c5d35, sans-serif",
+      "\"mono\" 0, \"wdth\" 0, \"wght\" 450",
+      487.484375,
+      "normal"
+    ]
+  ]
+}

@@ -1,0 +1,596 @@
+{
+  "status": "PARTIAL",
+  "reason_partial": "Local audit only. Remote visibility and historical exposure not verified.",
+  "private_static": {
+    "profile": "PRIVATE_STATIC",
+    "clean": true,
+    "files_scanned": 656,
+    "manifest_scanned": true,
+    "font_names": {
+      "media/f-02f111077465295f27c0.woff2": [
+        "Ulmer Fraktur Bold",
+        "Regular",
+        "Ulmer Fraktur Bold",
+        "Version 1.005",
+        "UlmerFraktur-Bold",
+        "Ulmer Fraktur Bold",
+        "Regular",
+        "1.005;SHAI;UlmerFraktur-Bold",
+        "Ulmer Fraktur Bold",
+        "Version 1.005",
+        "UlmerFraktur-Bold",
+        "Ulmer Fraktur",
+        "Bold"
+      ],
+      "media/f-0a37f7b438c7484c5d35.woff2": [
+        "SE Rift Variable",
+        "Regular",
+        "SE Rift Variable",
+        "Version 1.069;FEAKit 1.0",
+        "SERift-Variable",
+        "Copyright © 2022 by tim von trostorff. All rights reserved. shaye.de/copyright",
+        "SE Rift Variable",
+        "Regular",
+        "1.069;SHAI;SERift-Variable",
+        "SE Rift Variable",
+        "Version 1.069;FEAKit 1.0",
+        "SERift-Variable",
+        "shaye design",
+        "tim von trostorff",
+        "https://www.shaye.de/rift",
+        "https://www.shaye.de",
+        "SE Rift ",
+        "Variable",
+        "SERiftVariable",
+        "Weight",
+        "Monospace",
+        "Width",
+        "Serif",
+        "Rift",
+        "Futuristic",
+        "Light",
+        "SERiftVariable-Light",
+        "Light Serif",
+        "SERiftVariable-LightSerif",
+        "Light Wide",
+        "SERiftVariable-LightWide",
+        "SERiftVariable-Serif",
+        "Wide",
+        "SERiftVariable-Wide",
+        "Widest",
+        "SERiftVariable-Widest",
+        "SERiftVariable-Monospace",
+        "Monospace Futur",
+        "SERiftVariable-MonospaceFutur",
+        "Monospace Light",
+        "SERiftVariable-MonospaceLight",
+        "Monospace Widest",
+        "SERiftVariable-MonospaceWidest",
+        "Monospace Widest Rift",
+        "SERiftVariable-MonospaceWidestRift",
+        "Monospace Black",
+        "SERiftVariable-MonospaceBlack",
+        "Black",
+        "SERiftVariable-Black",
+        "Black Widest",
+        "SERiftVariable-BlackWidest",
+        "Black Serif",
+        "SERiftVariable-BlackSerif",
+        "Black Widest Serif",
+        "SERiftVariable-BlackWidestSerif",
+        "Black Futur",
+        "SERiftVariable-BlackFutur",
+        "Black Widest Futur",
+        "SERiftVariable-BlackWidestFutur",
+        "Monospace Black Futur",
+        "SERiftVariable-MonospaceBlackFutur",
+        "Monospace Light Futur",
+        "SERiftVariable-MonospaceLightFutur",
+        "Futur",
+        "SERiftVariable-Futur",
+        "Light Futur",
+        "SERiftVariable-LightFutur",
+        "Serif Futur",
+        "SERiftVariable-SerifFutur",
+        "SERiftVariable-Rift",
+        "Futur Rift",
+        "SERiftVariable-FuturRift",
+        "Widest Futur Rift",
+        "SERiftVariable-WidestFuturRift",
+        "Monospace Rift",
+        "SERiftVariable-MonospaceRift",
+        "Widest Rift",
+        "SERiftVariable-WidestRift",
+        "Black Rift",
+        "SERiftVariable-BlackRift",
+        "Monospace Black Rift",
+        "SERiftVariable-MonospaceBlackRift",
+        "Light Rift",
+        "SERiftVariable-LightRift",
+        "Regular Serif Rift",
+        "SERiftVariable-RegularSerifRift",
+        "Black Futur Rift",
+        "SERiftVariable-BlackFuturRift",
+        "Widest Serif Futur Rift",
+        "SERiftVariable-WidestSerifFuturRift",
+        "Monospace Serif",
+        "SERiftVariable-MonospaceSerif",
+        "Regular Widest Serif",
+        "SERiftVariable-RegularWidestSerif",
+        "Widest Futur",
+        "SERiftVariable-WidestFutur",
+        "Monospace Serif Widest Futur",
+        "SERiftVariable-MonospaceSerifWidestFutur",
+        "Monospace Widest Futur",
+        "SERiftVariable-MonospaceWidestFutur",
+        "Monospace Serif Widest Futur Rift",
+        "SERiftVariable-MonospaceSerifWidestFuturRift",
+        "Italic"
+      ],
+      "media/f-176ff666bb8694f9871c.woff2": [
+        "Ulmer Fraktur Contrast",
+        "Regular",
+        "Ulmer Fraktur Contrast",
+        "Version 1.005",
+        "UlmerFraktur-Contrast",
+        "Ulmer Fraktur Contrast",
+        "Regular",
+        "1.005;SHAI;UlmerFraktur-Contrast",
+        "Ulmer Fraktur Contrast",
+        "Version 1.005",
+        "UlmerFraktur-Contrast",
+        "Ulmer Fraktur",
+        "Contrast"
+      ],
+      "media/f-28cfcb7f32d13683e217.woff2": [
+        "Ulmer Fraktur",
+        "Regular",
+        "Ulmer Fraktur Regular",
+        "Version 1.005",
+        "UlmerFraktur-Regular",
+        "Ulmer Fraktur",
+        "Regular",
+        "1.005;SHAI;UlmerFraktur-Regular",
+        "Ulmer Fraktur Regular",
+        "Version 1.005",
+        "UlmerFraktur-Regular",
+        "Ulmer Fraktur",
+        "Regular"
+      ],
+      "media/f-7058a447308d696aee26.woff2": [
+        "Ulmer Fraktur",
+        "Regular",
+        "Ulmer Fraktur Regular",
+        "Version 1.005;FEAKit 1.0",
+        "UlmerFraktur-Regular",
+        "Ulmer Fraktur",
+        "Regular",
+        "1.005;SHAI;UlmerFraktur-Regular",
+        "Ulmer Fraktur Regular",
+        "Version 1.005;FEAKit 1.0",
+        "UlmerFraktur-Regular",
+        "Ulmer Fraktur",
+        "Regular",
+        "UlmerFraktur",
+        "Optical size",
+        "Weight",
+        "Contrast",
+        "UlmerFraktur-Contrast",
+        "Bold",
+        "UlmerFraktur-Bold",
+        "Filled",
+        "UlmerFraktur-Filled",
+        "Italic"
+      ],
+      "media/f-be5899b0442f87f07b74.woff2": [
+        "SE_FRONTEND",
+        "Regular",
+        "SE_FRONTEND Regular",
+        "Version 1.017; ttfautohint (v1.8.4) -d",
+        "SE_FRONTEND-Regular",
+        "shaye.de/copyright",
+        "SE_FRONTEND",
+        "Regular",
+        "1.017;SHAI;SE_FRONTEND-Regular",
+        "SE_FRONTEND Regular",
+        "Version 1.017; ttfautohint (v1.8.4) -d",
+        "SE_FRONTEND-Regular",
+        "N05A",
+        "shaye",
+        "https://www.shaye.de/n0a5",
+        "https://www.shaye.de",
+        "SE_FRONTEND",
+        "Regular"
+      ],
+      "media/f-be8af5a507bbce62042e.woff2": [
+        "SE_OPAQUE",
+        "Regular",
+        "SE_OPAQUE Regular",
+        "Version 1.016",
+        "SE_OPAQUE-Regular",
+        "shaye.de/copyright",
+        "SE_OPAQUE",
+        "Regular",
+        "1.016;SHAI;SE_OPAQUE-Regular",
+        "SE_OPAQUE Regular",
+        "Version 1.016",
+        "SE_OPAQUE-Regular",
+        "N05A",
+        "shaye",
+        "https://www.shaye.de/n0a5",
+        "https://www.shaye.de",
+        "SE_OPAQUE",
+        "Regular"
+      ],
+      "media/f-cab75527ce9eff3e0ebc.woff2": [
+        "SE Rift Variable",
+        "Regular",
+        "SE Rift Variable",
+        "Version 1.064;FEAKit 1.0",
+        "SERift-Variable",
+        "Copyright © 2022 by tim von trostorff. All rights reserved. shaye.de/copyright",
+        "SE Rift Variable",
+        "Regular",
+        "1.064;SHAI;SERift-Variable",
+        "SE Rift Variable",
+        "Version 1.064;FEAKit 1.0",
+        "SERift-Variable",
+        "shaye design",
+        "tim von trostorff",
+        "https://www.shaye.de/rift",
+        "https://www.shaye.de",
+        "SE Rift ",
+        "Variable",
+        "SERiftVariable",
+        "Weight",
+        "Monospace",
+        "Width",
+        "Serif",
+        "Serif height",
+        "Futuristic",
+        "SERiftVariable-Monospace",
+        "Monospace Light",
+        "SERiftVariable-MonospaceLight",
+        "Monospace Black",
+        "SERiftVariable-MonospaceBlack",
+        "Monospace Widest",
+        "SERiftVariable-MonospaceWidest",
+        "Light",
+        "SERiftVariable-Light",
+        "Light Serif Height",
+        "SERiftVariable-LightSerifHeight",
+        "Light Wide",
+        "SERiftVariable-LightWide",
+        "SERiftVariable-Regular",
+        "Regular Serif",
+        "SERiftVariable-RegularSerif",
+        "Regular Serif Height",
+        "SERiftVariable-RegularSerifHeight",
+        "Regular Wide",
+        "SERiftVariable-RegularWide",
+        "Regular Widest",
+        "SERiftVariable-RegularWidest",
+        "Regular Widest Serif",
+        "SERiftVariable-RegularWidestSerif",
+        "Regular Widest Serif Height",
+        "SERiftVariable-RegularWidestSerifHeight",
+        "Black",
+        "SERiftVariable-Black",
+        "Black Widest",
+        "SERiftVariable-BlackWidest",
+        "Black Widest Serif",
+        "SERiftVariable-BlackWidestSerif",
+        "Black Serif",
+        "SERiftVariable-BlackSerif",
+        "Black Serif Height",
+        "SERiftVariable-BlackSerifHeight",
+        "Black Widest Serif Height",
+        "SERiftVariable-BlackWidestSerifHeight",
+        "Black Futur",
+        "SERiftVariable-BlackFutur",
+        "Black Widest Futur",
+        "SERiftVariable-BlackWidestFutur",
+        "Futur",
+        "SERiftVariable-Futur",
+        "Light Futur",
+        "SERiftVariable-LightFutur",
+        "Regular Serif Futur",
+        "SERiftVariable-RegularSerifFutur",
+        "Regular Serif Medium Futur",
+        "SERiftVariable-RegularSerifMediumFutur",
+        "Regular Serif Height Futur",
+        "SERiftVariable-RegularSerifHeightFutur",
+        "Widest Futur",
+        "SERiftVariable-WidestFutur",
+        "Monospace Futur",
+        "SERiftVariable-MonospaceFutur",
+        "Monospace Light Futur",
+        "SERiftVariable-MonospaceLightFutur",
+        "Monospace Black Futur",
+        "SERiftVariable-MonospaceBlackFutur",
+        "Italic"
+      ],
+      "media/f-ef362b179d03d692dfd3.woff2": [
+        "Ulmer Fraktur",
+        "Bold",
+        "Ulmer Fraktur Filled",
+        "Version 1.005",
+        "UlmerFraktur-Filled",
+        "Ulmer Fraktur",
+        "Bold",
+        "1.005;SHAI;UlmerFraktur-Filled",
+        "Ulmer Fraktur Filled",
+        "Version 1.005",
+        "UlmerFraktur-Filled",
+        "Ulmer Fraktur",
+        "Filled"
+      ],
+      "media/f-fd48de8b401f1e404e65.woff2": [
+        "Rift Variable",
+        "Regular",
+        "SHAI Rift Variable",
+        "Version 1.060;FEAKit 1.0",
+        "SHAIRift-Variable",
+        "Copyright © 2021 by tim von trostorff. All rights reserved. shaye.de/copyright",
+        "Rift Variable",
+        "Regular",
+        "1.060;SHAI;SHAI Rift Variable",
+        "SHAI Rift Variable",
+        "Version 1.060;FEAKit 1.0",
+        "SHAIRift-Variable",
+        "shaye design",
+        "tim von trostorff",
+        "https://www.shaye.de/rift",
+        "https://www.shaye.de",
+        "[SHAI] Rift",
+        "Variable",
+        "Weight",
+        "Monospace",
+        "Width",
+        "Serif",
+        "Serif height",
+        "Futuristic",
+        "Monospace Light",
+        "MonospaceLight",
+        "Monospace Black",
+        "MonospaceBlack",
+        "Light",
+        "Light Serif",
+        "LightSerif",
+        "Light Wide",
+        "LightWide",
+        "Regular Serif",
+        "RegularSerif",
+        "Regular Serif Height",
+        "RegularSerifHeight",
+        "Regular Wide",
+        "RegularWide",
+        "Regular Widest",
+        "RegularWidest",
+        "Regular Widest Serif",
+        "RegularWidestSerif",
+        "Regular Widest Serif Height",
+        "RegularWidestSerifHeight",
+        "Black",
+        "Black Widest",
+        "BlackWidest",
+        "Black Widest Serif",
+        "BlackWidestSerif",
+        "Black Serif",
+        "BlackSerif",
+        "Black Serif Height",
+        "BlackSerifHeight",
+        "Black Widest Serif Height",
+        "BlackWidestSerifHeight",
+        "Futur",
+        "Light Futur",
+        "LightFutur",
+        "Regular Serif Futur",
+        "RegularSerifFutur",
+        "Regular Serif Medium Futur",
+        "RegularSerifMediumFutur",
+        "Regular Serif Height Futur",
+        "RegularSerifHeightFutur",
+        "Widest Futur",
+        "WidestFutur",
+        "Black Futur",
+        "BlackFutur",
+        "Black Widest Futur",
+        "BlackWidestFutur",
+        "Monospace Futur",
+        "MonospaceFutur",
+        "Monospace Light Futur",
+        "MonospaceLightFutur",
+        "Monospace Black Futur",
+        "MonospaceBlackFutur",
+        "Italic"
+      ]
+    },
+    "allowlist_violations": [],
+    "dev_agent_leaks": [],
+    "legitimate_product_or_policy_refs": [],
+    "local_path_or_ip_leaks": [],
+    "public_scope_leaks": [],
+    "external_ai_api_calls": [],
+    "generator_meta_tags": [],
+    "editorial_placeholders": [],
+    "media_provenance": {
+      "webp": {
+        "count": 589,
+        "exif": 0,
+        "xmp": 0,
+        "iccp": 0,
+        "comments": 0
+      },
+      "webm": {
+        "count": 7,
+        "tags": [
+          {
+            "file": "media/v-2d5e5018939622c7bee3.webm",
+            "format_tags": {
+              "encoder": "Lavf"
+            },
+            "stream_tags": [
+              {
+                "DURATION": "00:00:04.671000000"
+              }
+            ]
+          },
+          {
+            "file": "media/v-37d712356f74d4f5ca71.webm",
+            "format_tags": {
+              "encoder": "Lavf"
+            },
+            "stream_tags": [
+              {
+                "DURATION": "00:00:02.643000000"
+              }
+            ]
+          },
+          {
+            "file": "media/v-5724055f009d935f17ac.webm",
+            "format_tags": {
+              "encoder": "Lavf"
+            },
+            "stream_tags": [
+              {
+                "DURATION": "00:00:03.203000000"
+              }
+            ]
+          },
+          {
+            "file": "media/v-5bbb7440ff57c227fe81.webm",
+            "format_tags": {
+              "encoder": "Lavf"
+            },
+            "stream_tags": [
+              {
+                "DURATION": "00:00:02.335000000"
+              }
+            ]
+          },
+          {
+            "file": "media/v-64dc564aafd12f7ad5e7.webm",
+            "format_tags": {
+              "encoder": "Lavf"
+            },
+            "stream_tags": [
+              {
+                "DURATION": "00:00:03.236000000"
+              }
+            ]
+          },
+          {
+            "file": "media/v-702fdcef7320e26ae665.webm",
+            "format_tags": {
+              "encoder": "Lavf"
+            },
+            "stream_tags": [
+              {
+                "DURATION": "00:00:03.043000000"
+              }
+            ]
+          },
+          {
+            "file": "media/v-fc2eec09cf2df0c77b80.webm",
+            "format_tags": {
+              "encoder": "Lavf"
+            },
+            "stream_tags": [
+              {
+                "DURATION": "00:00:03.403000000"
+              }
+            ]
+          }
+        ]
+      },
+      "woff2": {
+        "count": 10,
+        "licenses_preserved": 10,
+        "path_leaks": []
+      }
+    }
+  },
+  "synthetic_public": {
+    "profile": "SYNTHETIC_PUBLIC",
+    "clean": true,
+    "files_scanned": 29,
+    "manifest_scanned": false,
+    "font_names": {
+      "media/f-3ea0992915af6235549b.woff2": [
+        "FixtureOpaque",
+        "Regular",
+        "FixtureOpaque",
+        "Regular"
+      ],
+      "media/f-c29f1f4a158f93a5be72.woff2": [
+        "FixtureRift",
+        "Regular",
+        "FixtureRift",
+        "Regular"
+      ]
+    },
+    "allowlist_violations": [],
+    "dev_agent_leaks": [],
+    "legitimate_product_or_policy_refs": [],
+    "local_path_or_ip_leaks": [],
+    "public_scope_leaks": [],
+    "external_ai_api_calls": [],
+    "generator_meta_tags": [],
+    "editorial_placeholders": [],
+    "media_provenance": {
+      "webp": {
+        "count": 2,
+        "exif": 0,
+        "xmp": 0,
+        "iccp": 0,
+        "comments": 0
+      },
+      "webm": {
+        "count": 1,
+        "tags": [
+          {
+            "file": "media/v-5421191754e8634f613d.webm",
+            "format_tags": {
+              "encoder": "Lavf"
+            },
+            "stream_tags": [
+              {
+                "ENCODER": "Lavc libvpx",
+                "DURATION": "00:00:01.200000000"
+              }
+            ]
+          }
+        ]
+      },
+      "woff2": {
+        "count": 2,
+        "licenses_preserved": 2,
+        "path_leaks": []
+      }
+    }
+  },
+  "historic_github_audit": {
+    "repo_url": "https://github.com/n05a-design/shaye.de",
+    "local_path": "/Users/shaye/Library/CloudStorage/OneDrive-Persönlich/Github/shaye.de",
+    "head": "a74902467d0c9975b861dc8c541de1f90ba609adff1311913b31748904be4a0c",
+    "visibility": "UNVERIFIED",
+    "tracked_files_total": 61700,
+    "exposed_categories": {
+      "arbeitsvorbereitung_count": 31,
+      "archiv_count": 72,
+      "prompts_audit_owner_files_count": 851,
+      "untracked_local_stand_warnings": [
+        "Repository/SHAYE-DF-01-04",
+        "Repository/SHAYE-DF-01-04-Delta.zip",
+        "Repository/SHAYE-DF-01-04-Delta.zip.sha256",
+        "Repository/SHAYE-Perf-RC1"
+      ]
+    },
+    "owner_decisions": [
+      "Decide whether historic public exchange repo n05a-design/shaye.de (a7490246) should be archived/made private or cleaned before public launch of shaye.de.",
+      "Keep untracked Repository/SHAYE-DF-01-04 and Repository/SHAYE-Perf-RC1 out of public Git commits (NEVER git add/push them).",
+      "Decide whether AI/dev-process documentation (Arbeitsvorbereitung/, Archiv/ reviews, 01_CODEX_STARTPROMPT.md, 04_OWNER_DECISIONS.md) should remain public or be restricted."
+    ]
+  }
+}

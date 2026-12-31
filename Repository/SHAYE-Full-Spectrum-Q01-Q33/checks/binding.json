@@ -1,0 +1,11 @@
+{
+  "identity": {
+    "snapshot": "1e995861ee422b9b8bea516faa225b1fb183cfd9298ad8de34dc7d3f8994b596",
+    "content": "614633b52ebaf09f6b9e9bc0690700454d4992511a2cd70c243cc48a5218aa5d",
+    "manifest": "3ef1f7288592ebf020a0a7d4b84c28f74ce45d1edc861bb74ad045e4bf07844b",
+    "output": "65f61c7407d8029d111247925598bc10d8520440c84641e937bb96c5d5df6dbb",
+    "files": 656
+  },
+  "git": "69851ebba4406552e0c8ce444c49fffffdb03c0958e98969a1613771d5353a96",
+  "dirty": []
+}

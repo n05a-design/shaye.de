@@ -1,0 +1,17 @@
+{
+  "q01_gitleaks": "PASS",
+  "q23_privacy": {
+    "status": "PASS",
+    "third_party_requests": [],
+    "cookies_count": 0,
+    "localStorage_keys": [
+      "shaye-theme"
+    ],
+    "sessionStorage_keys": []
+  },
+  "q24_csp_compatibility": {
+    "status": "PASS",
+    "csp_violations": []
+  },
+  "q30_release_hold_verified": true
+}

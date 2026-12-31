@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SHAYE — Blickrichtungen · 05</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f1ea;color:#141414;font:17px/1.45 Helvetica,Arial,sans-serif}
+main,header{padding:3vw 4vw}header{background:#fedb43}h1,h2,p{margin:0}h1{font-size:clamp(3rem,8vw,10rem);line-height:1;letter-spacing:-.07em;margin:.2em 0}
+h2{font-size:clamp(1.7rem,3vw,4rem);line-height:1.04;letter-spacing:-.05em;margin-bottom:.6em}
+header p{max-width:60ch;font-size:clamp(1.1rem,1.6vw,2rem)}small,nav,label{font:14px/1.45 monospace}
+nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.45rem;background:#141414;color:white;padding:10px 4vw;position:sticky;top:0;z-index:1}
+select{font:inherit;padding:.45rem;color:inherit;background:#141414}
+section{margin-bottom:5vw;border-bottom:1px solid;padding-block:2rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:2vw}
+figure{margin:0}img{display:block;width:100%;margin-bottom:1rem}a{color:inherit;text-underline-offset:.25em}
+strong{display:block;letter-spacing:-.03em;font-size:1.35rem;margin-bottom:.3rem}
+a:focus-visible,select:focus-visible{outline:4px solid #4587d7}
+body[data-width="390"] img{max-width:390px}
+footer{padding-bottom:4rem;max-width:70ch}
+</style>
+<header><small>SHAYE　/　05　　 PRIVATE STUDIE　·　HOLD</small><h1>Der erste Blick.</h1>
+<p>Welche Arbeit soll im Gedächtnis bleiben? Für Bewerbungen empfehle ich A. Schon der erste Blick verbindet eine konkrete Gestaltung mit dem Weg ins Portfolio.</p></header>
+<nav aria-label="Ansicht"><label>Format <select id="size"><option>1440</option><option>768</option><option>390</option></select> px</label>
+<label>Darstellung <select id="theme"><option>dark</option><option>light</option></select></label> <span>Bild öffnet Originalgröße · Titel öffnet lokale Studie</span></nav>
+<main>
+<section><h2>01　Einstieg</h2><div class="grid" id="homes"></div></section>
+<section><h2>02　Reihenfolge &amp; Projektauftakt</h2><div class="grid" id="cases"></div></section>
+<section><h2>03　Schrift, Bild &amp; Orientierung</h2><div class="grid" id="details"></div></section>
+<footer><strong>Zur Entscheidung</strong>Welcher Einstieg und welche Projektreihenfolge überzeugen? Soll Rift einen Platz unter den vier Arbeiten erhalten? Bleiben „Selected Work“ und „Type Foundry“ als englische Bereichsnamen? Bitte mobile Navigation und die vier Bildausschnitte separat beurteilen. Die visuelle Auswahl erteilt keine Freigabe für Texte, Rollen, Fotos, Schriften oder Veröffentlichung.</footer>
+</main>
+<script>
+const sets={
+ homes:[
+ ['home-a','A　Selected Work First','Oase führt direkt ins Projekt. Die übrigen Arbeiten folgen darunter. Beste Orientierung für eine schnelle Sichtung.'],
+ ['home-b','B　Typographic Manifesto','Rift zeigt Gewicht und Breite auf Signalgelb. Die Schrift prägt den ersten Eindruck, das Portfolio folgt im zweiten Schritt.'],
+ ['home-c','C　Photographic Signature','Die gelbe Bahn trägt den historischen Einstieg. Drei Motive lassen sich von Hand wechseln. Die Fotografie dominiert die Positionierung.']],
+ cases:[
+ ['oase','01　Oase','Cobalt und die unbeschnittene Bildmarke eröffnen das App-Konzept.'],
+ ['state-of-the-x','02　State of the Unknown','Monochromes Cover als ruhiger Gegenpol. Mobil steht der Titel unter dem Motiv.'],
+ ['shaye-design','03　SHAYE Design','Wortmarke und Titel erhalten eigene Flächen. So bleiben die historischen Zeichen lesbar.'],
+ ['frontend-magazin','04　Frontend Magazin','Das gelbe Plakat schließt die Folge und leitet zur Typografie über.']],
+ details:[
+ ['rift','Rift','Die Probe ist direkt erreichbar. Die Schrift ist eine mögliche fünfte Position.'],
+ ['architektur','Architektur','Das erste Bild trägt die Serie. Die Modi bleiben als kompakte Auswahl darüber.'],
+ ['blog-farbenlehre','Farbenlehre','Serifensatz und eine eingerückte Spalte trennen Lesetext und Bildtafeln.'],
+ ['projects-glide-to-do','Glide','Nutzen, Repository und Anwendungsansicht stehen vor den technischen Details.'],
+ ['menu','Navigation · 390 px','Logo, Menü, Bereiche, Suche und Theme folgen der Tastaturreihenfolge. Das Menübild bleibt für den Vergleich mobil.']]}
+const size=document.querySelector('#size'), theme=document.querySelector('#theme')
+function draw(){
+ document.body.dataset.width=size.value
+ for(const [id,items] of Object.entries(sets)){
+  document.getElementById(id).innerHTML=items.map(([name,title,copy])=>{
+   const src='screens/v5-'+(name==='menu'?390:size.value)+'-'+theme.value+'-'+name+'.png'
+   const path=name.startsWith('home-')?'#'+name:name==='menu'?'':name.replace(/^(blog|projects)-/,'$1/')+'/'
+   return '<figure><a href="'+src+'"><img alt="'+title+'" src="'+src+'"></a><figcaption><strong><a href="http://127.0.0.1:4328/'+path+'">'+title+' ↗</a></strong>'+copy+'</figcaption></figure>'
+  }).join('')
+ }
+}
+size.onchange=theme.onchange=draw
+draw()
+</script></html>

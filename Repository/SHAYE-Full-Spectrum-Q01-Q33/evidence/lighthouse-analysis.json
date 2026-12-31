@@ -1,0 +1,323 @@
+{
+  "binding": {
+    "identity": {
+      "snapshot": "1e995861ee422b9b8bea516faa225b1fb183cfd9298ad8de34dc7d3f8994b596",
+      "content": "614633b52ebaf09f6b9e9bc0690700454d4992511a2cd70c243cc48a5218aa5d",
+      "manifest": "3ef1f7288592ebf020a0a7d4b84c28f74ce45d1edc861bb74ad045e4bf07844b",
+      "output": "65f61c7407d8029d111247925598bc10d8520440c84641e937bb96c5d5df6dbb",
+      "files": 656
+    },
+    "git": "69851ebba4406552e0c8ce444c49fffffdb03c0958e98969a1613771d5353a96",
+    "dirty": []
+  },
+  "runs": {
+    "home-desktop": {
+      "exit": 0,
+      "error": null,
+      "version": "13.9.1",
+      "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.0.0 Safari/537.36",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 0.69,
+        "agentic-browsing": 1
+      },
+      "failedSeoAudits": [
+        "is-crawlable"
+      ],
+      "finalUrl": "http://127.0.0.1:62971/",
+      "metrics": {
+        "largest-contentful-paint": 474.59112500000003,
+        "total-blocking-time": 0,
+        "cumulative-layout-shift": 0.0004170002626740216
+      }
+    },
+    "home-mobile": {
+      "exit": 0,
+      "error": null,
+      "version": "13.9.1",
+      "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.0.0 Safari/537.36",
+      "scores": {
+        "performance": 0.99,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 0.69,
+        "agentic-browsing": 1
+      },
+      "failedSeoAudits": [
+        "is-crawlable"
+      ],
+      "finalUrl": "http://127.0.0.1:62971/",
+      "metrics": {
+        "largest-contentful-paint": 2184.002,
+        "total-blocking-time": 27,
+        "cumulative-layout-shift": 0
+      }
+    },
+    "oase-desktop": {
+      "exit": 0,
+      "error": null,
+      "version": "13.9.1",
+      "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.0.0 Safari/537.36",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 0.69,
+        "agentic-browsing": 1
+      },
+      "failedSeoAudits": [
+        "is-crawlable"
+      ],
+      "finalUrl": "http://127.0.0.1:62971/oase/",
+      "metrics": {
+        "largest-contentful-paint": 408.9369,
+        "total-blocking-time": 0,
+        "cumulative-layout-shift": 0
+      }
+    },
+    "oase-mobile": {
+      "exit": 0,
+      "error": null,
+      "version": "13.9.1",
+      "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.0.0 Safari/537.36",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 0.69,
+        "agentic-browsing": 1
+      },
+      "failedSeoAudits": [
+        "is-crawlable"
+      ],
+      "finalUrl": "http://127.0.0.1:62971/oase/",
+      "metrics": {
+        "largest-contentful-paint": 1507.6002,
+        "total-blocking-time": 47,
+        "cumulative-layout-shift": 0
+      }
+    },
+    "type-desktop": {
+      "exit": 0,
+      "error": null,
+      "version": "13.9.1",
+      "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.0.0 Safari/537.36",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 0.66,
+        "agentic-browsing": 1
+      },
+      "failedSeoAudits": [
+        "is-crawlable"
+      ],
+      "finalUrl": "http://127.0.0.1:62971/type/",
+      "metrics": {
+        "largest-contentful-paint": 449.71490000000006,
+        "total-blocking-time": 0,
+        "cumulative-layout-shift": 0.0006430833187403322
+      }
+    },
+    "type-mobile": {
+      "exit": 0,
+      "error": null,
+      "version": "13.9.1",
+      "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.0.0 Safari/537.36",
+      "scores": {
+        "performance": 0.89,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 0.66,
+        "agentic-browsing": 1
+      },
+      "failedSeoAudits": [
+        "is-crawlable"
+      ],
+      "finalUrl": "http://127.0.0.1:62971/type/",
+      "metrics": {
+        "largest-contentful-paint": 1084.6557,
+        "total-blocking-time": 435.6721500000001,
+        "cumulative-layout-shift": 0.001232042596155857
+      }
+    },
+    "rift-desktop": {
+      "exit": 0,
+      "error": null,
+      "version": "13.9.1",
+      "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.0.0 Safari/537.36",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 0.69,
+        "agentic-browsing": 1
+      },
+      "failedSeoAudits": [
+        "is-crawlable"
+      ],
+      "finalUrl": "http://127.0.0.1:62971/rift/",
+      "metrics": {
+        "largest-contentful-paint": 287.5014,
+        "total-blocking-time": 0,
+        "cumulative-layout-shift": 0
+      }
+    },
+    "rift-mobile": {
+      "exit": 0,
+      "error": null,
+      "version": "13.9.1",
+      "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.0.0 Safari/537.36",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 0.69,
+        "agentic-browsing": 1
+      },
+      "failedSeoAudits": [
+        "is-crawlable"
+      ],
+      "finalUrl": "http://127.0.0.1:62971/rift/",
+      "metrics": {
+        "largest-contentful-paint": 908.113,
+        "total-blocking-time": 46,
+        "cumulative-layout-shift": 0
+      }
+    },
+    "architektur-desktop": {
+      "exit": 0,
+      "error": null,
+      "version": "13.9.1",
+      "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.0.0 Safari/537.36",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 0.69,
+        "agentic-browsing": 1
+      },
+      "failedSeoAudits": [
+        "is-crawlable"
+      ],
+      "finalUrl": "http://127.0.0.1:62971/architektur/",
+      "metrics": {
+        "largest-contentful-paint": 492.7823000000001,
+        "total-blocking-time": 0,
+        "cumulative-layout-shift": 0
+      }
+    },
+    "architektur-mobile": {
+      "exit": 0,
+      "error": null,
+      "version": "13.9.1",
+      "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.0.0 Safari/537.36",
+      "scores": {
+        "performance": 0.98,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 0.69,
+        "agentic-browsing": 1
+      },
+      "failedSeoAudits": [
+        "is-crawlable"
+      ],
+      "finalUrl": "http://127.0.0.1:62971/architektur/",
+      "metrics": {
+        "largest-contentful-paint": 2336.0602,
+        "total-blocking-time": 17,
+        "cumulative-layout-shift": 0
+      }
+    },
+    "suche-desktop": {
+      "exit": 0,
+      "error": null,
+      "version": "13.9.1",
+      "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.0.0 Safari/537.36",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 0.69,
+        "agentic-browsing": 1
+      },
+      "failedSeoAudits": [
+        "is-crawlable"
+      ],
+      "finalUrl": "http://127.0.0.1:62971/suche/",
+      "metrics": {
+        "largest-contentful-paint": 366.9045,
+        "total-blocking-time": 0,
+        "cumulative-layout-shift": 0
+      }
+    },
+    "suche-mobile": {
+      "exit": 0,
+      "error": null,
+      "version": "13.9.1",
+      "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.0.0 Safari/537.36",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 0.69,
+        "agentic-browsing": 1
+      },
+      "failedSeoAudits": [
+        "is-crawlable"
+      ],
+      "finalUrl": "http://127.0.0.1:62971/suche/",
+      "metrics": {
+        "largest-contentful-paint": 1506.2107,
+        "total-blocking-time": 40,
+        "cumulative-layout-shift": 0
+      }
+    },
+    "kontakt-desktop": {
+      "exit": 0,
+      "error": null,
+      "version": "13.9.1",
+      "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.0.0 Safari/537.36",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 0.66,
+        "agentic-browsing": 1
+      },
+      "failedSeoAudits": [
+        "is-crawlable"
+      ],
+      "finalUrl": "http://127.0.0.1:62971/kontakt/",
+      "metrics": {
+        "largest-contentful-paint": 268.8466,
+        "total-blocking-time": 0,
+        "cumulative-layout-shift": 0
+      }
+    },
+    "kontakt-mobile": {
+      "exit": 0,
+      "error": null,
+      "version": "13.9.1",
+      "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.0.0 Safari/537.36",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 0.66,
+        "agentic-browsing": 1
+      },
+      "failedSeoAudits": [
+        "is-crawlable"
+      ],
+      "finalUrl": "http://127.0.0.1:62971/kontakt/",
+      "metrics": {
+        "largest-contentful-paint": 908.0785000000001,
+        "total-blocking-time": 0,
+        "cumulative-layout-shift": 0
+      }
+    }
+  }
+}

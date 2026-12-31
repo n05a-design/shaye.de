@@ -1,0 +1,32 @@
+# SHAYE RC1 · Audit III · 31.12.2026
+
+**Private Nachabnahme vorbereitet. Veröffentlichung BLOCKED (HOLD).** 14 Änderungen für die persönliche Beurteilung, A3-10 und A3-16 N/A. Persönliche Freigabe UNVERIFIED. Rechte, Inhalte, Hosting und Produktion bleiben getrennt. Die übrige Teilabnahme bleibt bestehen.
+
+## Ausgangslage und Ursache
+
+Der bisherige Test erwartete bei SHAYE ausdrücklich eine Verbreiterung und bei der Signatur eine Bewegung des ganzen Namens. Für Suchbilder prüfte er unter anderem Abruf und Dekodierung. Ein Vergleich der tatsächlich gezeichneten Flächen und eine Gegenüberstellung von Links gleicher Rolle fehlten. Die E-Projektion änderte das Markup nach dem Astro-Build. Dadurch konnten Regeln für Metadaten auch die neuen Buchstabenspans treffen. Die gelbe Bühne überschrieb die Buttonfarben. Der aktive Indexeintrag und die gelbe Schriftkarte hatten eigene Farbregeln. Das Archiv erzwang contain. Die private Studienansicht hatte nochmals eigene Kontrastbedingungen.
+
+## Sichtung und Korrekturen
+
+- A3-01/02/04. SHAYE beginnt bei 450/50 und verengt sich auf Breite 0. Bei 1366 px ging der sichtbare Textbereich in Chromium von 1164 auf 830 px und im Header von 134 auf 96 px zurück. Die rechte Textkante und die Nachbarpositionen blieben in 132 Headervergleichen stabil. Die Glyphenstudie zeigt bei 450/50 ein flaches, gleichmäßiges A mit offener Innenform. Bei 600/50 tritt oben am K eine feine Spitze hervor. Bei den geprüften 450er Instanzen war sie nicht sichtbar. Keine Änderung der Fonts. Die endgültige Beurteilung der Buchstabenform bleibt persönlich.
+- A3-03/12/13. Die englische Doppelung entfällt bereits im Home-Template. Journal ist Teil des bestehenden Profilabsatzes. Name und Profilbutton teilen ein Linkziel und einen Tabstopp. Die große Kontaktbühne bleibt. Der neue Satz ist redaktionell offen.
+- A3-05/06/14. Die Markierung data-ui verbindet unterschiedliche HTML-Strukturen. Primäre Aktionen wechseln ihre Fläche, Textlinks ihre Farbe mit Linie. Titel und Signatur verbreitern nur die Initiale in 220 ms bei Gewicht 450. Auf Hell wird die Linie blau, auf dunklem Grund und Bild gelb, auf Gelb dunkelblau. Bildtitel und Projektköpfe brauchen ausreichend dunkle Träger. Das war besonders auf State of the Unknown sichtbar. Alle zwölf Projektköpfe wurden mit dem wieder sichtbaren Verlauf verglichen. Die Systemansicht trennt aktive und inaktive Galerieschalter, Index und Schrifttester.
+- A3-07. Die alte Breite 80 war konstant. Jetzt bleibt sie bei 0. Nur Futur läuft bis 100. Bei 1366 px steigt der Textvorschub in Chromium trotzdem von rund 418 auf 424 px. Die Form der Futur-Glyphen selbst verändert den Platzbedarf. Gewicht und Mono der Nachbarn sowie beide Kontaktanimationen bleiben eigenständig.
+- A3-08/09. 61 Vorschauen pro Theme einschließlich aller 30 Suchbilder geprüft. Zwei Suchkarten bleiben typografisch. Ein 1-px-Rand und das alte Archiv-contain wurden behoben. „Standard“ und „Vollbild“ schalten die bestehenden Modi 1 und 0 um. 276 Tafel-IDs einschließlich 109 historischer Projektziele erhalten.
+- A3-11/15. Haupt- und Abschnittstitel 450/50, kleinere Kontexttitel 450/30. Kartentitel ruhen schmal. Eigene Schriftproben, funktionale Mono-Rollen, das leichtere „von“, das Porträt und vollständige Werkwiedergaben bleiben individuell. Leserichtung links, auch in den Foundry-Beschreibungen unterhalb der unveränderten Probe. Unter den erfassten Textblöcken bleiben nur inszenierte H1 und kurze Bildunterschriften zentriert.
+
+## Gegenprüfung und Grenzen
+
+Die [Matrix](http://127.0.0.1:4377/system/#konsistenz) enthält 47 Produktvergleiche und acht Glyphenstudien. Die [Auditkarten](http://127.0.0.1:4377/system/#audit-iii) verbinden 17 Originalbilder mit Vorher/Nachher und Live-Zielen. Rollenmessung je Theme mit 1612 DOM-Instanzen einschließlich verborgener Bedienelemente, 709 Text- und Überschriftenblöcken, erzwungenen Browserzuständen und separaten echten Eingaben. Das ist keine manuelle Prüfung jeder möglichen Kombination. Die Bilder zeigen Endzustände, die Live-Ansicht und die Bewegungsprotokolle den Verlauf.
+
+Die Gegenprobe mit umgekehrten Werten vergrößerte beide Marken und wurde erkannt. Der Bildvergleich fand den zunächst unveränderten ausgewählten Galeriebutton. Ein separater Selektor für Metadaten schrumpfte Suchüberschriften auf 16 px. Vier Kategorieverweise zeigten schon in Ruhe eine Linie, zwei zusammengesetzte Bereichslinks zeichneten beim Hover zwei Linien. Korrigiert und erneut verglichen. Die private Systemansicht hatte zu wenig Kontrast beim geteilten Projektkopf in Hell und beim Porträtlink in Dunkel. Beide erneut geprüft.
+
+Die Endausgabe wurde auf 44 Routen in Chromium, Firefox und WebKit kontrolliert. axe-core in Chromium auf allen 44 Seiten in beiden Themes sowie im privaten System. Kein gemeldeter Verstoß in diesen Läufen. Das belegt keine vollständige WCAG-Konformität. Keine physischen Geräte, kein natives Safari oder Windows. Keine separate externe Begutachtung. Parallel ausgeführte Browserläufe hatten einzelne Zeitüberschreitungen bei Bildabruf und Initialisierung. Die betroffenen Prüfungen wurden mit getrennten lokalen Servern wiederholt. Die Ursache des Zeitverhaltens ist nicht abschließend belegt.
+
+Der umfassende RC1-Lauf mit 87 Assertions und die Bewegungsreihen stammen aus 01786e2 vor der letzten Beschränkung der Unterstreichung. Die 22 Prüfungen der Abschlussrevision und die Astro-Browsermatrix 234/234 und 65/65 stammen aus b53acef vor den beiden Kategoriekorrekturen. Die finale rollenbezogene Cross-Browser-Prüfung, Bildmatrix, axe-Prüfung, Headergeometrie, Medienabdeckung, No-JS-Routen und Negativkontrollen sind separat ausgewiesen. Die technische Sichtung und die Gegenprüfung erfolgten im selben Arbeitsauftrag.
+
+## Referenz
+
+- Entwicklung auf development, Ausgangspunkt 8167f68, bisheriges Produkt 5f57730, neue E-Ausgabe e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16, Dokumentationsstand 7b9e1fe6fab5ab7d8357227fe9e99c7171d793cc41b5ebfd80dfe51dba04e934.
+- Snapshot afed07ff7827b0b750d51a479b8c4f94b233abbf1e5e03f651bd26dfaf7565fe. 655 statische Dateien, unveränderte Quellwerte für Katalog, 11 Inhaltsdateien, 606 Medienressourcen und Lockfile. Neue Ausgabebytes gehören ausschließlich zu diesem privaten Stand.
+- Tests und Prüfanleitung siehe Nachweise. Nur synthetische Testbindungen aktualisiert. Der Pin ist ein Digest. Keine Lizenzänderung, keine echte Autorisierung, kein Push oder Upload. VR3 bleibt separat erhalten.

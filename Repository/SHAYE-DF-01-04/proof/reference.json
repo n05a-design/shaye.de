@@ -1,0 +1,3021 @@
+{
+  "version": "1.0.0-RC1 · Design Freeze",
+  "commit": "d9d371de82e6d80fbd174780069db0f4d9879afea0817eac78693b77f38f3e17",
+  "origin": "http://127.0.0.1:4396",
+  "snapshot": "9a9736b986d445e9959040be2a61be6ec97a25e362d070947734516b7d192106",
+  "belege": {
+    "DF-01": {
+      "VR4": "df-0.png",
+      "Neu": "df-2.png"
+    },
+    "DF-02": {
+      "VR4": "df-36.png",
+      "Neu": "df-37.png"
+    },
+    "DF-03": {
+      "VR4": "df-40.png",
+      "Neu": "df-41.png"
+    },
+    "DF-04": {
+      "Vorher": "index-1366-dark-406.png",
+      "Neu": "index-1366-dark-408.png",
+      "Theme gewechselt": "index-1366-dark-412.png"
+    }
+  },
+  "matrix": [
+    {
+      "group": "DF-01 · Schriftfamilien",
+      "name": "Startseite · Rift\nVariable Schrift · Live testen",
+      "route": "/#home-foundry",
+      "dark": {
+        "VR4": "df-0.png",
+        "Normal": "df-1.png",
+        "Hover": "df-2.png",
+        "Fokus": "df-3.png"
+      },
+      "light": {
+        "VR4": "df-64.png",
+        "Normal": "df-65.png",
+        "Hover": "df-66.png",
+        "Fokus": "df-67.png"
+      },
+      "source": "753bdff5353ae8cf55870aaf47efd83acde9039c8bb6742e263795aaeb098bb7"
+    },
+    {
+      "group": "DF-01 · Schriftfamilien",
+      "name": "Startseite · Rift",
+      "route": "/#home-foundry",
+      "dark": {
+        "VR4": "df-4.png",
+        "Normal": "df-5.png",
+        "Hover": "df-6.png",
+        "Fokus": "df-7.png"
+      },
+      "light": {
+        "VR4": "df-68.png",
+        "Normal": "df-69.png",
+        "Hover": "df-70.png",
+        "Fokus": "df-71.png"
+      },
+      "source": "753bdff5353ae8cf55870aaf47efd83acde9039c8bb6742e263795aaeb098bb7"
+    },
+    {
+      "group": "DF-01 · Schriftfamilien",
+      "name": "Startseite · Opaque",
+      "route": "/#home-foundry",
+      "dark": {
+        "VR4": "df-8.png",
+        "Normal": "df-9.png",
+        "Hover": "df-10.png",
+        "Fokus": "df-11.png"
+      },
+      "light": {
+        "VR4": "df-72.png",
+        "Normal": "df-73.png",
+        "Hover": "df-74.png",
+        "Fokus": "df-75.png"
+      },
+      "source": "753bdff5353ae8cf55870aaf47efd83acde9039c8bb6742e263795aaeb098bb7"
+    },
+    {
+      "group": "DF-01 · Schriftfamilien",
+      "name": "Startseite · Frontend",
+      "route": "/#home-foundry",
+      "dark": {
+        "VR4": "df-12.png",
+        "Normal": "df-13.png",
+        "Hover": "df-14.png",
+        "Fokus": "df-15.png"
+      },
+      "light": {
+        "VR4": "df-76.png",
+        "Normal": "df-77.png",
+        "Hover": "df-78.png",
+        "Fokus": "df-79.png"
+      },
+      "source": "753bdff5353ae8cf55870aaf47efd83acde9039c8bb6742e263795aaeb098bb7"
+    },
+    {
+      "group": "DF-01 · Schriftfamilien",
+      "name": "Startseite · Ulmer Fraktur",
+      "route": "/#home-foundry",
+      "dark": {
+        "VR4": "df-16.png",
+        "Normal": "df-17.png",
+        "Hover": "df-18.png",
+        "Fokus": "df-19.png"
+      },
+      "light": {
+        "VR4": "df-80.png",
+        "Normal": "df-81.png",
+        "Hover": "df-82.png",
+        "Fokus": "df-83.png"
+      },
+      "source": "753bdff5353ae8cf55870aaf47efd83acde9039c8bb6742e263795aaeb098bb7"
+    },
+    {
+      "group": "DF-01 · Schriftfamilien",
+      "name": "Übersicht · Aa\nRift",
+      "route": "/type/",
+      "dark": {
+        "VR4": "df-20.png",
+        "Normal": "df-21.png",
+        "Hover": "df-22.png",
+        "Fokus": "df-23.png"
+      },
+      "light": {
+        "VR4": "df-84.png",
+        "Normal": "df-85.png",
+        "Hover": "df-86.png",
+        "Fokus": "df-87.png"
+      },
+      "source": "753bdff5353ae8cf55870aaf47efd83acde9039c8bb6742e263795aaeb098bb7"
+    },
+    {
+      "group": "DF-01 · Schriftfamilien",
+      "name": "Übersicht · Aa\nOpaque",
+      "route": "/type/",
+      "dark": {
+        "VR4": "df-24.png",
+        "Normal": "df-25.png",
+        "Hover": "df-26.png",
+        "Fokus": "df-27.png"
+      },
+      "light": {
+        "VR4": "df-88.png",
+        "Normal": "df-89.png",
+        "Hover": "df-90.png",
+        "Fokus": "df-91.png"
+      },
+      "source": "753bdff5353ae8cf55870aaf47efd83acde9039c8bb6742e263795aaeb098bb7"
+    },
+    {
+      "group": "DF-01 · Schriftfamilien",
+      "name": "Übersicht · Aa\nFrontend",
+      "route": "/type/",
+      "dark": {
+        "VR4": "df-28.png",
+        "Normal": "df-29.png",
+        "Hover": "df-30.png",
+        "Fokus": "df-31.png"
+      },
+      "light": {
+        "VR4": "df-92.png",
+        "Normal": "df-93.png",
+        "Hover": "df-94.png",
+        "Fokus": "df-95.png"
+      },
+      "source": "753bdff5353ae8cf55870aaf47efd83acde9039c8bb6742e263795aaeb098bb7"
+    },
+    {
+      "group": "DF-01 · Schriftfamilien",
+      "name": "Übersicht · Aa\nUlmer Fraktur",
+      "route": "/type/",
+      "dark": {
+        "VR4": "df-32.png",
+        "Normal": "df-33.png",
+        "Hover": "df-34.png",
+        "Fokus": "df-35.png"
+      },
+      "light": {
+        "VR4": "df-96.png",
+        "Normal": "df-97.png",
+        "Hover": "df-98.png",
+        "Fokus": "df-99.png"
+      },
+      "source": "753bdff5353ae8cf55870aaf47efd83acde9039c8bb6742e263795aaeb098bb7"
+    },
+    {
+      "group": "DF-02 · Landing",
+      "name": "Fotobühne · 1366 px",
+      "route": "/",
+      "dark": {
+        "VR4": "df-36.png",
+        "Normal": "df-37.png",
+        "Hover": "df-38.png",
+        "Rückkehr": "df-39.png"
+      },
+      "light": {
+        "VR4": "df-100.png",
+        "Normal": "df-101.png",
+        "Hover": "df-102.png",
+        "Rückkehr": "df-103.png"
+      },
+      "source": "753bdff5353ae8cf55870aaf47efd83acde9039c8bb6742e263795aaeb098bb7"
+    },
+    {
+      "group": "DF-02 · Landing",
+      "name": "Verlauf · echte CSS-Transition",
+      "route": "/",
+      "dark": {
+        "Breite 40.3": "df-44.png",
+        "Breite 25.2": "df-45.png",
+        "Breite 10.8": "df-46.png",
+        "Breite 3.0": "df-47.png"
+      },
+      "light": {
+        "Breite 40.3": "df-108.png",
+        "Breite 25.2": "df-109.png",
+        "Breite 10.8": "df-110.png",
+        "Breite 3.0": "df-111.png"
+      },
+      "source": "753bdff5353ae8cf55870aaf47efd83acde9039c8bb6742e263795aaeb098bb7"
+    },
+    {
+      "group": "DF-02 · Landing",
+      "name": "Fotobühne · 320 px",
+      "route": "/",
+      "dark": {
+        "VR4": "df-48.png",
+        "Normal": "df-49.png",
+        "Hover": "df-50.png",
+        "Rückkehr": "df-51.png"
+      },
+      "light": {
+        "VR4": "df-112.png",
+        "Normal": "df-113.png",
+        "Hover": "df-114.png",
+        "Rückkehr": "df-115.png"
+      },
+      "source": "753bdff5353ae8cf55870aaf47efd83acde9039c8bb6742e263795aaeb098bb7"
+    },
+    {
+      "group": "DF-02 · Landing",
+      "name": "Fotobühne · 768 px",
+      "route": "/",
+      "dark": {
+        "VR4": "df-56.png",
+        "Normal": "df-57.png",
+        "Hover": "df-58.png",
+        "Rückkehr": "df-59.png"
+      },
+      "light": {
+        "VR4": "df-120.png",
+        "Normal": "df-121.png",
+        "Hover": "df-122.png",
+        "Rückkehr": "df-123.png"
+      },
+      "source": "753bdff5353ae8cf55870aaf47efd83acde9039c8bb6742e263795aaeb098bb7"
+    },
+    {
+      "group": "DF-03 · Header",
+      "name": "Raster · 1366 px",
+      "route": "/",
+      "dark": {
+        "VR4": "df-40.png",
+        "Normal": "df-41.png",
+        "Hover": "df-42.png",
+        "Rückkehr": "df-43.png"
+      },
+      "light": {
+        "VR4": "df-104.png",
+        "Normal": "df-105.png",
+        "Hover": "df-106.png",
+        "Rückkehr": "df-107.png"
+      },
+      "source": "753bdff5353ae8cf55870aaf47efd83acde9039c8bb6742e263795aaeb098bb7"
+    },
+    {
+      "group": "DF-03 · Header",
+      "name": "Raster · 320 px",
+      "route": "/",
+      "dark": {
+        "VR4": "df-52.png",
+        "Normal": "df-53.png",
+        "Hover": "df-54.png",
+        "Rückkehr": "df-55.png"
+      },
+      "light": {
+        "VR4": "df-116.png",
+        "Normal": "df-117.png",
+        "Hover": "df-118.png",
+        "Rückkehr": "df-119.png"
+      },
+      "source": "753bdff5353ae8cf55870aaf47efd83acde9039c8bb6742e263795aaeb098bb7"
+    },
+    {
+      "group": "DF-03 · Header",
+      "name": "Raster · 768 px",
+      "route": "/",
+      "dark": {
+        "VR4": "df-60.png",
+        "Normal": "df-61.png",
+        "Hover": "df-62.png",
+        "Rückkehr": "df-63.png"
+      },
+      "light": {
+        "VR4": "df-124.png",
+        "Normal": "df-125.png",
+        "Hover": "df-126.png",
+        "Rückkehr": "df-127.png"
+      },
+      "source": "753bdff5353ae8cf55870aaf47efd83acde9039c8bb6742e263795aaeb098bb7"
+    },
+    {
+      "group": "DF-04 · Index",
+      "name": "Index · 1366 px",
+      "route": "/",
+      "dark": {
+        "Vorher": "index-1366-dark-406.png",
+        "Geschlossen": "index-1366-dark-407.png",
+        "Offen": "index-1366-dark-408.png",
+        "Theme gewechselt": "index-1366-dark-412.png"
+      },
+      "light": {
+        "Vorher": "index-1366-light-413.png",
+        "Geschlossen": "index-1366-light-414.png",
+        "Offen": "index-1366-light-415.png",
+        "Theme gewechselt": "index-1366-light-419.png"
+      }
+    },
+    {
+      "group": "DF-04 · Index",
+      "name": "SHAYE bei offenem Index · 1366 px",
+      "route": "/",
+      "dark": {
+        "Normal": "index-1366-dark-409.png",
+        "Hover": "index-1366-dark-410.png",
+        "Rückkehr": "index-1366-dark-411.png"
+      },
+      "light": {
+        "Normal": "index-1366-light-416.png",
+        "Hover": "index-1366-light-417.png",
+        "Rückkehr": "index-1366-light-418.png"
+      }
+    },
+    {
+      "group": "DF-04 · Index",
+      "name": "Index · 768 px",
+      "route": "/",
+      "dark": {
+        "Vorher": "index-768-dark-420.png",
+        "Geschlossen": "index-768-dark-421.png",
+        "Offen": "index-768-dark-422.png",
+        "Theme gewechselt": "index-768-dark-426.png"
+      },
+      "light": {
+        "Vorher": "index-768-light-427.png",
+        "Geschlossen": "index-768-light-428.png",
+        "Offen": "index-768-light-429.png",
+        "Theme gewechselt": "index-768-light-433.png"
+      }
+    },
+    {
+      "group": "DF-04 · Index",
+      "name": "SHAYE bei offenem Index · 768 px",
+      "route": "/",
+      "dark": {
+        "Normal": "index-768-dark-423.png",
+        "Hover": "index-768-dark-424.png",
+        "Rückkehr": "index-768-dark-425.png"
+      },
+      "light": {
+        "Normal": "index-768-light-430.png",
+        "Hover": "index-768-light-431.png",
+        "Rückkehr": "index-768-light-432.png"
+      }
+    },
+    {
+      "group": "DF-04 · Index",
+      "name": "Index · 320 px",
+      "route": "/",
+      "dark": {
+        "Vorher": "index-320-dark-434.png",
+        "Geschlossen": "index-320-dark-435.png",
+        "Offen": "index-320-dark-436.png",
+        "Theme gewechselt": "index-320-dark-440.png"
+      },
+      "light": {
+        "Vorher": "index-320-light-441.png",
+        "Geschlossen": "index-320-light-442.png",
+        "Offen": "index-320-light-443.png",
+        "Theme gewechselt": "index-320-light-447.png"
+      }
+    },
+    {
+      "group": "DF-04 · Index",
+      "name": "SHAYE bei offenem Index · 320 px",
+      "route": "/",
+      "dark": {
+        "Normal": "index-320-dark-437.png",
+        "Hover": "index-320-dark-438.png",
+        "Rückkehr": "index-320-dark-439.png"
+      },
+      "light": {
+        "Normal": "index-320-light-444.png",
+        "Hover": "index-320-light-445.png",
+        "Rückkehr": "index-320-light-446.png"
+      }
+    },
+    {
+      "group": "Aktionen",
+      "name": "Alle Arbeiten",
+      "route": "/",
+      "dark": {
+        "Normal": "m-0-dark-0.png",
+        "Hover": "m-0-dark-1.png",
+        "Fokus": "m-0-dark-2.png",
+        "Aktiv": "m-0-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-0-light-0.png",
+        "Hover": "m-0-light-1.png",
+        "Fokus": "m-0-light-2.png",
+        "Aktiv": "m-0-light-3.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Aktionen",
+      "name": "Alle Schriftfamilien · Gelb",
+      "route": "/",
+      "dark": {
+        "Normal": "m-1-dark-0.png",
+        "Hover": "m-1-dark-1.png",
+        "Fokus": "m-1-dark-2.png",
+        "Aktiv": "m-1-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-1-light-0.png",
+        "Hover": "m-1-light-1.png",
+        "Fokus": "m-1-light-2.png",
+        "Aktiv": "m-1-light-3.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Aktionen",
+      "name": "Schrift testen",
+      "route": "/rift/",
+      "dark": {
+        "Normal": "m-2-dark-0.png",
+        "Hover": "m-2-dark-1.png",
+        "Fokus": "m-2-dark-2.png",
+        "Aktiv": "m-2-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-2-light-0.png",
+        "Hover": "m-2-light-1.png",
+        "Fokus": "m-2-light-2.png",
+        "Aktiv": "m-2-light-3.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Aktionen",
+      "name": "Profil · Projektabschluss",
+      "route": "/oase/#mehr",
+      "dark": {
+        "Normal": "m-3-dark-0.png",
+        "Hover": "m-3-dark-1.png",
+        "Fokus": "m-3-dark-2.png",
+        "Aktiv": "m-3-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-3-light-0.png",
+        "Hover": "m-3-light-1.png",
+        "Fokus": "m-3-light-2.png",
+        "Aktiv": "m-3-light-3.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Aktionen",
+      "name": "Kontakt",
+      "route": "/about/",
+      "dark": {
+        "Normal": "m-4-dark-0.png",
+        "Hover": "m-4-dark-1.png",
+        "Fokus": "m-4-dark-2.png",
+        "Aktiv": "m-4-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-4-light-0.png",
+        "Hover": "m-4-light-1.png",
+        "Fokus": "m-4-light-2.png",
+        "Aktiv": "m-4-light-3.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Aktionen",
+      "name": "Bereich · sekundär",
+      "route": "/work/",
+      "dark": {
+        "Normal": "m-5-dark-0.png",
+        "Hover": "m-5-dark-1.png",
+        "Fokus": "m-5-dark-2.png",
+        "Aktiv": "m-5-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-5-light-0.png",
+        "Hover": "m-5-light-1.png",
+        "Fokus": "m-5-light-2.png",
+        "Aktiv": "m-5-light-3.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Textlinks",
+      "name": "Streetart · Bild",
+      "route": "/",
+      "dark": {
+        "Normal": "m-6-dark-0.png",
+        "Hover": "m-6-dark-1.png",
+        "Fokus": "m-6-dark-2.png",
+        "Aktiv": "m-6-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-6-light-0.png",
+        "Hover": "m-6-light-1.png",
+        "Fokus": "m-6-light-2.png",
+        "Aktiv": "m-6-light-3.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Textlinks",
+      "name": "Profil",
+      "route": "/",
+      "dark": {
+        "Normal": "m-7-dark-0.png",
+        "Hover": "m-7-dark-1.png",
+        "Fokus": "m-7-dark-2.png",
+        "Aktiv": "m-7-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-7-light-0.png",
+        "Hover": "m-7-light-1.png",
+        "Fokus": "m-7-light-2.png",
+        "Aktiv": "m-7-light-3.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Textlinks",
+      "name": "Kontakt",
+      "route": "/",
+      "dark": {
+        "Normal": "m-8-dark-0.png",
+        "Hover": "m-8-dark-1.png",
+        "Fokus": "m-8-dark-2.png",
+        "Aktiv": "m-8-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-8-light-0.png",
+        "Hover": "m-8-light-1.png",
+        "Fokus": "m-8-light-2.png",
+        "Aktiv": "m-8-light-3.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Textlinks",
+      "name": "Journal · im Absatz",
+      "route": "/about/",
+      "dark": {
+        "Normal": "m-9-dark-0.png",
+        "Hover": "m-9-dark-1.png",
+        "Fokus": "m-9-dark-2.png",
+        "Aktiv": "m-9-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-9-light-0.png",
+        "Hover": "m-9-light-1.png",
+        "Fokus": "m-9-light-2.png",
+        "Aktiv": "m-9-light-3.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Textlinks",
+      "name": "Software ansehen",
+      "route": "/",
+      "dark": {
+        "Normal": "m-10-dark-0.png",
+        "Hover": "m-10-dark-1.png",
+        "Fokus": "m-10-dark-2.png",
+        "Aktiv": "m-10-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-10-light-0.png",
+        "Hover": "m-10-light-1.png",
+        "Fokus": "m-10-light-2.png",
+        "Aktiv": "m-10-light-3.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Textlinks",
+      "name": "Rift ausprobieren · Gelb",
+      "route": "/#schrift",
+      "dark": {
+        "Normal": "m-11-dark-0.png",
+        "Hover": "m-11-dark-1.png",
+        "Fokus": "m-11-dark-2.png",
+        "Aktiv": "m-11-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-11-light-0.png",
+        "Hover": "m-11-light-1.png",
+        "Fokus": "m-11-light-2.png",
+        "Aktiv": "m-11-light-3.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Textlinks",
+      "name": "Rechtliches · Gelb",
+      "route": "/",
+      "dark": {
+        "Normal": "m-12-dark-0.png",
+        "Hover": "m-12-dark-1.png",
+        "Fokus": "m-12-dark-2.png",
+        "Aktiv": "m-12-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-12-light-0.png",
+        "Hover": "m-12-light-1.png",
+        "Fokus": "m-12-light-2.png",
+        "Aktiv": "m-12-light-3.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Titel",
+      "name": "Projekt",
+      "route": "/work/",
+      "dark": {
+        "Normal": "m-13-dark-0.png",
+        "Hover": "m-13-dark-1.png",
+        "Fokus": "m-13-dark-2.png",
+        "Aktiv": "m-13-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-13-light-0.png",
+        "Hover": "m-13-light-1.png",
+        "Fokus": "m-13-light-2.png",
+        "Aktiv": "m-13-light-3.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Titel",
+      "name": "Artikel",
+      "route": "/blog/",
+      "dark": {
+        "Normal": "m-14-dark-0.png",
+        "Hover": "m-14-dark-1.png",
+        "Fokus": "m-14-dark-2.png",
+        "Aktiv": "m-14-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-14-light-0.png",
+        "Hover": "m-14-light-1.png",
+        "Fokus": "m-14-light-2.png",
+        "Aktiv": "m-14-light-3.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Titel",
+      "name": "Software",
+      "route": "/projects/",
+      "dark": {
+        "Normal": "m-15-dark-0.png",
+        "Hover": "m-15-dark-1.png",
+        "Fokus": "m-15-dark-2.png",
+        "Aktiv": "m-15-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-15-light-0.png",
+        "Hover": "m-15-light-1.png",
+        "Fokus": "m-15-light-2.png",
+        "Aktiv": "m-15-light-3.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Titel",
+      "name": "Fotografie",
+      "route": "/fotografie/",
+      "dark": {
+        "Normal": "m-16-dark-0.png",
+        "Hover": "m-16-dark-1.png",
+        "Fokus": "m-16-dark-2.png",
+        "Aktiv": "m-16-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-16-light-0.png",
+        "Hover": "m-16-light-1.png",
+        "Fokus": "m-16-light-2.png",
+        "Aktiv": "m-16-light-3.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Titel",
+      "name": "Suche · Bild",
+      "route": "/suche/",
+      "dark": {
+        "Normal": "m-17-dark-0.png",
+        "Hover": "m-17-dark-1.png",
+        "Fokus": "m-17-dark-2.png",
+        "Aktiv": "m-17-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-17-light-0.png",
+        "Hover": "m-17-light-1.png",
+        "Fokus": "m-17-light-2.png",
+        "Aktiv": "m-17-light-3.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Titel",
+      "name": "Signatur",
+      "route": "/oase/#mehr",
+      "dark": {
+        "Normal": "m-18-dark-0.png",
+        "Hover": "m-18-dark-1.png",
+        "Fokus": "m-18-dark-2.png",
+        "Aktiv": "m-18-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-18-light-0.png",
+        "Hover": "m-18-light-1.png",
+        "Fokus": "m-18-light-2.png",
+        "Aktiv": "m-18-light-3.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Titel",
+      "name": "Kategorie",
+      "route": "/",
+      "dark": {
+        "Normal": "m-19-dark-0.png",
+        "Hover": "m-19-dark-1.png",
+        "Fokus": "m-19-dark-2.png",
+        "Aktiv": "m-19-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-19-light-0.png",
+        "Hover": "m-19-light-1.png",
+        "Fokus": "m-19-light-2.png",
+        "Aktiv": "m-19-light-3.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Titel",
+      "name": "Arbeitsfeld",
+      "route": "/about/",
+      "dark": {
+        "Normal": "m-20-dark-0.png",
+        "Hover": "m-20-dark-1.png",
+        "Fokus": "m-20-dark-2.png",
+        "Aktiv": "m-20-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-20-light-0.png",
+        "Hover": "m-20-light-1.png",
+        "Fokus": "m-20-light-2.png",
+        "Aktiv": "m-20-light-3.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Marke und Bühne",
+      "name": "Futur · Schrift.",
+      "route": "/#schrift",
+      "dark": {
+        "Normal": "m-23-dark-0.png",
+        "Hover": "m-23-dark-1.png",
+        "Fokus": "m-23-dark-2.png",
+        "Aktiv": "m-23-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-23-light-0.png",
+        "Hover": "m-23-light-1.png",
+        "Fokus": "m-23-light-2.png",
+        "Aktiv": "m-23-light-3.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Marke und Bühne",
+      "name": "Kontakt · Mono",
+      "route": "/oase/#mehr",
+      "dark": {
+        "Normal": "m-24-dark-0.png",
+        "Hover": "m-24-dark-1.png",
+        "Fokus": "m-24-dark-2.png",
+        "Aktiv": "m-24-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-24-light-0.png",
+        "Hover": "m-24-light-1.png",
+        "Fokus": "m-24-light-2.png",
+        "Aktiv": "m-24-light-3.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Marke und Bühne",
+      "name": "E-Mail · Mono",
+      "route": "/kontakt/",
+      "dark": {
+        "Normal": "m-25-dark-0.png",
+        "Hover": "m-25-dark-1.png",
+        "Fokus": "m-25-dark-2.png",
+        "Aktiv": "m-25-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-25-light-0.png",
+        "Hover": "m-25-light-1.png",
+        "Fokus": "m-25-light-2.png",
+        "Aktiv": "m-25-light-3.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Steuerung",
+      "name": "Standard",
+      "route": "/architektur/#strecke",
+      "dark": {
+        "Normal": "m-26-dark-0.png",
+        "Hover": "m-26-dark-1.png",
+        "Fokus": "m-26-dark-2.png",
+        "Aktiv": "m-26-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-26-light-0.png",
+        "Hover": "m-26-light-1.png",
+        "Fokus": "m-26-light-2.png",
+        "Aktiv": "m-26-light-3.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Steuerung",
+      "name": "Index",
+      "route": "/",
+      "dark": {
+        "Normal": "m-27-dark-0.png",
+        "Hover": "m-27-dark-1.png",
+        "Fokus": "m-27-dark-2.png",
+        "Aktiv": "m-27-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-27-light-0.png",
+        "Hover": "m-27-light-1.png",
+        "Fokus": "m-27-light-2.png",
+        "Aktiv": "m-27-light-3.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Steuerung",
+      "name": "Galerie",
+      "route": "/architektur/#strecke",
+      "dark": {
+        "Normal": "m-28-dark-0.png",
+        "Hover": "m-28-dark-1.png",
+        "Fokus": "m-28-dark-2.png",
+        "Aktiv": "m-28-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-28-light-0.png",
+        "Hover": "m-28-light-1.png",
+        "Fokus": "m-28-light-2.png",
+        "Aktiv": "m-28-light-3.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Steuerung",
+      "name": "Slider",
+      "route": "/",
+      "dark": {
+        "Normal": "m-29-dark-0.png",
+        "Hover": "m-29-dark-1.png",
+        "Fokus": "m-29-dark-2.png",
+        "Aktiv": "m-29-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-29-light-0.png",
+        "Hover": "m-29-light-1.png",
+        "Fokus": "m-29-light-2.png",
+        "Aktiv": "m-29-light-3.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Steuerung",
+      "name": "Schrifttester",
+      "route": "/rift/#probe",
+      "dark": {
+        "Normal": "m-30-dark-0.png",
+        "Hover": "m-30-dark-1.png",
+        "Fokus": "m-30-dark-2.png",
+        "Aktiv": "m-30-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-30-light-0.png",
+        "Hover": "m-30-light-1.png",
+        "Fokus": "m-30-light-2.png",
+        "Aktiv": "m-30-light-3.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Überschriften",
+      "name": "H1 · Seite",
+      "route": "/suche/",
+      "dark": {
+        "Normal": "m-31-dark-0.png"
+      },
+      "light": {
+        "Normal": "m-31-light-0.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Überschriften",
+      "name": "H1 · Projekt",
+      "route": "/oase/",
+      "dark": {
+        "Normal": "m-32-dark-0.png"
+      },
+      "light": {
+        "Normal": "m-32-light-0.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Überschriften",
+      "name": "H1 · Artikel",
+      "route": "/blog/balance/",
+      "dark": {
+        "Normal": "m-33-dark-0.png"
+      },
+      "light": {
+        "Normal": "m-33-light-0.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Überschriften",
+      "name": "H2 · Profil",
+      "route": "/about/",
+      "dark": {
+        "Normal": "m-34-dark-0.png"
+      },
+      "light": {
+        "Normal": "m-34-light-0.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Überschriften",
+      "name": "H3 · Projektkontext",
+      "route": "/oase/",
+      "dark": {
+        "Normal": "m-35-dark-0.png"
+      },
+      "light": {
+        "Normal": "m-35-light-0.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Lesetext",
+      "name": "Oase",
+      "route": "/oase/#kontext",
+      "dark": {
+        "Normal": "m-36-dark-0.png"
+      },
+      "light": {
+        "Normal": "m-36-light-0.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Lesetext",
+      "name": "Rift",
+      "route": "/rift/",
+      "dark": {
+        "Normal": "m-37-dark-0.png"
+      },
+      "light": {
+        "Normal": "m-37-light-0.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Lesetext",
+      "name": "Software",
+      "route": "/projects/glide-to-do/",
+      "dark": {
+        "Normal": "m-38-dark-0.png"
+      },
+      "light": {
+        "Normal": "m-38-light-0.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Lesetext",
+      "name": "Fotografie · Serienintro",
+      "route": "/architektur/",
+      "dark": {
+        "Normal": "m-39-dark-0.png"
+      },
+      "light": {
+        "Normal": "m-39-light-0.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Lesetext",
+      "name": "Journal",
+      "route": "/blog/",
+      "dark": {
+        "Normal": "m-40-dark-0.png"
+      },
+      "light": {
+        "Normal": "m-40-light-0.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Vorschau",
+      "name": "Suche · breite Vorlage",
+      "route": "/suche/",
+      "dark": {
+        "Normal": "m-41-dark-0.png"
+      },
+      "light": {
+        "Normal": "m-41-light-0.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Vorschau",
+      "name": "Suche · Fotografie",
+      "route": "/suche/",
+      "dark": {
+        "Normal": "m-42-dark-0.png"
+      },
+      "light": {
+        "Normal": "m-42-light-0.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Vorschau",
+      "name": "Fotografie · Panorama",
+      "route": "/fotografie/",
+      "dark": {
+        "Normal": "m-43-dark-0.png"
+      },
+      "light": {
+        "Normal": "m-43-light-0.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Vorschau",
+      "name": "Artikel",
+      "route": "/blog/",
+      "dark": {
+        "Normal": "m-44-dark-0.png"
+      },
+      "light": {
+        "Normal": "m-44-light-0.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Vorschau",
+      "name": "Projekt",
+      "route": "/work/",
+      "dark": {
+        "Normal": "m-45-dark-0.png"
+      },
+      "light": {
+        "Normal": "m-45-light-0.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Titel",
+      "name": "Kategorie · eingebetteter Link",
+      "route": "/",
+      "dark": {
+        "Normal": "m-46-dark-0.png",
+        "Hover": "m-46-dark-1.png",
+        "Fokus": "m-46-dark-2.png",
+        "Aktiv": "m-46-dark-3.png"
+      },
+      "light": {
+        "Normal": "m-46-light-0.png",
+        "Hover": "m-46-light-1.png",
+        "Fokus": "m-46-light-2.png",
+        "Aktiv": "m-46-light-3.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Rift · Formvergleich",
+      "name": "Gewicht 450 · Breite 0 · Rift 100",
+      "route": "/",
+      "dark": {
+        "Glyphenstudie": "glyph-450-0-100.png"
+      },
+      "light": {
+        "Glyphenstudie": "glyph-450-0-100.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Rift · Formvergleich",
+      "name": "Gewicht 450 · Breite 30 · Rift 100",
+      "route": "/",
+      "dark": {
+        "Glyphenstudie": "glyph-450-30-100.png"
+      },
+      "light": {
+        "Glyphenstudie": "glyph-450-30-100.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Rift · Formvergleich",
+      "name": "Gewicht 450 · Breite 50 · Rift 100",
+      "route": "/",
+      "dark": {
+        "Glyphenstudie": "glyph-450-50-100.png"
+      },
+      "light": {
+        "Glyphenstudie": "glyph-450-50-100.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Rift · Formvergleich",
+      "name": "Gewicht 450 · Breite 50 · Rift 0",
+      "route": "/",
+      "dark": {
+        "Glyphenstudie": "glyph-450-50-0.png"
+      },
+      "light": {
+        "Glyphenstudie": "glyph-450-50-0.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Rift · Formvergleich",
+      "name": "Gewicht 600 · Breite 30 · Rift 0",
+      "route": "/",
+      "dark": {
+        "Glyphenstudie": "glyph-600-30-0.png"
+      },
+      "light": {
+        "Glyphenstudie": "glyph-600-30-0.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Rift · Formvergleich",
+      "name": "Gewicht 600 · Breite 50 · Rift 0",
+      "route": "/",
+      "dark": {
+        "Glyphenstudie": "glyph-600-50-0.png"
+      },
+      "light": {
+        "Glyphenstudie": "glyph-600-50-0.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Rift · Formvergleich",
+      "name": "Gewicht 760 · Breite 0 · Rift 100",
+      "route": "/",
+      "dark": {
+        "Glyphenstudie": "glyph-760-0-100.png"
+      },
+      "light": {
+        "Glyphenstudie": "glyph-760-0-100.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    },
+    {
+      "group": "Rift · Formvergleich",
+      "name": "Gewicht 760 · Breite 36 · Rift 100",
+      "route": "/",
+      "dark": {
+        "Glyphenstudie": "glyph-760-36-100.png"
+      },
+      "light": {
+        "Glyphenstudie": "glyph-760-36-100.png"
+      },
+      "source": "e0c0abd5d0b736e4c325d5f928fc58ebcb60ac668c48b33458b7f5121ee25b16"
+    }
+  ],
+  "dimensions": {
+    "df-0.png": [
+      1366,
+      329
+    ],
+    "df-1.png": [
+      1366,
+      329
+    ],
+    "df-2.png": [
+      1366,
+      329
+    ],
+    "df-3.png": [
+      1366,
+      329
+    ],
+    "df-64.png": [
+      1366,
+      329
+    ],
+    "df-65.png": [
+      1366,
+      329
+    ],
+    "df-66.png": [
+      1366,
+      329
+    ],
+    "df-67.png": [
+      1366,
+      329
+    ],
+    "df-4.png": [
+      1366,
+      161
+    ],
+    "df-5.png": [
+      1366,
+      161
+    ],
+    "df-6.png": [
+      1366,
+      161
+    ],
+    "df-7.png": [
+      1366,
+      161
+    ],
+    "df-68.png": [
+      1366,
+      161
+    ],
+    "df-69.png": [
+      1366,
+      161
+    ],
+    "df-70.png": [
+      1366,
+      161
+    ],
+    "df-71.png": [
+      1366,
+      161
+    ],
+    "df-8.png": [
+      1366,
+      171
+    ],
+    "df-9.png": [
+      1366,
+      171
+    ],
+    "df-10.png": [
+      1366,
+      171
+    ],
+    "df-11.png": [
+      1366,
+      171
+    ],
+    "df-72.png": [
+      1366,
+      171
+    ],
+    "df-73.png": [
+      1366,
+      171
+    ],
+    "df-74.png": [
+      1366,
+      171
+    ],
+    "df-75.png": [
+      1366,
+      171
+    ],
+    "df-12.png": [
+      1366,
+      161
+    ],
+    "df-13.png": [
+      1366,
+      161
+    ],
+    "df-14.png": [
+      1366,
+      161
+    ],
+    "df-15.png": [
+      1366,
+      161
+    ],
+    "df-76.png": [
+      1366,
+      161
+    ],
+    "df-77.png": [
+      1366,
+      161
+    ],
+    "df-78.png": [
+      1366,
+      161
+    ],
+    "df-79.png": [
+      1366,
+      161
+    ],
+    "df-16.png": [
+      1366,
+      161
+    ],
+    "df-17.png": [
+      1366,
+      161
+    ],
+    "df-18.png": [
+      1366,
+      161
+    ],
+    "df-19.png": [
+      1366,
+      161
+    ],
+    "df-80.png": [
+      1366,
+      161
+    ],
+    "df-81.png": [
+      1366,
+      161
+    ],
+    "df-82.png": [
+      1366,
+      161
+    ],
+    "df-83.png": [
+      1366,
+      161
+    ],
+    "df-20.png": [
+      1366,
+      389
+    ],
+    "df-21.png": [
+      1366,
+      389
+    ],
+    "df-22.png": [
+      1366,
+      389
+    ],
+    "df-23.png": [
+      1366,
+      389
+    ],
+    "df-84.png": [
+      1366,
+      389
+    ],
+    "df-85.png": [
+      1366,
+      389
+    ],
+    "df-86.png": [
+      1366,
+      389
+    ],
+    "df-87.png": [
+      1366,
+      389
+    ],
+    "df-24.png": [
+      1366,
+      389
+    ],
+    "df-25.png": [
+      1366,
+      389
+    ],
+    "df-26.png": [
+      1366,
+      389
+    ],
+    "df-27.png": [
+      1366,
+      389
+    ],
+    "df-88.png": [
+      1366,
+      389
+    ],
+    "df-89.png": [
+      1366,
+      389
+    ],
+    "df-90.png": [
+      1366,
+      389
+    ],
+    "df-91.png": [
+      1366,
+      389
+    ],
+    "df-28.png": [
+      1366,
+      378
+    ],
+    "df-29.png": [
+      1366,
+      378
+    ],
+    "df-30.png": [
+      1366,
+      378
+    ],
+    "df-31.png": [
+      1366,
+      378
+    ],
+    "df-92.png": [
+      1366,
+      378
+    ],
+    "df-93.png": [
+      1366,
+      378
+    ],
+    "df-94.png": [
+      1366,
+      378
+    ],
+    "df-95.png": [
+      1366,
+      378
+    ],
+    "df-32.png": [
+      1366,
+      378
+    ],
+    "df-33.png": [
+      1366,
+      378
+    ],
+    "df-34.png": [
+      1366,
+      378
+    ],
+    "df-35.png": [
+      1366,
+      378
+    ],
+    "df-96.png": [
+      1366,
+      378
+    ],
+    "df-97.png": [
+      1366,
+      378
+    ],
+    "df-98.png": [
+      1366,
+      378
+    ],
+    "df-99.png": [
+      1366,
+      378
+    ],
+    "df-36.png": [
+      1366,
+      320
+    ],
+    "df-37.png": [
+      1366,
+      320
+    ],
+    "df-38.png": [
+      1366,
+      320
+    ],
+    "df-39.png": [
+      1366,
+      320
+    ],
+    "df-100.png": [
+      1366,
+      320
+    ],
+    "df-101.png": [
+      1366,
+      320
+    ],
+    "df-102.png": [
+      1366,
+      320
+    ],
+    "df-103.png": [
+      1366,
+      320
+    ],
+    "df-44.png": [
+      1366,
+      320
+    ],
+    "df-45.png": [
+      1366,
+      320
+    ],
+    "df-46.png": [
+      1366,
+      320
+    ],
+    "df-47.png": [
+      1366,
+      320
+    ],
+    "df-108.png": [
+      1366,
+      320
+    ],
+    "df-109.png": [
+      1366,
+      320
+    ],
+    "df-110.png": [
+      1366,
+      320
+    ],
+    "df-111.png": [
+      1366,
+      320
+    ],
+    "df-48.png": [
+      320,
+      99
+    ],
+    "df-49.png": [
+      320,
+      99
+    ],
+    "df-50.png": [
+      320,
+      99
+    ],
+    "df-51.png": [
+      320,
+      99
+    ],
+    "df-112.png": [
+      320,
+      99
+    ],
+    "df-113.png": [
+      320,
+      99
+    ],
+    "df-114.png": [
+      320,
+      99
+    ],
+    "df-115.png": [
+      320,
+      99
+    ],
+    "df-56.png": [
+      768,
+      194
+    ],
+    "df-57.png": [
+      768,
+      194
+    ],
+    "df-58.png": [
+      768,
+      194
+    ],
+    "df-59.png": [
+      768,
+      194
+    ],
+    "df-120.png": [
+      768,
+      194
+    ],
+    "df-121.png": [
+      768,
+      194
+    ],
+    "df-122.png": [
+      768,
+      194
+    ],
+    "df-123.png": [
+      768,
+      194
+    ],
+    "df-40.png": [
+      550,
+      180
+    ],
+    "df-41.png": [
+      550,
+      180
+    ],
+    "df-42.png": [
+      550,
+      180
+    ],
+    "df-43.png": [
+      550,
+      180
+    ],
+    "df-104.png": [
+      550,
+      180
+    ],
+    "df-105.png": [
+      550,
+      180
+    ],
+    "df-106.png": [
+      550,
+      180
+    ],
+    "df-107.png": [
+      550,
+      180
+    ],
+    "df-52.png": [
+      320,
+      180
+    ],
+    "df-53.png": [
+      320,
+      180
+    ],
+    "df-54.png": [
+      320,
+      180
+    ],
+    "df-55.png": [
+      320,
+      180
+    ],
+    "df-116.png": [
+      320,
+      180
+    ],
+    "df-117.png": [
+      320,
+      180
+    ],
+    "df-118.png": [
+      320,
+      180
+    ],
+    "df-119.png": [
+      320,
+      180
+    ],
+    "df-60.png": [
+      550,
+      180
+    ],
+    "df-61.png": [
+      550,
+      180
+    ],
+    "df-62.png": [
+      550,
+      180
+    ],
+    "df-63.png": [
+      550,
+      180
+    ],
+    "df-124.png": [
+      550,
+      180
+    ],
+    "df-125.png": [
+      550,
+      180
+    ],
+    "df-126.png": [
+      550,
+      180
+    ],
+    "df-127.png": [
+      550,
+      180
+    ],
+    "m-0-dark-0.png": [
+      226,
+      84
+    ],
+    "m-0-dark-1.png": [
+      226,
+      84
+    ],
+    "m-0-dark-2.png": [
+      226,
+      84
+    ],
+    "m-0-dark-3.png": [
+      226,
+      84
+    ],
+    "m-0-light-0.png": [
+      226,
+      84
+    ],
+    "m-0-light-1.png": [
+      226,
+      84
+    ],
+    "m-0-light-2.png": [
+      226,
+      84
+    ],
+    "m-0-light-3.png": [
+      226,
+      84
+    ],
+    "m-1-dark-0.png": [
+      248,
+      84
+    ],
+    "m-1-dark-1.png": [
+      248,
+      84
+    ],
+    "m-1-dark-2.png": [
+      248,
+      84
+    ],
+    "m-1-dark-3.png": [
+      248,
+      84
+    ],
+    "m-1-light-0.png": [
+      248,
+      84
+    ],
+    "m-1-light-1.png": [
+      248,
+      84
+    ],
+    "m-1-light-2.png": [
+      248,
+      84
+    ],
+    "m-1-light-3.png": [
+      248,
+      84
+    ],
+    "m-2-dark-0.png": [
+      197,
+      84
+    ],
+    "m-2-dark-1.png": [
+      197,
+      84
+    ],
+    "m-2-dark-2.png": [
+      197,
+      84
+    ],
+    "m-2-dark-3.png": [
+      197,
+      84
+    ],
+    "m-2-light-0.png": [
+      197,
+      84
+    ],
+    "m-2-light-1.png": [
+      197,
+      84
+    ],
+    "m-2-light-2.png": [
+      197,
+      84
+    ],
+    "m-2-light-3.png": [
+      197,
+      84
+    ],
+    "m-3-dark-0.png": [
+      141,
+      84
+    ],
+    "m-3-dark-1.png": [
+      141,
+      84
+    ],
+    "m-3-dark-2.png": [
+      141,
+      84
+    ],
+    "m-3-dark-3.png": [
+      141,
+      84
+    ],
+    "m-3-light-0.png": [
+      141,
+      84
+    ],
+    "m-3-light-1.png": [
+      141,
+      84
+    ],
+    "m-3-light-2.png": [
+      141,
+      84
+    ],
+    "m-3-light-3.png": [
+      141,
+      84
+    ],
+    "m-4-dark-0.png": [
+      162,
+      84
+    ],
+    "m-4-dark-1.png": [
+      162,
+      84
+    ],
+    "m-4-dark-2.png": [
+      162,
+      84
+    ],
+    "m-4-dark-3.png": [
+      162,
+      84
+    ],
+    "m-4-light-0.png": [
+      162,
+      84
+    ],
+    "m-4-light-1.png": [
+      162,
+      84
+    ],
+    "m-4-light-2.png": [
+      162,
+      84
+    ],
+    "m-4-light-3.png": [
+      162,
+      84
+    ],
+    "m-5-dark-0.png": [
+      143,
+      80
+    ],
+    "m-5-dark-1.png": [
+      143,
+      80
+    ],
+    "m-5-dark-2.png": [
+      143,
+      80
+    ],
+    "m-5-dark-3.png": [
+      143,
+      80
+    ],
+    "m-5-light-0.png": [
+      143,
+      80
+    ],
+    "m-5-light-1.png": [
+      143,
+      80
+    ],
+    "m-5-light-2.png": [
+      143,
+      80
+    ],
+    "m-5-light-3.png": [
+      143,
+      80
+    ],
+    "m-6-dark-0.png": [
+      146,
+      85
+    ],
+    "m-6-dark-1.png": [
+      146,
+      85
+    ],
+    "m-6-dark-2.png": [
+      146,
+      85
+    ],
+    "m-6-dark-3.png": [
+      146,
+      85
+    ],
+    "m-6-light-0.png": [
+      146,
+      85
+    ],
+    "m-6-light-1.png": [
+      146,
+      85
+    ],
+    "m-6-light-2.png": [
+      146,
+      85
+    ],
+    "m-6-light-3.png": [
+      146,
+      85
+    ],
+    "m-7-dark-0.png": [
+      87,
+      80
+    ],
+    "m-7-dark-1.png": [
+      87,
+      80
+    ],
+    "m-7-dark-2.png": [
+      87,
+      80
+    ],
+    "m-7-dark-3.png": [
+      87,
+      80
+    ],
+    "m-7-light-0.png": [
+      87,
+      80
+    ],
+    "m-7-light-1.png": [
+      87,
+      80
+    ],
+    "m-7-light-2.png": [
+      87,
+      80
+    ],
+    "m-7-light-3.png": [
+      87,
+      80
+    ],
+    "m-8-dark-0.png": [
+      107,
+      80
+    ],
+    "m-8-dark-1.png": [
+      107,
+      80
+    ],
+    "m-8-dark-2.png": [
+      107,
+      80
+    ],
+    "m-8-dark-3.png": [
+      107,
+      80
+    ],
+    "m-8-light-0.png": [
+      107,
+      80
+    ],
+    "m-8-light-1.png": [
+      107,
+      80
+    ],
+    "m-8-light-2.png": [
+      107,
+      80
+    ],
+    "m-8-light-3.png": [
+      107,
+      80
+    ],
+    "m-9-dark-0.png": [
+      146,
+      80
+    ],
+    "m-9-dark-1.png": [
+      146,
+      80
+    ],
+    "m-9-dark-2.png": [
+      146,
+      80
+    ],
+    "m-9-dark-3.png": [
+      146,
+      80
+    ],
+    "m-9-light-0.png": [
+      146,
+      80
+    ],
+    "m-9-light-1.png": [
+      146,
+      80
+    ],
+    "m-9-light-2.png": [
+      146,
+      80
+    ],
+    "m-9-light-3.png": [
+      146,
+      80
+    ],
+    "m-10-dark-0.png": [
+      183,
+      56
+    ],
+    "m-10-dark-1.png": [
+      183,
+      56
+    ],
+    "m-10-dark-2.png": [
+      183,
+      56
+    ],
+    "m-10-dark-3.png": [
+      183,
+      56
+    ],
+    "m-10-light-0.png": [
+      183,
+      56
+    ],
+    "m-10-light-1.png": [
+      183,
+      56
+    ],
+    "m-10-light-2.png": [
+      183,
+      56
+    ],
+    "m-10-light-3.png": [
+      183,
+      56
+    ],
+    "m-11-dark-0.png": [
+      177,
+      80
+    ],
+    "m-11-dark-1.png": [
+      177,
+      80
+    ],
+    "m-11-dark-2.png": [
+      177,
+      80
+    ],
+    "m-11-dark-3.png": [
+      177,
+      80
+    ],
+    "m-11-light-0.png": [
+      177,
+      80
+    ],
+    "m-11-light-1.png": [
+      177,
+      80
+    ],
+    "m-11-light-2.png": [
+      177,
+      80
+    ],
+    "m-11-light-3.png": [
+      177,
+      80
+    ],
+    "m-12-dark-0.png": [
+      111,
+      80
+    ],
+    "m-12-dark-1.png": [
+      111,
+      80
+    ],
+    "m-12-dark-2.png": [
+      111,
+      80
+    ],
+    "m-12-dark-3.png": [
+      111,
+      80
+    ],
+    "m-12-light-0.png": [
+      111,
+      80
+    ],
+    "m-12-light-1.png": [
+      111,
+      80
+    ],
+    "m-12-light-2.png": [
+      111,
+      80
+    ],
+    "m-12-light-3.png": [
+      111,
+      80
+    ],
+    "m-13-dark-0.png": [
+      540,
+      83
+    ],
+    "m-13-dark-1.png": [
+      540,
+      83
+    ],
+    "m-13-dark-2.png": [
+      540,
+      83
+    ],
+    "m-13-dark-3.png": [
+      540,
+      83
+    ],
+    "m-13-light-0.png": [
+      540,
+      83
+    ],
+    "m-13-light-1.png": [
+      540,
+      83
+    ],
+    "m-13-light-2.png": [
+      540,
+      83
+    ],
+    "m-13-light-3.png": [
+      540,
+      83
+    ],
+    "m-14-dark-0.png": [
+      270,
+      83
+    ],
+    "m-14-dark-1.png": [
+      270,
+      83
+    ],
+    "m-14-dark-2.png": [
+      270,
+      83
+    ],
+    "m-14-dark-3.png": [
+      270,
+      83
+    ],
+    "m-14-light-0.png": [
+      270,
+      83
+    ],
+    "m-14-light-1.png": [
+      270,
+      83
+    ],
+    "m-14-light-2.png": [
+      270,
+      83
+    ],
+    "m-14-light-3.png": [
+      270,
+      83
+    ],
+    "m-15-dark-0.png": [
+      241,
+      93
+    ],
+    "m-15-dark-1.png": [
+      241,
+      93
+    ],
+    "m-15-dark-2.png": [
+      241,
+      93
+    ],
+    "m-15-dark-3.png": [
+      241,
+      93
+    ],
+    "m-15-light-0.png": [
+      241,
+      93
+    ],
+    "m-15-light-1.png": [
+      241,
+      93
+    ],
+    "m-15-light-2.png": [
+      241,
+      93
+    ],
+    "m-15-light-3.png": [
+      241,
+      93
+    ],
+    "m-16-dark-0.png": [
+      430,
+      108
+    ],
+    "m-16-dark-1.png": [
+      430,
+      108
+    ],
+    "m-16-dark-2.png": [
+      430,
+      108
+    ],
+    "m-16-dark-3.png": [
+      430,
+      108
+    ],
+    "m-16-light-0.png": [
+      430,
+      108
+    ],
+    "m-16-light-1.png": [
+      430,
+      108
+    ],
+    "m-16-light-2.png": [
+      430,
+      108
+    ],
+    "m-16-light-3.png": [
+      430,
+      108
+    ],
+    "m-17-dark-0.png": [
+      462,
+      97
+    ],
+    "m-17-dark-1.png": [
+      462,
+      97
+    ],
+    "m-17-dark-2.png": [
+      462,
+      97
+    ],
+    "m-17-dark-3.png": [
+      462,
+      97
+    ],
+    "m-17-light-0.png": [
+      462,
+      97
+    ],
+    "m-17-light-1.png": [
+      462,
+      97
+    ],
+    "m-17-light-2.png": [
+      462,
+      97
+    ],
+    "m-17-light-3.png": [
+      462,
+      97
+    ],
+    "m-18-dark-0.png": [
+      571,
+      101
+    ],
+    "m-18-dark-1.png": [
+      571,
+      101
+    ],
+    "m-18-dark-2.png": [
+      571,
+      101
+    ],
+    "m-18-dark-3.png": [
+      571,
+      101
+    ],
+    "m-18-light-0.png": [
+      571,
+      101
+    ],
+    "m-18-light-1.png": [
+      571,
+      101
+    ],
+    "m-18-light-2.png": [
+      571,
+      101
+    ],
+    "m-18-light-3.png": [
+      571,
+      101
+    ],
+    "m-19-dark-0.png": [
+      633,
+      93
+    ],
+    "m-19-dark-1.png": [
+      633,
+      93
+    ],
+    "m-19-dark-2.png": [
+      633,
+      93
+    ],
+    "m-19-dark-3.png": [
+      633,
+      93
+    ],
+    "m-19-light-0.png": [
+      633,
+      93
+    ],
+    "m-19-light-1.png": [
+      633,
+      93
+    ],
+    "m-19-light-2.png": [
+      633,
+      93
+    ],
+    "m-19-light-3.png": [
+      633,
+      93
+    ],
+    "m-20-dark-0.png": [
+      720,
+      124
+    ],
+    "m-20-dark-1.png": [
+      720,
+      124
+    ],
+    "m-20-dark-2.png": [
+      720,
+      124
+    ],
+    "m-20-dark-3.png": [
+      720,
+      124
+    ],
+    "m-20-light-0.png": [
+      720,
+      124
+    ],
+    "m-20-light-1.png": [
+      720,
+      124
+    ],
+    "m-20-light-2.png": [
+      720,
+      124
+    ],
+    "m-20-light-3.png": [
+      720,
+      124
+    ],
+    "m-23-dark-0.png": [
+      446,
+      183
+    ],
+    "m-23-dark-1.png": [
+      446,
+      183
+    ],
+    "m-23-dark-2.png": [
+      446,
+      183
+    ],
+    "m-23-dark-3.png": [
+      446,
+      183
+    ],
+    "m-23-light-0.png": [
+      446,
+      183
+    ],
+    "m-23-light-1.png": [
+      446,
+      183
+    ],
+    "m-23-light-2.png": [
+      446,
+      183
+    ],
+    "m-23-light-3.png": [
+      446,
+      183
+    ],
+    "m-24-dark-0.png": [
+      1284,
+      250
+    ],
+    "m-24-dark-1.png": [
+      1284,
+      250
+    ],
+    "m-24-dark-2.png": [
+      1284,
+      250
+    ],
+    "m-24-dark-3.png": [
+      1284,
+      250
+    ],
+    "m-24-light-0.png": [
+      1284,
+      250
+    ],
+    "m-24-light-1.png": [
+      1284,
+      250
+    ],
+    "m-24-light-2.png": [
+      1284,
+      250
+    ],
+    "m-24-light-3.png": [
+      1284,
+      250
+    ],
+    "m-25-dark-0.png": [
+      673,
+      197
+    ],
+    "m-25-dark-1.png": [
+      673,
+      197
+    ],
+    "m-25-dark-2.png": [
+      673,
+      197
+    ],
+    "m-25-dark-3.png": [
+      673,
+      197
+    ],
+    "m-25-light-0.png": [
+      673,
+      197
+    ],
+    "m-25-light-1.png": [
+      673,
+      197
+    ],
+    "m-25-light-2.png": [
+      673,
+      197
+    ],
+    "m-25-light-3.png": [
+      673,
+      197
+    ],
+    "m-26-dark-0.png": [
+      108,
+      80
+    ],
+    "m-26-dark-1.png": [
+      108,
+      80
+    ],
+    "m-26-dark-2.png": [
+      108,
+      80
+    ],
+    "m-26-dark-3.png": [
+      108,
+      80
+    ],
+    "m-26-light-0.png": [
+      108,
+      80
+    ],
+    "m-26-light-1.png": [
+      108,
+      80
+    ],
+    "m-26-light-2.png": [
+      108,
+      80
+    ],
+    "m-26-light-3.png": [
+      108,
+      80
+    ],
+    "m-27-dark-0.png": [
+      138,
+      80
+    ],
+    "m-27-dark-1.png": [
+      138,
+      80
+    ],
+    "m-27-dark-2.png": [
+      138,
+      80
+    ],
+    "m-27-dark-3.png": [
+      138,
+      80
+    ],
+    "m-27-light-0.png": [
+      138,
+      80
+    ],
+    "m-27-light-1.png": [
+      138,
+      80
+    ],
+    "m-27-light-2.png": [
+      138,
+      80
+    ],
+    "m-27-light-3.png": [
+      138,
+      80
+    ],
+    "m-28-dark-0.png": [
+      95,
+      80
+    ],
+    "m-28-dark-1.png": [
+      95,
+      80
+    ],
+    "m-28-dark-2.png": [
+      95,
+      80
+    ],
+    "m-28-dark-3.png": [
+      95,
+      80
+    ],
+    "m-28-light-0.png": [
+      95,
+      80
+    ],
+    "m-28-light-1.png": [
+      95,
+      80
+    ],
+    "m-28-light-2.png": [
+      95,
+      80
+    ],
+    "m-28-light-3.png": [
+      95,
+      80
+    ],
+    "m-29-dark-0.png": [
+      212,
+      90
+    ],
+    "m-29-dark-1.png": [
+      212,
+      90
+    ],
+    "m-29-dark-2.png": [
+      212,
+      90
+    ],
+    "m-29-dark-3.png": [
+      212,
+      90
+    ],
+    "m-29-light-0.png": [
+      212,
+      90
+    ],
+    "m-29-light-1.png": [
+      212,
+      90
+    ],
+    "m-29-light-2.png": [
+      212,
+      90
+    ],
+    "m-29-light-3.png": [
+      212,
+      90
+    ],
+    "m-30-dark-0.png": [
+      255,
+      80
+    ],
+    "m-30-dark-1.png": [
+      255,
+      80
+    ],
+    "m-30-dark-2.png": [
+      255,
+      80
+    ],
+    "m-30-dark-3.png": [
+      255,
+      80
+    ],
+    "m-30-light-0.png": [
+      255,
+      80
+    ],
+    "m-30-light-1.png": [
+      255,
+      80
+    ],
+    "m-30-light-2.png": [
+      255,
+      80
+    ],
+    "m-30-light-3.png": [
+      255,
+      80
+    ],
+    "m-31-dark-0.png": [
+      325,
+      149
+    ],
+    "m-31-light-0.png": [
+      325,
+      149
+    ],
+    "m-32-dark-0.png": [
+      1143,
+      140
+    ],
+    "m-32-light-0.png": [
+      1143,
+      140
+    ],
+    "m-33-dark-0.png": [
+      299,
+      126
+    ],
+    "m-33-light-0.png": [
+      299,
+      126
+    ],
+    "m-34-dark-0.png": [
+      629,
+      93
+    ],
+    "m-34-light-0.png": [
+      629,
+      93
+    ],
+    "m-35-dark-0.png": [
+      716,
+      64
+    ],
+    "m-35-light-0.png": [
+      716,
+      64
+    ],
+    "m-36-dark-0.png": [
+      939,
+      494
+    ],
+    "m-36-light-0.png": [
+      939,
+      494
+    ],
+    "m-37-dark-0.png": [
+      1011,
+      363
+    ],
+    "m-37-light-0.png": [
+      1011,
+      363
+    ],
+    "m-38-dark-0.png": [
+      576,
+      129
+    ],
+    "m-38-light-0.png": [
+      576,
+      129
+    ],
+    "m-39-dark-0.png": [
+      576,
+      129
+    ],
+    "m-39-light-0.png": [
+      576,
+      129
+    ],
+    "m-40-dark-0.png": [
+      576,
+      98
+    ],
+    "m-40-light-0.png": [
+      576,
+      98
+    ],
+    "m-41-dark-0.png": [
+      642,
+      391
+    ],
+    "m-41-light-0.png": [
+      642,
+      391
+    ],
+    "m-42-dark-0.png": [
+      642,
+      391
+    ],
+    "m-42-light-0.png": [
+      642,
+      391
+    ],
+    "m-43-dark-0.png": [
+      1284,
+      594
+    ],
+    "m-43-light-0.png": [
+      1284,
+      594
+    ],
+    "m-44-dark-0.png": [
+      216,
+      130
+    ],
+    "m-44-light-0.png": [
+      216,
+      130
+    ],
+    "m-45-dark-0.png": [
+      644,
+      344
+    ],
+    "m-45-light-0.png": [
+      644,
+      344
+    ],
+    "m-46-dark-0.png": [
+      595,
+      93
+    ],
+    "m-46-dark-1.png": [
+      595,
+      93
+    ],
+    "m-46-dark-2.png": [
+      595,
+      93
+    ],
+    "m-46-dark-3.png": [
+      595,
+      93
+    ],
+    "m-46-light-0.png": [
+      595,
+      93
+    ],
+    "m-46-light-1.png": [
+      595,
+      93
+    ],
+    "m-46-light-2.png": [
+      595,
+      93
+    ],
+    "m-46-light-3.png": [
+      595,
+      93
+    ],
+    "glyph-450-0-100.png": [
+      1366,
+      236
+    ],
+    "glyph-450-30-100.png": [
+      1366,
+      236
+    ],
+    "glyph-450-50-100.png": [
+      1366,
+      236
+    ],
+    "glyph-450-50-0.png": [
+      1366,
+      236
+    ],
+    "glyph-600-30-0.png": [
+      1366,
+      236
+    ],
+    "glyph-600-50-0.png": [
+      1366,
+      236
+    ],
+    "glyph-760-0-100.png": [
+      1366,
+      236
+    ],
+    "glyph-760-36-100.png": [
+      1366,
+      236
+    ],
+    "index-1366-dark-406.png": [
+      1366,
+      501
+    ],
+    "index-1366-dark-407.png": [
+      1366,
+      501
+    ],
+    "index-1366-dark-408.png": [
+      1366,
+      501
+    ],
+    "index-1366-dark-409.png": [
+      550,
+      137
+    ],
+    "index-1366-dark-410.png": [
+      550,
+      137
+    ],
+    "index-1366-dark-411.png": [
+      550,
+      137
+    ],
+    "index-1366-dark-412.png": [
+      1366,
+      501
+    ],
+    "index-1366-light-413.png": [
+      1366,
+      501
+    ],
+    "index-1366-light-414.png": [
+      1366,
+      501
+    ],
+    "index-1366-light-415.png": [
+      1366,
+      501
+    ],
+    "index-1366-light-416.png": [
+      550,
+      137
+    ],
+    "index-1366-light-417.png": [
+      550,
+      137
+    ],
+    "index-1366-light-418.png": [
+      550,
+      137
+    ],
+    "index-1366-light-419.png": [
+      1366,
+      501
+    ],
+    "index-768-dark-420.png": [
+      768,
+      436
+    ],
+    "index-768-dark-421.png": [
+      768,
+      436
+    ],
+    "index-768-dark-422.png": [
+      768,
+      436
+    ],
+    "index-768-dark-423.png": [
+      550,
+      137
+    ],
+    "index-768-dark-424.png": [
+      550,
+      137
+    ],
+    "index-768-dark-425.png": [
+      550,
+      137
+    ],
+    "index-768-dark-426.png": [
+      768,
+      436
+    ],
+    "index-768-light-427.png": [
+      768,
+      436
+    ],
+    "index-768-light-428.png": [
+      768,
+      436
+    ],
+    "index-768-light-429.png": [
+      768,
+      436
+    ],
+    "index-768-light-430.png": [
+      550,
+      137
+    ],
+    "index-768-light-431.png": [
+      550,
+      137
+    ],
+    "index-768-light-432.png": [
+      550,
+      137
+    ],
+    "index-768-light-433.png": [
+      768,
+      436
+    ],
+    "index-320-dark-434.png": [
+      320,
+      388
+    ],
+    "index-320-dark-435.png": [
+      320,
+      388
+    ],
+    "index-320-dark-436.png": [
+      320,
+      388
+    ],
+    "index-320-dark-437.png": [
+      320,
+      137
+    ],
+    "index-320-dark-438.png": [
+      320,
+      137
+    ],
+    "index-320-dark-439.png": [
+      320,
+      137
+    ],
+    "index-320-dark-440.png": [
+      320,
+      388
+    ],
+    "index-320-light-441.png": [
+      320,
+      388
+    ],
+    "index-320-light-442.png": [
+      320,
+      388
+    ],
+    "index-320-light-443.png": [
+      320,
+      388
+    ],
+    "index-320-light-444.png": [
+      320,
+      137
+    ],
+    "index-320-light-445.png": [
+      320,
+      137
+    ],
+    "index-320-light-446.png": [
+      320,
+      137
+    ],
+    "index-320-light-447.png": [
+      320,
+      388
+    ]
+  }
+}

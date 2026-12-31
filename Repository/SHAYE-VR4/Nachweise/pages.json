@@ -1,0 +1,1564 @@
+{
+  "dark": {
+    "/": {
+      "axe": [],
+      "previews": [
+        [
+          "m-86ad9cbcd24bc36f62a7-1800.webp",
+          1238,
+          619,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-2609cbe18ec3e867cbc3-1800.webp",
+          1238,
+          619,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-29535f7accb1d6c9d021-800.webp",
+          1238,
+          619,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-4566a0eabb7f0998ce40-800.webp",
+          1238,
+          616,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-7f07ee71de687c0a4bb0-1050.webp",
+          422,
+          211,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-d47b9febb644395cad2b-480.webp",
+          422,
+          211,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-da7e52699282ddc4405e-480.webp",
+          422,
+          211,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ]
+      ]
+    },
+    "/about/": {
+      "axe": [],
+      "previews": []
+    },
+    "/alarmstufe-brot/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/architektur/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/blog/": {
+      "axe": [],
+      "previews": [
+        [
+          "m-70898b007c7b0383b3c4-480.webp",
+          201,
+          100,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-6bf80e807eb72faeb44a-480.webp",
+          201,
+          100,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-590fcba9d1a5a9375f66-480.webp",
+          201,
+          100,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-ab4811f30fa825a864d9-480.webp",
+          201,
+          100,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-152691680730527ade20-480.webp",
+          201,
+          100,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-d522ad75c010477c6ba0-480.webp",
+          201,
+          100,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-ce3f1fd0c71dbefbc636-480.webp",
+          201,
+          100,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ]
+      ]
+    },
+    "/blog/balance/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/blog/branding/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/blog/design-thinking/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/blog/farbenlehre/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/blog/hierarchie/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/blog/marketing/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/blog/styleguide/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/digitale-skulptur/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/downloads/": {
+      "axe": [],
+      "previews": []
+    },
+    "/fotografie/": {
+      "axe": [],
+      "previews": [
+        [
+          "m-d47b9febb644395cad2b-834.webp",
+          1238,
+          619,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-0ea80798019f9b128811-834.webp",
+          1238,
+          619,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-0f64df0f35920dd57db6-834.webp",
+          1238,
+          619,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-4afe003d0127787eae69-834.webp",
+          1238,
+          619,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-be2a76959e748d4a4701-834.webp",
+          1238,
+          619,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ]
+      ]
+    },
+    "/frontend-magazin/": {
+      "axe": [],
+      "previews": []
+    },
+    "/frontend/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/jennifer-subke/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/kinderbuch/": {
+      "axe": [],
+      "previews": []
+    },
+    "/kontakt/": {
+      "axe": [],
+      "previews": []
+    },
+    "/landschaft/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/logos/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/oase/": {
+      "axe": [],
+      "previews": []
+    },
+    "/opaque/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/portrait/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/poster-und-prints/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/projects/": {
+      "axe": [],
+      "previews": []
+    },
+    "/projects/chess-and-chains/": {
+      "axe": [],
+      "previews": []
+    },
+    "/projects/glide-to-do/": {
+      "axe": [],
+      "previews": []
+    },
+    "/projects/keyless/": {
+      "axe": [],
+      "previews": []
+    },
+    "/projects/steps/": {
+      "axe": [],
+      "previews": []
+    },
+    "/recht/": {
+      "axe": [],
+      "previews": []
+    },
+    "/rift/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/shaye-design/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/shaye/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/state-of-the-x/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/streetart/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/suche/": {
+      "axe": [],
+      "previews": [
+        [
+          "m-eb4bc1644f6eb42e1bf9-960.webp",
+          648,
+          324,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-4c8cf4f9e527d8d726df-960.webp",
+          648,
+          324,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-a1f1f6c94889769d9bd5-960.webp",
+          648,
+          324,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-ae1a266d157cdd805d35-800.webp",
+          648,
+          324,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-4566a0eabb7f0998ce40-800.webp",
+          648,
+          322,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-644c57a79d41d9d0163a-960.webp",
+          648,
+          323,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-7655fcf253d9d45c5922-960.webp",
+          648,
+          324,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-acb3ffd0f9a76bb95462-800.webp",
+          648,
+          324,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-9beb889168ce3ee4aefd-878.webp",
+          648,
+          324,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-29535f7accb1d6c9d021-800.webp",
+          648,
+          324,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-86ad9cbcd24bc36f62a7-960.webp",
+          648,
+          324,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-2609cbe18ec3e867cbc3-960.webp",
+          648,
+          324,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-d47b9febb644395cad2b-834.webp",
+          648,
+          324,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-0ea80798019f9b128811-834.webp",
+          648,
+          324,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-0f64df0f35920dd57db6-834.webp",
+          648,
+          324,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-4afe003d0127787eae69-834.webp",
+          648,
+          324,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-be2a76959e748d4a4701-834.webp",
+          648,
+          324,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-f5f7d35b68b39866ce12-960.webp",
+          648,
+          324,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-0e5ad2843a0343aec567-800.webp",
+          648,
+          324,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-34f4ebc2d8ee6bd9bc3d-800.webp",
+          648,
+          324,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-0340dbcdf68308b9e944-800.webp",
+          648,
+          324,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-70898b007c7b0383b3c4-800.webp",
+          648,
+          324,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-6bf80e807eb72faeb44a-800.webp",
+          648,
+          324,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-590fcba9d1a5a9375f66-960.webp",
+          648,
+          324,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-ab4811f30fa825a864d9-800.webp",
+          648,
+          324,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-152691680730527ade20-800.webp",
+          648,
+          324,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-d522ad75c010477c6ba0-800.webp",
+          648,
+          324,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-ce3f1fd0c71dbefbc636-800.webp",
+          648,
+          324,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-fd65fe8dafaf4b81c56c-960.webp",
+          648,
+          459,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-ca4e82ec4c909d1cf051-960.webp",
+          648,
+          435,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ]
+      ]
+    },
+    "/tierfotografie/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/tim/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/type/": {
+      "axe": [],
+      "previews": []
+    },
+    "/ulmer-fraktur/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/walk-on/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/work/": {
+      "axe": [],
+      "previews": [
+        [
+          "m-86ad9cbcd24bc36f62a7-1800.webp",
+          1238,
+          619,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-2609cbe18ec3e867cbc3-1800.webp",
+          1238,
+          619,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-29535f7accb1d6c9d021-800.webp",
+          1238,
+          619,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-4566a0eabb7f0998ce40-800.webp",
+          1238,
+          616,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-eb4bc1644f6eb42e1bf9-1000.webp",
+          1238,
+          619,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-4c8cf4f9e527d8d726df-1800.webp",
+          1238,
+          619,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-a1f1f6c94889769d9bd5-1000.webp",
+          1238,
+          619,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-ae1a266d157cdd805d35-800.webp",
+          1238,
+          619,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-644c57a79d41d9d0163a-1500.webp",
+          1238,
+          617,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-7655fcf253d9d45c5922-1000.webp",
+          1238,
+          619,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-acb3ffd0f9a76bb95462-800.webp",
+          1238,
+          619,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-9beb889168ce3ee4aefd-878.webp",
+          1238,
+          619,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ]
+      ]
+    }
+  },
+  "light": {
+    "/": {
+      "axe": [],
+      "previews": [
+        [
+          "m-86ad9cbcd24bc36f62a7-480.webp",
+          389,
+          194,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-2609cbe18ec3e867cbc3-480.webp",
+          389,
+          194,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-29535f7accb1d6c9d021-480.webp",
+          389,
+          194,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-4566a0eabb7f0998ce40-480.webp",
+          389,
+          194,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-7f07ee71de687c0a4bb0-480.webp",
+          353,
+          176,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-d47b9febb644395cad2b-480.webp",
+          353,
+          176,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-da7e52699282ddc4405e-480.webp",
+          353,
+          176,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ]
+      ]
+    },
+    "/about/": {
+      "axe": [],
+      "previews": []
+    },
+    "/alarmstufe-brot/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/architektur/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/blog/": {
+      "axe": [],
+      "previews": [
+        [
+          "m-70898b007c7b0383b3c4-480.webp",
+          97,
+          48,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-6bf80e807eb72faeb44a-480.webp",
+          97,
+          48,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-590fcba9d1a5a9375f66-480.webp",
+          97,
+          48,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-ab4811f30fa825a864d9-480.webp",
+          97,
+          48,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-152691680730527ade20-480.webp",
+          97,
+          48,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-d522ad75c010477c6ba0-480.webp",
+          97,
+          48,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-ce3f1fd0c71dbefbc636-480.webp",
+          97,
+          48,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ]
+      ]
+    },
+    "/blog/balance/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/blog/branding/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/blog/design-thinking/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/blog/farbenlehre/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/blog/hierarchie/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/blog/marketing/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/blog/styleguide/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/digitale-skulptur/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/downloads/": {
+      "axe": [],
+      "previews": []
+    },
+    "/fotografie/": {
+      "axe": [],
+      "previews": [
+        [
+          "m-d47b9febb644395cad2b-480.webp",
+          389,
+          194,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-0ea80798019f9b128811-480.webp",
+          389,
+          194,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-0f64df0f35920dd57db6-480.webp",
+          389,
+          194,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-4afe003d0127787eae69-480.webp",
+          389,
+          194,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-be2a76959e748d4a4701-480.webp",
+          389,
+          194,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ]
+      ]
+    },
+    "/frontend-magazin/": {
+      "axe": [],
+      "previews": []
+    },
+    "/frontend/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/jennifer-subke/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/kinderbuch/": {
+      "axe": [],
+      "previews": []
+    },
+    "/kontakt/": {
+      "axe": [],
+      "previews": []
+    },
+    "/landschaft/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/logos/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/oase/": {
+      "axe": [],
+      "previews": []
+    },
+    "/opaque/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/portrait/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/poster-und-prints/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/projects/": {
+      "axe": [],
+      "previews": []
+    },
+    "/projects/chess-and-chains/": {
+      "axe": [],
+      "previews": []
+    },
+    "/projects/glide-to-do/": {
+      "axe": [],
+      "previews": []
+    },
+    "/projects/keyless/": {
+      "axe": [],
+      "previews": []
+    },
+    "/projects/steps/": {
+      "axe": [],
+      "previews": []
+    },
+    "/recht/": {
+      "axe": [],
+      "previews": []
+    },
+    "/rift/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/shaye-design/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/shaye/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/state-of-the-x/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/streetart/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/suche/": {
+      "axe": [],
+      "previews": [
+        [
+          "m-eb4bc1644f6eb42e1bf9-480.webp",
+          353,
+          176,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-4c8cf4f9e527d8d726df-480.webp",
+          353,
+          176,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-a1f1f6c94889769d9bd5-480.webp",
+          353,
+          176,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-ae1a266d157cdd805d35-480.webp",
+          353,
+          176,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-4566a0eabb7f0998ce40-480.webp",
+          353,
+          175,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-644c57a79d41d9d0163a-480.webp",
+          353,
+          175,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-7655fcf253d9d45c5922-480.webp",
+          353,
+          176,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-acb3ffd0f9a76bb95462-480.webp",
+          353,
+          176,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-9beb889168ce3ee4aefd-480.webp",
+          353,
+          176,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-29535f7accb1d6c9d021-480.webp",
+          353,
+          176,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-86ad9cbcd24bc36f62a7-480.webp",
+          353,
+          176,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-2609cbe18ec3e867cbc3-480.webp",
+          353,
+          176,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-d47b9febb644395cad2b-480.webp",
+          353,
+          176,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-0ea80798019f9b128811-480.webp",
+          353,
+          176,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-0f64df0f35920dd57db6-480.webp",
+          353,
+          176,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-4afe003d0127787eae69-480.webp",
+          353,
+          176,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-be2a76959e748d4a4701-480.webp",
+          353,
+          176,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-f5f7d35b68b39866ce12-480.webp",
+          353,
+          176,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-0e5ad2843a0343aec567-480.webp",
+          353,
+          176,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-34f4ebc2d8ee6bd9bc3d-480.webp",
+          353,
+          176,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-0340dbcdf68308b9e944-480.webp",
+          353,
+          176,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-70898b007c7b0383b3c4-480.webp",
+          353,
+          176,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-6bf80e807eb72faeb44a-480.webp",
+          353,
+          176,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-590fcba9d1a5a9375f66-480.webp",
+          353,
+          176,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-ab4811f30fa825a864d9-480.webp",
+          353,
+          176,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-152691680730527ade20-480.webp",
+          353,
+          176,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-d522ad75c010477c6ba0-480.webp",
+          353,
+          176,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-ce3f1fd0c71dbefbc636-480.webp",
+          353,
+          176,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-fd65fe8dafaf4b81c56c-480.webp",
+          353,
+          250,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-ca4e82ec4c909d1cf051-480.webp",
+          353,
+          236,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ]
+      ]
+    },
+    "/tierfotografie/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/tim/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/type/": {
+      "axe": [],
+      "previews": []
+    },
+    "/ulmer-fraktur/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/walk-on/": {
+      "axe": [],
+      "gallery": true,
+      "previews": []
+    },
+    "/work/": {
+      "axe": [],
+      "previews": [
+        [
+          "m-86ad9cbcd24bc36f62a7-480.webp",
+          389,
+          194,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-2609cbe18ec3e867cbc3-480.webp",
+          389,
+          194,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-29535f7accb1d6c9d021-480.webp",
+          389,
+          194,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-4566a0eabb7f0998ce40-480.webp",
+          389,
+          194,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-eb4bc1644f6eb42e1bf9-480.webp",
+          389,
+          194,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-4c8cf4f9e527d8d726df-480.webp",
+          389,
+          194,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-a1f1f6c94889769d9bd5-480.webp",
+          389,
+          194,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-ae1a266d157cdd805d35-480.webp",
+          389,
+          194,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-644c57a79d41d9d0163a-480.webp",
+          389,
+          194,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-7655fcf253d9d45c5922-480.webp",
+          389,
+          194,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-acb3ffd0f9a76bb95462-480.webp",
+          389,
+          194,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ],
+        [
+          "m-9beb889168ce3ee4aefd-480.webp",
+          389,
+          194,
+          "cover",
+          0,
+          0,
+          "50% 50%"
+        ]
+      ]
+    }
+  },
+  "nojs": {
+    "/": true,
+    "/about/": true,
+    "/alarmstufe-brot/": true,
+    "/architektur/": true,
+    "/blog/": true,
+    "/blog/balance/": true,
+    "/blog/branding/": true,
+    "/blog/design-thinking/": true,
+    "/blog/farbenlehre/": true,
+    "/blog/hierarchie/": true,
+    "/blog/marketing/": true,
+    "/blog/styleguide/": true,
+    "/digitale-skulptur/": true,
+    "/downloads/": true,
+    "/fotografie/": true,
+    "/frontend-magazin/": true,
+    "/frontend/": true,
+    "/jennifer-subke/": true,
+    "/kinderbuch/": true,
+    "/kontakt/": true,
+    "/landschaft/": true,
+    "/logos/": true,
+    "/oase/": true,
+    "/opaque/": true,
+    "/portrait/": true,
+    "/poster-und-prints/": true,
+    "/projects/": true,
+    "/projects/chess-and-chains/": true,
+    "/projects/glide-to-do/": true,
+    "/projects/keyless/": true,
+    "/projects/steps/": true,
+    "/recht/": true,
+    "/rift/": true,
+    "/shaye-design/": true,
+    "/shaye/": true,
+    "/state-of-the-x/": true,
+    "/streetart/": true,
+    "/suche/": true,
+    "/tierfotografie/": true,
+    "/tim/": true,
+    "/type/": true,
+    "/ulmer-fraktur/": true,
+    "/walk-on/": true,
+    "/work/": true
+  }
+}

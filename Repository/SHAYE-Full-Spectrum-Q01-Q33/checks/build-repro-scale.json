@@ -1,0 +1,71 @@
+{
+  "q06_reproducibility": {
+    "status": "PASS",
+    "byte_identical": true
+  },
+  "q31_scalability": {
+    "status": "PASS",
+    "benchmarks": [
+      {
+        "python_peak_rss": 42237952,
+        "scaled_case_series_post": 3,
+        "build_seconds": 1.04336687499017,
+        "graph_seconds": 0.05388491600751877,
+        "output_bytes": 208515,
+        "child_peak_rss_high_water": 257835008,
+        "rss_unit": "bytes",
+        "factor": "1x",
+        "pages": 7,
+        "uses": 371,
+        "routes": 18,
+        "projection_ms": 184.88
+      },
+      {
+        "python_peak_rss": 45727744,
+        "scaled_case_series_post": 6,
+        "build_seconds": 0.8933332090091426,
+        "graph_seconds": 0.054624332988169044,
+        "output_bytes": 236109,
+        "child_peak_rss_high_water": 264077312,
+        "rss_unit": "bytes",
+        "factor": "2x",
+        "pages": 10,
+        "uses": 479,
+        "routes": 21,
+        "projection_ms": 220.99
+      },
+      {
+        "python_peak_rss": 48119808,
+        "scaled_case_series_post": 15,
+        "build_seconds": 0.9099789999891073,
+        "graph_seconds": 0.07771529100136831,
+        "output_bytes": 320379,
+        "child_peak_rss_high_water": 264470528,
+        "rss_unit": "bytes",
+        "factor": "5x",
+        "pages": 19,
+        "uses": 803,
+        "routes": 30,
+        "projection_ms": 145.05
+      },
+      {
+        "python_peak_rss": 51331072,
+        "scaled_case_series_post": 30,
+        "build_seconds": 1.0073232919967268,
+        "graph_seconds": 0.1256750829925295,
+        "output_bytes": 459009,
+        "child_peak_rss_high_water": 268288000,
+        "rss_unit": "bytes",
+        "factor": "10x",
+        "pages": 34,
+        "uses": 1343,
+        "routes": 45,
+        "projection_ms": 152.43
+      }
+    ]
+  },
+  "q32_portability": {
+    "status": "PASS",
+    "space_and_unicode_path_build": true
+  }
+}

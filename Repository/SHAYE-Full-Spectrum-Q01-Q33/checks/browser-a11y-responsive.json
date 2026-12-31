@@ -1,0 +1,59 @@
+{
+  "q09_interactions": {
+    "status": "PASS",
+    "metrics": {
+      "index_and_theme_5x_ms": 614.1,
+      "theme_reload_persists": true,
+      "search_filter_ms": 50.2,
+      "rift_axis_sweep_ms": 55.6
+    }
+  },
+  "q12_browsers": {
+    "chromium": {
+      "routes_checked": 45,
+      "console_errors": [],
+      "page_errors": [],
+      "bad_requests": [],
+      "status": "PASS"
+    },
+    "firefox": {
+      "routes_checked": 45,
+      "console_errors": [],
+      "page_errors": [],
+      "bad_requests": [],
+      "status": "PASS"
+    },
+    "webkit": {
+      "routes_checked": 45,
+      "console_errors": [],
+      "page_errors": [],
+      "bad_requests": [],
+      "status": "PASS"
+    }
+  },
+  "q13_responsive": {
+    "status": "PARTIAL",
+    "reason_partial": "Emulated viewport matrix (320-2560px + landscape) passed with 0 overflow; physical devices unverified.",
+    "overflow_issues": []
+  },
+  "q14_accessibility": {
+    "status": "PARTIAL",
+    "reason_partial": "Automated axe-core (90 Dark+Light runs) passed with 0 violations; manual WCAG & VoiceOver/NVDA unverified.",
+    "runs": 90,
+    "violations": []
+  },
+  "q15_functional": {
+    "status": "PASS",
+    "composite_checks": {
+      "index_and_theme_5x_ms": 614.1,
+      "theme_reload_persists": true,
+      "search_filter_ms": 50.2,
+      "rift_axis_sweep_ms": 55.6
+    }
+  },
+  "q16_nojs": {
+    "status": "PASS",
+    "routes_checked": 45,
+    "issues": []
+  }
+}

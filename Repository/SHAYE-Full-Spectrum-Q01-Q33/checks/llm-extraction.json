@@ -1,0 +1,79 @@
+{
+  "status": "PARTIAL",
+  "no_js_html_extraction": true,
+  "q1_what_is_shaye": "Gestaltung, Fotografie und kreative Technologie von Tim von Trostorff.",
+  "q2_disciplines": [
+    "Arbeiten",
+    "Fotografie",
+    "N05A",
+    "Software",
+    "Journal",
+    "Profil",
+    "Kontakt",
+    "Suche"
+  ],
+  "q3_selected_works": [
+    "Ausgewählte Arbeiten",
+    "Oase",
+    "State of the Unknown",
+    "SHAYE Design",
+    "Frontend Magazin",
+    "Weitere Arbeiten im Archiv",
+    "Jennifer Subke",
+    "Walk On",
+    "Digitale Skulptur",
+    "Alarmstufe Brot",
+    "Shai · Kinderbuch",
+    "Poster und Prints",
+    "Logos",
+    "Die Bedeutung von Shai"
+  ],
+  "q4_per_project_attribution_sample": [
+    {
+      "route": "/oase/",
+      "h1": "Oase",
+      "has_jsonld": true
+    },
+    {
+      "route": "/architektur/",
+      "h1": "Architektur",
+      "has_jsonld": true
+    },
+    {
+      "route": "/rift/",
+      "h1": "Rift",
+      "has_jsonld": true
+    },
+    {
+      "route": "/projects/glide-to-do/",
+      "h1": "Glide",
+      "has_jsonld": true
+    },
+    {
+      "route": "/blog/farbenlehre/",
+      "h1": "Farbenlehre",
+      "has_jsonld": true
+    }
+  ],
+  "q5_font_families": [
+    "AaRift→",
+    "AaOpaque→",
+    "AaFrontend→",
+    "AaUlmer Fraktur→"
+  ],
+  "q6_software_projects": [
+    "GlideDesktop-Planer→",
+    "KeylessProjektbeschreibung vorhanden→",
+    "Chess & ChainsDesktop-Prototyp→",
+    "STEPSMusiktheorie-Kern und Desktop-Prototyp→"
+  ],
+  "q7_content_kinds": {
+    "cases_on_work": 12,
+    "series_on_fotografie": 5,
+    "articles_on_blog": 7
+  },
+  "q8_confirmed_vs_open": {
+    "about_h1": "Tim von Trostorff",
+    "llms_txt_policy": "Deliberately omitted in PRIVATE_STATIC / HOLD; deterministic llms.txt candidate documented in docs/SEO-UND-KI-AUFFINDBARKEIT.md."
+  }
+}

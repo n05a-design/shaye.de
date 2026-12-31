@@ -1,0 +1,92 @@
+{
+  "q08_performance": {
+    "status": "PARTIAL",
+    "reason_partial": "Local Playwright metrics across all routes; see separate Lighthouse reports; real-user field INP/CWV unverified.",
+    "routes_measured": 0,
+    "routes": {}
+  },
+  "q09_interactions": {
+    "status": "PASS",
+    "metrics": {
+      "index_and_theme_5x_ms": 516.5,
+      "theme_reload_persists": true,
+      "search_filter_ms": 36.3,
+      "rift_axis_sweep_ms": 49.2
+    }
+  },
+  "q12_browsers": {
+    "chromium": {
+      "routes_checked": 45,
+      "console_errors": [],
+      "page_errors": [],
+      "bad_requests": [],
+      "status": "PASS"
+    },
+    "firefox": {
+      "routes_checked": 45,
+      "console_errors": [],
+      "page_errors": [],
+      "bad_requests": [],
+      "status": "PASS"
+    },
+    "webkit": {
+      "routes_checked": 45,
+      "console_errors": [],
+      "page_errors": [],
+      "bad_requests": [],
+      "status": "PASS"
+    }
+  },
+  "q13_responsive": {
+    "status": "PARTIAL",
+    "reason_partial": "Emulated viewport matrix (320-2560px + landscape) passed with 0 overflow; physical devices unverified.",
+    "overflow_issues": []
+  },
+  "q14_accessibility": {
+    "status": "PARTIAL",
+    "reason_partial": "Automated axe-core (90 Dark+Light runs) passed with 0 violations; manual WCAG & VoiceOver/NVDA unverified.",
+    "runs": 90,
+    "violations": []
+  },
+  "q15_functional": {
+    "status": "PASS",
+    "composite_checks": {
+      "index_and_theme_5x_ms": 516.5,
+      "theme_reload_persists": true,
+      "search_filter_ms": 36.3,
+      "rift_axis_sweep_ms": 49.2
+    }
+  },
+  "q16_nojs": {
+    "status": "PASS",
+    "routes_checked": 45,
+    "issues": []
+  },
+  "q23_privacy": {
+    "status": "PASS",
+    "third_party_requests": [],
+    "cookies_count": 0,
+    "localStorage_keys": [
+      "shaye-theme"
+    ],
+    "sessionStorage_keys": []
+  },
+  "q24_csp": {
+    "status": "PASS",
+    "csp_violations": []
+  },
+  "q29_visual_regression": {
+    "status": "FAIL",
+    "comparisons": 88,
+    "max_diff_pct": 4.7232,
+    "diffs": [
+      {
+        "candidate": "d06403c58242ab7dc03d40a08014208095991fd686a12cb3a95f50c499038b3e",
+        "reference": "b8b8cacbc821b762120c4394a2f45a1d194203f819b2a0233e9bc8096a39ef27",
+        "route": "/suche/",
+        "theme": "dark",
+        "diff_pct": 4.7232
+      }
+    ]
+  }
+}

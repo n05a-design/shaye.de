@@ -1,0 +1,234 @@
+{
+  "shaye-design": {
+    "tone": "identity",
+    "modules": [
+      { "type": "cover", "asset": "m-29535f7accb1d6c9d021", "crop": "contain", "focal": [50, 36] },
+      { "type": "overview" },
+      {
+        "type": "process",
+        "title": "Konstruktion und Varianten",
+        "assets": [
+          "m-a8e9b1255d4f3355e038",
+          "m-f51457b06027c2b6cd5a",
+          "m-c1a0cc479d015eea5e91"
+        ]
+      },
+      {
+        "type": "comparison",
+        "title": "Wortmarke und Signatur",
+        "assets": [
+          "m-5e244724a0bc30f11528",
+          "m-d6bc15de810b7bcf94fd"
+        ]
+      },
+      { "type": "palette", "asset": "m-c39d84f4e75317069c47" },
+      { "type": "system" }
+    ]
+  },
+  "oase": {
+    "tone": "cobalt",
+    "modules": [
+      { "type": "split", "asset": "m-86ad9cbcd24bc36f62a7", "crop": "contain" },
+      { "type": "overview" },
+      { "type": "palette", "asset": "m-b7ebd6599c85552ea51b" },
+      { "type": "type", "asset": "m-ea0b56d66bf04c457532" },
+      {
+        "type": "process",
+        "title": "Onboarding und Missionsgrafiken",
+        "assets": [
+          "m-a76ccbb0afe047403608",
+          "m-5baf12067362676cdadd",
+          "m-20260c465fb8d33d9607"
+        ]
+      },
+      { "type": "closing" }
+    ]
+  },
+  "state-of-the-x": {
+    "tone": "monochrome",
+    "modules": [
+      { "type": "cover", "asset": "m-2609cbe18ec3e867cbc3", "crop": "cover" },
+      { "type": "overview" },
+      { "type": "full", "asset": "m-077f18111eb1d0e30351", "title": "Markenauftritt im Raum" },
+      {
+        "type": "grid",
+        "title": "Verpackung, Etiketten und Textilien",
+        "assets": [
+          "m-9a22d05509d3935f33c5",
+          "m-180825fb099446cec73b",
+          "m-7ecf0b466b392e34b319",
+          "m-56a1fe238865dd4f3b9e"
+        ]
+      },
+      { "type": "closing" }
+    ]
+  },
+  "jennifer-subke": {
+    "tone": "surface",
+    "modules": [
+      { "type": "split", "asset": "m-eb4bc1644f6eb42e1bf9", "crop": "contain" },
+      { "type": "overview" },
+      { "type": "type", "asset": "m-49530601f60cdf027627" },
+      { "type": "palette", "asset": "m-dc9d4262a5891967bb5a" },
+      {
+        "type": "comparison",
+        "title": "Mobile Ansichten und Formen",
+        "assets": [
+          "m-b1fe48c3f7115fa174e7",
+          "m-ea89cacf5d9a01314d1b"
+        ]
+      }
+    ]
+  },
+  "walk-on": {
+    "tone": "steel",
+    "modules": [
+      { "type": "poster", "asset": "m-4c8cf4f9e527d8d726df", "crop": "contain" },
+      { "type": "overview" },
+      {
+        "type": "process",
+        "title": "Wegführung und Interaktion",
+        "assets": [
+          "m-24734d8261afae49fcc3",
+          "m-dad85c4dda7196aaccda",
+          "m-65cf53c46aefb35eb8e2"
+        ]
+      },
+      { "type": "type", "asset": "m-9e4d74372ca500a0d870" }
+    ]
+  },
+  "digitale-skulptur": {
+    "tone": "carbon",
+    "modules": [
+      { "type": "cover", "asset": "m-a1f1f6c94889769d9bd5", "crop": "cover" },
+      { "type": "overview" },
+      {
+        "type": "video",
+        "title": "Bewegte Plakate",
+        "videos": [
+          "v-2d5e5018939622c7bee3",
+          "v-5724055f009d935f17ac",
+          "v-fc2eec09cf2df0c77b80",
+          "v-37d712356f74d4f5ca71",
+          "v-5bbb7440ff57c227fe81",
+          "v-702fdcef7320e26ae665",
+          "v-64dc564aafd12f7ad5e7"
+        ]
+      }
+    ]
+  },
+  "alarmstufe-brot": {
+    "tone": "signal",
+    "modules": [
+      { "type": "split", "asset": "m-ae1a266d157cdd805d35", "crop": "contain" },
+      { "type": "overview" },
+      {
+        "type": "grid",
+        "title": "Plakatmotive und Handwerk",
+        "assets": [
+          "m-d800c65b9a75202d9438",
+          "m-dd6d3f09696e0a426594",
+          "m-b25e826f70b43b3ed4fc"
+        ]
+      }
+    ]
+  },
+  "frontend-magazin": {
+    "tone": "signal",
+    "modules": [
+      { "type": "poster", "asset": "m-4566a0eabb7f0998ce40", "crop": "contain" },
+      { "type": "overview" },
+      {
+        "type": "spreads",
+        "title": "Editorial-Doppelseiten",
+        "assets": [
+          "m-84b8b4a405937c4a15ff",
+          "m-9646631a4afde11c2b46"
+        ]
+      },
+      { "type": "type", "asset": "m-2c4a2b215c997f619ae4", "title": "Aufgeschlagene Ausgabe" },
+      {
+        "type": "grid",
+        "title": "Raster, Stapel und Farbfächer",
+        "assets": [
+          "m-3deab5bef642568476e0",
+          "m-90cfe335577d99b0cde4",
+          "m-5b4d6ec23912b53f6604"
+        ]
+      }
+    ]
+  },
+  "kinderbuch": {
+    "tone": "surface",
+    "modules": [
+      { "type": "cover", "asset": "m-644c57a79d41d9d0163a", "crop": "cover" },
+      { "type": "overview" },
+      {
+        "type": "sketch",
+        "title": "Umschlag und Zeichenstudien",
+        "assets": [
+          "m-84564b476bfa687410a2",
+          "m-531a9f19d0a9447558f3",
+          "m-8728afd2b07283d3be75"
+        ]
+      },
+      {
+        "type": "process",
+        "title": "Von Schwarzweiß zur Farbe",
+        "assets": [
+          "m-4da855377190cd4bc9a4",
+          "m-deb6834381f40094f9cd",
+          "m-a5e600c670d9ca5a59e0"
+        ]
+      }
+    ]
+  },
+  "poster-und-prints": {
+    "tone": "carbon",
+    "modules": [
+      { "type": "poster", "asset": "m-7655fcf253d9d45c5922", "crop": "contain" },
+      { "type": "overview" },
+      {
+        "type": "moodboard",
+        "title": "Plakatserien und Muster",
+        "assets": [
+          "m-5e901c706b29cea0a808",
+          "m-e86d8aeb0aec19373d29",
+          "m-3114f5d50f0b26a188d8"
+        ]
+      }
+    ]
+  },
+  "logos": {
+    "tone": "surface",
+    "modules": [
+      { "type": "split", "asset": "m-acb3ffd0f9a76bb95462", "crop": "contain" },
+      { "type": "overview" },
+      {
+        "type": "grid",
+        "title": "Zeichenstudien",
+        "assets": [
+          "m-37b06202d2e7313ee154",
+          "m-346576ca0a22546a4374",
+          "m-9531272d649d8e33407f",
+          "m-d4da06302f39a64250d3"
+        ]
+      }
+    ]
+  },
+  "shaye": {
+    "tone": "monochrome",
+    "modules": [
+      { "type": "poster", "asset": "m-9beb889168ce3ee4aefd", "crop": "contain" },
+      { "type": "overview" },
+      {
+        "type": "comparison",
+        "title": "Zeichenstudien im Kontrast",
+        "assets": [
+          "m-1340cd6b3d9ca3523e49",
+          "m-2295b6cf4cb9eccb3a70"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="de" class="studio-root">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SHAYE · Content Studio</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="/tokens.css" />
+  <link rel="stylesheet" href="/studio.css" />
+  <script type="module" src="/app.mjs"></script>
+  <header>
+    <a href="/" class="word">SHAYE</a><strong>Content Studio</strong>
+    <small id="scope">Lokal · HOLD</small>
+    <button id="menu" aria-controls="nav" aria-expanded="false">
+      Bereiche
+    </button>
+    <button id="theme">Darstellung</button>
+  </header>
+  <div id="shell">
+    <nav aria-label="Bereiche" id="nav"></nav>
+    <main>
+      <div id="bar">
+        <div>
+          <small id="version"></small>
+          <div role="status" id="state">Daten werden geladen …</div>
+        </div>
+        <div class="row">
+          <button id="undo" disabled>Zurück</button
+          ><button id="redo" disabled>Wiederholen</button>
+          <button id="discard" disabled>Verwerfen</button>
+          <button id="preview" disabled>Vorschau</button>
+          <button id="save" class="primary" disabled>Speichern</button>
+        </div>
+      </div>
+      <small id="budget"></small>
+      <div id="feedback" role="alert"></div>
+      <div id="view"></div>
+    </main>
+  </div>
+  <dialog id="dialog" aria-labelledby="question">
+    <form method="dialog">
+      <h2 id="question"></h2>
+      <p id="detail"></p>
+      <div class="row">
+        <button autofocus value="cancel">Abbrechen</button
+        ><button id="accept" class="primary" value="ok">Weiter</button>
+      </div>
+    </form>
+  </dialog>
+</html>

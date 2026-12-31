@@ -1,0 +1,22 @@
+{
+  "df_index": {
+    "status": "PASS",
+    "folder": "regression-3b2cr6ux",
+    "exitCode": 0
+  },
+  "df_geometry": {
+    "status": "PASS",
+    "folder": "regression-3b2cr6ux",
+    "exitCode": 0
+  },
+  "df_ink": {
+    "status": "PASS",
+    "folder": "regression-3b2cr6ux",
+    "exitCode": 0
+  },
+  "verify_rc1": {
+    "status": "PASS",
+    "folder": "regression-3b2cr6ux",
+    "exitCode": 0
+  }
+}

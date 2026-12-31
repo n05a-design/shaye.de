@@ -1,0 +1,774 @@
+{
+  "status": "PASS",
+  "pages_checked": 45,
+  "errors": [],
+  "duplicate_titles": {},
+  "duplicate_descriptions": {},
+  "matrix": [
+    {
+      "route": "/404.html",
+      "title": "404 — SHAYE",
+      "title_len": 11,
+      "description_len": 33,
+      "lang": "de",
+      "canonical": "",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "",
+      "og_image_alt": "",
+      "twitter_card": "summary"
+    },
+    {
+      "route": "/about/",
+      "title": "Profil — SHAYE",
+      "title_len": 14,
+      "description_len": 46,
+      "lang": "de",
+      "canonical": "https://preview.invalid/about/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "",
+      "og_image_alt": "",
+      "twitter_card": "summary"
+    },
+    {
+      "route": "/alarmstufe-brot/",
+      "title": "Alarmstufe Brot — SHAYE",
+      "title_len": 23,
+      "description_len": 191,
+      "lang": "de",
+      "canonical": "https://preview.invalid/alarmstufe-brot/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "https://preview.invalid/media/m-ae1a266d157cdd805d35-800.webp",
+      "og_image_alt": "Kampagnenübersicht",
+      "twitter_card": "summary_large_image"
+    },
+    {
+      "route": "/architektur/",
+      "title": "Architektur — SHAYE",
+      "title_len": 19,
+      "description_len": 125,
+      "lang": "de",
+      "canonical": "https://preview.invalid/architektur/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "https://preview.invalid/media/m-d47b9febb644395cad2b-834.webp",
+      "og_image_alt": "Blick durch eine kreisrunde Öffnung im gerippten Dach",
+      "twitter_card": "summary_large_image"
+    },
+    {
+      "route": "/blog/balance/",
+      "title": "Balance — SHAYE",
+      "title_len": 15,
+      "description_len": 281,
+      "lang": "de",
+      "canonical": "https://preview.invalid/blog/balance/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "https://preview.invalid/media/m-6bf80e807eb72faeb44a-800.webp",
+      "og_image_alt": "Balance",
+      "twitter_card": "summary_large_image"
+    },
+    {
+      "route": "/blog/branding/",
+      "title": "Branding — SHAYE",
+      "title_len": 16,
+      "description_len": 235,
+      "lang": "de",
+      "canonical": "https://preview.invalid/blog/branding/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "https://preview.invalid/media/m-70898b007c7b0383b3c4-800.webp",
+      "og_image_alt": "Branding",
+      "twitter_card": "summary_large_image"
+    },
+    {
+      "route": "/blog/design-thinking/",
+      "title": "Design Thinking — SHAYE",
+      "title_len": 23,
+      "description_len": 296,
+      "lang": "de",
+      "canonical": "https://preview.invalid/blog/design-thinking/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "https://preview.invalid/media/m-590fcba9d1a5a9375f66-1000.webp",
+      "og_image_alt": "Design Thinking",
+      "twitter_card": "summary_large_image"
+    },
+    {
+      "route": "/blog/farbenlehre/",
+      "title": "Farbenlehre — SHAYE",
+      "title_len": 19,
+      "description_len": 259,
+      "lang": "de",
+      "canonical": "https://preview.invalid/blog/farbenlehre/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "https://preview.invalid/media/m-ab4811f30fa825a864d9-800.webp",
+      "og_image_alt": "Farbenlehre",
+      "twitter_card": "summary_large_image"
+    },
+    {
+      "route": "/blog/hierarchie/",
+      "title": "Hierarchie — SHAYE",
+      "title_len": 18,
+      "description_len": 304,
+      "lang": "de",
+      "canonical": "https://preview.invalid/blog/hierarchie/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "https://preview.invalid/media/m-152691680730527ade20-800.webp",
+      "og_image_alt": "Hierarchie",
+      "twitter_card": "summary_large_image"
+    },
+    {
+      "route": "/blog/",
+      "title": "Journal — SHAYE",
+      "title_len": 15,
+      "description_len": 67,
+      "lang": "de",
+      "canonical": "https://preview.invalid/blog/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "",
+      "og_image_alt": "",
+      "twitter_card": "summary"
+    },
+    {
+      "route": "/blog/marketing/",
+      "title": "Marketing — SHAYE",
+      "title_len": 17,
+      "description_len": 270,
+      "lang": "de",
+      "canonical": "https://preview.invalid/blog/marketing/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "https://preview.invalid/media/m-d522ad75c010477c6ba0-800.webp",
+      "og_image_alt": "Marketing",
+      "twitter_card": "summary_large_image"
+    },
+    {
+      "route": "/blog/styleguide/",
+      "title": "Styleguide — SHAYE",
+      "title_len": 18,
+      "description_len": 51,
+      "lang": "de",
+      "canonical": "https://preview.invalid/blog/styleguide/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "https://preview.invalid/media/m-ce3f1fd0c71dbefbc636-800.webp",
+      "og_image_alt": "Styleguide",
+      "twitter_card": "summary_large_image"
+    },
+    {
+      "route": "/digitale-skulptur/",
+      "title": "Digitale Skulptur — SHAYE",
+      "title_len": 25,
+      "description_len": 219,
+      "lang": "de",
+      "canonical": "https://preview.invalid/digitale-skulptur/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "https://preview.invalid/media/m-a1f1f6c94889769d9bd5-1000.webp",
+      "og_image_alt": "Schaufläche",
+      "twitter_card": "summary_large_image"
+    },
+    {
+      "route": "/downloads/",
+      "title": "Downloads — SHAYE",
+      "title_len": 17,
+      "description_len": 35,
+      "lang": "de",
+      "canonical": "https://preview.invalid/downloads/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "",
+      "og_image_alt": "",
+      "twitter_card": "summary"
+    },
+    {
+      "route": "/fotografie/",
+      "title": "Fotografie — SHAYE",
+      "title_len": 18,
+      "description_len": 21,
+      "lang": "de",
+      "canonical": "https://preview.invalid/fotografie/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "",
+      "og_image_alt": "",
+      "twitter_card": "summary"
+    },
+    {
+      "route": "/frontend/",
+      "title": "Frontend — SHAYE",
+      "title_len": 16,
+      "description_len": 218,
+      "lang": "de",
+      "canonical": "https://preview.invalid/frontend/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "https://preview.invalid/media/m-34f4ebc2d8ee6bd9bc3d-800.webp",
+      "og_image_alt": "Frontend",
+      "twitter_card": "summary_large_image"
+    },
+    {
+      "route": "/frontend-magazin/",
+      "title": "Frontend Magazin — SHAYE",
+      "title_len": 24,
+      "description_len": 157,
+      "lang": "de",
+      "canonical": "https://preview.invalid/frontend-magazin/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "https://preview.invalid/media/m-4566a0eabb7f0998ce40-800.webp",
+      "og_image_alt": "Titelseite",
+      "twitter_card": "summary_large_image"
+    },
+    {
+      "route": "/",
+      "title": "Home — SHAYE",
+      "title_len": 12,
+      "description_len": 70,
+      "lang": "de",
+      "canonical": "https://preview.invalid/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "https://preview.invalid/media/m-7f07ee71de687c0a4bb0-1050.webp",
+      "og_image_alt": "Streetart",
+      "twitter_card": "summary_large_image"
+    },
+    {
+      "route": "/jennifer-subke/",
+      "title": "Jennifer Subke — SHAYE",
+      "title_len": 22,
+      "description_len": 213,
+      "lang": "de",
+      "canonical": "https://preview.invalid/jennifer-subke/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "https://preview.invalid/media/m-eb4bc1644f6eb42e1bf9-1000.webp",
+      "og_image_alt": "Website auf Bildschirm und Telefon",
+      "twitter_card": "summary_large_image"
+    },
+    {
+      "route": "/kinderbuch/",
+      "title": "Shai · Kinderbuch — SHAYE",
+      "title_len": 25,
+      "description_len": 143,
+      "lang": "de",
+      "canonical": "https://preview.invalid/kinderbuch/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "https://preview.invalid/media/m-644c57a79d41d9d0163a-1500.webp",
+      "og_image_alt": "Aufgeschlagenes Buch",
+      "twitter_card": "summary_large_image"
+    },
+    {
+      "route": "/kontakt/",
+      "title": "Kontakt — SHAYE",
+      "title_len": 15,
+      "description_len": 38,
+      "lang": "de",
+      "canonical": "https://preview.invalid/kontakt/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "",
+      "og_image_alt": "",
+      "twitter_card": "summary"
+    },
+    {
+      "route": "/landschaft/",
+      "title": "Landschaft — SHAYE",
+      "title_len": 18,
+      "description_len": 173,
+      "lang": "de",
+      "canonical": "https://preview.invalid/landschaft/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "https://preview.invalid/media/m-0ea80798019f9b128811-834.webp",
+      "og_image_alt": "Abendlicht am Wasser",
+      "twitter_card": "summary_large_image"
+    },
+    {
+      "route": "/logos/",
+      "title": "Logos — SHAYE",
+      "title_len": 13,
+      "description_len": 185,
+      "lang": "de",
+      "canonical": "https://preview.invalid/logos/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "https://preview.invalid/media/m-acb3ffd0f9a76bb95462-800.webp",
+      "og_image_alt": "Bergkontur im Kreis",
+      "twitter_card": "summary_large_image"
+    },
+    {
+      "route": "/oase/",
+      "title": "Oase — SHAYE",
+      "title_len": 12,
+      "description_len": 228,
+      "lang": "de",
+      "canonical": "https://preview.invalid/oase/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "https://preview.invalid/media/m-86ad9cbcd24bc36f62a7-960.webp",
+      "og_image_alt": "Oase-Logo als Umlaufbahn",
+      "twitter_card": "summary_large_image"
+    },
+    {
+      "route": "/opaque/",
+      "title": "Opaque — SHAYE",
+      "title_len": 14,
+      "description_len": 157,
+      "lang": "de",
+      "canonical": "https://preview.invalid/opaque/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "https://preview.invalid/media/m-0e5ad2843a0343aec567-800.webp",
+      "og_image_alt": "Opaque",
+      "twitter_card": "summary_large_image"
+    },
+    {
+      "route": "/portrait/",
+      "title": "Portrait — SHAYE",
+      "title_len": 16,
+      "description_len": 176,
+      "lang": "de",
+      "canonical": "https://preview.invalid/portrait/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "https://preview.invalid/media/m-0f64df0f35920dd57db6-834.webp",
+      "og_image_alt": "Profil vor einer Backsteinwand",
+      "twitter_card": "summary_large_image"
+    },
+    {
+      "route": "/poster-und-prints/",
+      "title": "Poster und Prints — SHAYE",
+      "title_len": 25,
+      "description_len": 17,
+      "lang": "de",
+      "canonical": "https://preview.invalid/poster-und-prints/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "https://preview.invalid/media/m-7655fcf253d9d45c5922-1000.webp",
+      "og_image_alt": "Vier Plakatentwürfe",
+      "twitter_card": "summary_large_image"
+    },
+    {
+      "route": "/projects/chess-and-chains/",
+      "title": "Chess & Chains — SHAYE",
+      "title_len": 22,
+      "description_len": 125,
+      "lang": "de",
+      "canonical": "https://preview.invalid/projects/chess-and-chains/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "",
+      "og_image_alt": "",
+      "twitter_card": "summary"
+    },
+    {
+      "route": "/projects/glide-to-do/",
+      "title": "Glide — SHAYE",
+      "title_len": 13,
+      "description_len": 137,
+      "lang": "de",
+      "canonical": "https://preview.invalid/projects/glide-to-do/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "",
+      "og_image_alt": "",
+      "twitter_card": "summary"
+    },
+    {
+      "route": "/projects/",
+      "title": "Software — SHAYE",
+      "title_len": 16,
+      "description_len": 51,
+      "lang": "de",
+      "canonical": "https://preview.invalid/projects/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "",
+      "og_image_alt": "",
+      "twitter_card": "summary"
+    },
+    {
+      "route": "/projects/keyless/",
+      "title": "Keyless — SHAYE",
+      "title_len": 15,
+      "description_len": 73,
+      "lang": "de",
+      "canonical": "https://preview.invalid/projects/keyless/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "",
+      "og_image_alt": "",
+      "twitter_card": "summary"
+    },
+    {
+      "route": "/projects/steps/",
+      "title": "STEPS — SHAYE",
+      "title_len": 13,
+      "description_len": 149,
+      "lang": "de",
+      "canonical": "https://preview.invalid/projects/steps/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "",
+      "og_image_alt": "",
+      "twitter_card": "summary"
+    },
+    {
+      "route": "/recht/",
+      "title": "Rechtliches — SHAYE",
+      "title_len": 19,
+      "description_len": 48,
+      "lang": "de",
+      "canonical": "https://preview.invalid/recht/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "",
+      "og_image_alt": "",
+      "twitter_card": "summary"
+    },
+    {
+      "route": "/rift/",
+      "title": "Rift — SHAYE",
+      "title_len": 12,
+      "description_len": 170,
+      "lang": "de",
+      "canonical": "https://preview.invalid/rift/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "https://preview.invalid/media/m-f5f7d35b68b39866ce12-1000.webp",
+      "og_image_alt": "Rift",
+      "twitter_card": "summary_large_image"
+    },
+    {
+      "route": "/shaye/",
+      "title": "Die Bedeutung von Shai — SHAYE",
+      "title_len": 30,
+      "description_len": 236,
+      "lang": "de",
+      "canonical": "https://preview.invalid/shaye/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "https://preview.invalid/media/m-9beb889168ce3ee4aefd-878.webp",
+      "og_image_alt": "Farbige Wortmarke",
+      "twitter_card": "summary_large_image"
+    },
+    {
+      "route": "/shaye-design/",
+      "title": "SHAYE Design — SHAYE",
+      "title_len": 20,
+      "description_len": 160,
+      "lang": "de",
+      "canonical": "https://preview.invalid/shaye-design/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "https://preview.invalid/media/m-29535f7accb1d6c9d021-800.webp",
+      "og_image_alt": "Wortmarke im Konstruktionsraster",
+      "twitter_card": "summary_large_image"
+    },
+    {
+      "route": "/state-of-the-x/",
+      "title": "State of the Unknown — SHAYE",
+      "title_len": 28,
+      "description_len": 216,
+      "lang": "de",
+      "canonical": "https://preview.invalid/state-of-the-x/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "https://preview.invalid/media/m-2609cbe18ec3e867cbc3-960.webp",
+      "og_image_alt": "Leuchtschild an der Fassade",
+      "twitter_card": "summary_large_image"
+    },
+    {
+      "route": "/streetart/",
+      "title": "Streetart — SHAYE",
+      "title_len": 17,
+      "description_len": 174,
+      "lang": "de",
+      "canonical": "https://preview.invalid/streetart/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "https://preview.invalid/media/m-4afe003d0127787eae69-834.webp",
+      "og_image_alt": "Schriftzug an einer Hauswand",
+      "twitter_card": "summary_large_image"
+    },
+    {
+      "route": "/suche/",
+      "title": "Suche — SHAYE",
+      "title_len": 13,
+      "description_len": 30,
+      "lang": "de",
+      "canonical": "https://preview.invalid/suche/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "",
+      "og_image_alt": "",
+      "twitter_card": "summary"
+    },
+    {
+      "route": "/tierfotografie/",
+      "title": "Tierfotografie — SHAYE",
+      "title_len": 22,
+      "description_len": 155,
+      "lang": "de",
+      "canonical": "https://preview.invalid/tierfotografie/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "https://preview.invalid/media/m-be2a76959e748d4a4701-834.webp",
+      "og_image_alt": "Elefant im Seitenlicht",
+      "twitter_card": "summary_large_image"
+    },
+    {
+      "route": "/tim/",
+      "title": "Tim von Trostorff — SHAYE",
+      "title_len": 25,
+      "description_len": 224,
+      "lang": "de",
+      "canonical": "https://preview.invalid/tim/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "https://preview.invalid/media/m-4a7fcd6e069259534d1c-800.webp",
+      "og_image_alt": "Tim von Trostorff",
+      "twitter_card": "summary_large_image"
+    },
+    {
+      "route": "/type/",
+      "title": "N05A Type Foundry — SHAYE",
+      "title_len": 25,
+      "description_len": 38,
+      "lang": "de",
+      "canonical": "https://preview.invalid/type/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "",
+      "og_image_alt": "",
+      "twitter_card": "summary"
+    },
+    {
+      "route": "/ulmer-fraktur/",
+      "title": "Ulmer Fraktur — SHAYE",
+      "title_len": 21,
+      "description_len": 229,
+      "lang": "de",
+      "canonical": "https://preview.invalid/ulmer-fraktur/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "https://preview.invalid/media/m-0340dbcdf68308b9e944-800.webp",
+      "og_image_alt": "Ulmer Fraktur",
+      "twitter_card": "summary_large_image"
+    },
+    {
+      "route": "/walk-on/",
+      "title": "Walk On — SHAYE",
+      "title_len": 15,
+      "description_len": 154,
+      "lang": "de",
+      "canonical": "https://preview.invalid/walk-on/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "https://preview.invalid/media/m-4c8cf4f9e527d8d726df-960.webp",
+      "og_image_alt": "Berglandschaft mit Wortmarke",
+      "twitter_card": "summary_large_image"
+    },
+    {
+      "route": "/work/",
+      "title": "Arbeiten — SHAYE",
+      "title_len": 16,
+      "description_len": 60,
+      "lang": "de",
+      "canonical": "https://preview.invalid/work/",
+      "robots": "noindex,nofollow",
+      "theme_colors": [
+        "#0e0e10",
+        "#f3f2ed"
+      ],
+      "og_type": "website",
+      "og_image": "",
+      "og_image_alt": "",
+      "twitter_card": "summary"
+    }
+  ]
+}

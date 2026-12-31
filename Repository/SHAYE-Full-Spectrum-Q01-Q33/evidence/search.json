@@ -1,0 +1,1995 @@
+{
+  "current": {
+    "snapshot": "1e995861ee422b9b8bea516faa225b1fb183cfd9298ad8de34dc7d3f8994b596",
+    "content": "614633b52ebaf09f6b9e9bc0690700454d4992511a2cd70c243cc48a5218aa5d",
+    "manifest": "3bbcc361d79e0258ba611e5ec52c2b4b23ba7f559e6ce23452745363e272d68f",
+    "output": "65f61c7407d8029d111247925598bc10d8520440c84641e937bb96c5d5df6dbb",
+    "files": 656
+  },
+  "freezeManifest": "60c8be4177b17649858991228e023ee23639143d216329d67a82020483e46aa1",
+  "runs": [
+    {
+      "version": "freeze",
+      "early": {
+        "t": 415.29999999701977,
+        "lcps": [
+          [
+            316,
+            316,
+            "",
+            "H1",
+            40506
+          ]
+        ],
+        "resources": [
+          {
+            "name": "http://127.0.0.1:60971/suche/",
+            "transfer": 16185,
+            "encoded": 15885,
+            "end": 108.20000000298023,
+            "start": 0
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/f-0a37f7b438c7484c5d35.woff2",
+            "transfer": 97608,
+            "encoded": 97308,
+            "end": 235.70000000298023,
+            "start": 98.70000000298023
+          },
+          {
+            "name": "http://127.0.0.1:60971/_astro/_..VsiQfngb.css",
+            "transfer": 8278,
+            "encoded": 7978,
+            "end": 167.1000000089407,
+            "start": 98.79999999701977
+          },
+          {
+            "name": "http://127.0.0.1:60971/_astro/BaseLayout.astro_astro_type_script_index_0_lang.CqsB-wmi.js",
+            "transfer": 3544,
+            "encoded": 3244,
+            "end": 162.1000000089407,
+            "start": 110.90000000596046
+          }
+        ],
+        "images": [
+          [
+            "http://127.0.0.1:60971/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            648,
+            "lazy",
+            "auto",
+            false
+          ],
+          [
+            "http://127.0.0.1:60971/media/m-4c8cf4f9e527d8d726df-960.webp",
+            648,
+            "lazy",
+            "auto",
+            false
+          ]
+        ]
+      },
+      "settled": {
+        "t": 1695.2999999970198,
+        "lcps": [
+          [
+            316,
+            316,
+            "",
+            "H1",
+            40506
+          ],
+          [
+            492,
+            492,
+            "http://127.0.0.1:60971/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            "IMG",
+            208008
+          ]
+        ],
+        "resources": [
+          {
+            "name": "http://127.0.0.1:60971/suche/",
+            "transfer": 16185,
+            "encoded": 15885,
+            "end": 108.20000000298023,
+            "start": 0
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/f-0a37f7b438c7484c5d35.woff2",
+            "transfer": 97608,
+            "encoded": 97308,
+            "end": 235.70000000298023,
+            "start": 98.70000000298023
+          },
+          {
+            "name": "http://127.0.0.1:60971/_astro/_..VsiQfngb.css",
+            "transfer": 8278,
+            "encoded": 7978,
+            "end": 167.1000000089407,
+            "start": 98.79999999701977
+          },
+          {
+            "name": "http://127.0.0.1:60971/_astro/BaseLayout.astro_astro_type_script_index_0_lang.CqsB-wmi.js",
+            "transfer": 3544,
+            "encoded": 3244,
+            "end": 162.1000000089407,
+            "start": 110.90000000596046
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            "transfer": 28424,
+            "encoded": 28124,
+            "end": 473.70000000298023,
+            "start": 301.40000000596046
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-4c8cf4f9e527d8d726df-960.webp",
+            "transfer": 39510,
+            "encoded": 39210,
+            "end": 513.5,
+            "start": 301.6000000089407
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-ae1a266d157cdd805d35-800.webp",
+            "transfer": 41862,
+            "encoded": 41562,
+            "end": 517.1000000089407,
+            "start": 301.6000000089407
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-a1f1f6c94889769d9bd5-960.webp",
+            "transfer": 101790,
+            "encoded": 101490,
+            "end": 632.4000000059605,
+            "start": 301.6000000089407
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-4566a0eabb7f0998ce40-800.webp",
+            "transfer": 28340,
+            "encoded": 28040,
+            "end": 478.70000000298023,
+            "start": 301.70000000298023
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-644c57a79d41d9d0163a-960.webp",
+            "transfer": 71958,
+            "encoded": 71658,
+            "end": 595,
+            "start": 301.79999999701977
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-7655fcf253d9d45c5922-960.webp",
+            "transfer": 46830,
+            "encoded": 46530,
+            "end": 618.7999999970198,
+            "start": 301.79999999701977
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-acb3ffd0f9a76bb95462-800.webp",
+            "transfer": 6286,
+            "encoded": 5986,
+            "end": 542.1000000089407,
+            "start": 301.90000000596046
+          }
+        ],
+        "images": [
+          [
+            "http://127.0.0.1:60971/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            648,
+            "lazy",
+            "auto",
+            true
+          ],
+          [
+            "http://127.0.0.1:60971/media/m-4c8cf4f9e527d8d726df-960.webp",
+            648,
+            "lazy",
+            "auto",
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "version": "current",
+      "early": {
+        "t": 445.29999999701977,
+        "lcps": [
+          [
+            276,
+            276,
+            "http://127.0.0.1:60970/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            "IMG",
+            208008
+          ]
+        ],
+        "resources": [
+          {
+            "name": "http://127.0.0.1:60970/suche/",
+            "transfer": 7459,
+            "encoded": 7159,
+            "end": 58.20000000298023,
+            "start": 0
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/f-0a37f7b438c7484c5d35.woff2",
+            "transfer": 97608,
+            "encoded": 97308,
+            "end": 248.29999999701977,
+            "start": 51.20000000298023
+          },
+          {
+            "name": "http://127.0.0.1:60970/_astro/_..CnGI4lup.css",
+            "transfer": 8315,
+            "encoded": 8015,
+            "end": 132.5,
+            "start": 51.3999999910593
+          },
+          {
+            "name": "http://127.0.0.1:60970/_astro/composition.6c43ece2.css",
+            "transfer": 7568,
+            "encoded": 7268,
+            "end": 134.70000000298023,
+            "start": 51.3999999910593
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            "transfer": 28424,
+            "encoded": 28124,
+            "end": 180.70000000298023,
+            "start": 51.3999999910593
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-4c8cf4f9e527d8d726df-960.webp",
+            "transfer": 39510,
+            "encoded": 39210,
+            "end": 200.09999999403954,
+            "start": 51.5
+          },
+          {
+            "name": "http://127.0.0.1:60970/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js",
+            "transfer": 3632,
+            "encoded": 3332,
+            "end": 121.5,
+            "start": 58.29999999701977
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-ae1a266d157cdd805d35-800.webp",
+            "transfer": 41862,
+            "encoded": 41562,
+            "end": 441.59999999403954,
+            "start": 242.59999999403954
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-4566a0eabb7f0998ce40-800.webp",
+            "transfer": 28340,
+            "encoded": 28040,
+            "end": 400.20000000298023,
+            "start": 242.70000000298023
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-acb3ffd0f9a76bb95462-800.webp",
+            "transfer": 6286,
+            "encoded": 5986,
+            "end": 322.3999999910593,
+            "start": 242.79999999701977
+          }
+        ],
+        "images": [
+          [
+            "http://127.0.0.1:60970/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            648,
+            "eager",
+            "high",
+            true
+          ],
+          [
+            "http://127.0.0.1:60970/media/m-4c8cf4f9e527d8d726df-960.webp",
+            648,
+            "eager",
+            "auto",
+            true
+          ]
+        ]
+      },
+      "settled": {
+        "t": 1585.3999999910593,
+        "lcps": [
+          [
+            276,
+            276,
+            "http://127.0.0.1:60970/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            "IMG",
+            208008
+          ]
+        ],
+        "resources": [
+          {
+            "name": "http://127.0.0.1:60970/suche/",
+            "transfer": 7459,
+            "encoded": 7159,
+            "end": 58.20000000298023,
+            "start": 0
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/f-0a37f7b438c7484c5d35.woff2",
+            "transfer": 97608,
+            "encoded": 97308,
+            "end": 248.29999999701977,
+            "start": 51.20000000298023
+          },
+          {
+            "name": "http://127.0.0.1:60970/_astro/_..CnGI4lup.css",
+            "transfer": 8315,
+            "encoded": 8015,
+            "end": 132.5,
+            "start": 51.3999999910593
+          },
+          {
+            "name": "http://127.0.0.1:60970/_astro/composition.6c43ece2.css",
+            "transfer": 7568,
+            "encoded": 7268,
+            "end": 134.70000000298023,
+            "start": 51.3999999910593
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            "transfer": 28424,
+            "encoded": 28124,
+            "end": 180.70000000298023,
+            "start": 51.3999999910593
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-4c8cf4f9e527d8d726df-960.webp",
+            "transfer": 39510,
+            "encoded": 39210,
+            "end": 200.09999999403954,
+            "start": 51.5
+          },
+          {
+            "name": "http://127.0.0.1:60970/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js",
+            "transfer": 3632,
+            "encoded": 3332,
+            "end": 121.5,
+            "start": 58.29999999701977
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-a1f1f6c94889769d9bd5-960.webp",
+            "transfer": 101790,
+            "encoded": 101490,
+            "end": 522.5999999940395,
+            "start": 242.5
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-ae1a266d157cdd805d35-800.webp",
+            "transfer": 41862,
+            "encoded": 41562,
+            "end": 441.59999999403954,
+            "start": 242.59999999403954
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-4566a0eabb7f0998ce40-800.webp",
+            "transfer": 28340,
+            "encoded": 28040,
+            "end": 400.20000000298023,
+            "start": 242.70000000298023
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-644c57a79d41d9d0163a-960.webp",
+            "transfer": 71958,
+            "encoded": 71658,
+            "end": 502.20000000298023,
+            "start": 242.70000000298023
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-acb3ffd0f9a76bb95462-800.webp",
+            "transfer": 6286,
+            "encoded": 5986,
+            "end": 322.3999999910593,
+            "start": 242.79999999701977
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-7655fcf253d9d45c5922-960.webp",
+            "transfer": 46830,
+            "encoded": 46530,
+            "end": 458.5,
+            "start": 242.79999999701977
+          }
+        ],
+        "images": [
+          [
+            "http://127.0.0.1:60970/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            648,
+            "eager",
+            "high",
+            true
+          ],
+          [
+            "http://127.0.0.1:60970/media/m-4c8cf4f9e527d8d726df-960.webp",
+            648,
+            "eager",
+            "auto",
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "version": "current",
+      "early": {
+        "t": 380.80000001192093,
+        "lcps": [
+          [
+            252,
+            252,
+            "http://127.0.0.1:60970/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            "IMG",
+            208008
+          ]
+        ],
+        "resources": [
+          {
+            "name": "http://127.0.0.1:60970/suche/",
+            "transfer": 7459,
+            "encoded": 7159,
+            "end": 53.80000001192093,
+            "start": 0
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/f-0a37f7b438c7484c5d35.woff2",
+            "transfer": 97608,
+            "encoded": 97308,
+            "end": 239.80000001192093,
+            "start": 47.900000005960464
+          },
+          {
+            "name": "http://127.0.0.1:60970/_astro/_..CnGI4lup.css",
+            "transfer": 8315,
+            "encoded": 8015,
+            "end": 127.6000000089407,
+            "start": 48
+          },
+          {
+            "name": "http://127.0.0.1:60970/_astro/composition.6c43ece2.css",
+            "transfer": 7568,
+            "encoded": 7268,
+            "end": 130,
+            "start": 48
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            "transfer": 28424,
+            "encoded": 28124,
+            "end": 175.70000000298023,
+            "start": 51
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-4c8cf4f9e527d8d726df-960.webp",
+            "transfer": 39510,
+            "encoded": 39210,
+            "end": 195.30000001192093,
+            "start": 51
+          },
+          {
+            "name": "http://127.0.0.1:60970/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js",
+            "transfer": 3632,
+            "encoded": 3332,
+            "end": 115.1000000089407,
+            "start": 54
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-acb3ffd0f9a76bb95462-800.webp",
+            "transfer": 6286,
+            "encoded": 5986,
+            "end": 309.80000001192093,
+            "start": 235.90000000596046
+          }
+        ],
+        "images": [
+          [
+            "http://127.0.0.1:60970/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            648,
+            "eager",
+            "high",
+            true
+          ],
+          [
+            "http://127.0.0.1:60970/media/m-4c8cf4f9e527d8d726df-960.webp",
+            648,
+            "eager",
+            "auto",
+            true
+          ]
+        ]
+      },
+      "settled": {
+        "t": 1573,
+        "lcps": [
+          [
+            252,
+            252,
+            "http://127.0.0.1:60970/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            "IMG",
+            208008
+          ]
+        ],
+        "resources": [
+          {
+            "name": "http://127.0.0.1:60970/suche/",
+            "transfer": 7459,
+            "encoded": 7159,
+            "end": 53.80000001192093,
+            "start": 0
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/f-0a37f7b438c7484c5d35.woff2",
+            "transfer": 97608,
+            "encoded": 97308,
+            "end": 239.80000001192093,
+            "start": 47.900000005960464
+          },
+          {
+            "name": "http://127.0.0.1:60970/_astro/_..CnGI4lup.css",
+            "transfer": 8315,
+            "encoded": 8015,
+            "end": 127.6000000089407,
+            "start": 48
+          },
+          {
+            "name": "http://127.0.0.1:60970/_astro/composition.6c43ece2.css",
+            "transfer": 7568,
+            "encoded": 7268,
+            "end": 130,
+            "start": 48
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            "transfer": 28424,
+            "encoded": 28124,
+            "end": 175.70000000298023,
+            "start": 51
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-4c8cf4f9e527d8d726df-960.webp",
+            "transfer": 39510,
+            "encoded": 39210,
+            "end": 195.30000001192093,
+            "start": 51
+          },
+          {
+            "name": "http://127.0.0.1:60970/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js",
+            "transfer": 3632,
+            "encoded": 3332,
+            "end": 115.1000000089407,
+            "start": 54
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-ae1a266d157cdd805d35-800.webp",
+            "transfer": 41862,
+            "encoded": 41562,
+            "end": 434.30000001192093,
+            "start": 235.6000000089407
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-a1f1f6c94889769d9bd5-960.webp",
+            "transfer": 101790,
+            "encoded": 101490,
+            "end": 509.80000001192093,
+            "start": 235.6000000089407
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-4566a0eabb7f0998ce40-800.webp",
+            "transfer": 28340,
+            "encoded": 28040,
+            "end": 391.80000001192093,
+            "start": 235.80000001192093
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-644c57a79d41d9d0163a-960.webp",
+            "transfer": 71958,
+            "encoded": 71658,
+            "end": 487.1000000089407,
+            "start": 235.80000001192093
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-acb3ffd0f9a76bb95462-800.webp",
+            "transfer": 6286,
+            "encoded": 5986,
+            "end": 309.80000001192093,
+            "start": 235.90000000596046
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-7655fcf253d9d45c5922-960.webp",
+            "transfer": 46830,
+            "encoded": 46530,
+            "end": 449.1000000089407,
+            "start": 235.90000000596046
+          }
+        ],
+        "images": [
+          [
+            "http://127.0.0.1:60970/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            648,
+            "eager",
+            "high",
+            true
+          ],
+          [
+            "http://127.0.0.1:60970/media/m-4c8cf4f9e527d8d726df-960.webp",
+            648,
+            "eager",
+            "auto",
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "version": "freeze",
+      "early": {
+        "t": 372.5,
+        "lcps": [
+          [
+            296,
+            296,
+            "",
+            "H1",
+            40506
+          ]
+        ],
+        "resources": [
+          {
+            "name": "http://127.0.0.1:60971/suche/",
+            "transfer": 16185,
+            "encoded": 15885,
+            "end": 59.29999999701977,
+            "start": 0
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/f-0a37f7b438c7484c5d35.woff2",
+            "transfer": 97608,
+            "encoded": 97308,
+            "end": 189.90000000596046,
+            "start": 52.5
+          },
+          {
+            "name": "http://127.0.0.1:60971/_astro/_..VsiQfngb.css",
+            "transfer": 8278,
+            "encoded": 7978,
+            "end": 119.90000000596046,
+            "start": 52.599999994039536
+          },
+          {
+            "name": "http://127.0.0.1:60971/_astro/BaseLayout.astro_astro_type_script_index_0_lang.CqsB-wmi.js",
+            "transfer": 3544,
+            "encoded": 3244,
+            "end": 113,
+            "start": 61
+          }
+        ],
+        "images": [
+          [
+            "http://127.0.0.1:60971/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            648,
+            "lazy",
+            "auto",
+            false
+          ],
+          [
+            "http://127.0.0.1:60971/media/m-4c8cf4f9e527d8d726df-960.webp",
+            648,
+            "lazy",
+            "auto",
+            false
+          ]
+        ]
+      },
+      "settled": {
+        "t": 1667.7000000029802,
+        "lcps": [
+          [
+            296,
+            296,
+            "",
+            "H1",
+            40506
+          ],
+          [
+            476,
+            476,
+            "http://127.0.0.1:60971/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            "IMG",
+            208008
+          ]
+        ],
+        "resources": [
+          {
+            "name": "http://127.0.0.1:60971/suche/",
+            "transfer": 16185,
+            "encoded": 15885,
+            "end": 59.29999999701977,
+            "start": 0
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/f-0a37f7b438c7484c5d35.woff2",
+            "transfer": 97608,
+            "encoded": 97308,
+            "end": 189.90000000596046,
+            "start": 52.5
+          },
+          {
+            "name": "http://127.0.0.1:60971/_astro/_..VsiQfngb.css",
+            "transfer": 8278,
+            "encoded": 7978,
+            "end": 119.90000000596046,
+            "start": 52.599999994039536
+          },
+          {
+            "name": "http://127.0.0.1:60971/_astro/BaseLayout.astro_astro_type_script_index_0_lang.CqsB-wmi.js",
+            "transfer": 3544,
+            "encoded": 3244,
+            "end": 113,
+            "start": 61
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            "transfer": 28424,
+            "encoded": 28124,
+            "end": 450.79999999701977,
+            "start": 279.59999999403954
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-4c8cf4f9e527d8d726df-960.webp",
+            "transfer": 39510,
+            "encoded": 39210,
+            "end": 487,
+            "start": 279.70000000298023
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-a1f1f6c94889769d9bd5-960.webp",
+            "transfer": 101790,
+            "encoded": 101490,
+            "end": 604.9000000059605,
+            "start": 279.79999999701977
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-ae1a266d157cdd805d35-800.webp",
+            "transfer": 41862,
+            "encoded": 41562,
+            "end": 491.90000000596046,
+            "start": 279.90000000596046
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-4566a0eabb7f0998ce40-800.webp",
+            "transfer": 28340,
+            "encoded": 28040,
+            "end": 449.5,
+            "start": 280
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-644c57a79d41d9d0163a-960.webp",
+            "transfer": 71958,
+            "encoded": 71658,
+            "end": 569.5,
+            "start": 280
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-7655fcf253d9d45c5922-960.webp",
+            "transfer": 46830,
+            "encoded": 46530,
+            "end": 594.7000000029802,
+            "start": 280
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-acb3ffd0f9a76bb95462-800.webp",
+            "transfer": 6286,
+            "encoded": 5986,
+            "end": 514.7999999970198,
+            "start": 280.09999999403954
+          }
+        ],
+        "images": [
+          [
+            "http://127.0.0.1:60971/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            648,
+            "lazy",
+            "auto",
+            true
+          ],
+          [
+            "http://127.0.0.1:60971/media/m-4c8cf4f9e527d8d726df-960.webp",
+            648,
+            "lazy",
+            "auto",
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "version": "freeze",
+      "early": {
+        "t": 314.80000001192093,
+        "lcps": [
+          [
+            224,
+            224,
+            "",
+            "H1",
+            40506
+          ]
+        ],
+        "resources": [
+          {
+            "name": "http://127.0.0.1:60971/suche/",
+            "transfer": 16185,
+            "encoded": 15885,
+            "end": 56.900000005960464,
+            "start": 0
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/f-0a37f7b438c7484c5d35.woff2",
+            "transfer": 97608,
+            "encoded": 97308,
+            "end": 180.40000000596046,
+            "start": 48.5
+          },
+          {
+            "name": "http://127.0.0.1:60971/_astro/_..VsiQfngb.css",
+            "transfer": 8278,
+            "encoded": 7978,
+            "end": 110.70000000298023,
+            "start": 48.70000000298023
+          },
+          {
+            "name": "http://127.0.0.1:60971/_astro/BaseLayout.astro_astro_type_script_index_0_lang.CqsB-wmi.js",
+            "transfer": 3544,
+            "encoded": 3244,
+            "end": 107.30000001192093,
+            "start": 57.1000000089407
+          }
+        ],
+        "images": [
+          [
+            "http://127.0.0.1:60971/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            648,
+            "lazy",
+            "auto",
+            false
+          ],
+          [
+            "http://127.0.0.1:60971/media/m-4c8cf4f9e527d8d726df-960.webp",
+            648,
+            "lazy",
+            "auto",
+            false
+          ]
+        ]
+      },
+      "settled": {
+        "t": 1639.5,
+        "lcps": [
+          [
+            224,
+            224,
+            "",
+            "H1",
+            40506
+          ],
+          [
+            392,
+            392,
+            "http://127.0.0.1:60971/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            "IMG",
+            208008
+          ]
+        ],
+        "resources": [
+          {
+            "name": "http://127.0.0.1:60971/suche/",
+            "transfer": 16185,
+            "encoded": 15885,
+            "end": 56.900000005960464,
+            "start": 0
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/f-0a37f7b438c7484c5d35.woff2",
+            "transfer": 97608,
+            "encoded": 97308,
+            "end": 180.40000000596046,
+            "start": 48.5
+          },
+          {
+            "name": "http://127.0.0.1:60971/_astro/_..VsiQfngb.css",
+            "transfer": 8278,
+            "encoded": 7978,
+            "end": 110.70000000298023,
+            "start": 48.70000000298023
+          },
+          {
+            "name": "http://127.0.0.1:60971/_astro/BaseLayout.astro_astro_type_script_index_0_lang.CqsB-wmi.js",
+            "transfer": 3544,
+            "encoded": 3244,
+            "end": 107.30000001192093,
+            "start": 57.1000000089407
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            "transfer": 28424,
+            "encoded": 28124,
+            "end": 377.20000000298023,
+            "start": 208.30000001192093
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-4c8cf4f9e527d8d726df-960.webp",
+            "transfer": 39510,
+            "encoded": 39210,
+            "end": 418.20000000298023,
+            "start": 208.30000001192093
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-a1f1f6c94889769d9bd5-960.webp",
+            "transfer": 101790,
+            "encoded": 101490,
+            "end": 533.9000000059605,
+            "start": 208.30000001192093
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-4566a0eabb7f0998ce40-800.webp",
+            "transfer": 28340,
+            "encoded": 28040,
+            "end": 381.6000000089407,
+            "start": 208.40000000596046
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-ae1a266d157cdd805d35-800.webp",
+            "transfer": 41862,
+            "encoded": 41562,
+            "end": 422,
+            "start": 208.40000000596046
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-acb3ffd0f9a76bb95462-800.webp",
+            "transfer": 6286,
+            "encoded": 5986,
+            "end": 444.80000001192093,
+            "start": 208.40000000596046
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-644c57a79d41d9d0163a-960.webp",
+            "transfer": 71958,
+            "encoded": 71658,
+            "end": 498.70000000298023,
+            "start": 208.40000000596046
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-7655fcf253d9d45c5922-960.webp",
+            "transfer": 46830,
+            "encoded": 46530,
+            "end": 523.8000000119209,
+            "start": 208.40000000596046
+          }
+        ],
+        "images": [
+          [
+            "http://127.0.0.1:60971/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            648,
+            "lazy",
+            "auto",
+            true
+          ],
+          [
+            "http://127.0.0.1:60971/media/m-4c8cf4f9e527d8d726df-960.webp",
+            648,
+            "lazy",
+            "auto",
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "version": "current",
+      "early": {
+        "t": 377.70000000298023,
+        "lcps": [
+          [
+            252,
+            252,
+            "http://127.0.0.1:60970/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            "IMG",
+            208008
+          ]
+        ],
+        "resources": [
+          {
+            "name": "http://127.0.0.1:60970/suche/",
+            "transfer": 7459,
+            "encoded": 7159,
+            "end": 55.1000000089407,
+            "start": 0
+          },
+          {
+            "name": "http://127.0.0.1:60970/_astro/_..CnGI4lup.css",
+            "transfer": 8315,
+            "encoded": 8015,
+            "end": 135.20000000298023,
+            "start": 49.70000000298023
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/f-0a37f7b438c7484c5d35.woff2",
+            "transfer": 97608,
+            "encoded": 97308,
+            "end": 244.70000000298023,
+            "start": 49.70000000298023
+          },
+          {
+            "name": "http://127.0.0.1:60970/_astro/composition.6c43ece2.css",
+            "transfer": 7568,
+            "encoded": 7268,
+            "end": 133.79999999701977,
+            "start": 49.79999999701977
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            "transfer": 28424,
+            "encoded": 28124,
+            "end": 179.6000000089407,
+            "start": 49.79999999701977
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-4c8cf4f9e527d8d726df-960.webp",
+            "transfer": 39510,
+            "encoded": 39210,
+            "end": 199,
+            "start": 49.79999999701977
+          },
+          {
+            "name": "http://127.0.0.1:60970/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js",
+            "transfer": 3632,
+            "encoded": 3332,
+            "end": 117.79999999701977,
+            "start": 55.70000000298023
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-acb3ffd0f9a76bb95462-800.webp",
+            "transfer": 6286,
+            "encoded": 5986,
+            "end": 318.1000000089407,
+            "start": 240.70000000298023
+          }
+        ],
+        "images": [
+          [
+            "http://127.0.0.1:60970/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            648,
+            "eager",
+            "high",
+            true
+          ],
+          [
+            "http://127.0.0.1:60970/media/m-4c8cf4f9e527d8d726df-960.webp",
+            648,
+            "eager",
+            "auto",
+            true
+          ]
+        ]
+      },
+      "settled": {
+        "t": 1597.9000000059605,
+        "lcps": [
+          [
+            252,
+            252,
+            "http://127.0.0.1:60970/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            "IMG",
+            208008
+          ]
+        ],
+        "resources": [
+          {
+            "name": "http://127.0.0.1:60970/suche/",
+            "transfer": 7459,
+            "encoded": 7159,
+            "end": 55.1000000089407,
+            "start": 0
+          },
+          {
+            "name": "http://127.0.0.1:60970/_astro/_..CnGI4lup.css",
+            "transfer": 8315,
+            "encoded": 8015,
+            "end": 135.20000000298023,
+            "start": 49.70000000298023
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/f-0a37f7b438c7484c5d35.woff2",
+            "transfer": 97608,
+            "encoded": 97308,
+            "end": 244.70000000298023,
+            "start": 49.70000000298023
+          },
+          {
+            "name": "http://127.0.0.1:60970/_astro/composition.6c43ece2.css",
+            "transfer": 7568,
+            "encoded": 7268,
+            "end": 133.79999999701977,
+            "start": 49.79999999701977
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            "transfer": 28424,
+            "encoded": 28124,
+            "end": 179.6000000089407,
+            "start": 49.79999999701977
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-4c8cf4f9e527d8d726df-960.webp",
+            "transfer": 39510,
+            "encoded": 39210,
+            "end": 199,
+            "start": 49.79999999701977
+          },
+          {
+            "name": "http://127.0.0.1:60970/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js",
+            "transfer": 3632,
+            "encoded": 3332,
+            "end": 117.79999999701977,
+            "start": 55.70000000298023
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-4566a0eabb7f0998ce40-800.webp",
+            "transfer": 28340,
+            "encoded": 28040,
+            "end": 393.6000000089407,
+            "start": 240.40000000596046
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-ae1a266d157cdd805d35-800.webp",
+            "transfer": 41862,
+            "encoded": 41562,
+            "end": 437,
+            "start": 240.40000000596046
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-a1f1f6c94889769d9bd5-960.webp",
+            "transfer": 101790,
+            "encoded": 101490,
+            "end": 511.20000000298023,
+            "start": 240.40000000596046
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-644c57a79d41d9d0163a-960.webp",
+            "transfer": 71958,
+            "encoded": 71658,
+            "end": 487.5,
+            "start": 240.5
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-acb3ffd0f9a76bb95462-800.webp",
+            "transfer": 6286,
+            "encoded": 5986,
+            "end": 318.1000000089407,
+            "start": 240.70000000298023
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-7655fcf253d9d45c5922-960.webp",
+            "transfer": 46830,
+            "encoded": 46530,
+            "end": 449.6000000089407,
+            "start": 240.70000000298023
+          }
+        ],
+        "images": [
+          [
+            "http://127.0.0.1:60970/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            648,
+            "eager",
+            "high",
+            true
+          ],
+          [
+            "http://127.0.0.1:60970/media/m-4c8cf4f9e527d8d726df-960.webp",
+            648,
+            "eager",
+            "auto",
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "version": "current",
+      "early": {
+        "t": 371.29999999701977,
+        "lcps": [
+          [
+            248,
+            248,
+            "http://127.0.0.1:60970/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            "IMG",
+            208008
+          ]
+        ],
+        "resources": [
+          {
+            "name": "http://127.0.0.1:60970/suche/",
+            "transfer": 7459,
+            "encoded": 7159,
+            "end": 53.3999999910593,
+            "start": 0
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/f-0a37f7b438c7484c5d35.woff2",
+            "transfer": 97608,
+            "encoded": 97308,
+            "end": 237.20000000298023,
+            "start": 47.8999999910593
+          },
+          {
+            "name": "http://127.0.0.1:60970/_astro/_..CnGI4lup.css",
+            "transfer": 8315,
+            "encoded": 8015,
+            "end": 127.3999999910593,
+            "start": 48.099999994039536
+          },
+          {
+            "name": "http://127.0.0.1:60970/_astro/composition.6c43ece2.css",
+            "transfer": 7568,
+            "encoded": 7268,
+            "end": 128.8999999910593,
+            "start": 48.099999994039536
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            "transfer": 28424,
+            "encoded": 28124,
+            "end": 175.5,
+            "start": 48.20000000298023
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-4c8cf4f9e527d8d726df-960.webp",
+            "transfer": 39510,
+            "encoded": 39210,
+            "end": 194.8999999910593,
+            "start": 48.20000000298023
+          },
+          {
+            "name": "http://127.0.0.1:60970/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js",
+            "transfer": 3632,
+            "encoded": 3332,
+            "end": 114.8999999910593,
+            "start": 53.599999994039536
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-acb3ffd0f9a76bb95462-800.webp",
+            "transfer": 6286,
+            "encoded": 5986,
+            "end": 311.5,
+            "start": 234.20000000298023
+          }
+        ],
+        "images": [
+          [
+            "http://127.0.0.1:60970/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            648,
+            "eager",
+            "high",
+            true
+          ],
+          [
+            "http://127.0.0.1:60970/media/m-4c8cf4f9e527d8d726df-960.webp",
+            648,
+            "eager",
+            "auto",
+            true
+          ]
+        ]
+      },
+      "settled": {
+        "t": 1565.2000000029802,
+        "lcps": [
+          [
+            248,
+            248,
+            "http://127.0.0.1:60970/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            "IMG",
+            208008
+          ]
+        ],
+        "resources": [
+          {
+            "name": "http://127.0.0.1:60970/suche/",
+            "transfer": 7459,
+            "encoded": 7159,
+            "end": 53.3999999910593,
+            "start": 0
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/f-0a37f7b438c7484c5d35.woff2",
+            "transfer": 97608,
+            "encoded": 97308,
+            "end": 237.20000000298023,
+            "start": 47.8999999910593
+          },
+          {
+            "name": "http://127.0.0.1:60970/_astro/_..CnGI4lup.css",
+            "transfer": 8315,
+            "encoded": 8015,
+            "end": 127.3999999910593,
+            "start": 48.099999994039536
+          },
+          {
+            "name": "http://127.0.0.1:60970/_astro/composition.6c43ece2.css",
+            "transfer": 7568,
+            "encoded": 7268,
+            "end": 128.8999999910593,
+            "start": 48.099999994039536
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            "transfer": 28424,
+            "encoded": 28124,
+            "end": 175.5,
+            "start": 48.20000000298023
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-4c8cf4f9e527d8d726df-960.webp",
+            "transfer": 39510,
+            "encoded": 39210,
+            "end": 194.8999999910593,
+            "start": 48.20000000298023
+          },
+          {
+            "name": "http://127.0.0.1:60970/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js",
+            "transfer": 3632,
+            "encoded": 3332,
+            "end": 114.8999999910593,
+            "start": 53.599999994039536
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-a1f1f6c94889769d9bd5-960.webp",
+            "transfer": 101790,
+            "encoded": 101490,
+            "end": 507.09999999403954,
+            "start": 234
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-4566a0eabb7f0998ce40-800.webp",
+            "transfer": 28340,
+            "encoded": 28040,
+            "end": 391.70000000298023,
+            "start": 234.09999999403954
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-ae1a266d157cdd805d35-800.webp",
+            "transfer": 41862,
+            "encoded": 41562,
+            "end": 431.8999999910593,
+            "start": 234.09999999403954
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-644c57a79d41d9d0163a-960.webp",
+            "transfer": 71958,
+            "encoded": 71658,
+            "end": 484.3999999910593,
+            "start": 234.09999999403954
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-acb3ffd0f9a76bb95462-800.webp",
+            "transfer": 6286,
+            "encoded": 5986,
+            "end": 311.5,
+            "start": 234.20000000298023
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-7655fcf253d9d45c5922-960.webp",
+            "transfer": 46830,
+            "encoded": 46530,
+            "end": 448.29999999701977,
+            "start": 234.20000000298023
+          }
+        ],
+        "images": [
+          [
+            "http://127.0.0.1:60970/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            648,
+            "eager",
+            "high",
+            true
+          ],
+          [
+            "http://127.0.0.1:60970/media/m-4c8cf4f9e527d8d726df-960.webp",
+            648,
+            "eager",
+            "auto",
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "version": "freeze",
+      "early": {
+        "t": 329.5,
+        "lcps": [
+          [
+            228,
+            228,
+            "",
+            "H1",
+            40506
+          ]
+        ],
+        "resources": [
+          {
+            "name": "http://127.0.0.1:60971/suche/",
+            "transfer": 16185,
+            "encoded": 15885,
+            "end": 56.79999999701977,
+            "start": 0
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/f-0a37f7b438c7484c5d35.woff2",
+            "transfer": 97608,
+            "encoded": 97308,
+            "end": 184.70000000298023,
+            "start": 48
+          },
+          {
+            "name": "http://127.0.0.1:60971/_astro/_..VsiQfngb.css",
+            "transfer": 8278,
+            "encoded": 7978,
+            "end": 114.90000000596046,
+            "start": 48.099999994039536
+          },
+          {
+            "name": "http://127.0.0.1:60971/_astro/BaseLayout.astro_astro_type_script_index_0_lang.CqsB-wmi.js",
+            "transfer": 3544,
+            "encoded": 3244,
+            "end": 109.29999999701977,
+            "start": 56.900000005960464
+          }
+        ],
+        "images": [
+          [
+            "http://127.0.0.1:60971/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            648,
+            "lazy",
+            "auto",
+            false
+          ],
+          [
+            "http://127.0.0.1:60971/media/m-4c8cf4f9e527d8d726df-960.webp",
+            648,
+            "lazy",
+            "auto",
+            false
+          ]
+        ]
+      },
+      "settled": {
+        "t": 1608.2000000029802,
+        "lcps": [
+          [
+            228,
+            228,
+            "",
+            "H1",
+            40506
+          ],
+          [
+            396,
+            396,
+            "http://127.0.0.1:60971/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            "IMG",
+            208008
+          ]
+        ],
+        "resources": [
+          {
+            "name": "http://127.0.0.1:60971/suche/",
+            "transfer": 16185,
+            "encoded": 15885,
+            "end": 56.79999999701977,
+            "start": 0
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/f-0a37f7b438c7484c5d35.woff2",
+            "transfer": 97608,
+            "encoded": 97308,
+            "end": 184.70000000298023,
+            "start": 48
+          },
+          {
+            "name": "http://127.0.0.1:60971/_astro/_..VsiQfngb.css",
+            "transfer": 8278,
+            "encoded": 7978,
+            "end": 114.90000000596046,
+            "start": 48.099999994039536
+          },
+          {
+            "name": "http://127.0.0.1:60971/_astro/BaseLayout.astro_astro_type_script_index_0_lang.CqsB-wmi.js",
+            "transfer": 3544,
+            "encoded": 3244,
+            "end": 109.29999999701977,
+            "start": 56.900000005960464
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            "transfer": 28424,
+            "encoded": 28124,
+            "end": 380.40000000596046,
+            "start": 215
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-4c8cf4f9e527d8d726df-960.webp",
+            "transfer": 39510,
+            "encoded": 39210,
+            "end": 420.59999999403954,
+            "start": 215.09999999403954
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-a1f1f6c94889769d9bd5-960.webp",
+            "transfer": 101790,
+            "encoded": 101490,
+            "end": 538.4000000059605,
+            "start": 215.09999999403954
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-4566a0eabb7f0998ce40-800.webp",
+            "transfer": 28340,
+            "encoded": 28040,
+            "end": 386.20000000298023,
+            "start": 215.20000000298023
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-ae1a266d157cdd805d35-800.webp",
+            "transfer": 41862,
+            "encoded": 41562,
+            "end": 427.09999999403954,
+            "start": 215.20000000298023
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-644c57a79d41d9d0163a-960.webp",
+            "transfer": 71958,
+            "encoded": 71658,
+            "end": 503.09999999403954,
+            "start": 215.20000000298023
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-acb3ffd0f9a76bb95462-800.webp",
+            "transfer": 6286,
+            "encoded": 5986,
+            "end": 449,
+            "start": 215.29999999701977
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-7655fcf253d9d45c5922-960.webp",
+            "transfer": 46830,
+            "encoded": 46530,
+            "end": 528.2000000029802,
+            "start": 215.29999999701977
+          }
+        ],
+        "images": [
+          [
+            "http://127.0.0.1:60971/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            648,
+            "lazy",
+            "auto",
+            true
+          ],
+          [
+            "http://127.0.0.1:60971/media/m-4c8cf4f9e527d8d726df-960.webp",
+            648,
+            "lazy",
+            "auto",
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "version": "freeze",
+      "early": {
+        "t": 312.5,
+        "lcps": [
+          [
+            224,
+            224,
+            "",
+            "H1",
+            40506
+          ]
+        ],
+        "resources": [
+          {
+            "name": "http://127.0.0.1:60971/suche/",
+            "transfer": 16185,
+            "encoded": 15885,
+            "end": 56.900000005960464,
+            "start": 0
+          },
+          {
+            "name": "http://127.0.0.1:60971/_astro/_..VsiQfngb.css",
+            "transfer": 8278,
+            "encoded": 7978,
+            "end": 114.20000000298023,
+            "start": 48.80000001192093
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/f-0a37f7b438c7484c5d35.woff2",
+            "transfer": 97608,
+            "encoded": 97308,
+            "end": 183.1000000089407,
+            "start": 48.80000001192093
+          },
+          {
+            "name": "http://127.0.0.1:60971/_astro/BaseLayout.astro_astro_type_script_index_0_lang.CqsB-wmi.js",
+            "transfer": 3544,
+            "encoded": 3244,
+            "end": 107.5,
+            "start": 57.1000000089407
+          }
+        ],
+        "images": [
+          [
+            "http://127.0.0.1:60971/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            648,
+            "lazy",
+            "auto",
+            false
+          ],
+          [
+            "http://127.0.0.1:60971/media/m-4c8cf4f9e527d8d726df-960.webp",
+            648,
+            "lazy",
+            "auto",
+            false
+          ]
+        ]
+      },
+      "settled": {
+        "t": 1628.5,
+        "lcps": [
+          [
+            224,
+            224,
+            "",
+            "H1",
+            40506
+          ],
+          [
+            400,
+            400,
+            "http://127.0.0.1:60971/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            "IMG",
+            208008
+          ]
+        ],
+        "resources": [
+          {
+            "name": "http://127.0.0.1:60971/suche/",
+            "transfer": 16185,
+            "encoded": 15885,
+            "end": 56.900000005960464,
+            "start": 0
+          },
+          {
+            "name": "http://127.0.0.1:60971/_astro/_..VsiQfngb.css",
+            "transfer": 8278,
+            "encoded": 7978,
+            "end": 114.20000000298023,
+            "start": 48.80000001192093
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/f-0a37f7b438c7484c5d35.woff2",
+            "transfer": 97608,
+            "encoded": 97308,
+            "end": 183.1000000089407,
+            "start": 48.80000001192093
+          },
+          {
+            "name": "http://127.0.0.1:60971/_astro/BaseLayout.astro_astro_type_script_index_0_lang.CqsB-wmi.js",
+            "transfer": 3544,
+            "encoded": 3244,
+            "end": 107.5,
+            "start": 57.1000000089407
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            "transfer": 28424,
+            "encoded": 28124,
+            "end": 382.40000000596046,
+            "start": 208.90000000596046
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-4c8cf4f9e527d8d726df-960.webp",
+            "transfer": 39510,
+            "encoded": 39210,
+            "end": 418.40000000596046,
+            "start": 208.90000000596046
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-4566a0eabb7f0998ce40-800.webp",
+            "transfer": 28340,
+            "encoded": 28040,
+            "end": 380.90000000596046,
+            "start": 209
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-ae1a266d157cdd805d35-800.webp",
+            "transfer": 41862,
+            "encoded": 41562,
+            "end": 422.90000000596046,
+            "start": 209
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-644c57a79d41d9d0163a-960.webp",
+            "transfer": 71958,
+            "encoded": 71658,
+            "end": 499,
+            "start": 209
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-a1f1f6c94889769d9bd5-960.webp",
+            "transfer": 101790,
+            "encoded": 101490,
+            "end": 535.2000000029802,
+            "start": 209
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-acb3ffd0f9a76bb95462-800.webp",
+            "transfer": 6286,
+            "encoded": 5986,
+            "end": 445.80000001192093,
+            "start": 209.1000000089407
+          },
+          {
+            "name": "http://127.0.0.1:60971/media/m-7655fcf253d9d45c5922-960.webp",
+            "transfer": 46830,
+            "encoded": 46530,
+            "end": 524.8000000119209,
+            "start": 209.1000000089407
+          }
+        ],
+        "images": [
+          [
+            "http://127.0.0.1:60971/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            648,
+            "lazy",
+            "auto",
+            true
+          ],
+          [
+            "http://127.0.0.1:60971/media/m-4c8cf4f9e527d8d726df-960.webp",
+            648,
+            "lazy",
+            "auto",
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "version": "current",
+      "early": {
+        "t": 463.30000001192093,
+        "lcps": [
+          [
+            276,
+            276,
+            "http://127.0.0.1:60970/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            "IMG",
+            208008
+          ]
+        ],
+        "resources": [
+          {
+            "name": "http://127.0.0.1:60970/suche/",
+            "transfer": 7459,
+            "encoded": 7159,
+            "end": 62.400000005960464,
+            "start": 0
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/f-0a37f7b438c7484c5d35.woff2",
+            "transfer": 97608,
+            "encoded": 97308,
+            "end": 260.1000000089407,
+            "start": 50.80000001192093
+          },
+          {
+            "name": "http://127.0.0.1:60970/_astro/composition.6c43ece2.css",
+            "transfer": 7568,
+            "encoded": 7268,
+            "end": 141.5,
+            "start": 51
+          },
+          {
+            "name": "http://127.0.0.1:60970/_astro/_..CnGI4lup.css",
+            "transfer": 8315,
+            "encoded": 8015,
+            "end": 142.70000000298023,
+            "start": 51
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            "transfer": 28424,
+            "encoded": 28124,
+            "end": 189.1000000089407,
+            "start": 51.1000000089407
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-4c8cf4f9e527d8d726df-960.webp",
+            "transfer": 39510,
+            "encoded": 39210,
+            "end": 208.40000000596046,
+            "start": 51.1000000089407
+          },
+          {
+            "name": "http://127.0.0.1:60970/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js",
+            "transfer": 3632,
+            "encoded": 3332,
+            "end": 128.5,
+            "start": 62.6000000089407
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-4566a0eabb7f0998ce40-800.webp",
+            "transfer": 28340,
+            "encoded": 28040,
+            "end": 440.80000001192093,
+            "start": 251.30000001192093
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-acb3ffd0f9a76bb95462-800.webp",
+            "transfer": 6286,
+            "encoded": 5986,
+            "end": 354.80000001192093,
+            "start": 251.5
+          }
+        ],
+        "images": [
+          [
+            "http://127.0.0.1:60970/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            648,
+            "eager",
+            "high",
+            true
+          ],
+          [
+            "http://127.0.0.1:60970/media/m-4c8cf4f9e527d8d726df-960.webp",
+            648,
+            "eager",
+            "auto",
+            true
+          ]
+        ]
+      },
+      "settled": {
+        "t": 1609.300000011921,
+        "lcps": [
+          [
+            276,
+            276,
+            "http://127.0.0.1:60970/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            "IMG",
+            208008
+          ]
+        ],
+        "resources": [
+          {
+            "name": "http://127.0.0.1:60970/suche/",
+            "transfer": 7459,
+            "encoded": 7159,
+            "end": 62.400000005960464,
+            "start": 0
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/f-0a37f7b438c7484c5d35.woff2",
+            "transfer": 97608,
+            "encoded": 97308,
+            "end": 260.1000000089407,
+            "start": 50.80000001192093
+          },
+          {
+            "name": "http://127.0.0.1:60970/_astro/composition.6c43ece2.css",
+            "transfer": 7568,
+            "encoded": 7268,
+            "end": 141.5,
+            "start": 51
+          },
+          {
+            "name": "http://127.0.0.1:60970/_astro/_..CnGI4lup.css",
+            "transfer": 8315,
+            "encoded": 8015,
+            "end": 142.70000000298023,
+            "start": 51
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            "transfer": 28424,
+            "encoded": 28124,
+            "end": 189.1000000089407,
+            "start": 51.1000000089407
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-4c8cf4f9e527d8d726df-960.webp",
+            "transfer": 39510,
+            "encoded": 39210,
+            "end": 208.40000000596046,
+            "start": 51.1000000089407
+          },
+          {
+            "name": "http://127.0.0.1:60970/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BA7CnacE.js",
+            "transfer": 3632,
+            "encoded": 3332,
+            "end": 128.5,
+            "start": 62.6000000089407
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-a1f1f6c94889769d9bd5-960.webp",
+            "transfer": 101790,
+            "encoded": 101490,
+            "end": 533.2000000029802,
+            "start": 251.20000000298023
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-4566a0eabb7f0998ce40-800.webp",
+            "transfer": 28340,
+            "encoded": 28040,
+            "end": 440.80000001192093,
+            "start": 251.30000001192093
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-ae1a266d157cdd805d35-800.webp",
+            "transfer": 41862,
+            "encoded": 41562,
+            "end": 472.70000000298023,
+            "start": 251.30000001192093
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-7655fcf253d9d45c5922-960.webp",
+            "transfer": 46830,
+            "encoded": 46530,
+            "end": 493.6000000089407,
+            "start": 251.40000000596046
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-644c57a79d41d9d0163a-960.webp",
+            "transfer": 71958,
+            "encoded": 71658,
+            "end": 531.2000000029802,
+            "start": 251.40000000596046
+          },
+          {
+            "name": "http://127.0.0.1:60970/media/m-acb3ffd0f9a76bb95462-800.webp",
+            "transfer": 6286,
+            "encoded": 5986,
+            "end": 354.80000001192093,
+            "start": 251.5
+          }
+        ],
+        "images": [
+          [
+            "http://127.0.0.1:60970/media/m-eb4bc1644f6eb42e1bf9-960.webp",
+            648,
+            "eager",
+            "high",
+            true
+          ],
+          [
+            "http://127.0.0.1:60970/media/m-4c8cf4f9e527d8d726df-960.webp",
+            648,
+            "eager",
+            "auto",
+            true
+          ]
+        ]
+      }
+    }
+  ],
+  "browser": "161.0.8219.4",
+  "profile": "desktop 1440x900 DPR1 cold Chromium 10 Mibit/s 40ms, first sample load+120ms, second networkidle+550ms"
+}

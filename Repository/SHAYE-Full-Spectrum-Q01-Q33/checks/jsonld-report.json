@@ -1,0 +1,495 @@
+{
+  "status": "PASS",
+  "pages_checked": 45,
+  "errors": [],
+  "pages": [
+    {
+      "route": "/404.html",
+      "types": [],
+      "count": 0
+    },
+    {
+      "route": "/about/",
+      "types": [
+        "ProfilePage"
+      ],
+      "ids": [
+        "https://preview.invalid/about/#webpage"
+      ],
+      "count": 1
+    },
+    {
+      "route": "/alarmstufe-brot/",
+      "types": [
+        "CreativeWork",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/alarmstufe-brot/#work"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/architektur/",
+      "types": [
+        "CreativeWork",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/architektur/#work"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/blog/balance/",
+      "types": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/blog/balance/#article"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/blog/branding/",
+      "types": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/blog/branding/#article"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/blog/design-thinking/",
+      "types": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/blog/design-thinking/#article"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/blog/farbenlehre/",
+      "types": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/blog/farbenlehre/#article"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/blog/hierarchie/",
+      "types": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/blog/hierarchie/#article"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/blog/",
+      "types": [
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/blog/#collection"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/blog/marketing/",
+      "types": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/blog/marketing/#article"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/blog/styleguide/",
+      "types": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/blog/styleguide/#article"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/digitale-skulptur/",
+      "types": [
+        "CreativeWork",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/digitale-skulptur/#work"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/downloads/",
+      "types": [
+        "WebPage",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/downloads/#webpage"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/fotografie/",
+      "types": [
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/fotografie/#collection"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/frontend/",
+      "types": [
+        "CreativeWork",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/frontend/#work"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/frontend-magazin/",
+      "types": [
+        "CreativeWork",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/frontend-magazin/#work"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/",
+      "types": [
+        "WebSite",
+        "Person"
+      ],
+      "ids": [
+        "https://preview.invalid/#website",
+        "https://preview.invalid/about/#person"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/jennifer-subke/",
+      "types": [
+        "CreativeWork",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/jennifer-subke/#work"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/kinderbuch/",
+      "types": [
+        "CreativeWork",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/kinderbuch/#work"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/kontakt/",
+      "types": [
+        "ContactPage"
+      ],
+      "ids": [
+        "https://preview.invalid/kontakt/#webpage"
+      ],
+      "count": 1
+    },
+    {
+      "route": "/landschaft/",
+      "types": [
+        "CreativeWork",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/landschaft/#work"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/logos/",
+      "types": [
+        "CreativeWork",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/logos/#work"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/oase/",
+      "types": [
+        "CreativeWork",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/oase/#work"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/opaque/",
+      "types": [
+        "CreativeWork",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/opaque/#work"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/portrait/",
+      "types": [
+        "CreativeWork",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/portrait/#work"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/poster-und-prints/",
+      "types": [
+        "CreativeWork",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/poster-und-prints/#work"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/projects/chess-and-chains/",
+      "types": [
+        "SoftwareApplication",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/projects/chess-and-chains/#software"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/projects/glide-to-do/",
+      "types": [
+        "SoftwareApplication",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/projects/glide-to-do/#software"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/projects/",
+      "types": [
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/projects/#collection"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/projects/keyless/",
+      "types": [
+        "SoftwareApplication",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/projects/keyless/#software"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/projects/steps/",
+      "types": [
+        "SoftwareApplication",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/projects/steps/#software"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/recht/",
+      "types": [
+        "WebPage",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/recht/#webpage"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/rift/",
+      "types": [
+        "CreativeWork",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/rift/#work"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/shaye/",
+      "types": [
+        "CreativeWork",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/shaye/#work"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/shaye-design/",
+      "types": [
+        "CreativeWork",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/shaye-design/#work"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/state-of-the-x/",
+      "types": [
+        "CreativeWork",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/state-of-the-x/#work"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/streetart/",
+      "types": [
+        "CreativeWork",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/streetart/#work"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/suche/",
+      "types": [
+        "WebPage",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/suche/#webpage"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/tierfotografie/",
+      "types": [
+        "CreativeWork",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/tierfotografie/#work"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/tim/",
+      "types": [
+        "WebPage",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/tim/#webpage"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/type/",
+      "types": [
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/type/#collection"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/ulmer-fraktur/",
+      "types": [
+        "CreativeWork",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/ulmer-fraktur/#work"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/walk-on/",
+      "types": [
+        "CreativeWork",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/walk-on/#work"
+      ],
+      "count": 2
+    },
+    {
+      "route": "/work/",
+      "types": [
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
+      "ids": [
+        "https://preview.invalid/work/#collection"
+      ],
+      "count": 2
+    }
+  ]
+}

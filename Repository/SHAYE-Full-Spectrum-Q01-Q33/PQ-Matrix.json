@@ -1,0 +1,113 @@
+[
+  {
+    "id": "PQ-F01",
+    "title": "Quellidentität",
+    "checks": [
+      "Q05",
+      "Q06",
+      "Q07"
+    ],
+    "evidence": [
+      "checks/contracts.log",
+      "checks/manifest-1.json",
+      "source/scripts/private_static.py"
+    ],
+    "scope": "Inhalts-, Pfad- und Aliasprüfungen vor und nach der Generierung. Kein atomarer Dateisystem-Snapshot.",
+    "status": "VERIFIED_LOCAL"
+  },
+  {
+    "id": "PQ-F02",
+    "title": "Budgets",
+    "checks": [
+      "Q05",
+      "Q08",
+      "Q30"
+    ],
+    "evidence": [
+      "checks/budgets.json",
+      "checks/contracts.log",
+      "checks/semantic-priority.json"
+    ],
+    "scope": "45 HTML-Dokumente gegen Manifest, Referenzgraph und Bytes. PUBLIC bleibt ohne Autorität gesperrt.",
+    "status": "VERIFIED_LOCAL"
+  },
+  {
+    "id": "PQ-F03",
+    "title": "Kompositions-CSS",
+    "checks": [
+      "Q05",
+      "Q29"
+    ],
+    "evidence": [
+      "source/variants/build.py",
+      "source/tests/test_pq_contracts.py",
+      "checks/visual-regression-full.json"
+    ],
+    "scope": "PostCSS und inhaltsabhängiger Cache. 34.574 B statt 34.556 B, weiterhin extern.",
+    "status": "VERIFIED_LOCAL"
+  },
+  {
+    "id": "PQ-F04",
+    "title": "Messmethodik",
+    "checks": [
+      "Q08",
+      "Q09"
+    ],
+    "evidence": [
+      "checks/optimized-full.json",
+      "checks/lighthouse/summary.json",
+      "evidence/throttled.json",
+      "evidence/history.json",
+      "evidence/search-summary.json"
+    ],
+    "scope": "Lokale Laborwerte. Keine INP-Felddaten und keine exakte Wiederholung historischer Systemlast.",
+    "status": "LOCAL_ONLY"
+  },
+  {
+    "id": "PQ-F05",
+    "title": "Abschlussprotokolle",
+    "checks": [
+      "Q07",
+      "Q29",
+      "Q30"
+    ],
+    "evidence": [
+      "checks/regression.json",
+      "checks/suite.log",
+      "checks/suite.exit"
+    ],
+    "scope": "Vier unabhängige Prozesse beendet. Frühe Abbrüche separat unter prior.",
+    "status": "VERIFIED_LOCAL"
+  },
+  {
+    "id": "PQ-F06",
+    "title": "HTTP und Apache",
+    "checks": [
+      "Q25"
+    ],
+    "evidence": [
+      "checks/contracts.log",
+      "evidence/apache.json",
+      "source/docs/hosting/alfahosting.htaccess.template"
+    ],
+    "scope": "Loopback und isoliertes lokales Apache. Keine Übertragung auf produktives Hosting.",
+    "status": "LOCAL_ONLY"
+  },
+  {
+    "id": "PQ-F07",
+    "title": "Reproduktion und Skalierung",
+    "checks": [
+      "Q06",
+      "Q31",
+      "Q32"
+    ],
+    "evidence": [
+      "checks/private-builds.json",
+      "checks/build-repro-scale.json",
+      "checks/manifest-1.json",
+      "checks/manifest-2.json"
+    ],
+    "scope": "656 reale Dateien. Synthetische Fälle, Serien und Beiträge 1/2/5/10-fach. Feste Navigation und Medien.",
+    "status": "VERIFIED_LOCAL"
+  }
+]

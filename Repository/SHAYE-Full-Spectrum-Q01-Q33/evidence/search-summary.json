@@ -1,0 +1,78 @@
+{
+  "search": {
+    "freeze-early": {
+      "n": 5,
+      "lcpMedian": 228,
+      "elements": [
+        "H1"
+      ],
+      "encodedBodySizeMedian": 124415,
+      "transferSizeMedian": 125615
+    },
+    "freeze-settled": {
+      "n": 5,
+      "lcpMedian": 400,
+      "elements": [
+        "IMG"
+      ],
+      "encodedBodySizeMedian": 487015,
+      "transferSizeMedian": 490615
+    },
+    "current-early": {
+      "n": 5,
+      "lcpMedian": 252,
+      "elements": [
+        "IMG"
+      ],
+      "encodedBodySizeMedian": 196402,
+      "transferSizeMedian": 198802
+    },
+    "current-settled": {
+      "n": 5,
+      "lcpMedian": 252,
+      "elements": [
+        "IMG"
+      ],
+      "encodedBodySizeMedian": 485682,
+      "transferSizeMedian": 489582
+    }
+  },
+  "search-previous": {
+    "freeze-early": {
+      "n": 5,
+      "lcpMedian": 232,
+      "elements": [
+        "H1"
+      ],
+      "encodedBodySizeMedian": 124415,
+      "transferSizeMedian": 125615
+    },
+    "freeze-settled": {
+      "n": 5,
+      "lcpMedian": 400,
+      "elements": [
+        "IMG"
+      ],
+      "encodedBodySizeMedian": 487015,
+      "transferSizeMedian": 490615
+    },
+    "current-early": {
+      "n": 5,
+      "lcpMedian": 256,
+      "elements": [
+        "IMG"
+      ],
+      "encodedBodySizeMedian": 196394,
+      "transferSizeMedian": 198794
+    },
+    "current-settled": {
+      "n": 5,
+      "lcpMedian": 256,
+      "elements": [
+        "IMG"
+      ],
+      "encodedBodySizeMedian": 485674,
+      "transferSizeMedian": 489574
+    }
+  }
+}

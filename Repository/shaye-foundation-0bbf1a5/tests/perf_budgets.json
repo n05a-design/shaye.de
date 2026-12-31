@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "1.0",
+  "baselineCommit": "3e4cbcb4960af2c30c5862f2c780bcd0e1d2979276046df77ccab220f48092f7",
+  "description": "Route-type-specific performance and HTML-contract budgets for SHAYE V1.0.0-RC1 (Variante E static distribution).",
+  "global": {
+    "maxInlineCompositionStyleBytes": 0,
+    "minExternalCompositionCssFiles": 1,
+    "maxExternalCompositionCssRawBytes": 40000,
+    "maxExternalCompositionCssGzipBytes": 10000,
+    "maxExternalBaseCssRawBytes": 40000,
+    "maxExternalJsRawBytes": 15000,
+    "maxDuplicateIds": 0,
+    "requireVideoPreloadNone": true,
+    "requireHoldMarker": true
+  },
+  "routeTypes": {
+    "home": {
+      "maxHtmlRawBytes": 18000,
+      "maxHtmlGzipBytes": 5000,
+      "maxInlineStyleBytes": 1000,
+      "requireFetchPriorityHigh": 1
+    },
+    "case": {
+      "maxHtmlRawBytes": 20000,
+      "maxHtmlGzipBytes": 6000,
+      "maxInlineStyleBytes": 500,
+      "requireFetchPriorityHigh": 1
+    },
+    "series": {
+      "maxHtmlRawBytes": 22000,
+      "maxHtmlGzipBytes": 5500,
+      "maxInlineStyleBytes": 500,
+      "requireFetchPriorityHigh": 1
+    },
+    "family": {
+      "maxHtmlRawBytes": 35000,
+      "maxHtmlGzipBytes": 8000,
+      "maxInlineStyleBytes": 1200,
+      "requireFetchPriorityHigh": 0
+    },
+    "post": {
+      "maxHtmlRawBytes": 20000,
+      "maxHtmlGzipBytes": 6000,
+      "maxInlineStyleBytes": 500,
+      "requireFetchPriorityHigh": 0
+    },
+    "suche": {
+      "maxHtmlRawBytes": 40000,
+      "maxHtmlGzipBytes": 10000,
+      "maxInlineStyleBytes": 500,
+      "requireFetchPriorityHigh": 1
+    },
+    "standard": {
+      "maxHtmlRawBytes": 20000,
+      "maxHtmlGzipBytes": 5500,
+      "maxInlineStyleBytes": 1000,
+      "requireFetchPriorityHigh": 0
+    },
+    "error": {
+      "maxHtmlRawBytes": 8000,
+      "maxHtmlGzipBytes": 3000,
+      "maxInlineStyleBytes": 700,
+      "requireFetchPriorityHigh": 0
+    }
+  }
+}

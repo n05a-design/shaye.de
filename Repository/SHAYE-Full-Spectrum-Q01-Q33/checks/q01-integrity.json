@@ -1,0 +1,20 @@
+{
+  "git_head": "69851ebba4406552e0c8ce444c49fffffdb03c0958e98969a1613771d5353a96",
+  "git_branch": "development",
+  "git_object_format": "sha256",
+  "git_fsck_ok": true,
+  "git_dirty_entries": [],
+  "submodules_present": false,
+  "symlinks": [],
+  "embedded_git": [],
+  "case_collisions": [],
+  "non_nfc_paths": [],
+  "temp_junk_untracked_ok": [
+    ".DS_Store"
+  ],
+  "large_files_ge_5mb": [],
+  "gitleaks_status": "PASS",
+  "gitleaks_findings_count": 0,
+  "site_dir_exists": true,
+  "scratch_dir_exists": true
+}

@@ -1,0 +1,202 @@
+/* Private /system/ comparison, hero study, and re-acceptance styles (moved from E.css). */
+body .owner-comparison .intro {padding:0;gap:1.5rem}
+body .owner-comparison .intro h3 {font-size:min(10vw,12rem);letter-spacing:var(--tracking-display)}
+body .owner-comparison .intro img {width:100%;height:clamp(16rem,60svh,55rem);object-fit:cover}
+body .owner-comparison .image-first {display:grid;grid-template-columns:1fr}
+body .owner-comparison .image-first :is(h3,img) {grid-area:1/1}
+body .owner-comparison .image-first img {filter:brightness(.5)}
+body .owner-comparison .image-first h3 {z-index:1;align-self:center;color:white;padding-inline:1rem}
+.hero-study-item {border-top:var(--rule);padding-block:var(--gap)}
+.hero-study-label {width:min(100%,var(--measure));margin:0 auto .75rem;padding-inline:var(--edge);font:var(--folio);text-transform:uppercase;color:var(--accent)}
+.hero-study-item[data-study-mode="cover"] .lead {position:relative;display:grid;grid-template-columns:1fr;min-height:clamp(22rem,55svh,44rem)}
+.hero-study-item[data-study-mode="cover"] .lead > img {grid-area:1/1;width:100%;height:clamp(22rem,55svh,44rem);object-fit:cover;filter:brightness(.52)}
+.hero-study-item[data-study-mode="cover"] .lead > div {grid-area:1/1;z-index:1;align-self:end;color:#fff}
+.hero-study-item[data-study-mode="split"] .lead {display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center;gap:var(--gap);background:var(--surface);padding:var(--gap) var(--edge);min-height:0}
+.hero-study-item[data-study-mode="split"] .lead::after {display:none}
+.hero-study-item[data-study-mode="split"] .lead > img {grid-area:auto;order:2;width:100%;height:auto;max-height:28rem;object-fit:contain}
+.hero-study-item[data-study-mode="split"] .lead > div {grid-area:auto;order:1;display:flex;flex-direction:column;align-items:flex-start;padding:0}
+.hero-study-item[data-study-mode="poster"] .lead {display:flex;flex-direction:column-reverse;background:var(--signal);color:#121212;padding:var(--gap) var(--edge);gap:var(--gap);min-height:0}
+.hero-study-item[data-study-mode="poster"] .lead::after {display:none}
+.hero-study-item[data-study-mode="poster"] .lead > img {grid-area:auto;width:72%;height:auto;max-height:24rem;object-fit:contain;margin-inline:auto;background:transparent}
+.hero-study-item[data-study-mode="poster"] .lead > div {grid-area:auto;padding:0;color:#121212}
+@media(max-width:48rem){
+ .hero-study-item[data-study-mode="split"] .lead {grid-template-columns:1fr}
+ .hero-study-item[data-study-mode="split"] .lead > img {order:0}
+ .hero-study-item[data-study-mode="poster"] .lead > img {width:100%}
+}
+.decision-list {max-width:72ch;padding-inline-start:1.25rem;line-height:1.55}
+.reacceptance-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:1rem;margin-top:var(--gap)}
+.reacceptance-card {display:flex;flex-direction:column;gap:.65rem;padding:1.15rem;background:var(--surface);border:1px solid var(--hair)}
+.reacceptance-head {display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
+.reacceptance-badge {font:.7rem/1.2 ui-monospace,monospace;text-transform:uppercase;opacity:.85}
+.reacceptance-card h3 {font-size:1.35rem;font-variation-settings:"wght" 550,"wdth" 0;line-height:1.18}
+.reacceptance-card p {margin:0;font-size:.95rem;line-height:1.45;opacity:.92}
+.reacceptance-actions {display:flex;align-items:center;justify-content:space-between;gap:.75rem;margin-top:auto;padding-top:.5rem;flex-wrap:wrap}
+.reacceptance-actions select {width:auto;min-width:9.5rem;font-size:.9rem}
+.owner-comparison .owner-names,.owner-comparison .owner-slides {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:var(--gap)}
+.owner-comparison .owner-names a {font-family:var(--rift);font-size:clamp(1.6rem,3.35vw,5rem);font-variation-settings:"wght" 450,"wdth" 0;letter-spacing:var(--tracking-ui);line-height:1.12}
+.owner-comparison .owner-slides img {display:block;width:100%;aspect-ratio:2;object-fit:cover}
+.owner-comparison>figure img {display:block;width:100%;height:auto;max-width:800px;object-fit:contain}
+@media(min-resolution:2dppx){.owner-comparison>figure img {max-width:400px}}
+
+#sichtung,
+#nachabnahme {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+#sichtung nav,
+.rv-controls,
+.rv-tools,
+.rv-proof {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem var(--gap);
+}
+#sichtung nav {
+  border-block: var(--rule);
+  padding-block: var(--gap);
+}
+#sichtung nav a {
+  font-size: clamp(1rem, 1.35vw, 1.5rem);
+  text-decoration: underline;
+}
+.rv-controls {
+  align-items: end;
+  margin: var(--gap) 0 1rem;
+}
+.rv-scroll {
+  overflow: auto;
+  background: var(--surface);
+  border: var(--rule);
+}
+.rv-scroll iframe {
+  display: block;
+  width: 100%;
+  height: 72svh;
+  min-height: 26rem;
+  max-width: none;
+  border: 0;
+  margin: auto;
+  background: var(--paper);
+}
+#sichtung p,
+#rv-reference,
+.rv-tools {
+  margin-block: 1.2rem;
+  line-height: 1.5;
+}
+#sichtung summary {
+  cursor: pointer;
+  text-decoration: underline;
+}
+#sichtung label,
+#nachabnahme label {
+  display: grid;
+  min-width: 0;
+  gap: 0.45rem;
+  font: 1rem/1.35 system-ui;
+}
+#sichtung select,
+#nachabnahme :is(input, textarea, select) {
+  max-width: 100%;
+  min-width: 0;
+  width: 100%;
+  font: 1rem/1.35 system-ui;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid currentColor;
+  padding: 0.65rem;
+}
+#nachabnahme textarea {
+  resize: vertical;
+  min-height: 5rem;
+}
+#nachabnahme .reacceptance-card {
+  min-width: 0;
+  border-top: 3px solid var(--ink);
+}
+#nachabnahme .reacceptance-card:focus-within {
+  border-color: var(--accent);
+}
+#nachabnahme .reacceptance-actions {
+  margin-top: 0;
+}
+#nachabnahme .rv-proof {
+  margin-top: auto;
+}
+#nachabnahme .rv-proof a {
+  text-decoration: underline;
+}
+#nachabnahme .reacceptance-badge {
+  opacity: 1;
+}
+#nachabnahme
+  .reacceptance-card:has(option[value="korrektur"]:checked)
+  .reacceptance-badge {
+  background: var(--signal);
+  color: #101013;
+  padding: 0.25rem;
+}
+#sichtung {
+  padding-inline: var(--edge);
+}
+#sichtung nav a:not(.action) {
+  padding-block: 0.6rem;
+  text-underline-offset: var(--underline-offset);
+}
+#sichtung nav a:hover,
+#sichtung nav a:focus-visible {
+  background: var(--ink);
+  color: var(--paper);
+}
+#sichtung .rv-controls {
+  border-left: 0.45rem solid var(--signal);
+  padding-left: 1rem;
+}
+#farben .rv-scale {
+  display: flex;
+  align-items: center;
+  gap: var(--gap);
+  flex-wrap: wrap;
+  margin-top: var(--gap);
+}
+.rv-scale span {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.rv-scale span::before {
+  content: "";
+  width: var(--measure);
+  height: 0.65rem;
+  background: var(--ink);
+}
+#familien .line[data-family] {
+  flex-wrap: wrap;
+}
+#familien .line[data-family]::before {
+  content: "Aa" / "";
+  font-family: var(--sample-family);
+  font-size: calc(clamp(3rem, 8vw, 9rem) * var(--optical-display));
+  line-height: 1.18;
+}
+#familien .line > span[data-family] {
+  font-size: calc(1em * var(--optical-label));
+  line-height: 1.25;
+}
+#konsistenz {min-width:0;overflow-wrap:anywhere}
+#konsistenz label {display:inline-flex;align-items:center;gap:.7rem;margin:1rem 1rem 1rem 0}
+#konsistenz select {width:auto;max-width:60vw}
+#matrix-rows h3 {margin:2rem 0 .7rem}
+.matrix-row {padding:1rem 0;border-top:var(--rule)}
+.matrix-strip {display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:.65rem;margin-top:.7rem}
+.matrix-strip a {display:block;min-width:0}
+.matrix-strip a:only-child img {max-height:25rem;object-fit:contain;object-position:left}
+.matrix-strip img {display:block;width:auto;max-width:100%;height:auto;margin-top:.5rem;border:1px solid var(--hair)}
+@media(max-width:45rem) {
+ .matrix-strip {grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .matrix-strip a:only-child {grid-column:1/-1}
+}
+.hero-study-item[data-study-mode="split"] .lead > div {color:var(--ink)}
+.owner-comparison > figure figcaption a {background:transparent;padding-block:.75rem}

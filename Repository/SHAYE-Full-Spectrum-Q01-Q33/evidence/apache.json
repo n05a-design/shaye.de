@@ -1,0 +1,169 @@
+{
+  "css": {
+    "status": 200,
+    "headers": {
+      "Date": "Thu, 31 Dec 2026 12:44:30 GMT",
+      "Server": "Apache/2.4.67 (Unix)",
+      "X-Content-Type-Options": "nosniff",
+      "Referrer-Policy": "strict-origin-when-cross-origin",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Permissions-Policy": "geolocation=(), microphone=(), camera=()",
+      "Last-Modified": "Thu, 31 Dec 2026 12:44:29 GMT",
+      "ETag": "\"879d-663ed625e2540-gzip\"",
+      "Accept-Ranges": "bytes",
+      "Vary": "Accept-Encoding",
+      "Content-Encoding": "gzip",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "Content-Length": "8410",
+      "Content-Type": "text/css"
+    },
+    "length": 8410
+  },
+  "js": {
+    "status": 200,
+    "headers": {
+      "Date": "Thu, 31 Dec 2026 12:44:30 GMT",
+      "Server": "Apache/2.4.67 (Unix)",
+      "X-Content-Type-Options": "nosniff",
+      "Referrer-Policy": "strict-origin-when-cross-origin",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Permissions-Policy": "geolocation=(), microphone=(), camera=()",
+      "Last-Modified": "Thu, 31 Dec 2026 12:44:29 GMT",
+      "ETag": "\"27ab-663ed625e2540-gzip\"",
+      "Accept-Ranges": "bytes",
+      "Vary": "Accept-Encoding",
+      "Content-Encoding": "gzip",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "Content-Length": "3526",
+      "Content-Type": "application/javascript"
+    },
+    "length": 3526
+  },
+  "webm": {
+    "status": 206,
+    "headers": {
+      "Date": "Thu, 31 Dec 2026 12:44:30 GMT",
+      "Server": "Apache/2.4.67 (Unix)",
+      "X-Content-Type-Options": "nosniff",
+      "Referrer-Policy": "strict-origin-when-cross-origin",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Permissions-Policy": "geolocation=(), microphone=(), camera=()",
+      "Last-Modified": "Thu, 31 Dec 2026 12:44:29 GMT",
+      "ETag": "\"33b5c-663ed625e2540\"",
+      "Accept-Ranges": "bytes",
+      "Content-Length": "5",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "Content-Range": "bytes 0-4/211804",
+      "Content-Type": "video/webm"
+    },
+    "length": 5
+  },
+  "webp": {
+    "status": 200,
+    "headers": {
+      "Date": "Thu, 31 Dec 2026 12:44:30 GMT",
+      "Server": "Apache/2.4.67 (Unix)",
+      "X-Content-Type-Options": "nosniff",
+      "Referrer-Policy": "strict-origin-when-cross-origin",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Permissions-Policy": "geolocation=(), microphone=(), camera=()",
+      "Last-Modified": "Thu, 31 Dec 2026 12:44:29 GMT",
+      "ETag": "\"932a-663ed625e2540\"",
+      "Accept-Ranges": "bytes",
+      "Content-Length": "37674",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "Content-Type": "image/webp"
+    },
+    "length": 37674
+  },
+  "woff2": {
+    "status": 200,
+    "headers": {
+      "Date": "Thu, 31 Dec 2026 12:44:30 GMT",
+      "Server": "Apache/2.4.67 (Unix)",
+      "X-Content-Type-Options": "nosniff",
+      "Referrer-Policy": "strict-origin-when-cross-origin",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Permissions-Policy": "geolocation=(), microphone=(), camera=()",
+      "Last-Modified": "Thu, 31 Dec 2026 12:44:29 GMT",
+      "ETag": "\"193ac-663ed625e2540\"",
+      "Accept-Ranges": "bytes",
+      "Content-Length": "103340",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "Content-Type": "font/woff2"
+    },
+    "length": 103340
+  },
+  "xml": {
+    "status": 200,
+    "headers": {
+      "Date": "Thu, 31 Dec 2026 12:44:30 GMT",
+      "Server": "Apache/2.4.67 (Unix)",
+      "X-Content-Type-Options": "nosniff",
+      "Referrer-Policy": "strict-origin-when-cross-origin",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Permissions-Policy": "geolocation=(), microphone=(), camera=()",
+      "Last-Modified": "Thu, 31 Dec 2026 12:44:29 GMT",
+      "ETag": "\"a4d-663ed625e2540-gzip\"",
+      "Accept-Ranges": "bytes",
+      "Vary": "Accept-Encoding",
+      "Content-Encoding": "gzip",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "Content-Length": "465",
+      "Content-Type": "application/xml"
+    },
+    "length": 465
+  },
+  "txt": {
+    "status": 200,
+    "headers": {
+      "Date": "Thu, 31 Dec 2026 12:44:30 GMT",
+      "Server": "Apache/2.4.67 (Unix)",
+      "X-Content-Type-Options": "nosniff",
+      "Referrer-Policy": "strict-origin-when-cross-origin",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Permissions-Policy": "geolocation=(), microphone=(), camera=()",
+      "Last-Modified": "Thu, 31 Dec 2026 12:44:29 GMT",
+      "ETag": "\"1a-663ed625e2540\"",
+      "Accept-Ranges": "bytes",
+      "Content-Length": "26",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "Vary": "Accept-Encoding",
+      "Content-Type": "text/plain"
+    },
+    "length": 26
+  },
+  "html": {
+    "status": 200,
+    "headers": {
+      "Date": "Thu, 31 Dec 2026 12:44:30 GMT",
+      "Server": "Apache/2.4.67 (Unix)",
+      "X-Content-Type-Options": "nosniff",
+      "Referrer-Policy": "strict-origin-when-cross-origin",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Permissions-Policy": "geolocation=(), microphone=(), camera=()",
+      "Last-Modified": "Thu, 31 Dec 2026 12:44:29 GMT",
+      "ETag": "\"3a94-663ed625e2540-gzip\"",
+      "Accept-Ranges": "bytes",
+      "Vary": "Accept-Encoding",
+      "Content-Encoding": "gzip",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "Content-Length": "3861",
+      "Content-Type": "text/html"
+    },
+    "length": 3861
+  },
+  "control": {
+    "status": 200,
+    "headers": {
+      "Date": "Thu, 31 Dec 2026 12:44:30 GMT",
+      "Server": "Apache/2.4.67 (Unix)",
+      "Last-Modified": "Thu, 31 Dec 2026 12:44:29 GMT",
+      "ETag": "\"7-663ed625e2540\"",
+      "Accept-Ranges": "bytes",
+      "Content-Length": "7",
+      "Content-Type": "text/html"
+    },
+    "length": 7
+  }
+}

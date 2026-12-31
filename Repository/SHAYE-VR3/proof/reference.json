@@ -1,0 +1,94 @@
+{
+  "commit": "5f577308c5d2cb46167e631374debdf0b769d27b248f461e99dabee5ce4640ec",
+  "version": "1.0.0-RC1",
+  "origin": "http://127.0.0.1:4364",
+  "snapshot": "0844e39d4c2f2f73bc6cf7532de0dd113c68a90e5c989e9552c439fb51049d60",
+  "belege": {
+    "VR2-01": {
+      "Audit": "image5.png",
+      "Vorher": "vorher-01.png",
+      "Nachher": "nachher-01.png",
+      "Ruhe": "chromium-1366-landing-rest.png",
+      "Übergang": "landing-1366.png",
+      "320px": "chromium-320-landing-active.png"
+    },
+    "VR2-02": {
+      "Audit": "image5.png",
+      "Vorher": "vorher-02.png",
+      "Nachher": "nachher-02.png",
+      "Ruhe": "chromium-1366-header-rest.png",
+      "Übergang": "header-1366.png",
+      "320px": "chromium-320-header-active.png"
+    },
+    "VR2-03": {
+      "Audit": "image3.png",
+      "Vorher": "vorher-03.png",
+      "Nachher": "nachher-03.png",
+      "Ruhe": "chromium-1366-showcase-rest.png",
+      "Übergang": "showcase-1366.png",
+      "320px": "chromium-320-showcase-active.png"
+    },
+    "VR2-04": {
+      "Audit": "image2.png",
+      "Vorher": "vorher-04.png",
+      "Nachher": "nachher-04.png"
+    },
+    "VR2-05": {
+      "Audit": "image11.png",
+      "Vorher": "vorher-05.png",
+      "Nachher": "nachher-05.png"
+    },
+    "VR2-06": {
+      "Audit": "image7.png",
+      "Vorher": "vorher-06.png",
+      "Nachher": "nachher-06.png"
+    },
+    "VR2-07": {
+      "Audit": "image1.png",
+      "Vorher": "vorher-07.png",
+      "Nachher": "nachher-07.png"
+    },
+    "VR2-08": {
+      "Audit": "image8.png",
+      "Vorher": "vorher-08.png",
+      "Nachher": "nachher-08.png"
+    },
+    "VR2-09": {
+      "Audit": "image9.png",
+      "Vorher": "vorher-09.png",
+      "Nachher": "nachher-09.png"
+    },
+    "VR2-10": {
+      "Audit": "image6.png",
+      "Vorher": "vorher-10.png",
+      "Nachher": "nachher-10.png"
+    },
+    "VR2-11": {
+      "Audit": "image10.png",
+      "Vorher": "vorher-11.png",
+      "Nachher": "nachher-11.png",
+      "Ruhe": "chromium-1366-signature-rest.png",
+      "Übergang": "signature-1366.png",
+      "320px": "chromium-320-signature-active.png"
+    },
+    "VR2-12": {
+      "Audit": "image10.png",
+      "Vorher": "vorher-12.png",
+      "Nachher": "nachher-12.png",
+      "Ruhe": "chromium-1366-footer-rest.png",
+      "Übergang": "footer-1366.png",
+      "320px": "chromium-320-footer-active.png"
+    },
+    "VR2-13": {
+      "Audit": "image4.png",
+      "Vorher": "vorher-13.png",
+      "Nachher": "nachher-13.png",
+      "Ruhe": "chromium-1366-mail-rest.png",
+      "Übergang": "mail-1366.png",
+      "320px": "chromium-320-mail-active.png"
+    }
+  },
+  "documentation": "8167f68b8940cdb3b9cb1ab330cd81203348a2566903a423c3e63811a8344a15",
+  "tests": "ee8a7af31e4211801b1a7c9db2269157f46671e6332b8d8a137d4eac33eeec9e",
+  "baseline": "a0f94cf1d6c472592ce1de9d95c17d52a09d4757597c20a0d7cff4c5d988cb50"
+}
