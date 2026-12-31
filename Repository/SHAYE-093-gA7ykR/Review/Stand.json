@@ -1,9 +1,0 @@
-{
-  "source": "0f6e8d6f00d1a939edd6226c0f756731cc2a6bd603f0504a1f853c297604ec34",
-  "docs": "ba1e5ce2f9d8b43f962e9a110dcfd23f247a39b37fe5cb544f1af190a3804b8c",
-  "release": "HOLD",
-  "privateManifest": "7692ccfdc4849db6367f6bca1fea0fcd318ef3f6aa5af7dea3b1a6eb2ed22f66",
-  "testManifest": "8af5fce4be7390fc3b07e25a1998a18b4a7d01729dceaa535ecf3ef410bd1830",
-  "privateFiles": 655,
-  "reviewScope": "SYNTHETIC_ONLY"
-}

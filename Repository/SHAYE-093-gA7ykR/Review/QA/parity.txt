@@ -1,5 +1,0 @@
-normalized None
-normalized None
-normalized (27, 478, 36, 491)
-normalized None
-normalized (1295, 519, 1304, 532)

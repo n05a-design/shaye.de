@@ -1,2 +1,0 @@
-#!/bin/sh
-exec "/Users/shaye/SHAYE-Mac-rNQABPxJ/venv/bin/python" "$@"

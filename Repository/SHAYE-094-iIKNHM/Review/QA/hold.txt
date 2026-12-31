@@ -1,1 +1,0 @@
-BLOCKED: missing owner authority, exit 2
