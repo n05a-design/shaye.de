@@ -128,5 +128,5 @@ def check_distribution(site: Path, budgets_path: Path = BUDGETS_PATH) -> dict:
 
 
 if __name__ == "__main__":
-    target = Path(sys.argv[1] if len(sys.argv) > 1 else os.environ.get("SHAYE_VERIFY_DIST", "/Users/shaye/SHAYE-Perf-RC1/site-private"))
+    target = Path(sys.argv[1] if len(sys.argv) > 1 else os.environ.get("SHAYE_VERIFY_DIST", str(Path.home() / "SHAYE-Perf-RC1/site-private")))
     print(json.dumps(check_distribution(target), indent=2))

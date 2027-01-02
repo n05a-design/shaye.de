@@ -58,8 +58,8 @@ def parity():
                 require(bool(remaining) == bool(page.select_one("#strecke .gallery-widget")), url, "empty gallery")
                 if not remaining:
                     source.select_one("#strecke").decompose()
-            for text in source.main.stripped_strings:
-                text = captions.get(text, text)
+            for raw_text in source.main.stripped_strings:
+                text = captions.get(raw_text, raw_text)
                 if len(text)>12:
                     require(text in page.main.get_text(),url,key,text[:60])
     for documents in pages.values():

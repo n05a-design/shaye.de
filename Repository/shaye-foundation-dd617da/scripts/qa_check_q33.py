@@ -10,12 +10,13 @@ import subprocess
 import sys
 from pathlib import Path
 
+import os
 from bs4 import BeautifulSoup
 from fontTools.ttLib import TTFont
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
-HISTORIC_REPO = Path("/Users/shaye/Library/CloudStorage/OneDrive-Persönlich/Github/shaye.de")
+HISTORIC_REPO = Path(os.environ.get("SHAYE_HISTORIC_REPO", str(Path.home() / "Library/CloudStorage/OneDrive-Persönlich/Github/shaye.de")))
 
 ALLOWLIST_PATTERNS = [
     re.compile(r"^index\.html$"),
@@ -305,6 +306,6 @@ def run_q33(site_dir: Path, out_file: Path | None = None) -> dict:
 
 
 if __name__ == "__main__":
-    site = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("/Users/shaye/SHAYE-Perf-RC1/site-private")
+    site = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(os.environ.get("SHAYE_VERIFY_DIST", str(Path.home() / "SHAYE-Perf-RC1/site-private")))
     out = Path(sys.argv[2]) if len(sys.argv) > 2 else None
     print(json.dumps(run_q33(site, out), indent=2, ensure_ascii=False))

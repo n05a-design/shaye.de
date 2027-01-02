@@ -71,7 +71,7 @@ def samples(p, before, route, count, theme):
     for i in range(count):
         targets = [page.locator("[data-ui=sample]").nth(i) for page in (before, p)]
         old_link, link = targets
-        for page, node in zip((before, p), targets):
+        for page, node in zip((before, p), targets, strict=True):
             page.mouse.move(1, 1)
             page.evaluate("document.activeElement.blur()")
             node.evaluate("e=>e.scrollIntoView({block:'center'})")

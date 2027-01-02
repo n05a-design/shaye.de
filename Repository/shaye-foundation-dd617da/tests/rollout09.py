@@ -218,14 +218,14 @@ def run(site):
                     switch("A")
                     switch("B")
                 switched.set()
-                observed = sum([t.result() for t in tasks], [])
+                observed = [item for t in tasks for item in t.result()]
             need(set(observed) == {"A", "B"}, "parallel reads")
             switch("maintenance")
             read("index.html", 503)
             switch("A")
             read("previous-chunk.js", expected="A")
-            for key in assets:
-                read(key, expected=assets[key])
+            for key, expected_val in assets.items():
+                read(key, expected=expected_val)
             clock += retention - 1
             read(JS, expected="B")
             clock += 1

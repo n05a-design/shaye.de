@@ -14,7 +14,7 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-HISTORIC_REPO = Path("/Users/shaye/Library/CloudStorage/OneDrive-Persönlich/Github/shaye.de")
+HISTORIC_REPO = Path(os.environ.get("SHAYE_HISTORIC_REPO", str(Path.home() / "Library/CloudStorage/OneDrive-Persönlich/Github/shaye.de")))
 
 ROOT_CONFIGS = {
     "package.json",
@@ -384,7 +384,7 @@ def build_sbom() -> dict:
 
 def main() -> None:
     out_dir = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("/tmp/shaye-inv")
-    site_dir = Path(sys.argv[2]) if len(sys.argv) > 2 else Path("/Users/shaye/SHAYE-Perf-RC1/site-private")
+    site_dir = Path(sys.argv[2]) if len(sys.argv) > 2 else Path(os.environ.get("SHAYE_VERIFY_DIST", str(Path.home() / "SHAYE-Perf-RC1/site-private")))
     out_dir.mkdir(parents=True, exist_ok=True)
     q01 = scan_repo_integrity(site_dir, out_dir)
     inv = build_inventory(site_dir, out_dir)

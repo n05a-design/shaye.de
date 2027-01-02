@@ -47,6 +47,7 @@ def swap(x):
     for a, b in zip(
         [r for r in x if r["candidate_host"] == "store.shaye.de"],
         [r for r in x if r["candidate"] == "410"],
+        strict=False,
     ):
         a["candidate"], b["candidate"] = b["candidate"], a["candidate"]
 

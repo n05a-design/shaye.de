@@ -57,4 +57,4 @@ if __name__ == "__main__":
     try:
         main()
     except (ValueError, OSError) as exc:
-        raise SystemExit(f"Start abgebrochen – Dateien und Ports 4396/4397 prüfen. {exc}")
+        raise SystemExit(f"Start abgebrochen – Dateien und Ports 4396/4397 prüfen. {exc}") from exc

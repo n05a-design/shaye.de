@@ -226,7 +226,7 @@ def main() -> None:
             if x["kind"] == "profile":
                 return partial, target, "Quelltext und Bildauswahl, Laufbahn unbestätigt"
             return partial, target, f"Typisierte Module ({len(layouts[k]['modules'])}), Rolle und Freigabe offen"
-        slug = path.split("/")[0]
+        slug = path.split("/", maxsplit=1)[0]
         if slug in ["home", "instagram", "n05a", "n05a-type"]:
             return duplicate, "/" if slug == "home" else "/type/", "Alternative Präsenz oder Store-Ansicht"
         if slug in ["global", "musik", "switch"]:

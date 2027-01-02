@@ -51,7 +51,7 @@ def stable(a, b):
     return a["indicator"] == b["indicator"] and all(
         abs(x - y) < 0.02
         for k in a["fixed"]
-        for x, y in zip(a["fixed"][k], b["fixed"][k])
+        for x, y in zip(a["fixed"][k], b["fixed"][k], strict=True)
     )
 
 

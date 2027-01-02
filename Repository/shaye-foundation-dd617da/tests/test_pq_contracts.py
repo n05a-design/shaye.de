@@ -51,7 +51,7 @@ class Contracts(unittest.TestCase):
             evidence = {"identity": private.input_identity()}
             new = self.root / "src/new.ts"
             for change in (lambda: new.write_bytes(b"x"), lambda: new.symlink_to(path),
-                           lambda: os.link(path, new), lambda: path.unlink()):
+                           lambda: os.link(path, new), path.unlink):
                 change()
                 with self.assertRaises(ValueError):
                     private.verify_source_unchanged(evidence)

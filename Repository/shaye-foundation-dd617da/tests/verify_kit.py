@@ -16,7 +16,7 @@ def luminance(color):
     require(isinstance(color,str) and re.fullmatch(r'#[0-9a-fA-F]{6}', color), f'Invalid color: {color!r}')
     vals=[int(color[i:i+2],16)/255 for i in (1,3,5)]
     vals=[v/12.92 if v<=.04045 else ((v+.055)/1.055)**2.4 for v in vals]
-    return sum(v*w for v,w in zip(vals,(.2126,.7152,.0722)))
+    return sum(v*w for v,w in zip(vals,(.2126,.7152,.0722), strict=True))
 
 def contrast(a,b):
     a,b=sorted((luminance(a),luminance(b)))

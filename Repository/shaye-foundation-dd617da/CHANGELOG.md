@@ -2,7 +2,10 @@
 
 - Prüfe Quellen und Ausgabemanifeste, CSS-Cache, Metadaten, Ladeprioritäten und lokale HTTP-Varianten. Aggregiere echte Builds, synthetische Skalierung, Browser, Lighthouse, Regressionen und Negativkontrollen im privaten Prüfregister.
 - Der persönliche Design Freeze bleibt akzeptiert. Q04 ist wegen des offenen Pillow-Advisory fehlgeschlagen, Q28 ohne externen Runner blockiert. Details in PROJECT_STATE.md und docs/PERFORMANCE_VERTRAG.md.
-- **SHAYE Content Desk V2.5.2 (31.12.2026 · PARTIAL · HOLD):** Eigenständiger Offline-Eingabehelfer (`SHAYE-Content-Desk-V2.5.2.zip`, SHA-256 `81cee8c9...`) mit neuem unabhängigem Host-Verifier (`verify_host.py`), erweiterter nativer Persistenz-/Löschprüfung, `168/168` synthetischer Regression und `foundation_bridge.py` in `docs/CONTENT_DESK.md` dokumentiert und in die Ablage (`Repository/SHAYE-Content-Desk-V2.5.2/`) aufgenommen.
+- **Ganzheitliche Prüfung & Optimierung (31.12.2026 · HOLD):**
+  - Reale macOS-Darwin-Host-Qualifikation für `SHAYE Content Desk V2.5.2` (`qualify_host.py` + `verify_host.py --expected-os Darwin`, `17/17 PASS` über Chromium, Firefox und WebKit inkl. IndexedDB-Persistenz, Reload-Löschung und Browser-Neustart; privater Nachweisordner `~/SHAYE-Host-252-20261231-164859/`) sowie `foundation_bridge.py inventory` (`44` Routen) verifiziert (`docs/CONTENT_DESK.md`, Praxisabnahme `1/6`).
+  - Fest codierte Benutzerpfade in `scripts/` und `tests/` portabel über `Path.home()` / Umgebungsvariablen ersetzt (`0` Treffer), `19` statische `ruff`-Befunde auf `0` bereinigt, `/type/` Mobile Lighthouse per 5-Lauf-Median auf Performance `100` (`99–100`, LCP `1257,2 ms`, CLS `0`) bestätigt (`0` visuelle Änderungen), `Pillow 13.0.0` (`CVE-2026-137940`) ohne Upstream-Fix und ohne `ImageMath`-Nutzung dokumentiert; `npm run check`, `tsc --noEmit`, `npm test`, `npm run probes`, `test_perf_budget.py`, `24/24` Mutationen und `git fsck --full` bestanden.
+- **SHAYE Content Desk V2.5.2 (31.12.2026 · HOLD):** Eigenständiger Offline-Eingabehelfer (`SHAYE-Content-Desk-V2.5.2.zip`, SHA-256 `81cee8c9...`) mit neuem unabhängigem Host-Verifier (`verify_host.py`), erweiterter nativer Persistenz-/Löschprüfung, `168/168` synthetischer Regression und `foundation_bridge.py` in `docs/CONTENT_DESK.md` dokumentiert und in die Ablage (`Repository/SHAYE-Content-Desk-V2.5.2/`) aufgenommen.
 
 # Änderungsprotokoll
 
