@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -23,7 +24,7 @@ def _make_site_copy(src_site: Path, tmp_parent: Path) -> Path:
 
 
 def run_mutations(site_dir: Path | None = None, out_file: Path | None = None) -> dict:
-    src_site = site_dir or Path("/Users/shaye/SHAYE-Perf-RC1/site-private")
+    src_site = site_dir or Path(os.environ.get("SHAYE_VERIFY_DIST", str(Path.home() / "SHAYE-Perf-RC1/site-private")))
     if not src_site.is_dir():
         src_site = ROOT / "dist"
 
@@ -223,9 +224,9 @@ def run_mutations(site_dir: Path | None = None, out_file: Path | None = None) ->
 
         check_q33_mut("M16", "Q33: Published prompt file", lambda d: (d / "01_CODEX_STARTPROMPT.md").write_text("# prompt", encoding="utf-8"))
         check_q33_mut("M17", "Q33: Included Agent Skill", lambda d: ((d / ".agents/skills/shaye-qa").mkdir(parents=True, exist_ok=True), (d / ".agents/skills/shaye-qa/SKILL.md").write_text("# skill", encoding="utf-8")))
-        check_q33_mut("M18", "Q33: Embedded source map with private path", lambda d: ((d / "_astro/app.js.map").write_text('{"sources":["/Users/shaye/src.ts"]}', encoding="utf-8"), (d / "index.html").write_text((d / "index.html").read_text(encoding="utf-8") + "<!-- //# sourceMappingURL=app.js.map -->", encoding="utf-8")))
+        check_q33_mut("M18", "Q33: Embedded source map with private path", lambda d: ((d / "_astro/app.js.map").write_text('{"sources":["/Users/example-dev/src.ts"]}', encoding="utf-8"), (d / "index.html").write_text((d / "index.html").read_text(encoding="utf-8") + "<!-- //# sourceMappingURL=app.js.map -->", encoding="utf-8")))
         check_q33_mut("M19", "Q33: Disallowed AI/debug comment", lambda d: (d / "about/index.html").write_text((d / "about/index.html").read_text(encoding="utf-8").replace("</body>", "<!-- Codex debug TODO --></body>"), encoding="utf-8"))
-        check_q33_mut("M20", "Q33: Private user path in HTML", lambda d: (d / "about/index.html").write_text((d / "about/index.html").read_text(encoding="utf-8").replace("</body>", "<p>/Users/shaye/Developer/shaye-foundation</p></body>"), encoding="utf-8"))
+        check_q33_mut("M20", "Q33: Private user path in HTML", lambda d: (d / "about/index.html").write_text((d / "about/index.html").read_text(encoding="utf-8").replace("</body>", "<p>/Users/example-dev/Developer/shaye-foundation</p></body>"), encoding="utf-8"))
         check_q33_mut("M21", "Q33: Accidentally copied dev log", lambda d: (d / "build-debug.log").write_text("astro build log", encoding="utf-8"))
         check_q33_mut("M22", "Q33: Unintended QA directory", lambda d: ((d / "audit").mkdir(exist_ok=True), (d / "audit/report.json").write_text("{}", encoding="utf-8")))
         check_q33_mut("M23", "Q33: Private manifest in webroot", lambda d: (d / "manifest.json").write_text('{"release":"HOLD"}', encoding="utf-8"))

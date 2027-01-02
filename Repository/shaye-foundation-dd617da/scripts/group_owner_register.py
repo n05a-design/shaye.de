@@ -35,8 +35,8 @@ def group(rows):
             key=('editorial',r['route'],r['subjectId'])
         buckets[key].append(dict(r,recordType={'use':'CANDIDATE','preview':'OBSERVATION','origin':'ORIGIN'}[kind]))
     groups=[]
-    for key,members in sorted(buckets.items()):
-        members=sorted(members,key=lambda r:r['useId'])
+    for key, raw_members in sorted(buckets.items()):
+        members = sorted(raw_members, key=lambda r: r['useId'])
         groups.append({'groupId':'group-'+hashlib.sha256(encode(key)).hexdigest()[:24], 'key':list(key),
             'status':'REVIEW_ONLY','routes':sorted({r['route'] for r in members if r['recordType']!='ORIGIN'}),
             'rightsCounts':dict(sorted(collections.Counter(r['rights'] for r in members).items())),

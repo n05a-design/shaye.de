@@ -36,7 +36,7 @@ class MaskPen(BasePen):
             self.points.append(
                 tuple(
                     (1 - t) ** 2 * a + 2 * t * (1 - t) * b + t * t * c
-                    for a, b, c in zip(p0, p1, p2)
+                    for a, b, c in zip(p0, p1, p2, strict=True)
                 )
             )
 

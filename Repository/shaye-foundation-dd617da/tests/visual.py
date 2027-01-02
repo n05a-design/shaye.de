@@ -93,7 +93,7 @@ def run(engine):
 
 if __name__ == '__main__':
     with ThreadPoolExecutor(3) as pool:
-        rows = sum(pool.map(run,['chromium','firefox','webkit']),[])
+        rows = [row for batch in pool.map(run, ['chromium', 'firefox', 'webkit']) for row in batch]
     (OUT.parent/'visual.json').write_text(json.dumps(rows,indent=2))
     print(sum(r['pass'] for r in rows), '/', len(rows))
     require(all(r['pass'] for r in rows),'visual regression')

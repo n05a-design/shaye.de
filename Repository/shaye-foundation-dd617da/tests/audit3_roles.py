@@ -97,10 +97,14 @@ with sync_playwright() as pw:
                     if (
                         observation["color"] == normal["color"]
                         or ("underline" in observation["line"]) != (entry["role"] != "sample")
-                        or entry["role"] == "title"
-                        and '"wdth" 90' not in observation["axes"]
-                        or entry["role"] == "primary"
-                        and observation["background"] == normal["background"]
+                        or (
+                            entry["role"] == "title"
+                            and '"wdth" 90' not in observation["axes"]
+                        )
+                        or (
+                            entry["role"] == "primary"
+                            and observation["background"] == normal["background"]
+                        )
                     ):
                         issues.append(
                             [

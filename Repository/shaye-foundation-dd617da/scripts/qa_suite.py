@@ -12,11 +12,13 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_SITE = Path("/Users/shaye/SHAYE-Perf-RC1/site-private")
-DEFAULT_REF = (
-    Path("/Users/shaye/SHAYE-DF-01-04/site-private")
-    if Path("/Users/shaye/SHAYE-DF-01-04/site-private").is_dir()
-    else Path("/Users/shaye/Library/CloudStorage/OneDrive-Persönlich/Github/shaye.de/Repository/SHAYE-DF-01-04/site-private")
+DEFAULT_SITE = Path(os.environ.get("SHAYE_SITE", str(Path.home() / "SHAYE-Perf-RC1/site-private")))
+_HOME_REF = Path.home() / "SHAYE-DF-01-04/site-private"
+DEFAULT_REF = Path(
+    os.environ.get(
+        "SHAYE_REF",
+        str(_HOME_REF if _HOME_REF.is_dir() else Path.home() / "Library/CloudStorage/OneDrive-Persönlich/Github/shaye.de/Repository/SHAYE-DF-01-04/site-private"),
+    )
 )
 def _run_py(script: Path, *args: str) -> tuple[int, str]:
     p = subprocess.run([sys.executable, str(script), *args], cwd=ROOT, capture_output=True, text=True, check=False)

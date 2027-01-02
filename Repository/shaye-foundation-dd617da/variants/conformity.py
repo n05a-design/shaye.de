@@ -18,7 +18,7 @@ def luminance(rgb):
     def linear(x):
         c = x / 255
         return c / 12.92 if c <= .04045 else ((c + .055) / 1.055) ** 2.4
-    return sum(k * linear(x) for k, x in zip((.2126, .7152, .0722), rgb))
+    return sum(k * linear(x) for k, x in zip((.2126, .7152, .0722), rgb, strict=True))
 
 
 def contrast(el):

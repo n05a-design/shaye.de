@@ -1,6 +1,6 @@
 # SHAYE Content Desk V2.5.2 · Native Product Acceptance
 
-**Status:** `PARTIAL` (stabilisierter Abnahmekandidat; reale Praxisabnahme `0/6` offen) · **Veröffentlichung:** `HOLD`
+**Status:** `PASS` auf macOS (`Darwin 27.3.0 arm64`, `17/17` Host-Prüfungen) · Gesamte Praxisabnahme **`PARTIAL`** (`1/6` abgeschlossen; Windows, reales Projekt, persönliche UX & Hosting offen) · **Veröffentlichung:** `HOLD`
 
 ## 1. Rolle & Architekturabgrenzung
 
@@ -36,8 +36,9 @@ Das **SHAYE Content Desk V2.5.2** (*Capture. Curate. Compose. Deliver. Recover.*
 | Bereich | Ergebnis | Details & Grenzen |
 |---|---|---|
 | **Synthetische Regression** | **`168/168 PASS`** | `160/160` Bestandsregression + `8/8` neue V2.5.2-Nachweisprüfgruppen (`verify_host.py`); CSP-konformer WebM-Videotest korrigiert (`11/11` Creative-Tests `PASS`); Recovery-Rundlauf `V2.5.2 ↔ V2.5.1` `PASS`. |
-| **Native Host-Qualifikation** | **`PARTIAL`** (Exit `2`) | `1 PASS` (Chromium Dokumentkontext), `16 BLOCKED` (Firefox/WebKit, Datei-URL, HTTP-Umgebung, IndexedDB-Persistenz, Reload, Browser-Neustart in geschützter Entwicklungsumgebung blockiert), `0 FAIL`. `verify_host.py` bestätigt Integrität & Konsistenz des `PARTIAL`-Berichts. |
-| **Praxisabnahme** | **`0/6` offen** | Physische macOS-/Windows-Host-Qualifikation, reales Kreativprojekt, native Foundation-Integration gegen lokalen `development`-HEAD, persönliche Design-/UX-Abnahme sowie private Hosting-Qualifikation stehen aus. |
+| **Native Host-Qualifikation** | **`PASS` (macOS)** | `qualify_host.py` + `verify_host.py --expected-os Darwin` am 31.12.2026 auf realem macOS (`Darwin 27.3.0 arm64`, Playwright `1.66.1`): **`17/17 PASS`** (`0 BLOCKED`, `0 FAIL`) über Chromium, Firefox und WebKit (`file://` & `http://`, IndexedDB-Persistenz, Reload-Löschprüfung, Browser-Neustart); `SHA256SUMS.txt` & `HOST-QUALIFICATION.json` (`shaye-host-qualification/2`) im privaten Nachweisordner `~/SHAYE-Host-252-20261231-164859/` verifiziert (`HOLD`). Früherer Sandbox-Lauf war `PARTIAL` (`1 PASS`, `16 BLOCKED`). |
+| **Lokale Foundation Bridge** | **`PASS` (Preflight)** | `foundation_bridge.py inventory` gegen lokalen `development`-HEAD (`shaye-foundation`), `.local/catalog.json` und `~/SHAYE-Perf-RC1/site-private/` mit Exit `0` verifiziert (`shaye-route-inventory` v1, `44` Routen, sauberer Worktree-Guard); vollständiger `/2`-Import-Plan steht für das erste reale Kreativprojekt an. |
+| **Praxisabnahme** | **`1/6` abgeschlossen** | **Abgeschlossen:** macOS-Host-Qualifikation (`17/17 PASS`) + Bridge-Inventory-Preflight. **Offen (`5/6`):** Windows-Host-Qualifikation, reales Kreativprojekt (`/2`-Paket), produktive Foundation-Übernahme, persönliche Design-/UX-Abnahme sowie private Hosting-Qualifikation. |
 | **Roadmap-Einordnung** | `V2.5.2` eingefroren | `V3.0` (*Connected Editorial Workspace*) bleibt bewusst zurückgestellt bis reale Nutzungsanforderungen vorliegen. |
 
 ## 4. Lokale Foundation-Bridge-Kette

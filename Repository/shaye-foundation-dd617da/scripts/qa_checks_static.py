@@ -33,7 +33,7 @@ def check_q02_source_and_output(site_dir: Path) -> dict:
     for p in list((ROOT / "content").glob("*.json")) + [ROOT / "package.json", ROOT / "tsconfig.json"]:
         try:
             json.loads(p.read_text(encoding="utf-8"))
-        except Exception as exc:  # noqa: BLE001
+        except Exception as exc:
             json_errors.append(f"{p.name}: {exc}")
 
     xml_errors: list[str] = []
@@ -140,7 +140,7 @@ def check_q10_media(site_dir: Path) -> dict:
                     exif_issues.append(p.name)
                 if im2.info.get("icc_profile"):
                     icc_count += 1
-        except Exception as exc:  # noqa: BLE001
+        except Exception as exc:
             decode_errors.append(f"{p.name}: {exc}")
 
     video_errors: list[str] = []
@@ -205,7 +205,7 @@ def check_q11_fonts(site_dir: Path) -> dict:
                 "cmap_codepoints": len(cmap),
                 "gsub_features": gsub_features[:12],
             })
-        except Exception as exc:  # noqa: BLE001
+        except Exception as exc:
             font_errors.append(f"{f.name}: {exc}")
 
     return {
